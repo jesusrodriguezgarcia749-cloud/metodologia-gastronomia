@@ -5,6 +5,12 @@ export const MATERIA = {
   id: 'metodologia-gastronomia',
   nombre: 'Metodología de la Investigación aplicada a la Gastronomía',
   grupo: '8.º cuatrimestre · Artes Culinarias · turno escolarizado',
+  area: 'gastronomia',
+  prefijo: 'mg',
+  carrera: 'Artes Culinarias',
+  // Constructor del protocolo: true = ruta completa (con aplicación, análisis y reporte);
+  // false = hasta el diseño del instrumento, sin aplicarlo.
+  protocoloCompleto: true,
   turno: 'escolarizado',
   parciales: ["p1", "p2", "final"],
   // Clases hasta esta fecha (inclusive) cuentan para ese parcial; después, para el Examen Final.
