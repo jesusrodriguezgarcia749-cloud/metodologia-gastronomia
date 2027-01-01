@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 6 · Del tema amplio al tema delimitado · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 6: Jueves 14 de enero · 7:00 a 9:00 · 2 horas
+     Programa ITES 1.3 · Etapa 1
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 2, páginas 24 a 29; capítulo 3, página 47
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 1.3 · Etapa 1",
+      dia: "Jueves 14 de enero · Sesión 6 de 40",
+      titulo: "Del tema amplio al tema delimitado",
+      subtitulo: "Etapa uno: cerrar el embudo",
+      duracion: "2 horas",
+      imagen: "img/metodo/05-idea.jpg",
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma", tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Amplio o delimitado?",
+      enlace: "../tareas.html#amplio-delimitado", textoEnlace: "Tareas → ¿Amplio o delimitado?",
+      pasos: [
+        "Entra a **Tareas → ¿Amplio o delimitado?**",
+        "Nivel **Básico**, con **Modo reto**.",
+        "¿El tema todavía es **amplio** o ya está **delimitado**?"
+      ],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Antes de clase, revisa el Reporte del día del miércoles 13 y la lluvia de ideas de cada equipo: qué ideas quedaron demasiado amplias. Úsalas como ejemplo hoy.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ayer encontramos ideas. Hoy las convertimos en temas que sí se pueden investigar.",
+      puntos: [
+        "Reconocer cuándo un tema es **demasiado amplio**.",
+        "Usar el **embudo**: qué, con quiénes, dónde y cuándo.",
+        "Delimitar en equipo **tres temas**.",
+        "Escribir **tu tema delimitado** en «Mi protocolo»."
+      ],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas de ayer?",
+      preguntas: [
+        { pregunta: "Menciona tres fuentes de ideas.", respuesta: "**Experiencia, lecturas, conversaciones, observaciones, estudios, intuiciones.**" },
+        { pregunta: "¿Qué hace novedosa a una idea que ya se estudió?", respuesta: "Llevarla a **otro lugar, otro negocio, otra época u otra población**." },
+        { pregunta: "¿Cuáles son los criterios de una buena idea?", respuesta: "Que **intrigue**, sea **novedosa**, **sirva** y **abra preguntas**. Y que **se pueda hacer**." }
+      ],
+      minutos: "7-10" },
+
+    { tipo: "pregunta",
+      pregunta: "¿«La comida en Campeche» es un buen tema para tu protocolo?",
+      respuesta: "**No todavía.** Es un tema enorme: no cabría ni en diez tesis. Hay que **delimitarlo**.",
+      evaluacion: "Participación",
+      minutos: "10-12" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 1.3",
+      titulo: "El error más frecuente",
+      puntos: [
+        "Quedarse con un tema **demasiado amplio**.",
+        "«La gastronomía mexicana», «los restaurantes», «la repostería».",
+        "Con un tema así **no sabes** qué medir, a quién preguntar ni cuánto tiempo te llevará.",
+        "**Delimitar** es ir cerrando el tema, como un embudo."
+      ],
+      pasoAPaso: true,
+      minutos: "12-14" },
+
+    { tipo: "diagramaPasos",
+      titulo: "El embudo para delimitar",
+      intro: "Cuatro preguntas cierran el tema hasta que se puede investigar. Avanza (→).",
+      notas: "Compendio, apartado uno punto tres. En cada paso, pide que propongan cómo cerrar «el desperdicio de comida» antes de mostrar la tarjeta.",
+      svg: `<svg viewBox="0 0 640 430" role="img" aria-label="Embudo para delimitar un tema: tema amplio, qué, con quiénes, dónde, cuándo y tema delimitado"><g font-family="Public Sans,sans-serif" text-anchor="middle"><g data-paso="0" data-anim="resaltar"><path d="M20 14 H620 L575 80 H65 Z" fill="#EDEFF2" stroke="#5B6B86" stroke-width="4"/><text x="320" y="56" font-size="26" font-weight="700" fill="#252734">Tema amplio</text></g><g data-paso="1" data-anim="resaltar"><path d="M70 88 H570 L530 148 H110 Z" fill="#E3ECF8" stroke="#2E6FA8" stroke-width="4"/><text x="320" y="127" font-size="25" font-weight="700" fill="#1F4E8C">¿Qué exactamente?</text></g><g data-paso="2" data-anim="resaltar"><path d="M115 156 H525 L488 216 H152 Z" fill="#E2F1E6" stroke="#3F7A4F" stroke-width="4"/><text x="320" y="195" font-size="25" font-weight="700" fill="#2E5E3B">¿Con quiénes?</text></g><g data-paso="3" data-anim="resaltar"><path d="M157 224 H483 L448 284 H192 Z" fill="#FCEBDD" stroke="#E07B39" stroke-width="4"/><text x="320" y="263" font-size="25" font-weight="700" fill="#A8541F">¿Dónde?</text></g><g data-paso="4" data-anim="resaltar"><path d="M197 292 H443 L410 352 H230 Z" fill="#F1E6F6" stroke="#8E5BA8" stroke-width="4"/><text x="320" y="331" font-size="25" font-weight="700" fill="#6B3F82">¿Cuándo?</text></g><g data-paso="5" data-anim="resaltar"><rect x="205" y="362" width="230" height="58" rx="14" fill="#FFF4DE" stroke="#C0503F" stroke-width="4"/><text x="320" y="399" font-size="23" font-weight="700" fill="#C0503F">Tema delimitado</text></g></g></svg>`,
+      pasos: [
+        { num: "0", titulo: "Tema amplio", color: "#5B6B86", texto: "Empezamos con el tema como se nos ocurrió: **el desperdicio de comida**." },
+        { num: "1", titulo: "¿Qué exactamente?", color: "#2E6FA8",
+          pregunta: "De todo el desperdicio de comida, ¿qué parte estudiarías?",
+          respuesta: "Por ejemplo, **el arroz cocido** que se tira al final del día." },
+        { num: "2", titulo: "¿Con quiénes?", color: "#3F7A4F", texto: "¿En qué negocios o personas? **Cocinas económicas**, no todos los restaurantes." },
+        { num: "3", titulo: "¿Dónde?", color: "#E07B39", texto: "¿En qué lugar? **Cinco cocinas del centro de Campeche.**" },
+        { num: "4", titulo: "¿Cuándo?", color: "#8E5BA8", texto: "¿En qué periodo? **Durante febrero de 2027**, un mes normal de trabajo." },
+        { num: "5", titulo: "Tema delimitado", color: "#C0503F", texto: "**El desperdicio de arroz cocido en cinco cocinas económicas del centro de Campeche durante febrero de 2027.**" }
+      ],
+      minutos: "14-22" },
+
+    { tipo: "pregunta",
+      pregunta: "Lee el tema delimitado: ¿qué te dice ya sobre cómo será el estudio?",
+      respuesta: "Qué vas a **medir** (el arroz que se tira), **dónde** tendrás que ir (cinco cocinas), **a quién pedir permiso** (los dueños) y **cuánto tiempo** te llevará (un mes). Esa es la señal de que está bien delimitado.",
+      evaluacion: "Participación",
+      minutos: "22-24" },
+
+    { tipo: "tablaPasos",
+      titulo: "Antes y después del embudo",
+      revelar: "fila",
+      columnas: ["Tema amplio", "Tema delimitado"],
+      filas: [
+        ["El café", "El gasto promedio de los clientes de tres cafeterías del centro de Campeche en enero de 2027"],
+        ["La comida vegana", "La preferencia por platillos veganos entre estudiantes de gastronomía del ITES en el cuatrimestre 27-2"],
+        ["El servicio en los restaurantes", "El tiempo de espera de los comensales de cuatro marisquerías del malecón los sábados de febrero de 2027"]
+      ],
+      pie: "Antes de cada clic: **¿cómo lo delimitarías tú?**",
+      minutos: "24-28" },
+
+    { tipo: "pregunta",
+      pregunta: "Entre todos: delimitemos «la repostería».",
+      respuesta: "Por ejemplo: **las ventas de pan dulce en una panadería de Santa Ana los fines de semana de febrero de 2027.** Hay muchas respuestas correctas, siempre que digan **qué, con quiénes, dónde y cuándo**.",
+      evaluacion: "Participación",
+      notas: "Arma el tema en el pizarrón, una pregunta del embudo a la vez, con lo que propongan.",
+      minutos: "28-32" },
+
+    { tipo: "pregunta",
+      pregunta: "¿Qué le falta a este tema: «El desperdicio de arroz en cinco cocinas económicas del centro de Campeche»?",
+      respuesta: "**El cuándo.** Sin periodo no sabes cuánto durará tu trabajo de campo.",
+      evaluacion: "Participación",
+      minutos: "32-33" },
+
+    { tipo: "tema",
+      titulo: "Ni tan amplio, ni tan estrecho",
+      puntos: [
+        "**Demasiado amplio:** «la comida en México». No se puede estudiar.",
+        "**Demasiado estrecho:** «lo que opina mi tía del pan de su panadería». No aporta nada.",
+        "**Justo:** algo que se pueda estudiar en un cuatrimestre y que le sirva a alguien."
+      ],
+      pasoAPaso: true,
+      minutos: "33-35" },
+
+    { tipo: "pregunta",
+      pregunta: "«La opinión del chef Juan sobre su propio mole, el lunes pasado». ¿Qué problema tiene este tema?",
+      respuesta: "**Es demasiado estrecho:** una sola persona, un solo día, sobre su propio platillo. No le sirve a nadie más. Habría que **abrir** un poco el qué o el con quiénes.",
+      evaluacion: "Participación",
+      minutos: "35-36" },
+
+    { tipo: "tema",
+      etiqueta: "En la industria gastronómica",
+      titulo: "Tres temas delimitados de la industria",
+      puntos: [
+        "**Hotelería:** la satisfacción de los huéspedes con el desayuno de dos hoteles del centro histórico en febrero de 2027.",
+        "**Panadería:** el pan que no se vende al cierre en tres panaderías de San Román durante febrero de 2027.",
+        "**Cultura:** cómo aprendieron el oficio las cocineras del mercado principal de Campeche, entre enero y marzo de 2027."
+      ],
+      pasoAPaso: true,
+      minutos: "35-37" },
+
+    { tipo: "pregunta",
+      pregunta: "De esos tres temas, ¿cuál sería cualitativo?",
+      respuesta: "**El de las cocineras:** busca comprender cómo aprendieron, no medir. Los otros dos se pueden medir: satisfacción y cantidad de pan.",
+      evaluacion: "Participación",
+      minutos: "37-38" },
+
+    { tipo: "tema",
+      titulo: "Primero delimita, después el título",
+      puntos: [
+        "El tema delimitado **no es** el título bonito del trabajo.",
+        "Primero **delimita**: qué, con quiénes, dónde y cuándo.",
+        "El **título** se escribe al final, cuando ya sabes qué hiciste."
+      ],
+      pasoAPaso: true,
+      mascota: { accion: "asomar", texto: "Primero <b>delimita</b>; el título viene después." },
+      minutos: "38-39" },
+
+    { tipo: "tema",
+      etiqueta: "Y si tu estudio es cualitativo",
+      titulo: "Delimitar sin cerrar del todo",
+      puntos: [
+        "También se delimita: **qué fenómeno**, **con quiénes** y **dónde**.",
+        "Pero queda **más abierto**: no decides de antemano qué medir.",
+        "El enfoque se afina cuando **entras al campo**."
+      ],
+      pasoAPaso: true,
+      minutos: "39-40" },
+
+    { tipo: "tema",
+      etiqueta: "Ojo",
+      titulo: "Errores comunes",
+      puntos: [
+        "Olvidar **el cuándo**: es el que más se omite.",
+        "Poner un lugar tan grande que no puedes ir: «todo México».",
+        "Elegir personas a las que **no tienes acceso**.",
+        "Confundir el tema delimitado con un **título llamativo**."
+      ],
+      pasoAPaso: true,
+      minutos: "40-42" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "42-44" },
+
+    { tipo: "tema",
+      etiqueta: "Antes de empezar",
+      titulo: "Cómo llenar el embudo",
+      puntos: [
+        "Cada integrante lleva **un tema amplio**: puede ser de la lluvia de ideas de ayer.",
+        "Respondan **qué, con quiénes, dónde y cuándo**, y júntenlo todo en **una sola oración**.",
+        "Los **ejemplos guía** usan los mariscos: **no los copien**.",
+        "La fila **🔎 Investiga** pide un antecedente real de su tema."
+      ],
+      pasoAPaso: true,
+      minutos: "44-45" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tarea en equipo en la plataforma", tipoAct: "Tarea · con calificación",
+      titulo: "El embudo: delimita tu tema",
+      cronometro: 35,
+      enlace: "../tareas.html#embudo", textoEnlace: "Tareas → El embudo",
+      pasos: [
+        "En los **mismos equipos** de ayer, entren a **Tareas → El embudo: delimita tu tema**.",
+        "Cada columna es el tema de **un integrante**: pásenlo por el embudo.",
+        "Debajo de cada espacio hay un **ejemplo guía** con otro tema: **no lo copien**.",
+        "Al terminar, **Enviar al maestro**. Se cierra hoy a las **once cincuenta y nueve de la noche**."
+      ],
+      pasoAPaso: true,
+      evaluacion: "Tareas (cuadro en equipo)",
+      notas: "Mientras trabajan, mira el Monitor en vivo. Revisa sobre todo la fila del tema delimitado: que tenga las cuatro partes en una sola oración.",
+      minutos: "45-80" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién lee su tema delimitado?",
+      pregunta: "Quien salga lee su tema. El grupo revisa: ¿tiene qué, con quiénes, dónde y cuándo?",
+      minutos: "80-81" },
+
+    { tipo: "pregunta",
+      pregunta: "¿Los temas que escuchamos tienen las cuatro partes? ¿Se pueden hacer en un cuatrimestre?",
+      respuesta: "Si falta una parte, **complétenla ahora**. Si no se puede hacer, **achiquen** el lugar o el periodo.",
+      evaluacion: "Participación",
+      minutos: "81-87" },
+
+    { tipo: "encuesta",
+      id: "s6-tema-claro",
+      pregunta: "¿Qué tan claro tienes ya tu tema de investigación?",
+      opciones: ["Ya lo tengo delimitado", "Casi: me falta una parte", "Tengo la idea, pero no lo delimito", "Todavía no tengo idea"],
+      notas: "Quienes contesten las dos últimas opciones necesitan acompañamiento: anótalos para revisarles su avance el lunes.",
+      minutos: "87-89" },
+
+    { tipo: "tabla",
+      titulo: "Revisa tu tema antes de guardarlo",
+      columnas: ["Pregunta", "Si la respuesta es no…"],
+      filas: [
+        ["¿Dice **qué** voy a estudiar?", "Precisa el aspecto del tema"],
+        ["¿Dice **con quiénes**?", "Elige personas o negocios concretos"],
+        ["¿Dice **dónde** y **cuándo**?", "Agrega el lugar y el periodo"],
+        ["¿Me **intriga** de verdad?", "Cambia de idea ahora, no en marzo"],
+        ["¿Tengo **tiempo, dinero y acceso**?", "Achica el lugar o el periodo"]
+      ],
+      pasoAPaso: true,
+      minutos: "88-89" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo", tipoAct: "Avance individual",
+      titulo: "Tu tema delimitado en «Mi protocolo»",
+      enlace: "../protocolo.html", textoEnlace: "Mi protocolo → paso uno",
+      pasos: [
+        "Entra a **Mi protocolo**, paso uno.",
+        "Junto a tu idea, escribe **tu tema delimitado**: qué, con quiénes, dónde y cuándo.",
+        "Revisa que **tú** puedas hacerlo: tiempo, dinero y acceso.",
+        "Dale **Guardar**. El lunes empezamos la etapa dos con este tema."
+      ],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "El protocolo es individual. Si alguien usa el tema del equipo, que sea uno de los que él mismo llevó al embudo.",
+      minutos: "89-99" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma", tipoAct: "Práctica · sin calificación",
+      titulo: "Cierre: ¿Qué le falta a este tema?",
+      enlace: "../tareas.html#que-falta", textoEnlace: "Tareas → ¿Qué le falta a este tema?",
+      pasos: [
+        "Entra a **Tareas → ¿Qué le falta a este tema?**",
+        "Nivel **Experto** con **Modo reto**.",
+        "¿Falta el qué, el con quiénes, el dónde, el cuándo, o ya está completo?"
+      ],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Tiempo flexible: si vas adelantado, dales hasta quince minutos; si vas atrasado, basta con cinco. El «con quiénes» es el que más confunden: retómalo el lunes.",
+      minutos: "99-108" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [
+        { pregunta: "¿Cuáles son las cuatro preguntas del embudo?", respuesta: "**Qué, con quiénes, dónde y cuándo.**" },
+        { pregunta: "¿Cuál es la parte que más se olvida?", respuesta: "**El cuándo.**" },
+        { pregunta: "¿Se escribe primero el título o el tema delimitado?", respuesta: "**El tema delimitado.** El título, al final." }
+      ],
+      minutos: "108-111" },
+
+    { tipo: "viajeMapa",
+      titulo: "El lunes: etapa dos",
+      etapa: 2,
+      texto: "Con tu tema delimitado vamos al **planteamiento del problema**: objetivos, preguntas y justificación.",
+      minutos: "111-112" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Tema delimitado", "Viabilidad", "Enfoque cualitativo", "Planteamiento del problema"],
+      minutos: "112-115" },
+
+    { tipo: "cierre",
+      evidencia: "El embudo, en equipo; tema delimitado en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Lunes 18:** etapa dos, el planteamiento del problema y los objetivos. Lee el compendio, apartado uno punto tres punto uno. Tiempo estimado: cuarenta minutos.",
+      mascota: { accion: "celebrar", texto: "¡Tu tema ya está <b>delimitado</b>! El lunes, la etapa dos." },
+      minutos: "115-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010102"></script>
+</body>
+</html>

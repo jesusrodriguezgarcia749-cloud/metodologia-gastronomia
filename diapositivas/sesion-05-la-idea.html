@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 5 · La idea de investigación · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 5: Miércoles 13 de enero · 10:30 a 12:30 · 2 horas
+     Programa ITES 1.3 · Etapa 1
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 2, páginas 22 a 31
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 1.3 · Etapa 1",
+      dia: "Miércoles 13 de enero · Sesión 5 de 40",
+      titulo: "Toda investigación empieza con una idea",
+      subtitulo: "Etapa uno: la idea de investigación",
+      duracion: "2 horas",
+      imagen: "img/metodo/05-idea.jpg",
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma", tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿De dónde salió la idea?",
+      enlace: "../tareas.html#de-donde-idea", textoEnlace: "Tareas → ¿De dónde salió la idea?",
+      pasos: [
+        "Entra a **Tareas → ¿De dónde salió la idea?**",
+        "Nivel **Básico**, con **Modo reto**.",
+        "Experiencia, lectura, conversación, observación, un estudio o una intuición: **¿de dónde salió?**"
+      ],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Antes de clase, revisa el Reporte del día del lunes 11: qué etapas confundieron más en «¿En qué etapa estoy?».",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "El lunes vimos el camino completo. Hoy damos el primer paso.",
+      puntos: [
+        "Reconocer de **dónde salen** las ideas de investigación.",
+        "Saber **desde qué mirada** se puede estudiar una idea.",
+        "Usar los **criterios** de una buena idea.",
+        "Hacer en equipo una **lluvia de ideas con criterio**."
+      ],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "viajeMapa",
+      titulo: "Hoy: etapa uno",
+      etapa: 1,
+      texto: "**La idea.** Todo empieza aquí, y de ella depende todo lo demás.",
+      minutos: "7-8" },
+
+    { tipo: "pregunta",
+      pregunta: "Si pudieras investigar cualquier cosa de la gastronomía, ¿qué sería?",
+      respuesta: "Anotemos sus ideas en el pizarrón. **Todas valen**: hoy vamos a aprender a trabajarlas.",
+      evaluacion: "Participación",
+      notas: "Anota unas ocho o diez ideas. Las vas a usar más adelante en la clase para los ejemplos.",
+      minutos: "8-11" },
+
+    { tipo: "encuesta",
+      id: "s5-area-interes",
+      pregunta: "¿Qué área de la gastronomía te gustaría investigar?",
+      opciones: ["Costos y negocio", "Servicio y clientes", "Cultura y tradición", "Sostenibilidad", "Salud y nutrición"],
+      notas: "Sirve para ver hacia dónde se inclina el grupo y usar ejemplos de esas áreas.",
+      minutos: "11-13" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 1.3",
+      titulo: "Las ideas llegan vagas",
+      imagen: "img/metodo/05-idea.jpg",
+      puntos: [
+        "Toda investigación nace de una **idea** (Hernández Sampieri et al., 2014, p. 24).",
+        "Casi siempre llega **vaga**: «algo pasa con el arroz».",
+        "Eso **no es un error**: es el principio normal.",
+        "El trabajo de esta etapa es volverla **precisa**."
+      ],
+      pasoAPaso: true,
+      minutos: "13-15" },
+
+    { tipo: "tablaPasos",
+      titulo: "¿De dónde salen las ideas?",
+      revelar: "fila",
+      columnas: ["Fuente", "Ejemplo en gastronomía"],
+      filas: [
+        ["**Experiencia propia**", "En tus prácticas ves que se tira mucho arroz al cierre"],
+        ["**Materiales escritos**", "Una nota del periódico sobre el cierre de fondas del centro"],
+        ["**Teorías y estudios**", "Un artículo dice que el color del plato cambia el sabor percibido"],
+        ["**Conversaciones**", "Un cliente dice que ya no encuentra pan de cazón «como el de antes»"],
+        ["**Observaciones**", "Cada vez hay más puestos de comida vegana en el mercado"],
+        ["**Creencias e intuiciones**", "«Los turistas prefieren lo menos picante»: hay que probarlo"]
+      ],
+      pie: "Antes de cada clic: **¿qué idea se te ocurre de esta fuente?**",
+      notas: "Hernández Sampieri et al. (2014), páginas 24 y 25. En cada fila, pide un ejemplo propio antes de revelar.",
+      minutos: "15-21" },
+
+    { tipo: "pregunta",
+      pregunta: "De las ideas que anotamos al inicio, ¿de qué fuente salió cada una?",
+      respuesta: "La mayoría sale de la **experiencia** y de la **observación**. Las que salen de **leer estudios** suelen estar mejor encaminadas, porque ya sabes qué se ha investigado.",
+      evaluacion: "Participación",
+      minutos: "21-23" },
+
+    { tipo: "tema",
+      titulo: "Primero, averigua qué ya se sabe",
+      puntos: [
+        "Conocer los **antecedentes** evita repetir un estudio que ya se hizo (Hernández Sampieri et al., 2014, p. 26).",
+        "Te ayuda a **estructurar** mejor tu idea.",
+        "Y a elegir **desde qué mirada** la vas a estudiar.",
+        "Busca en **Redalyc**, **SciELO** o **Dialnet** antes de enamorarte de tu idea."
+      ],
+      pasoAPaso: true,
+      minutos: "23-25" },
+
+    { tipo: "tabla",
+      titulo: "Una idea, muchas miradas",
+      columnas: ["Mirada", "Cómo se vería el desperdicio de arroz"],
+      filas: [
+        ["**Costos**", "¿Cuánto dinero pierde la cocina cada mes?"],
+        ["**Sostenibilidad**", "¿Cuánta comida termina en la basura y qué impacto tiene?"],
+        ["**Operación**", "¿Cómo calculan cuánto arroz preparar cada día?"],
+        ["**Comportamiento del cliente**", "¿Los clientes dejan arroz en el plato? ¿Por qué?"]
+      ],
+      pasoAPaso: true,
+      notas: "Cada mirada lleva a una investigación distinta, con datos distintos.",
+      minutos: "25-27" },
+
+    { tipo: "pregunta",
+      pregunta: "¿Desde qué mirada estudiarías el pan que no se vende en una panadería?",
+      respuesta: "Puede ser **costos** (cuánto se pierde), **operación** (cómo deciden cuánto hornear) o **mercado** (qué pan se queda y por qué). Lo importante es **elegir una**.",
+      evaluacion: "Participación",
+      minutos: "27-28" },
+
+    { tipo: "tema",
+      titulo: "Novedosa no es lo mismo que nueva",
+      puntos: [
+        "No tienes que descubrir algo que nadie ha visto jamás.",
+        "Un tema ya estudiado se vuelve **novedoso** si lo llevas a **otro lugar**, **otro negocio**, **otra época** u **otra población**.",
+        "Medir el desperdicio en hoteles de Cancún **no es lo mismo** que en cocinas económicas de Campeche."
+      ],
+      pasoAPaso: true,
+      minutos: "28-30" },
+
+    { tipo: "pregunta",
+      pregunta: "¿Cómo volverías novedosa esta idea: «la satisfacción de los clientes de restaurantes»?",
+      respuesta: "Llevándola a un lugar o grupo concreto: por ejemplo, **los turistas extranjeros en las marisquerías del malecón de Campeche**, o **los estudiantes que comen en las fondas cerca del ITES**.",
+      evaluacion: "Participación",
+      minutos: "30-31" },
+
+    { tipo: "tabla",
+      titulo: "¿Cómo saber si una idea vale la pena?",
+      columnas: ["Criterio", "Pregúntate"],
+      filas: [
+        ["**Te intriga y te motiva**", "¿Podría pasar todo el cuatrimestre con esta idea sin aburrirme?"],
+        ["**Es novedosa**", "¿Qué tiene de distinto a lo que ya se estudió?"],
+        ["**Sirve para algo**", "¿A quién le ayudaría saber la respuesta?"],
+        ["**Abre nuevas preguntas**", "¿Otros podrían seguir investigando a partir de ella?"]
+      ],
+      pasoAPaso: true,
+      notas: "Hernández Sampieri et al. (2014), página 28.",
+      minutos: "31-34" },
+
+    { tipo: "tema",
+      titulo: "Un criterio más: que se pueda hacer",
+      puntos: [
+        "Tienes **un cuatrimestre**.",
+        "Tienes un **presupuesto de estudiante**.",
+        "Necesitas **acceso**: permiso de los negocios o de las personas.",
+        "Tu trabajo de campo es en las **vacaciones de marzo**."
+      ],
+      pasoAPaso: true,
+      mascota: { accion: "asomar", texto: "Una gran idea que <b>no se puede hacer</b> no sirve para tu protocolo." },
+      minutos: "34-36" },
+
+    { tipo: "tema",
+      etiqueta: "Ojo",
+      titulo: "Errores comunes",
+      puntos: [
+        "Elegir una idea solo porque **«suena importante»**, sin que te interese.",
+        "No revisar si **ya se investigó**.",
+        "Elegir algo **imposible de hacer** en un cuatrimestre.",
+        "Quedarse con la idea **vaga** y no trabajarla."
+      ],
+      pasoAPaso: true,
+      minutos: "36-38" },
+
+    { tipo: "repaso",
+      titulo: "Repaso relámpago",
+      preguntas: [
+        { pregunta: "«Un cliente me comentó que…» ¿De qué fuente salió la idea?", respuesta: "**Una conversación.**" },
+        { pregunta: "¿Una idea ya estudiada puede servir?", respuesta: "**Sí**, si la abordas de manera **novedosa**: otro lugar, otro negocio, otra población." },
+        { pregunta: "¿Qué criterio falla si no tienes permiso para entrar a la cocina?", respuesta: "**Que se pueda hacer:** la viabilidad." }
+      ],
+      minutos: "38-41" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "41-43" },
+
+    { tipo: "tema",
+      etiqueta: "Antes de empezar",
+      titulo: "Cómo llenar la lluvia de ideas",
+      puntos: [
+        "Cada columna es **una idea** del equipo: pueden salir de lo que anotamos al inicio.",
+        "Pasen cada idea por **todos los criterios**.",
+        "Los **ejemplos guía** usan la panadería: **no los copien**.",
+        "La fila **🔎 Investiga** pide un estudio real parecido: Redalyc, SciELO o Dialnet."
+      ],
+      pasoAPaso: true,
+      minutos: "43-45" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tarea en equipo en la plataforma", tipoAct: "Tarea · con calificación",
+      titulo: "Lluvia de ideas con criterio",
+      cronometro: 35,
+      enlace: "../tareas.html#lluvia-ideas", textoEnlace: "Tareas → Lluvia de ideas con criterio",
+      pasos: [
+        "Formen **equipos de tres**. Cada quien entra desde su celular a **Tareas → Lluvia de ideas con criterio**.",
+        "Escriban **tres ideas**, una por columna, y pásenlas por los criterios.",
+        "Debajo de cada espacio hay un **ejemplo guía** con otro tema: úsenlo para ver qué se pide, **no lo copien**.",
+        "Al terminar, **Enviar al maestro**. Se cierra hoy a las **once cincuenta y nueve de la noche**."
+      ],
+      pasoAPaso: true,
+      evaluacion: "Tareas (cuadro en equipo)",
+      notas: "Antes de clase: Panel → Equipos. Mientras trabajan, mira el Monitor en vivo. Pasa por los equipos: el error más común es escribir temas, no dudas. Pide que la idea se escriba como una pregunta.",
+      minutos: "45-80" },
+
+    { tipo: "ruleta",
+      titulo: "¿Qué equipo comparte?",
+      pregunta: "Quien salga lee la idea de su equipo que mejor pasó los criterios.",
+      minutos: "80-81" },
+
+    { tipo: "pregunta",
+      pregunta: "De las ideas que escuchamos, ¿cuál pasa todos los criterios? ¿Cuál falla en alguno?",
+      respuesta: "Fíjense sobre todo en **si intriga** y en **si se puede hacer**. Esos dos criterios deciden si la idea llega hasta el final del cuatrimestre.",
+      evaluacion: "Participación",
+      minutos: "81-88" },
+
+    { tipo: "pregunta",
+      pregunta: "¿Alguna de sus ideas se siente demasiado grande?",
+      respuesta: "**Es normal.** Mañana la pasamos por el **embudo**: qué, con quiénes, dónde y cuándo, hasta que quede un tema que sí se pueda investigar.",
+      evaluacion: "Participación",
+      minutos: "88-90" },
+
+    { tipo: "tema",
+      etiqueta: "Y si tu estudio es cualitativo",
+      titulo: "La idea en la ruta cualitativa",
+      puntos: [
+        "Las ideas salen de **las mismas fuentes**.",
+        "Pero apuntan a **comprender**: «¿cómo viven…?», «¿qué significa…?».",
+        "Por ejemplo: **qué significa** para las cocineras del mercado conservar sus recetas."
+      ],
+      pasoAPaso: true,
+      minutos: "90-91" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo", tipoAct: "Avance individual",
+      titulo: "Empieza tu protocolo: tu idea",
+      enlace: "../protocolo.html", textoEnlace: "Mi protocolo → paso uno",
+      pasos: [
+        "Entra a **Mi protocolo**, paso uno.",
+        "Escribe **tu idea inicial**: la tuya, aunque la hayan trabajado en equipo.",
+        "Anota **de dónde salió** y **desde qué mirada** la quieres estudiar.",
+        "Mañana la delimitas. Dale **Guardar** antes de salir."
+      ],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Recuerda que el protocolo es individual: cada quien elige su propia idea.",
+      minutos: "91-100" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma", tipoAct: "Práctica · sin calificación",
+      titulo: "Cierre: ¿Es una buena idea para investigar?",
+      enlace: "../tareas.html#buena-idea", textoEnlace: "Tareas → ¿Es una buena idea para investigar?",
+      pasos: [
+        "Entra a **Tareas → ¿Es una buena idea para investigar?**",
+        "Nivel **Experto** con **Modo reto**.",
+        "¿Buena idea, demasiado amplia, no viable o todavía no investigable?"
+      ],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Tiempo flexible: si vas adelantado, dales hasta quince minutos; si vas atrasado, basta con cinco. Las ideas «todavía no investigables» son las que más confunden: retómalas mañana.",
+      minutos: "100-110" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [
+        { pregunta: "Menciona tres fuentes de ideas.", respuesta: "**Experiencia, materiales escritos, teorías, conversaciones, observaciones, intuiciones.**" },
+        { pregunta: "¿Por qué conviene revisar los antecedentes?", respuesta: "Para **no repetir** un estudio y elegir **desde qué mirada** investigar." },
+        { pregunta: "¿Qué le falta a «la gastronomía mexicana» para ser un tema investigable?", respuesta: "**Delimitarse:** lo vemos mañana." }
+      ],
+      minutos: "110-112" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Investigación", "Empírico", "Protocolo de investigación", "Viabilidad", "Fuente primaria"],
+      minutos: "112-115" },
+
+    { tipo: "cierre",
+      evidencia: "Lluvia de ideas con criterio, en equipo; idea inicial en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Jueves 14:** del tema amplio al tema delimitado. Trae tu idea pensada. Tiempo estimado: treinta minutos.",
+      mascota: { accion: "celebrar", texto: "¡Ya tienes tu <b>idea</b>! Mañana la afinamos." },
+      minutos: "115-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010102"></script>
+</body>
+</html>

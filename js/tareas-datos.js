@@ -12,6 +12,19 @@ export const TEMAS_TAREAS = [
     { id: 'tres-rutas', tipo: 'cuadro', icono: '🗺️', nombre: 'Cuadro de las tres rutas', modo: 'En equipo · en vivo', desc: 'Cuantitativo, cualitativo y mixto: para qué sirve, cómo son sus datos, su proceso, cómo analiza y un ejemplo de gastronomía.' },
     { id: 'en-que-ruta', tipo: 'practica', icono: '🧭', nombre: '¿En qué ruta estoy?', modo: 'Juego de cierre', desc: 'Una acción de investigación: ¿pertenece a la ruta cuantitativa, a la cualitativa o a la mixta?' },
   ] },
+  { tema: '1.2', titulo: 'La investigación social cuantitativa y sus diez etapas', fecha: '2027-01-11', fechaTexto: 'Lun 11 de enero', acts: [
+    { id: 'que-etapa', tipo: 'practica', icono: '🪜', nombre: '¿En qué etapa estoy?', modo: 'Juego de 5 minutos', desc: 'Una acción del investigador: ¿a cuál de las diez etapas del proceso cuantitativo pertenece?' },
+  ] },
+  { tema: '1.3', titulo: 'Etapa uno · La idea de investigación', fecha: '2027-01-13', fechaTexto: 'Mié 13 de enero', acts: [
+    { id: 'de-donde-idea', tipo: 'practica', icono: '💡', nombre: '¿De dónde salió la idea?', modo: 'Juego de 5 minutos', desc: 'Ideas de investigación en gastronomía: ¿de qué fuente salieron? Calentamiento de la clase.' },
+    { id: 'lluvia-ideas', tipo: 'cuadro', icono: '🌧️', nombre: 'Lluvia de ideas con criterio', modo: 'En equipo · en vivo', desc: 'Tres ideas de investigación: de dónde salen, desde qué mirada, si intrigan, si son novedosas, si sirven y si se pueden hacer.' },
+    { id: 'buena-idea', tipo: 'practica', icono: '✅', nombre: '¿Es una buena idea para investigar?', modo: 'Juego de cierre', desc: 'Ideas de investigación: ¿buena idea, demasiado amplia, no viable o todavía no investigable?' },
+  ] },
+  { tema: '1.3', titulo: 'Etapa uno · Del tema amplio al tema delimitado', fecha: '2027-01-14', fechaTexto: 'Jue 14 de enero', acts: [
+    { id: 'amplio-delimitado', tipo: 'practica', icono: '🔭', nombre: '¿Amplio o delimitado?', modo: 'Juego de 5 minutos', desc: 'Temas de investigación: ¿todavía son amplios o ya están delimitados? Calentamiento de la clase.' },
+    { id: 'embudo', tipo: 'cuadro', icono: '🔻', nombre: 'El embudo: delimita tu tema', modo: 'En equipo · en vivo', desc: 'Tres temas amplios pasan por el embudo: qué, con quiénes, dónde y cuándo, hasta quedar delimitados.' },
+    { id: 'que-falta', tipo: 'practica', icono: '🧩', nombre: '¿Qué le falta a este tema?', modo: 'Juego de cierre', desc: 'Temas casi delimitados: ¿les falta el qué, el con quiénes, el dónde, el cuándo, o ya están completos?' },
+  ] },
 ];
 
 export const TAREAS_DIG = Object.fromEntries(TEMAS_TAREAS.flatMap(t => t.acts.map(a => [a.id, { ...a, tema: t.tema, titulo: t.titulo, fecha: t.fecha, fechaTexto: t.fechaTexto, ...(t.cierre && a.tipo === 'cuadro' ? { cierre: t.cierre } : {}) }])));
@@ -981,5 +994,158 @@ CUADROS['tres-rutas'] = {
     'real_cuanti': '(Su referencia real va aquí, con autor, año y título.)',
     'real_cuali': '(Su referencia real va aquí, con autor, año y título.)',
     'real_mixta': '(Su referencia real va aquí, con autor, año y título.)',
+  } },
+};
+
+
+// ============================================ Semana 2 · Metodología aplicada a la gastronomía
+export const ETAPA_OP = [['1', '1 · Idea', '#8E5BA8'], ['2', '2 · Planteamiento', '#2E6FA8'], ['3', '3 · Literatura', '#2BA3A0'], ['4', '4 · Alcance', '#3F7A4F'], ['5', '5 · Hipótesis', '#C98A2C'], ['6', '6 · Diseño', '#E07B39'], ['7', '7 · Muestra', '#C0503F'], ['8', '8 · Datos', '#A63D2F'], ['9', '9 · Análisis', '#5B6B86'], ['10', '10 · Reporte', '#16213A']];
+export const QUE_ETAPA = [
+  { e: '💡', q: 'En tus prácticas notas que en el restaurante se tira mucho arroz y te preguntas por qué.', c: '1', niv: 1, x: 'Surge una idea, todavía vaga: etapa uno, la idea.' },
+  { e: '🎯', q: 'Escribes tu objetivo general: «Determinar cuánto arroz se desperdicia en cinco cocinas económicas».', c: '2', niv: 1, x: 'Los objetivos son parte del planteamiento del problema: etapa dos.' },
+  { e: '📚', q: 'Buscas en Redalyc y SciELO estudios sobre desperdicio de comida en restaurantes.', c: '3', niv: 1, x: 'Revisar lo que ya se sabe es la etapa tres: revisión de la literatura y marco teórico.' },
+  { e: '🔮', q: 'Escribes: «Los días con más clientes se desperdicia menos arroz».', c: '5', niv: 1, x: 'Es una afirmación que pondrás a prueba: etapa cinco, la hipótesis.' },
+  { e: '👥', q: 'Decides encuestar a 150 clientes elegidos al azar.', c: '7', niv: 1, x: 'Definir a quiénes y a cuántos estudiarás es la etapa siete: la muestra.' },
+  { e: '📋', q: 'Aplicas tu cuestionario en las cocinas durante las vacaciones.', c: '8', niv: 1, x: 'Aplicar el instrumento es la etapa ocho: recolección de los datos.' },
+  { e: '📊', q: 'Pasas las respuestas a una hoja de cálculo y sacas porcentajes y promedios.', c: '9', niv: 1, x: 'Procesar los números es la etapa nueve: análisis de los datos.' },
+  { e: '📝', q: 'Redactas tus conclusiones y las presentas a los dueños de las cocinas.', c: '10', niv: 1, x: 'Comunicar los resultados es la etapa diez: el reporte.' },
+  { e: '🔭', q: 'Decides que tu estudio solo va a describir cuánto se desperdicia, sin buscar causas.', c: '4', niv: 2, x: 'Decidir hasta dónde llega el estudio es la etapa cuatro: el alcance.' },
+  { e: '🧭', q: 'Decides que vas a medir una sola vez, sin manipular nada, en un mes normal de trabajo.', c: '6', niv: 2, x: 'Elegir cómo vas a estudiar el problema es la etapa seis: el diseño.' },
+  { e: '⚖️', q: 'Explicas por qué conviene estudiar el desperdicio y a quién beneficia.', c: '2', niv: 2, x: 'La justificación es parte del planteamiento del problema: etapa dos.' },
+  { e: '🗂️', q: 'Organizas en un índice lo que dicen los autores sobre la merma en cocinas.', c: '3', niv: 2, x: 'Construir el marco teórico es parte de la etapa tres.' },
+  { e: '🎲', q: 'Calculas cuántos clientes necesitas para que tus resultados representen a todos.', c: '7', niv: 2, x: 'El tamaño de la muestra se decide en la etapa siete.' },
+  { e: '🔗', q: 'Revisas si el número de clientes del día se relaciona con el arroz que se tira.', c: '9', niv: 2, x: 'Probar relaciones con tus datos es parte del análisis: etapa nueve.' },
+];
+
+export const FUENTE_IDEA_OP = [['exp', 'Experiencia propia', '#C0503F'], ['esc', 'Materiales escritos', '#2E6FA8'], ['con', 'Conversación', '#3F7A4F'], ['obs', 'Observación', '#E07B39'], ['teo', 'Teorías o estudios', '#8E5BA8'], ['int', 'Intuición o creencia', '#C98A2C']];
+export const DE_DONDE_IDEA = [
+  { e: '👨‍🍳', q: 'Trabajaste un verano en un hotel y te quedó la duda de por qué el bufé de desayuno tenía tanta merma.', c: 'exp', niv: 1, x: 'Nace de algo que viviste tú mismo: experiencia propia.' },
+  { e: '📰', q: 'Leíste una nota del periódico sobre el cierre de fondas en el centro y quisiste saber las causas.', c: 'esc', niv: 1, x: 'Un periódico es un material escrito, igual que libros, revistas o artículos.' },
+  { e: '💬', q: 'Un cliente te comentó que ya no encuentra pan de cazón «como el de antes».', c: 'con', niv: 1, x: 'Surgió de una plática: conversación.' },
+  { e: '👀', q: 'Cada tarde ves que en la cafetería de la esquina hay fila solo entre las cinco y las seis.', c: 'obs', niv: 1, x: 'Surgió de mirar con atención lo que pasa a tu alrededor: observación.' },
+  { e: '🔬', q: 'Un artículo de Redalyc encontró que el color del plato cambia cómo se percibe el sabor, y quieres probarlo en Campeche.', c: 'teo', niv: 1, x: 'Parte de un descubrimiento de otra investigación: teorías o estudios.' },
+  { e: '🤔', q: 'Tienes la corazonada de que los turistas prefieren los platillos menos picantes.', c: 'int', niv: 1, x: 'Es una intuición: vale como punto de partida, siempre que la pongas a prueba con datos.' },
+  { e: '📖', q: 'En una tesis de la biblioteca leíste sobre la cocina de los mercados de Mérida y te preguntaste si en Campeche pasa lo mismo.', c: 'esc', niv: 2, x: 'Una tesis es un material escrito; además, llevar un estudio a otro lugar lo vuelve novedoso.' },
+  { e: '🧑‍🏫', q: 'Tu maestra de costos mencionó en clase que pocas cocinas económicas llevan registro de su merma.', c: 'con', niv: 2, x: 'La idea llegó de lo que alguien te dijo: conversación.' },
+  { e: '🏪', q: 'En tus prácticas en una panadería familiar notaste que los sábados se acaba el pan dulce antes del mediodía.', c: 'exp', niv: 2, x: 'Lo viviste en tu práctica profesional: experiencia propia.' },
+  { e: '📐', q: 'La teoría de la calidad en el servicio dice que la puntualidad influye en la satisfacción, y quieres comprobarlo en marisquerías.', c: 'teo', niv: 2, x: 'Parte de una teoría ya propuesta: teorías o estudios.' },
+  { e: '🙏', q: 'Crees que la comida hecha en casa siempre sabe mejor que la de restaurante.', c: 'int', niv: 2, x: 'Es una creencia. Se vuelve idea de investigación si la conviertes en algo que se pueda probar.' },
+  { e: '🛒', q: 'Recorriendo el mercado viste que cada vez hay más puestos de comida vegana.', c: 'obs', niv: 2, x: 'Lo notaste al observar tu entorno: observación.' },
+];
+
+export const BUENA_IDEA_OP = [['B', 'Buena idea', '#3F7A4F'], ['A', 'Demasiado amplia', '#E07B39'], ['V', 'No es viable', '#C0503F'], ['I', 'Todavía no es investigable', '#8E5BA8']];
+export const BUENA_IDEA = [
+  { e: '🌎', q: 'La gastronomía mexicana.', c: 'A', niv: 1, x: 'Es un tema enorme: no cabe ni en diez tesis. Hay que pasarlo por el embudo.' },
+  { e: '🍚', q: 'Cuánto arroz cocido se desperdicia en cinco cocinas económicas del centro de Campeche durante febrero.', c: 'B', niv: 1, x: 'Precisa qué, dónde y cuándo, y se puede medir en un cuatrimestre.' },
+  { e: '✈️', q: 'Comparar la cocina de todos los restaurantes de Europa y América.', c: 'V', niv: 1, x: 'Con el tiempo y el dinero de un estudiante, no se puede hacer: no es viable.' },
+  { e: '😋', q: 'Demostrar que la cochinita campechana es la más rica del mundo.', c: 'I', niv: 1, x: 'Es un juicio de gusto, no una pregunta que se responda con datos. Se podría investigar, por ejemplo, qué cochinita prefieren los comensales en una cata.' },
+  { e: '⏱️', q: 'Si el tiempo de espera se relaciona con la calificación del servicio en tres marisquerías del malecón.', c: 'B', niv: 1, x: 'Tiene variables medibles, un lugar concreto y se puede hacer con permiso de los dueños.' },
+  { e: '🍽️', q: 'Los restaurantes.', c: 'A', niv: 1, x: 'No dice qué de los restaurantes, ni cuáles, ni dónde: demasiado amplio.' },
+  { e: '🔐', q: 'Analizar las recetas secretas de una cadena internacional de comida rápida.', c: 'V', niv: 2, x: 'No tendrías acceso a esa información: sin acceso, el estudio no es viable.' },
+  { e: '🌮', q: 'Los hábitos alimenticios de los mexicanos en el siglo veintiuno.', c: 'A', niv: 2, x: 'Demasiadas personas y demasiado tiempo: hay que precisar con quiénes, dónde y cuándo.' },
+  { e: '👻', q: 'Si la comida sabe mejor cuando se cocina con buena energía.', c: 'I', niv: 2, x: 'Así planteado no se puede observar ni medir. Habría que convertirlo en algo que se pueda probar con datos.' },
+  { e: '🥖', q: 'Qué pan dulce prefieren los clientes de una panadería de San Román, según una encuesta de dos semanas.', c: 'B', niv: 2, x: 'Delimitada, medible y posible con los recursos de un estudiante.' },
+  { e: '🧬', q: 'Analizar en un laboratorio genético el ADN del chile habanero de toda la península.', c: 'V', niv: 2, x: 'Requiere equipo, dinero y conocimientos que no están a tu alcance este cuatrimestre.' },
+  { e: '💭', q: 'Qué opino yo de la comida rápida.', c: 'I', niv: 2, x: 'Tu opinión no necesita investigación. Investigable sería, por ejemplo, cuántas veces a la semana comen comida rápida los estudiantes del ITES.' },
+];
+
+export const DELIM_OP = [['A', 'Todavía amplio', '#E07B39'], ['D', 'Ya delimitado', '#3F7A4F']];
+export const AMPLIO_DELIMITADO = [
+  { e: '🍤', q: 'Los mariscos en México.', c: 'A', niv: 1, x: 'No dice qué de los mariscos, ni con quiénes, ni cuándo.' },
+  { e: '☕', q: 'El gasto promedio de los clientes de tres cafeterías del centro de Campeche en enero de 2027.', c: 'D', niv: 1, x: 'Dice qué, con quiénes, dónde y cuándo.' },
+  { e: '🍰', q: 'La repostería.', c: 'A', niv: 1, x: 'Un tema enorme: hay que cerrarlo.' },
+  { e: '🥗', q: 'La preferencia por platillos veganos entre estudiantes de gastronomía del ITES en el cuatrimestre 27-2.', c: 'D', niv: 1, x: 'Qué, con quiénes, dónde y cuándo están claros.' },
+  { e: '🏨', q: 'El servicio en los hoteles.', c: 'A', niv: 1, x: 'No precisa qué aspecto del servicio, qué hoteles ni cuándo.' },
+  { e: '🐟', q: 'El desperdicio de pescado en cuatro marisquerías del malecón durante la temporada de Cuaresma de 2027.', c: 'D', niv: 1, x: 'Está delimitado: se puede planear cómo estudiarlo.' },
+  { e: '🌶️', q: 'El uso del chile en la cocina campechana.', c: 'A', niv: 2, x: 'Suena concreto, pero sigue siendo amplio: ¿qué chile, en qué platillos, con quiénes, cuándo?' },
+  { e: '🧁', q: 'Las ventas de pan dulce en una panadería de Santa Ana los fines de semana de febrero.', c: 'D', niv: 2, x: 'Qué, dónde y cuándo están claros.' },
+  { e: '👩‍🍳', q: 'La experiencia de las cocineras tradicionales.', c: 'A', niv: 2, x: 'Faltan el dónde y el cuándo, y precisar a cuáles cocineras.' },
+  { e: '🍹', q: 'La satisfacción de los turistas con las bebidas de los restaurantes.', c: 'A', niv: 2, x: 'No dice qué turistas, qué restaurantes, dónde ni cuándo.' },
+  { e: '🥘', q: 'El tiempo de preparación del relleno negro en tres cocinas del mercado principal durante el mes de noviembre.', c: 'D', niv: 2, x: 'Delimitado en qué, dónde y cuándo.' },
+  { e: '🍕', q: 'La comida rápida y la salud.', c: 'A', niv: 2, x: 'Dos temas enormes juntos: todavía muy amplio.' },
+];
+
+export const FALTA_OP = [['que', 'El qué', '#2E6FA8'], ['quien', 'Con quiénes', '#3F7A4F'], ['donde', 'El dónde', '#E07B39'], ['cuando', 'El cuándo', '#8E5BA8'], ['nada', 'Nada: ya está', '#16213A']];
+export const QUE_FALTA = [
+  { e: '🍚', q: 'El desperdicio de arroz en cinco cocinas económicas del centro de Campeche.', c: 'cuando', niv: 1, x: 'Dice qué, con quiénes y dónde, pero no en qué periodo.' },
+  { e: '☕', q: 'La satisfacción con el café durante febrero de 2027 en cafeterías del centro de Campeche.', c: 'quien', niv: 1, x: 'Falta precisar a quiénes: ¿clientes, baristas, turistas?' },
+  { e: '🏪', q: 'Los clientes de tres fondas durante enero de 2027.', c: 'que', niv: 1, x: 'No dice qué se va a estudiar de esos clientes: ¿su gasto, su satisfacción, sus preferencias?' },
+  { e: '🐟', q: 'El precio del pescado que pagan los dueños de marisquerías en marzo de 2027.', c: 'donde', niv: 1, x: 'Falta el lugar: ¿en qué ciudad, en qué zona?' },
+  { e: '🥖', q: 'Las preferencias de pan dulce de los clientes de una panadería de San Román en febrero de 2027.', c: 'nada', niv: 1, x: 'Tiene qué, con quiénes, dónde y cuándo: ya está delimitado.' },
+  { e: '🍰', q: 'Los estudiantes del ITES en el cuatrimestre 27-2.', c: 'que', niv: 2, x: 'Tiene quiénes, dónde y cuándo, pero no dice qué se estudiará de ellos.' },
+  { e: '🌮', q: 'El gasto en comida de los turistas extranjeros durante Semana Santa de 2027.', c: 'donde', niv: 2, x: 'Falta el lugar: ¿el centro histórico, el malecón, todo Campeche?' },
+  { e: '🍹', q: 'El consumo de aguas frescas en los puestos del parque principal en abril de 2027.', c: 'quien', niv: 2, x: 'Falta de quiénes: ¿los clientes, los vendedores?' },
+  { e: '🥘', q: 'Cómo aprendieron el oficio las cocineras tradicionales del mercado principal de Campeche.', c: 'cuando', niv: 2, x: 'En un estudio también hay que decir cuándo se hará, aunque sea cualitativo.' },
+  { e: '🍤', q: 'El tiempo de espera de los comensales de cuatro marisquerías del malecón de Campeche los sábados de febrero de 2027.', c: 'nada', niv: 2, x: 'Qué, con quiénes, dónde y cuándo: completo.' },
+];
+
+CUADROS['lluvia-ideas'] = {
+  id: 'act-lluvia-ideas', ind: 'tarea-lluvia-ideas', clave: 'lluviaIdeas',
+  titulo: 'Lluvia de ideas con criterio', kicker: 'Programa ITES 1.3 · Etapa uno: la idea', archivo: 'Lluvia_de_ideas',
+  ayuda: 'Cada columna es una idea de investigación del equipo. Pásenla por los criterios que vimos en clase y en el compendio (subtema 1.3; Hernández Sampieri et al., 2014, capítulo 2). La fila marcada <b>🔎 Investiga</b> pide un estudio real que ya haya tratado algo parecido: búsquenlo en Redalyc, SciELO o Dialnet.',
+  columnas: [['uno', 'Idea uno', '#8E5BA8'], ['dos', 'Idea dos', '#2E6FA8'], ['tres', 'Idea tres', '#3F7A4F']],
+  filas: [
+    ['idea', 'La idea', '¿Qué les inquieta? Escríbanlo como una duda.'],
+    ['fuente', 'De dónde salió', 'Experiencia, lectura, conversación, observación, un estudio o una intuición.'],
+    ['mirada', 'Desde qué mirada', 'Costos, servicio, cultura, sostenibilidad, salud, mercado…'],
+    ['intriga', '¿Les intriga?', '¿Por qué les interesa de verdad?'],
+    ['novedosa', '¿Qué tiene de novedoso?', 'Otro lugar, otro tipo de negocio, otra población…'],
+    ['sirve', '¿Para qué serviría?', '¿A quién ayudaría saber la respuesta?'],
+    ['viable', '¿Se puede hacer?', '¿En un cuatrimestre, con su dinero y su acceso?'],
+    ['real', 'Un estudio que ya la investigó', 'Título, autor y año de un estudio parecido.', true],
+  ],
+  respuestas: {
+    idea: ['Respuesta abierta: una duda concreta de la industria gastronómica.', 'Respuesta abierta.', 'Respuesta abierta.'],
+    fuente: ['Una de las fuentes de ideas del capítulo dos.', 'Una de las fuentes de ideas del capítulo dos.', 'Una de las fuentes de ideas del capítulo dos.'],
+    mirada: ['Una perspectiva desde la cual se estudiará.', 'Una perspectiva desde la cual se estudiará.', 'Una perspectiva desde la cual se estudiará.'],
+    intriga: ['Razón personal y profesional.', 'Razón personal y profesional.', 'Razón personal y profesional.'],
+    novedosa: ['Qué la distingue de lo ya estudiado.', 'Qué la distingue de lo ya estudiado.', 'Qué la distingue de lo ya estudiado.'],
+    sirve: ['A quién beneficia.', 'A quién beneficia.', 'A quién beneficia.'],
+    viable: ['Tiempo, dinero y acceso.', 'Tiempo, dinero y acceso.', 'Tiempo, dinero y acceso.'],
+    real: ['Respuesta abierta: una referencia real.', 'Respuesta abierta: una referencia real.', 'Respuesta abierta: una referencia real.'],
+  },
+  ejemplo: { caso: '🥖 La panadería (ustedes escriban sobre otros temas)', celdas: {
+    idea_uno: '¿Por qué se queda tanto pan sin vender al cierre?', idea_dos: '¿Qué pan dulce prefieren los niños?', idea_tres: '¿Cómo aprendieron el oficio los panaderos de barrio?',
+    fuente_uno: 'Experiencia propia: lo vi en mis prácticas.', fuente_dos: 'Conversación con la dueña de una panadería.', fuente_tres: 'Observación: cada vez hay menos panaderías de barrio.',
+    mirada_uno: 'Costos y desperdicio.', mirada_dos: 'Mercado y preferencias del cliente.', mirada_tres: 'Cultura y tradición del oficio.',
+    intriga_uno: 'Me duele ver que se tire comida y quiero saber si se puede evitar.', intriga_dos: 'Quiero abrir una panadería familiar algún día.', intriga_tres: 'Mi abuelo era panadero y quiero entender su oficio.',
+    novedosa_uno: 'Hay estudios de merma en hoteles, pero casi no en panaderías de Campeche.', novedosa_dos: 'No encontré nada sobre niños de Campeche.', novedosa_tres: 'Nadie ha recogido la historia de los panaderos de mi colonia.',
+    sirve_uno: 'A los dueños, para producir la cantidad justa.', sirve_dos: 'A quien quiera diseñar un menú infantil.', sirve_tres: 'A conservar la memoria del oficio.',
+    viable_uno: 'Sí: tengo permiso en la panadería donde hice prácticas.', viable_dos: 'Difícil: necesito permiso para encuestar a niños.', viable_tres: 'Sí, si los panaderos aceptan la entrevista.',
+    real_uno: '(Su referencia real va aquí, con autor, año y título.)', real_dos: '(Su referencia real va aquí, con autor, año y título.)', real_tres: '(Su referencia real va aquí, con autor, año y título.)',
+  } },
+};
+
+CUADROS['embudo'] = {
+  id: 'act-embudo', ind: 'tarea-embudo', clave: 'embudo',
+  titulo: 'El embudo: del tema amplio al tema delimitado', kicker: 'Programa ITES 1.3 · Etapa uno: la idea', archivo: 'Embudo_tema',
+  ayuda: 'Cada integrante lleva un tema amplio por el embudo: precisen qué, con quiénes, dónde y cuándo, hasta que quede un tema que se pueda investigar en un cuatrimestre (compendio, subtema 1.3). La fila marcada <b>🔎 Investiga</b> pide un antecedente real de ese tema en Redalyc, SciELO o Dialnet.',
+  columnas: [['uno', 'Tema uno', '#8E5BA8'], ['dos', 'Tema dos', '#2E6FA8'], ['tres', 'Tema tres', '#3F7A4F']],
+  filas: [
+    ['amplio', 'Tema amplio', 'El tema tal como se les ocurrió.'],
+    ['que', 'Qué exactamente', '¿Qué aspecto del tema van a estudiar?'],
+    ['quienes', 'Con quiénes', '¿Clientes, cocineros, dueños, turistas, estudiantes…?'],
+    ['donde', 'Dónde', '¿En qué negocios, colonia o ciudad?'],
+    ['cuando', 'Cuándo', '¿En qué periodo?'],
+    ['delimitado', 'Tema delimitado', 'Júntenlo todo en una sola oración.'],
+    ['real', 'Un antecedente real', 'Título, autor y año de un estudio sobre un tema parecido.', true],
+  ],
+  respuestas: {
+    amplio: ['Un tema general de gastronomía.', 'Un tema general de gastronomía.', 'Un tema general de gastronomía.'],
+    que: ['El aspecto concreto que se estudiará.', 'El aspecto concreto que se estudiará.', 'El aspecto concreto que se estudiará.'],
+    quienes: ['Las personas o casos del estudio.', 'Las personas o casos del estudio.', 'Las personas o casos del estudio.'],
+    donde: ['El lugar preciso.', 'El lugar preciso.', 'El lugar preciso.'],
+    cuando: ['El periodo del estudio.', 'El periodo del estudio.', 'El periodo del estudio.'],
+    delimitado: ['Una oración con qué, con quiénes, dónde y cuándo.', 'Una oración con qué, con quiénes, dónde y cuándo.', 'Una oración con qué, con quiénes, dónde y cuándo.'],
+    real: ['Respuesta abierta: una referencia real.', 'Respuesta abierta: una referencia real.', 'Respuesta abierta: una referencia real.'],
+  },
+  ejemplo: { caso: '🦐 Los mariscos (ustedes escriban sobre otros temas)', celdas: {
+    amplio_uno: 'Los mariscos en Campeche.', amplio_dos: 'El servicio en las marisquerías.', amplio_tres: 'La pesca y la cocina.',
+    que_uno: 'El precio de los cócteles de camarón.', que_dos: 'El tiempo de espera de los platillos.', que_tres: 'Cómo preparan el pescado a la campechana.',
+    quienes_uno: 'Los dueños de las marisquerías.', quienes_dos: 'Los comensales.', quienes_tres: 'Las cocineras de las marisquerías familiares.',
+    donde_uno: 'Cinco marisquerías del malecón de Campeche.', donde_dos: 'Tres marisquerías de la avenida Resurgimiento.', donde_tres: 'Dos marisquerías familiares de Lerma.',
+    cuando_uno: 'Durante la Cuaresma de 2027.', cuando_dos: 'Los sábados de febrero de 2027.', cuando_tres: 'Entre enero y marzo de 2027.',
+    delimitado_uno: 'El precio de los cócteles de camarón en cinco marisquerías del malecón de Campeche durante la Cuaresma de 2027.', delimitado_dos: 'El tiempo de espera de los comensales en tres marisquerías de la avenida Resurgimiento los sábados de febrero de 2027.', delimitado_tres: 'La preparación del pescado a la campechana por las cocineras de dos marisquerías familiares de Lerma, de enero a marzo de 2027.',
+    real_uno: '(Su referencia real va aquí, con autor, año y título.)', real_dos: '(Su referencia real va aquí, con autor, año y título.)', real_tres: '(Su referencia real va aquí, con autor, año y título.)',
   } },
 };
