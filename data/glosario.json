@@ -1,12 +1,141 @@
 {
-  "publicado": false,
-  "categorias": {
-    "concepto": "💡 Concepto",
-    "metodo": "🔬 Método",
-    "apa": "📝 Escritura y APA"
+ "publicado": true,
+ "categorias": {
+  "concepto": "💡 Concepto",
+  "metodo": "🔬 Método",
+  "apa": "📝 Escritura y APA"
+ },
+ "temas": {
+  "1": "Tema 1 · Definición y utilidad de la investigación social cuantitativa",
+  "2": "Tema 2 · Metodología de la investigación social cuantitativa",
+  "3": "Tema 3 · Procesamiento de datos"
+ },
+ "terminos": [
+  {
+   "id": "investigacion",
+   "t": "Investigación",
+   "c": "concepto",
+   "tema": "1.1",
+   "d": "Conjunto de procesos sistemáticos, críticos y empíricos que se aplican al estudio de un fenómeno o problema (Hernández Sampieri et al., 2014)."
   },
-  "temas": {
-    "1": "Tema 1"
+  {
+   "id": "enfoque-cuantitativo",
+   "t": "Enfoque cuantitativo",
+   "c": "metodo",
+   "tema": "1.1",
+   "d": "Ruta de investigación que recoge datos numéricos para probar hipótesis con medición y análisis estadístico. Es secuencial y probatoria."
   },
-  "terminos": []
+  {
+   "id": "enfoque-cualitativo",
+   "t": "Enfoque cualitativo",
+   "c": "metodo",
+   "tema": "1.1",
+   "d": "Ruta de investigación que recoge datos sin medición numérica, como palabras e imágenes, para comprender significados. Es flexible y circular."
+  },
+  {
+   "id": "enfoque-mixto",
+   "t": "Enfoque mixto",
+   "c": "metodo",
+   "tema": "1.1",
+   "d": "Ruta que combina datos cuantitativos y cualitativos en un mismo estudio y los integra para tener una visión más completa."
+  },
+  {
+   "id": "sistematico",
+   "t": "Sistemático",
+   "c": "concepto",
+   "tema": "1.1",
+   "d": "Que sigue un orden y un procedimiento definido, no al azar."
+  },
+  {
+   "id": "empirico",
+   "t": "Empírico",
+   "c": "concepto",
+   "tema": "1.1",
+   "d": "Que se basa en datos recogidos de la realidad, por observación o experiencia."
+  },
+  {
+   "id": "hipotesis",
+   "t": "Hipótesis",
+   "c": "metodo",
+   "tema": "1.1",
+   "d": "Explicación tentativa del fenómeno estudiado, que se formula como una proposición y se pone a prueba con datos."
+  },
+  {
+   "id": "variable",
+   "t": "Variable",
+   "c": "metodo",
+   "tema": "1.2",
+   "d": "Propiedad que puede cambiar y que se puede medir u observar, por ejemplo el gasto promedio de un cliente."
+  },
+  {
+   "id": "muestra",
+   "t": "Muestra",
+   "c": "metodo",
+   "tema": "2.4",
+   "d": "Subgrupo de la población del que se recogen los datos."
+  },
+  {
+   "id": "poblacion",
+   "t": "Población",
+   "c": "metodo",
+   "tema": "2.4",
+   "d": "Conjunto de todos los casos que cumplen ciertas características y sobre los que se quiere concluir."
+  },
+  {
+   "id": "generalizar",
+   "t": "Generalizar",
+   "c": "concepto",
+   "tema": "1.1",
+   "d": "Extender los resultados de una muestra a toda la población. Es una meta del enfoque cuantitativo."
+  },
+  {
+   "id": "deductivo",
+   "t": "Lógica deductiva",
+   "c": "concepto",
+   "tema": "1.1",
+   "d": "Razonamiento que va de lo general a lo particular: de la teoría y la hipótesis a los datos. Propia del enfoque cuantitativo."
+  },
+  {
+   "id": "inductivo",
+   "t": "Lógica inductiva",
+   "c": "concepto",
+   "tema": "1.1",
+   "d": "Razonamiento que va de lo particular a lo general: de los datos a las ideas. Propia del enfoque cualitativo."
+  },
+  {
+   "id": "inmersion",
+   "t": "Inmersión en el campo",
+   "c": "metodo",
+   "tema": "1.1",
+   "d": "En el enfoque cualitativo, entrar al lugar donde ocurre el fenómeno para conocerlo antes y durante la recolección de datos."
+  },
+  {
+   "id": "integracion",
+   "t": "Integración",
+   "c": "metodo",
+   "tema": "1.1",
+   "d": "En el enfoque mixto, unir los resultados cuantitativos y cualitativos para obtener conclusiones conjuntas."
+  },
+  {
+   "id": "investigacion-social",
+   "t": "Investigación social cuantitativa",
+   "c": "concepto",
+   "tema": "1.2",
+   "d": "Estudio de fenómenos sociales, como los hábitos de consumo o la satisfacción de los clientes, mediante medición y análisis estadístico."
+  },
+  {
+   "id": "protocolo",
+   "t": "Protocolo de investigación",
+   "c": "metodo",
+   "tema": "2.3",
+   "d": "Documento que planea una investigación: tema, planteamiento, marco teórico, método y cronograma."
+  },
+  {
+   "id": "apa",
+   "t": "Formato APA",
+   "c": "apa",
+   "tema": "1.3",
+   "d": "Normas de la American Psychological Association para citar y escribir trabajos académicos."
+  }
+ ]
 }

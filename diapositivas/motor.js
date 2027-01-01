@@ -300,7 +300,8 @@
 
     video: d => {
       const id = idYoutube(d.youtube);
-      const sub = d.subtitulos ? `&cc_load_policy=1&cc_lang_pref=${encodeURIComponent(d.subtitulos)}&hl=${encodeURIComponent(d.subtitulos)}` : "";
+      const rango = (d.inicio ? `&start=${Math.floor(d.inicio)}` : "") + (d.fin ? `&end=${Math.floor(d.fin)}` : "");
+      const sub = rango + (d.subtitulos ? `&cc_load_policy=1&cc_lang_pref=${encodeURIComponent(d.subtitulos)}&hl=${encodeURIComponent(d.subtitulos)}` : "");
       return `
       <h2>${esc(d.titulo)}</h2>
       ${d.mp4
@@ -309,7 +310,7 @@
         ? `<div class="marco-video"><iframe data-src="https://www.youtube-nocookie.com/embed/${id}?rel=0${sub}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="${esc(d.titulo)}"></iframe></div>`
         : `<div class="vacio">Aquí va el video. Copia el enlace del video de YouTube y pégalo en el campo youtube.</div>`}
       ${d.pie ? `<p class="pie">${esc(d.pie)}</p>` : ""}
-      ${id ? `<p class="pie"><a class="abrir-yt" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">¿No carga? Ábrelo en YouTube ↗</a></p>` : ""}`;
+      ${id ? `<p class="pie"><a class="abrir-yt" href="https://www.youtube.com/watch?v=${id}${d.inicio ? `&t=${Math.floor(d.inicio)}s` : ""}" target="_blank" rel="noopener">¿No carga? Ábrelo en YouTube ↗</a></p>` : ""}`;
     },
 
     // Repaso relámpago: cada pregunta aparece con un clic y su respuesta con el siguiente

@@ -3,7 +3,16 @@
 
 // tipo: cuadro (en equipo o individual, en vivo, con clave) · practica (juego sin calificación) · pronto
 // Las tareas digitales de cada clase se agregan aquí cuando haya temario.
-export const TEMAS_TAREAS = [];
+export const TEMAS_TAREAS = [
+  { tema: '1.1', titulo: '¿Qué es investigar? Los enfoques cuantitativo y cualitativo', fecha: '2027-01-06', fechaTexto: 'Mié 6 de enero', acts: [
+    { id: 'es-investigar', tipo: 'practica', icono: '🔎', nombre: '¿Es investigar o todavía no?', modo: 'Juego de 5 minutos', desc: 'Situaciones de la cocina y del restaurante: ¿ya es una investigación o todavía no? Calentamiento de la clase.' },
+    { id: 'que-enfoque', tipo: 'practica', icono: '⚖️', nombre: '¿Números o significados?', modo: 'Juego de práctica', desc: 'Estudios y rasgos de investigación en gastronomía: ¿enfoque cuantitativo o cualitativo?' },
+  ] },
+  { tema: '1.1', titulo: 'Diferencias entre enfoques y el enfoque mixto', fecha: '2027-01-07', fechaTexto: 'Jue 7 de enero', acts: [
+    { id: 'tres-rutas', tipo: 'cuadro', icono: '🗺️', nombre: 'Cuadro de las tres rutas', modo: 'En equipo · en vivo', desc: 'Cuantitativo, cualitativo y mixto: para qué sirve, cómo son sus datos, su proceso, cómo analiza y un ejemplo de gastronomía.' },
+    { id: 'en-que-ruta', tipo: 'practica', icono: '🧭', nombre: '¿En qué ruta estoy?', modo: 'Juego de cierre', desc: 'Una acción de investigación: ¿pertenece a la ruta cuantitativa, a la cualitativa o a la mixta?' },
+  ] },
+];
 
 export const TAREAS_DIG = Object.fromEntries(TEMAS_TAREAS.flatMap(t => t.acts.map(a => [a.id, { ...a, tema: t.tema, titulo: t.titulo, fecha: t.fecha, fechaTexto: t.fechaTexto, ...(t.cierre && a.tipo === 'cuadro' ? { cierre: t.cierre } : {}) }])));
 export const califica = a => a && (a.tipo === 'cuadro' || a.tipo === 'ruta');
@@ -875,3 +884,102 @@ ARENA.repasoFinal = { titulo: "Repaso del Examen Final · 4.5 a 7.4 y Temas 8 a 
     {"q":"¿Por qué algunos críticos señalan que es difícil saber si la NEM mejora los aprendizajes?","o":["Porque se requiere evidencia sistemática y cambiaron los instrumentos de medición","Porque la reforma lleva muy poco tiempo y aún no hay ningún dato","Porque los aprendizajes comunitarios no pueden estudiarse con método científico","Porque la NEM evalúa solo de forma cualitativa y eso no permite comparar"],"x":"Evaluar una reforma exige evidencia sistemática."},
     {"q":"Según el Tema 10, ¿qué se espera del alumno frente a la respuesta posible a la pregunta guía?","o":["Que argumente su propia posición con autores y ejemplos, aunque no coincida con ella","Que la rechace y proponga una propia para demostrar pensamiento crítico","Que la contraste con la NEM y elija la que mejor se adapte","Que la adopte como la conclusión del curso y la defienda en su ensayo"],"x":"Puedes estar de acuerdo, matizarla o rechazarla, pero argumentando."},
 ] };
+
+// ============================================ Métodos de la investigación aplicado a la gastronomía · semana 1
+export const ES_INV_OP = [['S', 'Ya es investigar', '#3F7A4F'], ['N', 'Todavía no', '#C0503F']];
+export const ES_INVESTIGAR = [
+  { e: '📋', q: 'Una estudiante aplica el mismo cuestionario a 120 comensales de cinco fondas para saber qué platillo piden más y por qué.', c: 'S', niv: 1, x: 'Tiene una pregunta, un procedimiento ordenado y datos recogidos de la realidad: es investigar.' },
+  { e: '📱', q: 'Un estudiante ve tres videos de TikTok sobre el mejor ceviche y escribe cuál le gustó más.', c: 'N', niv: 1, x: 'Es una opinión con fuentes poco confiables y sin un procedimiento: todavía no es investigar.' },
+  { e: '🍲', q: 'Un chef prueba su salsa y decide que le falta sal.', c: 'N', niv: 1, x: 'Es experiencia y juicio profesional, muy valiosos, pero no un proceso sistemático para generar conocimiento.' },
+  { e: '🗣️', q: 'Un estudiante entrevista a ocho cocineras tradicionales de Campeche con una guía de preguntas y analiza qué tienen en común sus relatos.', c: 'S', niv: 1, x: 'Pregunta clara, técnica definida y análisis ordenado de lo que dijeron: es investigar (enfoque cualitativo).' },
+  { e: '📖', q: 'Una alumna copia la definición de «gastronomía» de una página de internet para su tarea.', c: 'N', niv: 1, x: 'Buscar y copiar información no es investigar: no hay problema, ni método, ni datos propios.' },
+  { e: '⚖️', q: 'Un restaurante registra durante un mes cuántos clientes devuelven el plato y en qué turno, para saber si el problema es de la cocina de la tarde.', c: 'S', niv: 1, x: 'Se parte de un problema, se recogen datos de forma sistemática y se analizan para responder: es investigar.' },
+  { e: '💭', q: 'Dos amigos discuten si la cochinita campechana es mejor que la yucateca.', c: 'N', niv: 2, x: 'Es un debate de gustos. Se volvería investigación si se planteara una pregunta y se recogieran datos con un método.' },
+  { e: '🧪', q: 'En el laboratorio de cocina, se preparan dos versiones de un pan con distinta harina y 30 personas califican cuál prefieren sin saber cuál es cuál.', c: 'S', niv: 2, x: 'Es un pequeño experimento: se controla lo que cambia, se mide la preferencia y se compara.' },
+  { e: '📸', q: 'Una estudiante sube a redes sociales fotos de los platillos del mercado.', c: 'N', niv: 2, x: 'Documentar no basta: falta una pregunta de investigación y un análisis.' },
+  { e: '📊', q: 'Un estudiante revisa las ventas de una cafetería de tres años para ver si los días de lluvia se vende más chocolate caliente.', c: 'S', niv: 2, x: 'Usa datos existentes con una pregunta precisa y los analiza: es investigar.' },
+  { e: '🤔', q: 'Una chef tiene la corazonada de que a los clientes jóvenes no les gusta el picante.', c: 'N', niv: 2, x: 'Es una idea o una hipótesis posible. Para que sea investigación, hay que ponerla a prueba con datos.' },
+  { e: '📚', q: 'Un estudiante lee cinco artículos científicos sobre el desperdicio de alimentos en restaurantes y compara lo que encontraron.', c: 'S', niv: 2, x: 'Una revisión sistemática de la literatura también es investigación: es la base del marco teórico.' },
+];
+export const ENFOQUE_OP = [['Q', 'Cuantitativo', '#2E6FA8'], ['L', 'Cualitativo', '#3F7A4F']];
+export const QUE_ENFOQUE = [
+  { e: '🔢', q: 'Mide con números y analiza con estadística.', c: 'Q', niv: 1, x: 'Medir y usar estadística es el sello del enfoque cuantitativo.' },
+  { e: '💬', q: 'Busca comprender el significado que las personas dan a lo que viven.', c: 'L', niv: 1, x: 'Comprender significados desde la mirada de los participantes es propio del enfoque cualitativo.' },
+  { e: '🧾', q: 'Encuesta a 300 clientes para saber qué porcentaje pagaría más por ingredientes orgánicos.', c: 'Q', niv: 1, x: 'Muchos casos, una pregunta cerrada y un porcentaje: cuantitativo.' },
+  { e: '👵', q: 'Conversa a fondo con cinco abuelas sobre qué significa para ellas preparar el relleno negro en Día de Muertos.', c: 'L', niv: 1, x: 'Pocos casos, a profundidad, para entender significados: cualitativo.' },
+  { e: '🎯', q: 'Plantea una hipótesis antes de recoger los datos y luego la pone a prueba.', c: 'Q', niv: 1, x: 'En el enfoque cuantitativo las hipótesis van antes y se prueban.' },
+  { e: '🔄', q: 'Puede ajustar sus preguntas mientras recoge los datos.', c: 'L', niv: 1, x: 'El proceso cualitativo es flexible: va y viene entre los datos y las preguntas.' },
+  { e: '📏', q: 'Busca que sus resultados se puedan generalizar a toda la población.', c: 'Q', niv: 2, x: 'Generalizar a partir de una muestra representativa es una meta cuantitativa.' },
+  { e: '👀', q: 'Observa durante semanas la vida de una cocina de mercado y escribe notas de campo.', c: 'L', niv: 2, x: 'La observación prolongada con notas de campo es una técnica cualitativa.' },
+  { e: '📈', q: 'Compara el tiempo promedio de servicio entre dos turnos de un restaurante.', c: 'Q', niv: 2, x: 'Comparar promedios es análisis cuantitativo.' },
+  { e: '🧩', q: 'Su análisis organiza lo que dijeron los entrevistados en categorías y temas.', c: 'L', niv: 2, x: 'Codificar en categorías y temas es el análisis cualitativo.' },
+  { e: '🪜', q: 'Sigue un proceso secuencial: no se brinca etapas.', c: 'Q', niv: 2, x: 'Sampieri describe el proceso cuantitativo como secuencial y probatorio.' },
+  { e: '🌱', q: 'Va de lo particular a lo general: primero explora y luego propone ideas.', c: 'L', niv: 2, x: 'La lógica inductiva es propia del enfoque cualitativo.' },
+];
+export const RUTA_OP = [['Q', 'Cuantitativa', '#2E6FA8'], ['L', 'Cualitativa', '#3F7A4F'], ['M', 'Mixta', '#E07B39']];
+export const EN_QUE_RUTA = [
+  { e: '📋', q: 'Aplico un cuestionario con escala del uno al cinco a 150 clientes y saco promedios.', c: 'Q', niv: 1, x: 'Datos numéricos de muchos casos, analizados con estadística: ruta cuantitativa.' },
+  { e: '🎙️', q: 'Entrevisté a cinco cocineras tradicionales y fui ajustando mis preguntas.', c: 'L', niv: 1, x: 'Pocos casos, a profundidad y con preguntas flexibles: ruta cualitativa.' },
+  { e: '🔀', q: 'Primero encuesto a 200 comensales y después entrevisto a diez para entender por qué respondieron así.', c: 'M', niv: 1, x: 'Combina números y significados en un mismo estudio: ruta mixta (diseño explicativo secuencial).' },
+  { e: '🧪', q: 'Comparo en una cata a ciegas dos recetas de marquesita y cuento cuántos prefieren cada una.', c: 'Q', niv: 1, x: 'Controla lo que cambia y cuenta preferencias: ruta cuantitativa.' },
+  { e: '📓', q: 'Llevo una bitácora de campo de lo que observo en la cocina de una fonda durante un mes.', c: 'L', niv: 1, x: 'Observación prolongada con notas de campo: ruta cualitativa.' },
+  { e: '🤝', q: 'Integro los porcentajes de la encuesta con las citas de las entrevistas para sacar conclusiones conjuntas.', c: 'M', niv: 1, x: 'Integrar los dos tipos de resultados es el paso propio de la ruta mixta.' },
+  { e: '🎯', q: 'Pongo a prueba la hipótesis de que los clientes de la tarde gastan más.', c: 'Q', niv: 2, x: 'Probar una hipótesis con datos medibles: ruta cuantitativa.' },
+  { e: '🌀', q: 'La inmersión inicial en el campo me hizo cambiar mi planteamiento.', c: 'L', niv: 2, x: 'La inmersión en el campo y el planteamiento que se ajusta son propios de la ruta cualitativa.' },
+  { e: '⚖️', q: 'Al mismo tiempo recojo las ventas del mes y grabo conversaciones con los meseros, y al final comparo ambos resultados.', c: 'M', niv: 2, x: 'Recolección simultánea de datos numéricos y de texto: ruta mixta (diseño concurrente).' },
+  { e: '🎲', q: 'Elijo a los participantes al azar para que representen a toda la población.', c: 'Q', niv: 2, x: 'La muestra probabilística busca representar: ruta cuantitativa.' },
+  { e: '🔑', q: 'Escojo a los participantes que más información me pueden dar sobre el tema.', c: 'L', niv: 2, x: 'La muestra se elige por lo que cada caso aporta: ruta cualitativa.' },
+  { e: '🏗️', q: 'Con lo que dijeron en los grupos de enfoque, construyo un cuestionario y lo aplico a 300 personas.', c: 'M', niv: 2, x: 'Primero cualitativo para explorar y luego cuantitativo para medir: ruta mixta (diseño exploratorio secuencial).' },
+];
+CUADROS['tres-rutas'] = {
+  id: 'act-tres-rutas', ind: 'tarea-tres-rutas', clave: 'tresRutas',
+  titulo: 'Cuadro comparativo de las tres rutas de la investigación', kicker: 'Programa ITES 1.1 · Complemento del docente: enfoque mixto', archivo: 'Cuadro_tres_rutas',
+  ayuda: 'Escriban con sus palabras lo que vimos en clase y en el compendio (Hernández Sampieri et al., 2014, capítulo 1 y capítulo 17). La fila marcada <b>🔎 Investiga</b> pide un estudio real de gastronomía de cada ruta: búsquenlo en Redalyc, SciELO o Dialnet y anoten su referencia.',
+  columnas: [['cuanti', 'Cuantitativa', '#2E6FA8'], ['cuali', 'Cualitativa', '#3F7A4F'], ['mixta', 'Mixta', '#E07B39']],
+  filas: [
+    ['para', 'Para qué sirve', '¿Qué busca: medir, comprender o las dos cosas?'],
+    ['datos', 'Cómo son sus datos', '¿Números, palabras, imágenes, o ambos?'],
+    ['proceso', 'Cómo es su proceso', '¿Secuencial, flexible, o combina?'],
+    ['hipotesis', 'Las hipótesis', '¿Se plantean antes y se prueban, surgen durante el estudio…?'],
+    ['muestra', 'La muestra', '¿Muchos casos representativos, pocos casos elegidos por lo que aportan…?'],
+    ['analisis', 'Cómo analiza', '¿Estadística, categorías y temas, integración…?'],
+    ['ejemplo', 'Un ejemplo de gastronomía', 'Inventen un estudio que usarían en esta ruta.'],
+    ['real', 'Un estudio real', 'Título, autor y año de un estudio real de gastronomía de cada ruta.', true],
+  ],
+  respuestas: {
+    para: ['Medir y probar hipótesis para explicar y generalizar.', 'Comprender a profundidad los significados y experiencias de las personas.', 'Obtener una visión más completa combinando medición y comprensión.'],
+    datos: ['Numéricos, medibles.', 'Palabras, imágenes, observaciones.', 'Numéricos y de texto, en el mismo estudio.'],
+    proceso: ['Secuencial y probatorio: no se brinca etapas.', 'Flexible y circular: va y viene entre datos y preguntas.', 'Combina ambas, al mismo tiempo o una después de la otra.'],
+    hipotesis: ['Se plantean antes y se ponen a prueba.', 'No se prueban; pueden surgir durante el estudio.', 'Puede haberlas en su parte cuantitativa.'],
+    muestra: ['Representativa, muchos casos, de preferencia al azar.', 'Pocos casos, elegidos por la información que aportan.', 'Combina los dos tipos de muestra.'],
+    analisis: ['Estadístico: frecuencias, porcentajes, promedios.', 'Por categorías y temas a partir de lo que dijeron u observaron.', 'Analiza cada parte y luego integra los resultados.'],
+    ejemplo: ['Encuestar a 200 clientes sobre su gasto promedio.', 'Entrevistar a cocineras tradicionales sobre el recado negro.', 'Encuestar y después entrevistar a algunos para entender sus respuestas.'],
+    real: ['Respuesta abierta: una encuesta o un experimento con datos numéricos.', 'Respuesta abierta: entrevistas, etnografía o historias de vida.', 'Respuesta abierta: un estudio que combine encuesta y entrevistas.'],
+  },
+  ejemplo: { caso: '🍰 La repostería (ustedes escriban sobre otro tema de gastronomía)', celdas: {
+    'para_cuanti': 'Saber qué porcentaje de clientes prefiere postres sin azúcar.',
+    'para_cuali': 'Entender qué significa para una familia su receta de dulce de papaya.',
+    'para_mixta': 'Medir cuántos prefieren un postre y entender por qué.',
+    'datos_cuanti': 'Calificaciones del uno al diez que dan los clientes a un pastel.',
+    'datos_cuali': 'Lo que cuenta una repostera sobre cómo aprendió el oficio.',
+    'datos_mixta': 'Calificaciones de la cata y comentarios de los catadores.',
+    'proceso_cuanti': 'Primero la hipótesis, luego la encuesta y al final el análisis, en ese orden.',
+    'proceso_cuali': 'Empecé con una pregunta y la fui ajustando según lo que me contaban.',
+    'proceso_mixta': 'Primero la encuesta y después las entrevistas para explicar los resultados.',
+    'hipotesis_cuanti': '«Los clientes menores de treinta años prefieren el pastel de tres leches».',
+    'hipotesis_cuali': 'No puse hipótesis: quería ver qué surgía de las entrevistas.',
+    'hipotesis_mixta': 'Una hipótesis para la parte de la encuesta; ninguna para las entrevistas.',
+    'muestra_cuanti': 'Cien clientes elegidos al azar de la lista de la pastelería.',
+    'muestra_cuali': 'Cuatro reposteras con más de veinte años de experiencia.',
+    'muestra_mixta': 'Cien clientes al azar y cuatro de ellos para entrevistar.',
+    'analisis_cuanti': 'Saqué el porcentaje de cada postre y el promedio de calificación.',
+    'analisis_cuali': 'Agrupé lo que dijeron en temas: la familia, la tradición, el negocio.',
+    'analisis_mixta': 'Comparé los porcentajes con los temas de las entrevistas.',
+    'ejemplo_cuanti': '¿Qué postre se vende más en las pastelerías del centro?',
+    'ejemplo_cuali': '¿Cómo viven las reposteras tradicionales el cambio a la venta por redes?',
+    'ejemplo_mixta': '¿Qué postre prefieren y qué los hace elegirlo?',
+    'real_cuanti': '(Su referencia real va aquí, con autor, año y título.)',
+    'real_cuali': '(Su referencia real va aquí, con autor, año y título.)',
+    'real_mixta': '(Su referencia real va aquí, con autor, año y título.)',
+  } },
+};

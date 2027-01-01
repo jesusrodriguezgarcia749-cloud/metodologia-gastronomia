@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 1 · Encuadre y evaluación diagnóstica · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 1: Lunes 4 de enero · 10:30 a 11:30 · 1 hora
+     Encuadre del curso y evaluación diagnóstica
+     Lo que va en "minutos", "evaluacion" y "notas" solo lo ve el docente
+     (tecla S, o abre la página con ?docente al final de la dirección).
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Encuadre del curso",
+      dia: "Lunes 4 de enero · Sesión 1 de 40",
+      titulo: "Bienvenidos a investigar",
+      subtitulo: "Métodos de la investigación aplicado a la gastronomía · Octavo cuatrimestre",
+      duracion: "1 hora",
+      imagen: "img/metodo/01-portada.jpg",
+      minutos: "0-2" },
+
+    { tipo: "objetivos",
+      intro: "Hoy no empezamos con teoría. Empezamos por saber para qué estamos aquí y de dónde partimos.",
+      puntos: [
+        "Conocer **para qué te sirve** esta materia en tu carrera y en tu futuro trabajo.",
+        "Saber **cómo se trabaja y cómo se evalúa** el curso.",
+        "Conocer la **plataforma** donde vas a construir tu protocolo de investigación.",
+        "Resolver la **evaluación diagnóstica**: sin calificación, solo para saber de dónde partimos."
+      ],
+      pasoAPaso: true,
+      minutos: "2-4" },
+
+    { tipo: "tema",
+      titulo: "¿Para qué te sirve esta materia?",
+      etiqueta: "Tu perfil de egreso",
+      puntos: [
+        "Un licenciado en **Artes Culinarias y Negocios Gastronómicos** no solo cocina: **toma decisiones** sobre un negocio.",
+        "¿Qué platillo conviene agregar al menú? ¿Por qué no regresan los clientes? ¿A qué precio vendo? Eso **se investiga**, no se adivina.",
+        "Aquí vas a aprender a **preguntar bien**, a **buscar información confiable** y a **recoger y analizar datos**.",
+        "Al final del cuatrimestre tendrás tu propio **protocolo de investigación** sobre un tema de la industria gastronómica, que puede ser la base de tu **titulación**."
+      ],
+      pasoAPaso: true,
+      minutos: "4-8",
+      notas: "Muestra en la portada del Aula Virtual la sección «¿Para qué te sirve esta materia?», con la misión, la visión y el perfil de egreso." },
+
+    { tipo: "video",
+      titulo: "El autor de nuestro libro: ¿para qué sirve investigar?",
+      youtube: "https://www.youtube.com/watch?v=Q2QjEBWdu4Q",
+      inicio: 110, fin: 455,
+      pie: "Roberto Hernández Sampieri, autor de «Metodología de la investigación», el libro base del curso. Mientras lo ves, anota un ejemplo de una profesión que usa la investigación.",
+      minutos: "8-14",
+      notas: "Fragmento del minuto 1:50 al 7:35 (Universidad de Celaya). Si no carga, usa el enlace para abrirlo en YouTube. Al terminar, pregunta qué ejemplos anotaron y llévalos a la gastronomía." },
+
+    { tipo: "pregunta",
+      pregunta: "Si un día tienes tu propio restaurante, ¿para qué te serviría saber investigar?",
+      respuesta: "Para decidir con **datos** y no por **corazonadas**: qué quieren tus clientes, qué platillo se vende, qué precio aceptan, por qué regresan o por qué no.",
+      minutos: "14-17",
+      evaluacion: "Participación",
+      notas: "Lluvia de ideas rápida. Anota dos o tres en el pizarrón: las retomamos en la sesión 5, cuando busquemos ideas de investigación." },
+
+    { tipo: "tabla",
+      titulo: "Cómo se evalúa",
+      columnas: ["Parciales uno y dos", "Examen final"],
+      filas: [
+        ["**Examen o proyecto:** 40 %", "**Examen o proyecto:** 80 % (examen 40 y protocolo 40)"],
+        ["**Tareas y libreta:** 25 %", "**Tareas y participación:** 15 %"],
+        ["**Participación:** 25 %", "**Asistencia:** 5 %"],
+        ["**Asistencia:** 5 %", ""],
+        ["**Uniforme:** 5 %", ""]
+      ],
+      pasoAPaso: true,
+      minutos: "17-21",
+      notas: "Son las ponderaciones institucionales del turno escolarizado. Recuerda: no se redondean reprobatorias; se redondea a partir de 6.6. En la plataforma, «Mi progreso» les muestra su calificación al día." },
+
+    { tipo: "tema",
+      titulo: "Así trabajamos",
+      etiqueta: "La forma de cada clase",
+      puntos: [
+        "Empezamos con un **juego de cinco minutos** en tu celular: te muestra qué ya sabes y qué no.",
+        "Siguen las **diapositivas** y la **actividad del día**, que se termina en la clase y se cierra a las **once cincuenta y nueve de la noche**.",
+        "En el calendario verás dos etiquetas: **Programa ITES**, lo que marca el programa oficial, y **Complemento del docente**, lo que agrego para que aprendas a investigar de verdad.",
+        "La plataforma registra tu **tiempo activo** y si tu texto lo **escribiste o lo pegaste**. No es para castigar: es para que escribas con tus propias palabras."
+      ],
+      pasoAPaso: true,
+      minutos: "21-25",
+      notas: "Proyecta la portada de la plataforma y el Calendario con las etiquetas. Diles que en «Mi progreso» ven sus horas trabajadas contra las horas de trabajo independiente que marca el programa." },
+
+    { tipo: "tarea",
+      titulo: "Evaluación diagnóstica",
+      etiqueta: "Ahora mismo · 30 minutos",
+      puntos: [
+        "Entra al Aula Virtual → **Examen** → elige tu grupo, tu nombre y tu **PIN**.",
+        "Son **25 preguntas** en 30 minutos, en cinco secciones.",
+        "**No cuenta para tu calificación:** sirve para saber de dónde partimos.",
+        "Responde con lo que sabes hoy. No busques en internet: arruinarías el diagnóstico.",
+        "**No salgas de la pantalla:** el examen se cierra solo y queda registrado."
+      ],
+      minutos: "25-57",
+      evaluacion: "Evaluación diagnóstica (sin valor oficial)",
+      notas: "Antes de clase: Panel docente → Exámenes → abre el Diagnóstico. Si los alumnos todavía no están dados de alta, cárgalos al inicio o pásalo al inicio de la sesión 2. Al terminar, ciérralo. El Panel muestra el concentrado por sección para el informe del 15 de enero." },
+
+    { tipo: "cierre",
+      evidencia: "Evaluación diagnóstica resuelta.",
+      materiales: "Aula Virtual (celular o computadora).",
+      proxima: "**Miércoles 6:** ¿Qué es investigar? Los enfoques cuantitativo y cualitativo. Entra a la plataforma y revisa el calendario del curso.",
+      minutos: "57-60" }
+  ]
+};
+</script>
+<script src="motor.js?v=2026123101"></script>
+</body>
+</html>
