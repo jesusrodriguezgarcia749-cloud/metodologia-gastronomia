@@ -1102,7 +1102,9 @@
    "hora": "7:00 a 9:00",
    "tema": "Etapa 9 · Análisis de los datos",
    "titulo": "Codificar y tabular los datos",
-   "subtemas": [],
+   "subtemas": [
+    "3.1"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: codificación, valores perdidos y tabulación.",
@@ -1135,7 +1137,9 @@
    "hora": "10:30 a 11:30",
    "tema": "Etapa 9 · Análisis de los datos",
    "titulo": "Estadística descriptiva: frecuencias, gráficas y promedios",
-   "subtemas": [],
+   "subtemas": [
+    "3.2"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: distribución de frecuencias, gráficas, media, mediana y moda.",
@@ -1168,7 +1172,10 @@
    "hora": "10:30 a 12:30",
    "tema": "Etapa 9 · Análisis de los datos",
    "titulo": "Interpretar los resultados; y el análisis cualitativo",
-   "subtemas": [],
+   "subtemas": [
+    "3.2",
+    "3.2.1"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: interpretar resultados; cómo se analizan los datos cualitativos.",
@@ -1203,7 +1210,9 @@
    "hora": "7:00 a 9:00",
    "tema": "Etapa 10 · Reporte de resultados",
    "titulo": "El reporte de resultados",
-   "subtemas": [],
+   "subtemas": [
+    "3.3"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: apartados del reporte y recomendaciones para redactarlo.",
@@ -1236,7 +1245,11 @@
    "hora": "10:30 a 11:30",
    "tema": "",
    "titulo": "Repaso final y asesoría del protocolo",
-   "subtemas": [],
+   "subtemas": [
+    "3.1",
+    "3.2",
+    "3.3"
+   ],
    "docente": [
     "Arena en vivo de repaso final.",
     "Asesoría del protocolo."
