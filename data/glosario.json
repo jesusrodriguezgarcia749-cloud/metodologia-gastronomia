@@ -136,6 +136,69 @@
    "c": "apa",
    "tema": "1.3",
    "d": "Normas de la American Psychological Association para citar y escribir trabajos académicos."
+  },
+  {
+   "id": "tema-delimitado",
+   "t": "Tema delimitado",
+   "c": "metodo",
+   "tema": "1.3",
+   "d": "Tema de investigación que ya precisa qué se va a estudiar, con quiénes, dónde y cuándo, de modo que se pueda investigar con los recursos disponibles."
+  },
+  {
+   "id": "planteamiento",
+   "t": "Planteamiento del problema",
+   "c": "metodo",
+   "tema": "1.3.1",
+   "d": "Etapa en la que se afina y estructura formalmente la idea de investigación mediante objetivos, preguntas, justificación, viabilidad y deficiencias en el conocimiento (Hernández Sampieri et al., 2014)."
+  },
+  {
+   "id": "objetivo-general",
+   "t": "Objetivo general",
+   "c": "metodo",
+   "tema": "1.3.1",
+   "d": "Propósito completo del estudio, escrito con un verbo en infinitivo; los objetivos específicos son los pasos concretos para alcanzarlo."
+  },
+  {
+   "id": "justificacion",
+   "t": "Justificación",
+   "c": "metodo",
+   "tema": "1.3.1",
+   "d": "Razones por las que conviene hacer la investigación y beneficios que traerá: conveniencia, relevancia social, implicaciones prácticas, valor teórico y utilidad metodológica."
+  },
+  {
+   "id": "viabilidad",
+   "t": "Viabilidad",
+   "c": "metodo",
+   "tema": "1.3.1",
+   "d": "Posibilidad real de hacer el estudio con los recursos, el tiempo y el acceso a personas o lugares con que se cuenta."
+  },
+  {
+   "id": "marco-teorico",
+   "t": "Marco teórico",
+   "c": "metodo",
+   "tema": "1.3.2",
+   "d": "Integración ordenada de las teorías, investigaciones anteriores y antecedentes que sirven para un problema de investigación."
+  },
+  {
+   "id": "fuente-primaria",
+   "t": "Fuente primaria",
+   "c": "apa",
+   "tema": "1.3.2",
+   "d": "Texto que presenta los resultados de una investigación original, como un artículo científico o una tesis."
+  },
+  {
+   "id": "alcance",
+   "t": "Alcance",
+   "c": "metodo",
+   "tema": "1.3.3",
+   "d": "Resultado que se espera obtener de un estudio: exploratorio, descriptivo, correlacional o explicativo (Hernández Sampieri et al., 2014)."
+  },
+  {
+   "id": "correlacional",
+   "t": "Estudio correlacional",
+   "c": "metodo",
+   "tema": "1.3.3",
+   "d": "Estudio que busca conocer la relación entre dos o más variables; que se relacionen no significa que una cause la otra."
   }
  ]
 }

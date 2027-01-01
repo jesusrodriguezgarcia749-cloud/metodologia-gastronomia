@@ -10,7 +10,9 @@
    "hora": "10:30 a 11:30",
    "tema": "",
    "titulo": "Encuadre del curso y evaluación diagnóstica",
-   "subtemas": [],
+   "subtemas": [
+    "1.0"
+   ],
    "docente": [
     "Presentación del curso, la forma de evaluar y la plataforma.",
     "Evaluación diagnóstica en la plataforma.",
@@ -38,7 +40,9 @@
    "hora": "10:30 a 12:30",
    "tema": "",
    "titulo": "¿Qué es investigar? Los enfoques cuantitativo y cualitativo",
-   "subtemas": [],
+   "subtemas": [
+    "1.1"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: qué es investigar y las características de cada enfoque.",
@@ -69,7 +73,10 @@
    "hora": "7:00 a 9:00",
    "tema": "",
    "titulo": "Diferencias entre enfoques y el enfoque mixto: el mapa de las tres rutas",
-   "subtemas": [],
+   "subtemas": [
+    "1.1",
+    "1.1.1"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: diferencias entre enfoques y qué es el enfoque mixto.",
@@ -102,7 +109,9 @@
    "hora": "10:30 a 11:30",
    "tema": "",
    "titulo": "La investigación social cuantitativa y sus diez etapas",
-   "subtemas": [],
+   "subtemas": [
+    "1.2"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: la investigación social cuantitativa en la industria gastronómica y el recorrido de las diez etapas.",
@@ -133,7 +142,9 @@
    "hora": "10:30 a 12:30",
    "tema": "Etapa 1 · La idea",
    "titulo": "La idea de investigación",
-   "subtemas": [],
+   "subtemas": [
+    "1.3"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: fuentes de ideas, vaguedad y criterios para una buena idea.",
@@ -166,7 +177,9 @@
    "hora": "7:00 a 9:00",
    "tema": "Etapa 1 · La idea",
    "titulo": "De la idea al tema delimitado",
-   "subtemas": [],
+   "subtemas": [
+    "1.3"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: cómo se delimita un tema y el método gráfico.",
@@ -199,7 +212,9 @@
    "hora": "10:30 a 11:30",
    "tema": "Etapa 2 · Planteamiento del problema",
    "titulo": "El planteamiento del problema: qué es y los objetivos",
-   "subtemas": [],
+   "subtemas": [
+    "1.3.1"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: qué es plantear un problema y cómo se redactan los objetivos.",
@@ -232,7 +247,9 @@
    "hora": "10:30 a 12:30",
    "tema": "Etapa 2 · Planteamiento del problema",
    "titulo": "Preguntas, justificación y viabilidad",
-   "subtemas": [],
+   "subtemas": [
+    "1.3.1"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: preguntas de investigación, justificación, viabilidad y consecuencias.",
@@ -265,7 +282,9 @@
    "hora": "7:00 a 9:00",
    "tema": "Etapa 2 · Planteamiento del problema",
    "titulo": "Taller: redactar el planteamiento del problema",
-   "subtemas": [],
+   "subtemas": [
+    "1.3.1"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: errores frecuentes en el planteamiento.",
@@ -298,7 +317,9 @@
    "hora": "10:30 a 11:30",
    "tema": "Etapa 3 · Revisión de la literatura y marco teórico",
    "titulo": "La revisión de la literatura: qué es y para qué sirve",
-   "subtemas": [],
+   "subtemas": [
+    "1.3.2"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: funciones del marco teórico y tipos de fuentes.",
@@ -331,7 +352,9 @@
    "hora": "10:30 a 12:30",
    "tema": "Etapa 3 · Revisión de la literatura y marco teórico",
    "titulo": "Buscar, consultar y citar en APA",
-   "subtemas": [],
+   "subtemas": [
+    "1.3.2"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: cómo extraer información y citar en APA.",
@@ -364,7 +387,9 @@
    "hora": "7:00 a 9:00",
    "tema": "Etapa 3 · Revisión de la literatura y marco teórico",
    "titulo": "Construir y redactar el marco teórico",
-   "subtemas": [],
+   "subtemas": [
+    "1.3.2"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: método de mapeo y método por índices.",
@@ -397,7 +422,9 @@
    "hora": "10:30 a 12:30",
    "tema": "Etapa 4 · Alcance de la investigación",
    "titulo": "El alcance: exploratorio y descriptivo",
-   "subtemas": [],
+   "subtemas": [
+    "1.3.3"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: qué es el alcance; estudios exploratorios y descriptivos.",
@@ -428,7 +455,9 @@
    "hora": "7:00 a 9:00",
    "tema": "Etapa 4 · Alcance de la investigación",
    "titulo": "El alcance: correlacional y explicativo; cuál elegir",
-   "subtemas": [],
+   "subtemas": [
+    "1.3.3"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: estudios correlacionales y explicativos; de qué depende el alcance.",
@@ -461,7 +490,9 @@
    "hora": "10:30 a 12:30",
    "tema": "",
    "titulo": "Y si tu estudio es cualitativo: planteamiento e inmersión en el campo",
-   "subtemas": [],
+   "subtemas": [
+    "1.4"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: el planteamiento cualitativo, la inmersión inicial y la bitácora de campo.",
@@ -492,7 +523,12 @@
    "hora": "7:00 a 9:00",
    "tema": "",
    "titulo": "Repaso del primer parcial y revisión de avances",
-   "subtemas": [],
+   "subtemas": [
+    "1.3",
+    "1.3.1",
+    "1.3.2",
+    "1.3.3"
+   ],
    "docente": [
     "Arena en vivo de repaso.",
     "Revisión individual del avance del protocolo."

@@ -1,7 +1,7 @@
 {
  "bloque": 1,
  "nombre": "Definición y utilidad de la investigación social cuantitativa",
- "descripcion": "Qué es investigar, los enfoques cuantitativo, cualitativo y mixto, y el recorrido de las diez etapas del proceso cuantitativo que seguirás en tu protocolo. Basado en Hernández Sampieri, Fernández y Baptista (2014).",
+ "descripcion": "Qué es investigar, los enfoques cuantitativo, cualitativo y mixto, las diez etapas del proceso cuantitativo y las cuatro primeras: la idea, el planteamiento del problema, el marco teórico y el alcance, más el inicio de la ruta cualitativa. Basado en Hernández Sampieri, Fernández y Baptista (2014).",
  "subtemas": [
   {
    "id": "1.0",
@@ -128,6 +128,186 @@
     "TU PROTOCOLO: «Mi protocolo» está organizado con estas mismas diez etapas. Cada etapa es un paso que vas a completar en la plataforma, con ejemplos y ayudas. Al final, tendrás tu protocolo completo y listo para descargar en Word con formato APA.",
     "PARA PENSAR: Sin ver la tabla, ¿podrías decir en orden las diez etapas? Intenta explicarle a un compañero por qué la muestra va después del planteamiento y no antes.",
     "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 1, páginas 4 a 7, y figura 1.1."
+   ]
+  },
+  {
+   "id": "1.3",
+   "titulo": "Etapa uno · La idea: de lo que te inquieta a un tema delimitado",
+   "ites": [
+    "1.3"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿De dónde salen las ideas para investigar? ¶ • ¿«La comida en Campeche» es un buen tema de investigación? ¶ • ¿Cómo sabes si una idea vale la pena?",
+    "§ Toda investigación empieza con una idea",
+    "Las investigaciones no nacen de la nada: surgen de una **idea**, y esa idea casi siempre llega de manera vaga (Hernández Sampieri et al., 2014, p. 24). Puede salir de algo que viviste en tu práctica profesional, de una plática con un cliente, de un artículo que leíste, de una noticia o de algo que observaste en la cocina y no te cuadró. Lo importante no es que la idea llegue bonita, sino que aprendas a trabajarla.",
+    "Hernández Sampieri et al. (2014, pp. 24-25) mencionan varias **fuentes de ideas**:",
+    "• **Experiencias propias:** lo que te ha pasado en prácticas, en un trabajo o en el negocio familiar.",
+    "• **Materiales escritos:** libros, artículos científicos, revistas, tesis y también notas periodísticas.",
+    "• **Teorías y descubrimientos** de otras investigaciones.",
+    "• **Conversaciones** con clientes, cocineros, maestros o compañeros.",
+    "• **Observaciones** de lo que pasa a tu alrededor.",
+    "• **Creencias e intuiciones**, siempre que después se pongan a prueba.",
+    "EN LA INDUSTRIA GASTRONÓMICA: En tus prácticas notas que en el restaurante se tira mucho arroz al final del día. Esa observación es una idea: ¿por qué se desperdicia tanto arroz? Todavía es vaga, pero ya es un punto de partida.",
+    "IDEA CLAVE: Una idea vaga **no es un error**: es el principio normal de toda investigación. El trabajo de esta etapa es volverla **precisa**.",
+    "§ Conocer lo que ya se sabe",
+    "Antes de emocionarte con tu idea, averigua qué se ha investigado sobre ella. Hernández Sampieri et al. (2014, p. 26) explican que conocer los **antecedentes** te ayuda a no repetir un estudio que ya se hizo, a estructurar mejor tu idea y a elegir desde qué **perspectiva** la vas a estudiar. Sobre el desperdicio de arroz, por ejemplo, podrías mirarlo desde la administración de costos, desde la sostenibilidad o desde el comportamiento del comensal. Cada mirada lleva a una investigación distinta.",
+    "Tampoco hace falta descubrir algo que nadie ha visto jamás. Una idea puede ser valiosa aunque el tema ya esté estudiado, si lo abordas **de manera novedosa**: en otro lugar, con otro tipo de negocio, en otra época o con otra población. Medir el desperdicio de comida en hoteles de Cancún no es lo mismo que medirlo en cocinas económicas de Campeche.",
+    "§ ¿Cómo saber si una idea vale la pena?",
+    "Hernández Sampieri et al. (2014, p. 28) recogen algunos **criterios** para reconocer una buena idea de investigación:",
+    "• **Te intriga y te motiva:** vas a pasar todo el cuatrimestre con ella; si te aburre, se va a notar.",
+    "• **Es novedosa,** aunque no sea completamente nueva.",
+    "• **Sirve para algo:** para entender mejor un fenómeno o para resolver un problema.",
+    "• **Abre nuevas preguntas** que otros podrían seguir investigando.",
+    "A esos criterios agrega uno muy práctico para tu protocolo: que sea **posible de estudiar** con tu tiempo, tus recursos y las personas a las que tienes acceso. Lo verás con más detalle en la viabilidad, en la etapa dos.",
+    "§ Del tema amplio al tema delimitado",
+    "El error más frecuente al empezar es quedarse con un tema **demasiado amplio**. «La gastronomía mexicana» o «la comida en Campeche» son temas enormes: no cabrían ni en diez tesis. Delimitar es ir cerrando el tema, como un embudo, hasta que quede algo que sí puedas investigar. Para delimitar, pregúntate **qué** vas a estudiar exactamente, **con quiénes**, **dónde** y **cuándo**.",
+    "TABLA: Paso del embudo | Ejemplo ¶ Tema amplio | El desperdicio de comida ¶ Se precisa qué | El desperdicio de arroz cocido ¶ Se precisa dónde | En cocinas económicas del centro de Campeche ¶ Se precisa cuándo | Durante un mes de operación normal ¶ Tema delimitado | El desperdicio de arroz cocido en cinco cocinas económicas del centro de Campeche durante febrero de 2027",
+    "Fíjate en que el tema delimitado ya te dice mucho de cómo será tu estudio: qué vas a medir, dónde tendrás que ir y cuánto tiempo te llevará. Esa es la señal de que está bien delimitado.",
+    "Y SI TU ESTUDIO ES CUALITATIVO: La idea también se delimita, pero queda más **abierta**: en lugar de decidir de antemano qué medir, decides qué fenómeno quieres comprender y con quiénes. Por ejemplo: «la experiencia de las cocineras tradicionales que venden comida en el mercado principal de Campeche». El enfoque se irá afinando cuando entres al campo.",
+    "ERRORES COMUNES: ¶ ¶ • Elegir un tema tan amplio que no se puede estudiar en un cuatrimestre. ¶ • Elegir un tema solo porque «suena importante», sin que te interese de verdad. ¶ • No revisar si ya se investigó. ¶ • Confundir el tema con el título bonito de un trabajo: primero delimita, después pon el título.",
+    "TU PROTOCOLO: En la etapa uno de «Mi protocolo» vas a escribir tu idea inicial, de dónde salió, y tu tema delimitado respondiendo qué, con quiénes, dónde y cuándo.",
+    "PARA PENSAR: Escribe tres ideas que te inquieten de la industria gastronómica. Elige una y pásala por el embudo: qué, dónde, con quiénes y cuándo.",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 2, páginas 22 a 31."
+   ]
+  },
+  {
+   "id": "1.3.1",
+   "titulo": "Etapa dos · El planteamiento del problema",
+   "ites": [
+    "1.3"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿Qué diferencia hay entre un tema y un problema de investigación? ¶ • ¿Para qué sirve escribir objetivos antes de empezar? ¶ • ¿Cómo convences a alguien de que tu estudio vale la pena?",
+    "§ Plantear el problema es afinar la idea",
+    "Plantear el problema es **afinar y estructurar más formalmente** la idea de investigación (Hernández Sampieri et al., 2014, p. 36). Si el tema delimitado dice sobre qué vas a investigar, el planteamiento dice **qué quieres saber exactamente, para qué y si es posible hacerlo**. Un problema bien planteado es la mitad del camino: de él dependen las hipótesis, el diseño, la muestra y el instrumento.",
+    "En el enfoque cuantitativo, un buen planteamiento cumple tres criterios (Hernández Sampieri et al., 2014, p. 36):",
+    "• **Expresa una relación entre conceptos o variables**, o describe con precisión una variable.",
+    "• **Se formula como pregunta,** de manera clara y sin ambigüedades.",
+    "• **Se puede probar con datos de la realidad,** es decir, se puede observar o medir.",
+    "IDEA CLAVE: Los elementos del planteamiento son **objetivos**, **preguntas**, **justificación**, **viabilidad** y **evaluación de las deficiencias** en el conocimiento del problema (Hernández Sampieri et al., 2014, p. 36).",
+    "§ Los objetivos: a dónde quieres llegar",
+    "Los **objetivos** dicen lo que pretende la investigación: son las guías del estudio y hay que tenerlos presentes en todo el proceso (Hernández Sampieri et al., 2014, p. 37). Se escriben con un **verbo en infinitivo** —determinar, describir, identificar, comparar, analizar— y deben ser claros, concretos y alcanzables.",
+    "• **Objetivo general:** expresa el propósito completo del estudio.",
+    "• **Objetivos específicos:** son los pasos concretos que te llevan al general; casi siempre son entre dos y cuatro.",
+    "EN LA INDUSTRIA GASTRONÓMICA: Objetivo general: «Determinar la cantidad de arroz cocido que se desperdicia en cinco cocinas económicas del centro de Campeche y los factores que se relacionan con ese desperdicio». Objetivos específicos: «Medir en kilos el arroz que se tira al cierre de cada día», «Identificar la relación entre el número de clientes del día y el arroz desperdiciado» y «Describir las prácticas de preparación de arroz en cada cocina».",
+    "El verbo que eliges no es un adorno: anuncia qué tan lejos llegará tu estudio. «Describir» no es lo mismo que «explicar». Lo verás a fondo en la etapa cuatro, el alcance.",
+    "§ Las preguntas: lo que quieres responder",
+    "Las **preguntas de investigación** son la forma más directa de plantear el problema. Deben ser claras y precisas, y cada una debería poder responderse con datos (Hernández Sampieri et al., 2014, pp. 38-39). Una pregunta como «¿qué opinan los clientes de la comida?» es demasiado general; en cambio, «¿qué calificación, del uno al diez, dan los clientes al sabor de los platillos del menú del día?» ya se puede medir.",
+    "Objetivos y preguntas van de la mano: cada objetivo específico suele tener su pregunta. Si un objetivo no tiene pregunta, o una pregunta no tiene objetivo, algo sobra o algo falta.",
+    "§ La justificación: por qué vale la pena",
+    "La **justificación** explica por qué conviene hacer la investigación y qué beneficios traerá (Hernández Sampieri et al., 2014, p. 40). Los autores proponen varios criterios para evaluarla; no es necesario cumplirlos todos, pero entre más cumpla, mejor justificada estará:",
+    "TABLA: Criterio | Pregunta que responde | Ejemplo con el desperdicio de arroz ¶ Conveniencia | ¿Para qué sirve? | Ayuda a los dueños a reducir costos ¶ Relevancia social | ¿A quién beneficia? | A negocios pequeños y al medio ambiente ¶ Implicaciones prácticas | ¿Resuelve un problema real? | Permite ajustar cuánto arroz preparar ¶ Valor teórico | ¿Aporta conocimiento? | Hay pocos datos de desperdicio en cocinas económicas de la región ¶ Utilidad metodológica | ¿Deja una herramienta útil? | Un formato sencillo para registrar desperdicio",
+    "§ La viabilidad: ¿se puede hacer?",
+    "Una investigación puede ser muy interesante y, aun así, imposible de realizar. La **viabilidad** pregunta si cuentas con los **recursos financieros, humanos y materiales**, con el **tiempo** y con el **acceso** a las personas o lugares que necesitas (Hernández Sampieri et al., 2014, p. 41). Para tu protocolo esto es decisivo: tienes un cuatrimestre, un presupuesto de estudiante y las vacaciones de marzo para tu trabajo de campo.",
+    "EN LA INDUSTRIA GASTRONÓMICA: Querer estudiar el desperdicio en todos los restaurantes de la península de Yucatán no es viable. Estudiarlo en cinco cocinas económicas cuyos dueños ya te dieron permiso, sí lo es.",
+    "§ Las deficiencias en el conocimiento",
+    "Finalmente, conviene decir **qué hace falta saber** sobre el problema: qué no han estudiado otras investigaciones, o qué estudiaron en otros contextos (Hernández Sampieri et al., 2014, p. 42). Esto conecta el planteamiento con la etapa tres, la revisión de la literatura, y muestra qué aporta tu estudio.",
+    "Y SI TU ESTUDIO ES CUALITATIVO: El planteamiento cualitativo tiene los mismos elementos, pero es **abierto y flexible**: las preguntas buscan comprender («¿cómo viven…?», «¿qué significa…?») y pueden cambiar durante el estudio. Además, se agrega una **definición inicial del ambiente o contexto** donde harás la investigación (Hernández Sampieri et al., 2014, pp. 356-364).",
+    "ERRORES COMUNES: ¶ ¶ • Escribir objetivos que no se pueden medir, como «conocer la comida campechana». ¶ • Usar verbos que prometen más de lo que harás, como «explicar» cuando solo vas a describir. ¶ • Justificar con frases vacías como «es un tema muy importante». ¶ • Olvidar la viabilidad y planear algo que no alcanzarás a hacer.",
+    "TU PROTOCOLO: En la etapa dos de «Mi protocolo» escribirás tu objetivo general, tus objetivos específicos con su pregunta cada uno, tu justificación con al menos tres criterios y tu viabilidad.",
+    "PARA PENSAR: Toma tu tema delimitado y escribe un objetivo general con un verbo en infinitivo. Después conviértelo en una pregunta. ¿Se puede responder con datos?",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 3, páginas 34 a 52."
+   ]
+  },
+  {
+   "id": "1.3.2",
+   "titulo": "Etapa tres · La revisión de la literatura y el marco teórico",
+   "ites": [
+    "1.3"
+   ],
+   "complemento": [
+    "Citas y referencias en formato APA"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿Por qué no basta con buscar en Google? ¶ • ¿Qué es una «fuente confiable»? ¶ • ¿Para qué sirve un marco teórico, si lo que importa son mis datos?",
+    "§ Qué es y para qué sirve",
+    "El **marco teórico** es la parte de tu protocolo donde integras lo que ya se sabe sobre tu problema: teorías, investigaciones anteriores y antecedentes (Hernández Sampieri et al., 2014, p. 60). Se construye a partir de la **revisión de la literatura**, que consiste en detectar, conseguir y consultar los textos útiles para tu estudio, extraer de ellos lo importante e integrarlo.",
+    "Hernández Sampieri et al. (2014, p. 60) señalan varias **funciones** del marco teórico:",
+    "• **Ayuda a prevenir errores** que otros estudios ya cometieron.",
+    "• **Orienta** sobre cómo hacer tu estudio: qué instrumentos usaron otros, con qué muestras, qué resultados obtuvieron.",
+    "• **Amplía tu horizonte** y evita que te desvíes del planteamiento.",
+    "• **Te lleva a las hipótesis** que pondrás a prueba en la etapa cinco.",
+    "• **Inspira nuevas líneas** de investigación.",
+    "• **Sirve de referencia para interpretar** tus resultados al final.",
+    "IDEA CLAVE: El marco teórico **no es un resumen de todo lo que encontraste**: es una selección ordenada de lo que sirve para **tu** problema.",
+    "§ Tipos de fuentes",
+    "No todo lo que está en internet sirve para investigar. Hernández Sampieri et al. (2014, p. 61) distinguen tres tipos de fuentes:",
+    "TABLA: Tipo | Qué son | Ejemplos ¶ Primarias | Presentan resultados de investigaciones originales | Artículos científicos, tesis, libros de investigación ¶ Secundarias | Reúnen, resumen o comentan fuentes primarias | Reseñas, compilaciones, bases de resúmenes ¶ Terciarias | Ayudan a encontrar fuentes primarias y secundarias | Catálogos, directorios, buscadores académicos",
+    "Para tu protocolo, lo más valioso son las **fuentes primarias**: artículos científicos y tesis. Evita blogs, páginas sin autor, foros y sitios de recetas: no tienen revisión ni respaldo.",
+    "§ Dónde buscar",
+    "Para este curso usaremos una **lista cerrada de fuentes confiables**, con buena cantidad de artículos en español y acceso gratuito:",
+    "• **Redalyc:** revistas científicas de Iberoamérica.",
+    "• **SciELO:** revistas científicas de América Latina, España y Portugal.",
+    "• **Dialnet:** artículos, tesis y libros, sobre todo en español.",
+    "• **Google Académico:** buscador que reúne artículos y tesis; revisa siempre de dónde viene cada resultado.",
+    "• **Repositorios de tesis** de universidades, como el de la UNAM.",
+    "EN LA INDUSTRIA GASTRONÓMICA: Para el tema del desperdicio de arroz podrías buscar con palabras clave como «desperdicio de alimentos», «restaurantes», «merma» y «costos». Prueba combinaciones y también en inglés, «food waste restaurants», para ver cuánto se ha estudiado.",
+    "§ Cómo se construye",
+    "La revisión no termina con juntar artículos. Hernández Sampieri et al. (2014, pp. 76-83) recomiendan **organizar** lo encontrado antes de redactar. Una forma sencilla es armar primero un **índice** con los temas que vas a tratar, del más general al más particular, y después ir colocando en cada tema lo que dicen los autores, con su cita. Al redactar, no copies párrafos: explica con tus palabras, compara autores y cita siempre la fuente.",
+    "§ Citar en formato APA",
+    "Cada idea que tomes de otro autor debe llevar su **cita** en el texto y su **referencia** completa al final. En este curso usamos el formato **APA, séptima edición**: la cita lleva el apellido del autor y el año, por ejemplo (Hernández Sampieri et al., 2014), y la referencia lleva autor, año, título, revista o editorial y, si existe, el DOI o la liga. La sección «Curso de APA» de la plataforma te guía paso a paso.",
+    "Y SI TU ESTUDIO ES CUALITATIVO: La literatura también se revisa, pero tiene otro papel: no sirve para sacar hipótesis, sino como **apoyo y contraste**. Se consulta al inicio y **a lo largo de todo el estudio**, conforme aparecen temas nuevos en el campo (Hernández Sampieri et al., 2014, p. 365).",
+    "ERRORES COMUNES: ¶ ¶ • Usar como fuente un blog, una página de recetas o una publicación sin autor. ¶ • Copiar y pegar párrafos completos: eso es plagio, aunque pongas la fuente. ¶ • Juntar resúmenes de artículos uno tras otro sin conectarlos con tu problema. ¶ • Citar en el texto autores que no aparecen en las referencias, o al revés.",
+    "TU PROTOCOLO: En la etapa tres de «Mi protocolo» registrarás al menos cinco fuentes confiables con su referencia en APA, anotarás qué aporta cada una a tu problema y redactarás tu marco teórico a partir de un índice.",
+    "PARA PENSAR: Busca en Redalyc o SciELO un artículo sobre tu tema. ¿Qué preguntó? ¿A quiénes estudió? ¿Qué encontró? ¿Qué te sirve para tu protocolo?",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 4, páginas 58 a 83."
+   ]
+  },
+  {
+   "id": "1.3.3",
+   "titulo": "Etapa cuatro · El alcance de la investigación",
+   "ites": [
+    "1.2"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿Qué tan lejos puede llegar un estudio de un cuatrimestre? ¶ • ¿Es lo mismo decir cuántos clientes regresan que explicar por qué regresan?",
+    "§ Cuatro alcances",
+    "El **alcance** indica hasta dónde llegará tu estudio: no es un tipo de investigación, sino el **resultado** que esperas obtener (Hernández Sampieri et al., 2014, p. 90). Hernández Sampieri et al. describen cuatro alcances. Con ellos se responde el subtema uno punto dos del programa, sobre los tipos de investigación social cuantitativa.",
+    "TABLA: Alcance | Qué busca | Ejemplo en gastronomía ¶ Exploratorio | Examinar un tema poco estudiado o novedoso | ¿Qué se sabe del consumo de comida vegana en Campeche? ¶ Descriptivo | Especificar características y medir variables | ¿Cuánto gastan en promedio los turistas en comida en el centro? ¶ Correlacional | Conocer la relación entre dos o más variables | ¿Los clientes que esperan más tiempo califican peor el servicio? ¶ Explicativo | Encontrar las causas de un fenómeno | ¿Por qué baja la venta de postres en temporada de lluvias?",
+    "§ Exploratorio: abrir camino",
+    "Se usa cuando el tema **casi no se ha estudiado**, o se ha estudiado en otros contextos (Hernández Sampieri et al., 2014, p. 91). Sirve para familiarizarse con el fenómeno, identificar conceptos y preparar estudios más profundos. Rara vez es el final del camino: suele abrir la puerta a otros estudios.",
+    "§ Descriptivo: decir cómo es",
+    "Busca **especificar propiedades y características** de personas, grupos o procesos: mide variables, pero no pretende decir cómo se relacionan (Hernández Sampieri et al., 2014, p. 92). Es el alcance más común en los protocolos de licenciatura y es muy útil para tomar decisiones: saber cuánto se desperdicia, quiénes son tus clientes o qué platillos prefieren.",
+    "§ Correlacional: ver qué se mueve junto",
+    "Busca conocer la **relación o el grado de asociación** entre dos o más variables en un contexto (Hernández Sampieri et al., 2014, p. 93). Por ejemplo, si a más clientes en el día corresponde menos arroz desperdiciado. Ojo: que dos cosas se muevan juntas **no significa que una cause la otra**.",
+    "IDEA CLAVE: **Correlación no es causa.** Que en los días calurosos se vendan más aguas frescas y también más ceviche no quiere decir que el ceviche provoque sed.",
+    "§ Explicativo: encontrar el porqué",
+    "Va más allá de describir o relacionar: busca las **causas** de los fenómenos y explica por qué ocurren y en qué condiciones (Hernández Sampieri et al., 2014, p. 95). Es el alcance más exigente, porque requiere controlar otras posibles explicaciones, muchas veces con experimentos.",
+    "§ ¿Cuál elegir?",
+    "Depende de **lo que ya se sabe del tema**, según tu revisión de la literatura, y de **lo que quieres lograr** con tu estudio (Hernández Sampieri et al., 2014, p. 98). Un mismo estudio puede incluir más de un alcance: por ejemplo, describir el desperdicio y luego relacionarlo con el número de clientes. Para un protocolo de un cuatrimestre, lo más realista suele ser un alcance **descriptivo** o **correlacional**.",
+    "El alcance se nota en los verbos de tus objetivos. «Describir», «identificar» o «determinar cuánto» anuncian un estudio descriptivo; «relacionar» o «asociar», uno correlacional; «explicar» o «determinar las causas», uno explicativo. Revisa que tus objetivos y tu alcance digan lo mismo.",
+    "Y SI TU ESTUDIO ES CUALITATIVO: En el enfoque cualitativo no se habla de estos cuatro alcances de la misma manera: sus estudios suelen ser exploratorios y buscan **comprender a profundidad**, no medir ni probar relaciones.",
+    "ERRORES COMUNES: ¶ ¶ • Prometer un alcance explicativo con un simple cuestionario. ¶ • Decir que un estudio es correlacional pero no medir dos variables. ¶ • Concluir que una variable causa otra solo porque están relacionadas.",
+    "TU PROTOCOLO: En la etapa cuatro de «Mi protocolo» elegirás tu alcance, lo justificarás con lo que encontraste en la literatura y revisarás que los verbos de tus objetivos correspondan.",
+    "PARA PENSAR: Lee tu objetivo general. ¿Qué verbo usaste? ¿Qué alcance anuncia? ¿Es realista para un cuatrimestre?",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 5, páginas 88 a 99."
+   ]
+  },
+  {
+   "id": "1.4",
+   "titulo": "Y si tu estudio es cualitativo: planteamiento e inmersión en el campo",
+   "complemento": [
+    "Inicio del proceso cualitativo"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿Se puede empezar una investigación sin saber exactamente qué vas a encontrar? ¶ • ¿Qué quiere decir «entrar al campo»?",
+    "§ Un planteamiento abierto",
+    "Si elegiste la ruta cualitativa, tu planteamiento también lleva objetivos, preguntas, justificación, viabilidad y deficiencias en el conocimiento, pero con una diferencia de fondo: es **abierto, expansivo y flexible** (Hernández Sampieri et al., 2014, p. 358). No parte de variables que se van a medir, sino de un fenómeno que se quiere **comprender** desde la mirada de quienes lo viven.",
+    "TABLA: Elemento | Cuantitativo | Cualitativo ¶ Objetivo | Determinar, medir, relacionar | Comprender, explorar, describir a profundidad ¶ Pregunta | ¿Cuánto? ¿Qué relación hay? | ¿Cómo viven? ¿Qué significa? ¿Por qué lo hacen? ¶ Se ajusta | No: se fija antes de recoger datos | Sí: puede cambiar durante el estudio ¶ Se agrega | — | La definición inicial del ambiente o contexto",
+    "EN LA INDUSTRIA GASTRONÓMICA: Objetivo cualitativo: «Comprender qué significa para las cocineras del mercado principal de Campeche conservar las recetas tradicionales». Pregunta: «¿Cómo viven las cocineras del mercado la transmisión de sus recetas a las nuevas generaciones?».",
+    "§ La inmersión inicial",
+    "Antes de decidir todo, el investigador cualitativo **entra al ambiente**: visita el lugar, platica con las personas, observa y toma notas (Hernández Sampieri et al., 2014, pp. 365-370). Esta **inmersión inicial** sirve para confirmar que el lugar y las personas son adecuados para el estudio, ganar su confianza y afinar el planteamiento con lo que ve.",
+    "• **Elige el ambiente:** el lugar donde ocurre el fenómeno, como una cocina, un mercado o una feria gastronómica.",
+    "• **Obtén el permiso** de los responsables y de las personas.",
+    "• **Observa y escucha** sin juzgar.",
+    "• **Anota todo** en notas de campo: lo que ves, lo que escuchas y lo que piensas, separando los hechos de tus impresiones.",
+    "• **Ajusta** tu planteamiento con lo que descubres.",
+    "IDEA CLAVE: En la ruta cualitativa, **el investigador es el instrumento**: su observación, su escucha y sus notas son la manera de recoger los datos.",
+    "Y SI TU ESTUDIO ES MIXTO: En el planteamiento mixto escribes una parte cuantitativa y una cualitativa, y explicas **cómo se van a integrar**. Si tu diseño empieza por lo cualitativo, la inmersión inicial te servirá también para construir después tu cuestionario.",
+    "ERRORES COMUNES: ¶ ¶ • Llegar al campo con un cuestionario cerrado y llamarlo estudio cualitativo. ¶ • Entrar sin permiso o sin explicar a las personas para qué es el estudio. ¶ • Mezclar en las notas lo que pasó con lo que opinas, sin distinguirlo.",
+    "TU PROTOCOLO: Si elegiste la ruta cualitativa, en «Mi protocolo» escribirás tu planteamiento abierto, describirás el ambiente donde harás tu estudio y cómo será tu inmersión inicial.",
+    "PARA PENSAR: Piensa en un lugar de Campeche donde podrías hacer un estudio cualitativo sobre gastronomía. ¿A quién tendrías que pedirle permiso? ¿Qué observarías en tu primera visita?",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 12, páginas 356 a 376."
    ]
   }
  ]

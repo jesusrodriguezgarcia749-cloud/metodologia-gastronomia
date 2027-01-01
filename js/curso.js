@@ -25,7 +25,7 @@ async function cargarCurso() {
 
 function linksSubtemas(ids) {
   if (!ids || !ids.length) return '';
-  return `<div class="chips">${ids.map(id => `<a class="chip-link" href="tema.html?id=${encodeURIComponent(id)}">${esc(id === '1.0' ? 'Introducción' : id)}</a>`).join('')}</div>`;
+  return `<div class="chips">${ids.map(id => `<a class="chip-link" href="tema.html?id=${encodeURIComponent(id)}">${esc(id === '1.0' ? 'Introducción' : 'Compendio ' + id)}</a>`).join('')}</div>`;
 }
 
 function textoCuenta(dias) {
