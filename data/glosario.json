@@ -3,7 +3,8 @@
  "categorias": {
   "concepto": "💡 Concepto",
   "metodo": "🔬 Método",
-  "apa": "📝 Escritura y APA"
+  "apa": "📝 Escritura y APA",
+  "estadistica": "📊 Estadística"
  },
  "temas": {
   "1": "Tema 1 · Definición y utilidad de la investigación social cuantitativa",
@@ -199,6 +200,97 @@
    "c": "metodo",
    "tema": "1.3.3",
    "d": "Estudio que busca conocer la relación entre dos o más variables; que se relacionen no significa que una cause la otra."
+  },
+  {
+   "id": "hipotesis-nula",
+   "t": "Hipótesis nula",
+   "c": "metodo",
+   "tema": "2.3.1",
+   "d": "Hipótesis que niega la relación o diferencia que propone la hipótesis de investigación; es la que se pone a prueba con la estadística."
+  },
+  {
+   "id": "variable-independiente",
+   "t": "Variable independiente",
+   "c": "metodo",
+   "tema": "2.3.1",
+   "d": "Variable que se supone que causa o influye en otra; en un experimento es la que se manipula."
+  },
+  {
+   "id": "variable-dependiente",
+   "t": "Variable dependiente",
+   "c": "metodo",
+   "tema": "2.3.1",
+   "d": "Variable que recibe el efecto de la independiente; es la que se mide para ver si cambió."
+  },
+  {
+   "id": "definicion-operacional",
+   "t": "Definición operacional",
+   "c": "metodo",
+   "tema": "2.3.1",
+   "d": "Descripción de cómo se va a medir una variable en un estudio concreto: qué preguntas, qué escala o qué registro."
+  },
+  {
+   "id": "diseno",
+   "t": "Diseño de investigación",
+   "c": "metodo",
+   "tema": "2.3.2",
+   "d": "Plan o estrategia para obtener la información que responde el planteamiento; puede ser experimental o no experimental (Hernández Sampieri et al., 2014)."
+  },
+  {
+   "id": "experimento",
+   "t": "Experimento",
+   "c": "metodo",
+   "tema": "2.3.2",
+   "d": "Diseño en el que se manipula intencionalmente una variable independiente para medir su efecto en una dependiente, con control y grupos de comparación."
+  },
+  {
+   "id": "transversal",
+   "t": "Diseño transversal",
+   "c": "metodo",
+   "tema": "2.3.2",
+   "d": "Diseño no experimental en el que los datos se recogen una sola vez, en un momento dado."
+  },
+  {
+   "id": "muestra-probabilistica",
+   "t": "Muestra probabilística",
+   "c": "estadistica",
+   "tema": "2.4",
+   "d": "Muestra en la que todos los casos de la población tienen la misma posibilidad de ser elegidos; permite generalizar los resultados."
+  },
+  {
+   "id": "saturacion",
+   "t": "Saturación",
+   "c": "metodo",
+   "tema": "2.4",
+   "d": "En la ruta cualitativa, momento en que los datos nuevos ya no aportan información distinta y se deja de ampliar la muestra."
+  },
+  {
+   "id": "confiabilidad",
+   "t": "Confiabilidad",
+   "c": "metodo",
+   "tema": "2.5",
+   "d": "Grado en que un instrumento, aplicado otra vez en condiciones iguales, produce resultados parecidos."
+  },
+  {
+   "id": "validez",
+   "t": "Validez",
+   "c": "metodo",
+   "tema": "2.5",
+   "d": "Grado en que un instrumento mide realmente la variable que pretende medir."
+  },
+  {
+   "id": "escala-likert",
+   "t": "Escala de Likert",
+   "c": "metodo",
+   "tema": "2.5",
+   "d": "Conjunto de afirmaciones ante las que la persona indica su grado de acuerdo, normalmente en cinco opciones con valores del uno al cinco."
+  },
+  {
+   "id": "prueba-piloto",
+   "t": "Prueba piloto",
+   "c": "metodo",
+   "tema": "2.5",
+   "d": "Aplicación de prueba de un instrumento a unas pocas personas parecidas a la muestra, para corregirlo antes de aplicarlo."
   }
  ]
 }

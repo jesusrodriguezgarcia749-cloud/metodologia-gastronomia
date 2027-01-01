@@ -1,0 +1,202 @@
+{
+ "bloque": 2,
+ "nombre": "Metodología de la investigación social cuantitativa",
+ "descripcion": "Para qué sirve el método cuantitativo, cómo se arma una propuesta de investigación y las etapas cinco a ocho: hipótesis y variables, diseño, muestra e instrumento, con sus equivalentes cualitativos y mixtos.",
+ "subtemas": [
+  {
+   "id": "2.1",
+   "titulo": "Para qué sirve la metodología cuantitativa",
+   "ites": [
+    "2.1"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿Por qué un dueño de restaurante pagaría por un estudio? ¶ • ¿Qué decisiones de un negocio de comida se pueden tomar con números? ¶ • ¿Qué tiene de útil tu protocolo fuera de la escuela?",
+    "§ Del aula a la cocina",
+    "En el Tema uno recorriste las cuatro primeras etapas: tienes una idea, un tema delimitado, un planteamiento con objetivos y preguntas, una revisión de la literatura y un alcance. Ahora toca decidir **cómo** vas a obtener la respuesta. Antes de entrar a las etapas cinco a ocho, vale la pena detenerse en una pregunta: ¿para qué le sirve todo esto a un profesional de la gastronomía?",
+    "La metodología cuantitativa es útil porque produce **datos precisos** que permiten **decidir, comparar y predecir**. Sus resultados se pueden **generalizar** a toda una población cuando la muestra es representativa, y su proceso ordenado permite que otros **revisen y repitan** el estudio (Hernández Sampieri et al., 2014, pp. 5-6 y 15).",
+    "TABLA: Decisión de negocio | Qué puede medir un estudio cuantitativo ¶ Qué platillos conservar en el menú | Ventas, margen de ganancia y preferencia de los clientes por platillo ¶ Cuánto preparar cada día | Demanda promedio por día de la semana y desperdicio ¶ Si conviene abrir en la noche | Cuántos clientes potenciales hay y cuánto gastarían ¶ Si un cambio funcionó | Satisfacción o ventas antes y después del cambio ¶ A qué público dirigir una promoción | Edad, frecuencia de visita y gasto de los clientes",
+    "EN LA INDUSTRIA GASTRONÓMICA: Las cadenas de restaurantes, los hoteles y las empresas de alimentos investigan todo el tiempo: catas con consumidores antes de lanzar un producto, encuestas de satisfacción después del servicio, conteos de merma en la cocina. Saber diseñar un estudio así es una competencia profesional, no solo escolar.",
+    "IDEA CLAVE: El objetivo general del programa es que diseñes un proyecto de investigación **para satisfacer las necesidades de los consumidores**. Tu protocolo es un ensayo real de lo que harás en tu vida profesional.",
+    "§ Sus límites",
+    "Ser útil no quiere decir que sirva para todo. Los números dicen **cuánto** y **con qué frecuencia**, pero no siempre **por qué**; para comprender significados y experiencias está la ruta cualitativa, y para tener las dos miradas, la mixta (Hernández Sampieri et al., 2014, pp. 15-17). Elegir bien la ruta es parte de investigar con rigor.",
+    "TU PROTOCOLO: Piensa qué decisión podría tomar alguien con los resultados de tu estudio. Lo vas a escribir en la justificación, en el criterio de implicaciones prácticas.",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 1, páginas 4 a 17."
+   ]
+  },
+  {
+   "id": "2.2",
+   "titulo": "Las etapas del proceso: dónde vamos",
+   "ites": [
+    "2.2"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿Cuántas etapas del proceso cuantitativo llevas en tu protocolo? ¶ • ¿Cuáles faltan?",
+    "§ El camino completo",
+    "Las diez etapas del proceso cuantitativo ya las conoces del apartado uno punto dos. El programa las retoma aquí porque en el segundo parcial entras a las etapas que convierten tu planteamiento en un **plan de trabajo**: qué vas a poner a prueba, cómo, con quiénes y con qué instrumento.",
+    "TABLA: Periodo | Etapas | Qué tendrás en tu protocolo ¶ Primer parcial | 1 a 4 | Idea, planteamiento, marco teórico y alcance ¶ Segundo parcial | 5 a 8 | Hipótesis y variables, diseño, muestra e instrumento aplicado ¶ Final | 9 y 10 | Análisis de tus datos y reporte",
+    "IDEA CLAVE: Cada etapa se apoya en la anterior. Tu **hipótesis** sale de tu planteamiento y de tu marco teórico; tu **diseño** depende de tu hipótesis y tu alcance; tu **muestra**, de tu problema; tu **instrumento**, de tus variables.",
+    "ERRORES COMUNES: ¶ ¶ • Diseñar el cuestionario antes de tener claras las variables. ¶ • Cambiar el tema en el segundo parcial y tener que rehacer todas las etapas.",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 1, figura 1.1."
+   ]
+  },
+  {
+   "id": "2.3",
+   "titulo": "Cómo se arma una propuesta de investigación",
+   "ites": [
+    "2.3"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿Qué diferencia hay entre una propuesta y un reporte de investigación? ¶ • ¿Qué tendría que ver alguien para aprobar tu estudio antes de que lo hagas?",
+    "§ La propuesta o protocolo",
+    "Una **propuesta de investigación**, también llamada **protocolo** o proyecto, es el documento que describe **lo que vas a hacer antes de hacerlo**: qué problema vas a estudiar, por qué, cómo y con qué recursos (Hernández Sampieri et al., 2014, p. 349). Sirve para que otros —un comité, un maestro, una empresa que financia— evalúen si el estudio vale la pena y si está bien planeado. El **reporte**, en cambio, se escribe al final y cuenta lo que encontraste.",
+    "§ Sus partes",
+    "Cada institución pide su formato, pero casi todas las propuestas cuantitativas llevan estas partes. Fíjate en que coinciden con las etapas del proceso:",
+    "TABLA: Parte de la propuesta | Qué contiene | Etapa ¶ Título | Breve y preciso; se afina al final | — ¶ Planteamiento del problema | Objetivos, preguntas, justificación y viabilidad | 2 ¶ Marco teórico | Antecedentes y teorías, con citas en APA | 3 ¶ Alcance e hipótesis | Hasta dónde llega el estudio y qué se pondrá a prueba | 4 y 5 ¶ Método | Diseño, población y muestra, instrumento y procedimiento | 6 a 8 ¶ Plan de análisis | Cómo se procesarán los datos | 9 ¶ Cronograma | Qué se hará y cuándo | — ¶ Presupuesto | Cuánto costará y de dónde saldrá el dinero | — ¶ Referencias | Todas las fuentes citadas, en APA | —",
+    "EN LA INDUSTRIA GASTRONÓMICA: Si una cadena de cafeterías quiere saber si conviene lanzar una bebida nueva, primero pide una propuesta: qué se va a medir, a cuántos clientes se les dará a probar, con qué cuestionario, cuánto tiempo tomará y cuánto costará. Solo con eso decide si aprueba el estudio.",
+    "§ El cronograma y el presupuesto",
+    "El **cronograma** ordena las actividades en el tiempo; lo más práctico es una tabla con las actividades en las filas y las semanas en las columnas. El **presupuesto** enlista lo que necesitas: impresiones, transporte, ingredientes para una cata, pasajes para ir a las cocinas. Los dos muestran que tu estudio es **viable**.",
+    "IDEA CLAVE: La propuesta se escribe en **futuro**: «se aplicará», «se medirá». El reporte se escribe en **pasado**: «se aplicó», «se encontró».",
+    "Y SI TU ESTUDIO ES CUALITATIVO: La propuesta tiene partes parecidas, pero el método describe el **ambiente**, la **inmersión inicial**, el tipo de muestra y las herramientas de recolección, como entrevistas y observación, y reconoce que el plan puede **ajustarse** en el campo.",
+    "ERRORES COMUNES: ¶ ¶ • Escribir la propuesta en pasado, como si ya hubieras hecho el estudio. ¶ • Dejar el cronograma y el presupuesto para el final y descubrir que no alcanza el tiempo. ¶ • Que el método no corresponda con los objetivos.",
+    "TU PROTOCOLO: «Mi protocolo» ya sigue estas partes. Al terminar el segundo parcial tendrás completo todo, menos el análisis y las conclusiones.",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 11, páginas 349 y 350."
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "titulo": "Etapa cinco · Hipótesis y variables",
+   "complemento": [
+    "Hipótesis y variables"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿Una hipótesis es una adivinanza? ¶ • ¿Todos los estudios necesitan hipótesis? ¶ • ¿Qué es exactamente una variable?",
+    "§ Qué es una hipótesis",
+    "Las **hipótesis** son **explicaciones tentativas** del fenómeno que estudias, formuladas como **afirmaciones** (Hernández Sampieri et al., 2014, p. 104). No son adivinanzas: salen de tu planteamiento y de lo que encontraste en la literatura. Tampoco son verdades: son lo que vas a **poner a prueba** con tus datos. Pueden resultar ciertas o no, y las dos cosas aportan conocimiento.",
+    "EN LA INDUSTRIA GASTRONÓMICA: Pregunta: ¿los días con más clientes se desperdicia menos arroz? Hipótesis: «A mayor número de clientes por día, menor cantidad de arroz desperdiciado en las cocinas económicas estudiadas».",
+    "§ ¿Todos los estudios llevan hipótesis?",
+    "No. Depende del **alcance** (Hernández Sampieri et al., 2014, pp. 104-105):",
+    "TABLA: Alcance | ¿Lleva hipótesis? | Ejemplo ¶ Exploratorio | No | Se sabe tan poco que no hay qué afirmar ¶ Descriptivo | Solo si pronostica un dato | «El gasto promedio por persona será mayor a 200 pesos» ¶ Correlacional | Sí | «A mayor tiempo de espera, menor satisfacción» ¶ Explicativo | Sí | «El cambio de receta aumenta la preferencia de los clientes»",
+    "§ Las variables",
+    "Una **variable** es una propiedad que **puede cambiar** y cuyo cambio se puede **medir u observar** (Hernández Sampieri et al., 2014, p. 105). El gasto, la satisfacción, el tiempo de espera, la edad o el tipo de platillo son variables porque toman distintos valores de una persona, un día o un negocio a otro.",
+    "En las hipótesis que hablan de causa, se distingue entre la **variable independiente**, la que se supone que causa o influye, y la **variable dependiente**, la que recibe el efecto. En «el cambio de receta aumenta la preferencia», la receta es la independiente y la preferencia, la dependiente.",
+    "§ Tipos de hipótesis",
+    "• **De investigación:** la afirmación que propones. Pueden describir un dato, relacionar variables, comparar grupos o establecer causas.",
+    "• **Nula:** niega la relación que propones: «el número de clientes **no** se relaciona con el arroz desperdiciado».",
+    "• **Alternativa:** otra posible explicación distinta a las dos anteriores.",
+    "• **Estadística:** la hipótesis escrita en números y símbolos, para probarla con estadística (Hernández Sampieri et al., 2014, pp. 107-117).",
+    "IDEA CLAVE: Los datos no «demuestran» una hipótesis para siempre: la **apoyan** o **no la apoyan** en ese estudio, con esa muestra y en ese contexto.",
+    "§ Definir las variables",
+    "Para medir una variable tienes que definirla de dos maneras (Hernández Sampieri et al., 2014, pp. 119-120):",
+    "TABLA: Definición | Qué dice | Ejemplo: satisfacción con el servicio ¶ Conceptual | Qué es la variable, según la literatura | El grado en que el servicio cumple lo que el cliente esperaba ¶ Operacional | Cómo la vas a medir en tu estudio | La calificación del uno al cinco que da el cliente a cinco afirmaciones sobre el servicio",
+    "La definición operacional es el puente hacia la etapa ocho: de ella saldrán las preguntas de tu cuestionario.",
+    "Y SI TU ESTUDIO ES CUALITATIVO: No se prueban hipótesis al inicio. Las hipótesis **surgen durante el estudio** y se van afinando con los datos; son un resultado, no un punto de partida (Hernández Sampieri et al., 2014, p. 365).",
+    "ERRORES COMUNES: ¶ ¶ • Escribir la hipótesis como pregunta. ¶ • Hacer hipótesis que no se pueden medir, como «la comida casera es mejor». ¶ • Confundir la variable independiente con la dependiente. ¶ • Definir la variable solo con el diccionario, sin decir cómo se medirá.",
+    "TU PROTOCOLO: En la etapa cinco de «Mi protocolo» escribirás tu hipótesis de investigación y tu hipótesis nula (o explicarás por qué tu estudio no lleva), y una tabla con tus variables, su definición conceptual y su definición operacional.",
+    "PARA PENSAR: Toma tu pregunta de investigación y respóndela como si ya supieras la respuesta. Esa afirmación es el borrador de tu hipótesis. ¿Qué variables tiene?",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 6, páginas 102 a 122."
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "titulo": "Etapa seis · El diseño de la investigación",
+   "complemento": [
+    "Diseños de investigación",
+    "Diseños cualitativos y mixtos"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿Qué diferencia hay entre probar una receta nueva con dos grupos de clientes y solo preguntarles qué les gusta? ¶ • ¿Se puede estudiar algo sin cambiar nada?",
+    "§ Qué es el diseño",
+    "El **diseño** es el **plan o estrategia** que sigues para obtener la información que necesitas y responder tu planteamiento (Hernández Sampieri et al., 2014, p. 128). La gran pregunta del diseño es: ¿vas a **provocar** algo para ver qué pasa, o vas a **observar** lo que ya ocurre?",
+    "TABLA: Tipo | Qué hace el investigador | Ejemplo ¶ Experimental | Manipula una o más variables independientes y mide su efecto | Da a probar dos versiones de un postre a dos grupos elegidos al azar ¶ No experimental | Observa situaciones que ya existen, sin manipular nada | Pregunta a los clientes cuánto gastan y cómo califican el servicio",
+    "§ Los diseños experimentales",
+    "Un **experimento** exige **manipular** intencionalmente la variable independiente, **medir** el efecto en la dependiente y **controlar** que el efecto se deba a la manipulación y no a otra cosa; por eso se usan grupos de comparación y, cuando se puede, se asignan las personas al azar (Hernández Sampieri et al., 2014, pp. 130-136).",
+    "• **Preexperimentos:** un solo grupo, con poco control. Por ejemplo, medir la satisfacción antes y después de cambiar el menú.",
+    "• **Experimentos puros:** grupos de comparación formados al azar. Es el diseño con más control.",
+    "• **Cuasiexperimentos:** hay manipulación, pero los grupos ya estaban formados, como los clientes del turno matutino y los del vespertino (Hernández Sampieri et al., 2014, pp. 141-151).",
+    "EN LA INDUSTRIA GASTRONÓMICA: La **cata a ciegas** es un experimento clásico: los catadores no saben qué versión prueban, el orden se asigna al azar y se mide su preferencia. Así se sabe si la diferencia se debe al producto y no a la marca o al orden.",
+    "§ Los diseños no experimentales",
+    "Son los más usados en los protocolos de licenciatura. Se clasifican por **cuántas veces** se recogen los datos (Hernández Sampieri et al., 2014, pp. 152-160):",
+    "TABLA: Diseño | Cuándo se mide | Ejemplo ¶ Transversal | Una sola vez, en un momento dado | Una encuesta a clientes en febrero de 2027 ¶ Longitudinal | Varias veces a lo largo del tiempo | Medir el desperdicio cada mes durante un año",
+    "Los transversales pueden ser **exploratorios**, **descriptivos** o **correlacionales-causales**, según tu alcance. Los longitudinales pueden seguir una **tendencia** en una población, la **evolución de un grupo** o a las **mismas personas** (panel).",
+    "IDEA CLAVE: Para un protocolo de un cuatrimestre, lo más realista suele ser un diseño **no experimental transversal**, descriptivo o correlacional. Un experimento es posible si puedes controlar la situación, por ejemplo, con una cata.",
+    "Y SI TU ESTUDIO ES CUALITATIVO: Los diseños cualitativos son más flexibles. Entre los principales están la **teoría fundamentada**, que construye una explicación desde los datos; el **etnográfico**, que describe la cultura de un grupo; el **narrativo**, que reconstruye historias de vida; el **fenomenológico**, que explora experiencias; y la **investigación-acción**, que busca resolver un problema con la comunidad (Hernández Sampieri et al., 2014, pp. 470-503).",
+    "Y SI TU ESTUDIO ES MIXTO: Recuerda los diseños básicos del apartado uno punto uno punto uno: **explicativo secuencial**, **exploratorio secuencial** y **triangulación concurrente** (Hernández Sampieri et al., 2014, pp. 551-567).",
+    "ERRORES COMUNES: ¶ ¶ • Llamar «experimento» a una encuesta. ¶ • Proponer un experimento sin grupo de comparación y concluir que hay causa. ¶ • Elegir un diseño longitudinal que no alcanzarás a terminar.",
+    "TU PROTOCOLO: En la etapa seis de «Mi protocolo» elegirás tu diseño, lo justificarás con tu alcance y tu hipótesis, y describirás en pocas líneas cómo será.",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 7, páginas 126 a 165; capítulos 15 y 17."
+   ]
+  },
+  {
+   "id": "2.4",
+   "titulo": "Etapa siete · Muestras y conceptos básicos de estadística",
+   "ites": [
+    "2.4"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • Para saber qué opinan los turistas de la comida de Campeche, ¿hay que preguntarles a todos? ¶ • ¿Cuántas personas son «suficientes»? ¶ • ¿Da lo mismo preguntarles a tus amigos?",
+    "§ Población y muestra",
+    "Antes de elegir la muestra defines la **unidad de análisis**: quiénes o qué vas a medir, por ejemplo clientes, platillos, días o negocios. La **población** es el conjunto de **todos los casos** que cumplen las características de tu estudio, y la **muestra** es un **subgrupo** de esa población del que recoges los datos (Hernández Sampieri et al., 2014, pp. 172-175).",
+    "EN LA INDUSTRIA GASTRONÓMICA: Población: todos los clientes que comen en tres cafeterías del centro durante febrero de 2027. Muestra: los 150 clientes a quienes aplicarás tu cuestionario.",
+    "La población se delimita igual que el tema: **qué** casos, **dónde** y **cuándo**. Si tu tema está bien delimitado, tu población ya casi está definida.",
+    "§ Dos tipos de muestra",
+    "TABLA: Tipo | Cómo se eligen los casos | Ventaja | Ejemplo ¶ Probabilística | Al azar: todos tienen la misma posibilidad de ser elegidos | Permite generalizar a la población y calcular el error | Sortear a los clientes con su número de ticket ¶ No probabilística o dirigida | Según las características o la conveniencia del estudio | Es más fácil y barata | Encuestar a los clientes que acepten contestar",
+    "Hernández Sampieri et al. (2014, pp. 176-177) explican que la muestra probabilística es la indicada cuando quieres **generalizar** los resultados a toda la población. Dentro de ella hay varias formas: **aleatoria simple**, **estratificada**, cuando divides la población en grupos y eliges al azar en cada uno, y **por racimos**, cuando sorteas grupos completos, como mesas o días.",
+    "§ ¿De qué tamaño?",
+    "El tamaño de una muestra probabilística se calcula a partir de tres decisiones: el **nivel de confianza**, normalmente del **95 %**; el **margen de error** que aceptas, normalmente del **5 %**; y el **tamaño de la población** (Hernández Sampieri et al., 2014, pp. 178-180). Con esos valores, para una población muy grande se necesitan unas **384** personas; para poblaciones pequeñas, menos. La tabla de abajo te da los tamaños más comunes; en clase veremos cómo se calculan.",
+    "TABLA: Población (N) | Muestra con 95 % de confianza y 5 % de error ¶ 100 | 80 ¶ 300 | 169 ¶ 500 | 218 ¶ 1 000 | 278 ¶ 5 000 | 357 ¶ Muy grande | 384",
+    "IDEA CLAVE: Una muestra grande pero mal elegida **no sirve** para generalizar. Importa más **cómo** eliges que **cuántos** eliges.",
+    "§ Conceptos básicos de estadística",
+    "• **Parámetro:** un valor de la población, como el gasto promedio de todos los clientes.",
+    "• **Estadístico:** el mismo valor calculado en la muestra.",
+    "• **Error estándar:** qué tanto puede variar el estadístico respecto al parámetro.",
+    "• **Nivel de confianza:** qué tan seguro estás de que el valor real está dentro de tu margen.",
+    "• **Frecuencia, porcentaje, media, mediana y moda:** las medidas que usarás para describir tus datos en la etapa nueve.",
+    "Y SI TU ESTUDIO ES CUALITATIVO: La muestra no busca representar a la población sino **comprender a fondo**. Es pequeña y se elige a propósito: casos **diversos**, casos **homogéneos**, **expertos**, **casos tipo** o en **cadena**, donde un participante te lleva a otro. El tamaño no se calcula: se sigue hasta que los datos nuevos ya no aportan nada distinto, lo que se llama **saturación** (Hernández Sampieri et al., 2014, pp. 384-391).",
+    "Y SI TU ESTUDIO ES MIXTO: Cada parte lleva su tipo de muestra: una probabilística o dirigida para los números y una dirigida y pequeña para las entrevistas. Explica cómo se relacionan, por ejemplo, si los entrevistados salen de quienes contestaron el cuestionario.",
+    "ERRORES COMUNES: ¶ ¶ • Encuestar solo a amigos y familiares y querer generalizar a toda la ciudad. ¶ • No definir la población. ¶ • Decir que la muestra es probabilística cuando se eligió a quien quiso contestar.",
+    "TU PROTOCOLO: En la etapa siete de «Mi protocolo» describirás tu unidad de análisis, tu población, tu tipo de muestra y su tamaño, y cómo elegirás a los participantes.",
+    "PARA PENSAR: ¿Cuál es la población de tu estudio? ¿Puedes tener una lista de todos sus casos para sortearlos? Si no, ¿qué tipo de muestra te queda?",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 8, páginas 170 a 190; capítulo 13, páginas 382 a 391."
+   ]
+  },
+  {
+   "id": "2.5",
+   "titulo": "Etapa ocho · Cuestionarios y entrevistas para cuantificar datos",
+   "ites": [
+    "2.5"
+   ],
+   "complemento": [
+    "Entrevista y observación cualitativas"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿Cómo se mide algo que no se ve, como la satisfacción? ¶ • ¿Qué tiene de malo preguntar «¿te gustó la comida?»? ¶ • ¿Para qué probar un cuestionario antes de aplicarlo?",
+    "§ Medir",
+    "**Medir** es asignar números o categorías a las características de las personas, objetos o situaciones, siguiendo reglas (Hernández Sampieri et al., 2014, p. 199). El instrumento es la herramienta con la que mides: un cuestionario, una escala, una guía de observación o un formato de registro.",
+    "Todo instrumento debe cumplir tres requisitos (Hernández Sampieri et al., 2014, pp. 200-206):",
+    "TABLA: Requisito | Qué significa | Ejemplo ¶ Confiabilidad | Si lo aplicas otra vez en condiciones iguales, da resultados parecidos | Una báscula que marca lo mismo cada vez que pesas el mismo arroz ¶ Validez | Mide realmente lo que quiere medir | Preguntar por la satisfacción con el servicio, no por el precio ¶ Objetividad | No depende de quién lo aplique o lo califique | Instrucciones claras e iguales para todos",
+    "§ De la variable a la pregunta",
+    "Tu definición operacional de la etapa cinco se convierte en preguntas. Cada variable se divide en **dimensiones** y cada dimensión, en **indicadores** que se pueden preguntar o contar.",
+    "TABLA: Variable | Dimensión | Indicador | Pregunta ¶ Satisfacción con el servicio | Rapidez | Tiempo de espera percibido | «Me atendieron en un tiempo razonable» ¶ Satisfacción con el servicio | Trato | Amabilidad del personal | «El personal fue amable» ¶ Gasto | Monto | Pesos por visita | «¿Cuánto gastó hoy por persona?»",
+    "§ El cuestionario",
+    "El **cuestionario** es un conjunto de preguntas sobre una o más variables (Hernández Sampieri et al., 2014, p. 217). Las preguntas pueden ser:",
+    "• **Cerradas:** con opciones de respuesta ya definidas. Son fáciles de contestar y de analizar. Ejemplo: «¿Con qué frecuencia come fuera de casa? Nunca, una vez por semana, dos o tres veces, más de tres».",
+    "• **Abiertas:** la persona responde con sus palabras. Dan más información, pero cuesta más analizarlas. Ejemplo: «¿Qué mejoraría de este restaurante?».",
+    "Una buena pregunta es **clara**, **breve**, **pregunta una sola cosa**, **no induce la respuesta** y usa el **lenguaje** de quien contesta (Hernández Sampieri et al., 2014, pp. 221-228). «¿Verdad que la comida estuvo deliciosa y el servicio rápido?» rompe tres reglas a la vez.",
+    "§ La escala de Likert",
+    "Es la forma más común de medir **actitudes** y **opiniones**. Presenta **afirmaciones** y la persona indica su grado de acuerdo, normalmente en **cinco opciones**: totalmente de acuerdo, de acuerdo, ni de acuerdo ni en desacuerdo, en desacuerdo y totalmente en desacuerdo. Cada opción tiene un valor del uno al cinco y, al sumarlos, obtienes una calificación de la variable (Hernández Sampieri et al., 2014, pp. 238-243).",
+    "EN LA INDUSTRIA GASTRONÓMICA: Afirmaciones para medir la satisfacción en una marisquería: «Los platillos llegaron a la temperatura adecuada», «El tiempo de espera fue razonable», «El precio corresponde a la calidad», «Recomendaría este lugar». Cada una se contesta del uno al cinco.",
+    "§ Otras formas de recoger datos",
+    "• **Entrevista estructurada:** el entrevistador lee las mismas preguntas cerradas a todos; sirve cuando las personas no pueden contestar solas.",
+    "• **Observación cuantitativa:** registras con un formato lo que ocurre, por ejemplo cuántos platos regresan a la cocina o cuántos minutos tarda cada orden.",
+    "• **Registros y datos que ya existen:** tickets de venta, inventarios, reportes de merma (Hernández Sampieri et al., 2014, capítulo 9).",
+    "§ La prueba piloto",
+    "Antes de aplicar tu instrumento, pruébalo con unas **diez o quince personas** parecidas a tu muestra. La **prueba piloto** muestra qué preguntas no se entienden, cuánto tarda en contestarse y si las opciones alcanzan (Hernández Sampieri et al., 2014, p. 210). Corrige y, entonces sí, aplícalo.",
+    "Y SI TU ESTUDIO ES CUALITATIVO: Se usan la **entrevista semiestructurada** o **abierta**, con una guía de temas que se adapta a cada conversación; la **observación** con notas de campo; los **grupos de enfoque**; y documentos, fotos o recetarios. El investigador escucha, pregunta a fondo y registra con fidelidad, con permiso de los participantes (Hernández Sampieri et al., 2014, pp. 399-415).",
+    "ERRORES COMUNES: ¶ ¶ • Hacer preguntas que no corresponden a ninguna variable. ¶ • Preguntas dobles: «¿Le gustaron la comida y el servicio?». ¶ • Opciones que se encimen, como «de 100 a 200 pesos» y «de 200 a 300». ¶ • Saltarse la prueba piloto.",
+    "TU PROTOCOLO: En la etapa ocho de «Mi protocolo» construirás tu instrumento a partir de tus variables, harás tu prueba piloto y lo aplicarás en las vacaciones de marzo. No olvides pedir **permiso** a los negocios y a las personas.",
+    "PARA PENSAR: Escribe tres afirmaciones tipo Likert para una de tus variables. ¿Cada una mide una sola cosa? ¿Alguna induce la respuesta?",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 9, páginas 196 a 250; capítulo 14, páginas 399 a 415."
+   ]
+  }
+ ]
+}

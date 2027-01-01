@@ -632,7 +632,11 @@
    "hora": "10:30 a 11:30",
    "tema": "",
    "titulo": "Para qué sirve el método cuantitativo y cómo es una propuesta de investigación",
-   "subtemas": [],
+   "subtemas": [
+    "2.1",
+    "2.2",
+    "2.3"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: utilidad del método cuantitativo en la industria gastronómica y partes del protocolo.",
@@ -663,7 +667,9 @@
    "hora": "10:30 a 12:30",
    "tema": "Etapa 5 · Hipótesis y variables",
    "titulo": "Hipótesis y variables",
-   "subtemas": [],
+   "subtemas": [
+    "2.3.1"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: hipótesis, variables y tipos de hipótesis.",
@@ -696,7 +702,9 @@
    "hora": "7:00 a 9:00",
    "tema": "Etapa 5 · Hipótesis y variables",
    "titulo": "Hipótesis nula y alternativa; definir las variables",
-   "subtemas": [],
+   "subtemas": [
+    "2.3.1"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: hipótesis nula y alternativa; definición conceptual y operacional.",
@@ -729,7 +737,9 @@
    "hora": "10:30 a 11:30",
    "tema": "Etapa 6 · Diseño",
    "titulo": "El diseño de investigación: experimental y no experimental",
-   "subtemas": [],
+   "subtemas": [
+    "2.3.2"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: qué es un diseño; experimental y no experimental.",
@@ -760,7 +770,9 @@
    "hora": "10:30 a 12:30",
    "tema": "Etapa 6 · Diseño",
    "titulo": "Experimentos, cuasiexperimentos y estudios transversales",
-   "subtemas": [],
+   "subtemas": [
+    "2.3.2"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: experimentos, cuasiexperimentos, estudios transversales y longitudinales.",
@@ -793,7 +805,9 @@
    "hora": "7:00 a 9:00",
    "tema": "Etapa 6 · Diseño",
    "titulo": "Diseños cualitativos y mixtos",
-   "subtemas": [],
+   "subtemas": [
+    "2.3.2"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: teoría fundamentada, etnografía, narrativa, y diseños mixtos secuenciales y concurrentes.",
@@ -823,7 +837,9 @@
    "hora": "10:30 a 11:30",
    "tema": "Etapa 7 · Muestra",
    "titulo": "Población y muestra",
-   "subtemas": [],
+   "subtemas": [
+    "2.4"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: población, muestra y tipos de muestra.",
@@ -856,7 +872,9 @@
    "hora": "10:30 a 12:30",
    "tema": "Etapa 7 · Muestra",
    "titulo": "Tamaño de la muestra y conceptos básicos de estadística",
-   "subtemas": [],
+   "subtemas": [
+    "2.4"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: tamaño de muestra, selección y conceptos básicos de estadística.",
@@ -889,7 +907,9 @@
    "hora": "7:00 a 9:00",
    "tema": "Etapa 7 · Muestra",
    "titulo": "La muestra en el enfoque cualitativo y en el mixto",
-   "subtemas": [],
+   "subtemas": [
+    "2.4"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: muestras de participantes voluntarios, de expertos, de casos tipo y por cuotas.",
@@ -919,7 +939,9 @@
    "hora": "10:30 a 11:30",
    "tema": "Etapa 8 · Recolección de datos",
    "titulo": "Medir: confiabilidad, validez y de la variable a la pregunta",
-   "subtemas": [],
+   "subtemas": [
+    "2.5"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: medir, confiabilidad, validez y operacionalización.",
@@ -952,7 +974,9 @@
    "hora": "10:30 a 12:30",
    "tema": "Etapa 8 · Recolección de datos",
    "titulo": "El cuestionario y la escala de Likert",
-   "subtemas": [],
+   "subtemas": [
+    "2.5"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: tipos de preguntas, características de una buena pregunta y escala de Likert.",
@@ -985,7 +1009,9 @@
    "hora": "7:00 a 9:00",
    "tema": "Etapa 8 · Recolección de datos",
    "titulo": "La entrevista, la observación y la prueba piloto",
-   "subtemas": [],
+   "subtemas": [
+    "2.5"
+   ],
    "docente": [
     "Juego de inicio de cinco minutos: activa lo que ya saben.",
     "Diapositivas: la entrevista, la observación y cómo hacer una prueba piloto.",
@@ -1020,7 +1046,12 @@
    "hora": "10:30 a 11:30",
    "tema": "",
    "titulo": "Semana de exámenes: repaso del segundo parcial",
-   "subtemas": [],
+   "subtemas": [
+    "2.3.1",
+    "2.3.2",
+    "2.4",
+    "2.5"
+   ],
    "docente": [
     "Arena en vivo de repaso.",
     "Asesoría del protocolo."
