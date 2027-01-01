@@ -50,6 +50,14 @@ const PRESENTACION = {
       pasoAPaso: true,
       minutos: "6-8" },
 
+
+    { tipo: "encuesta",
+      id: "s2-investigado-cocina",
+      pregunta: "¿Alguna vez has investigado algo en la cocina?",
+      opciones: ["Sí, con pruebas y anotando", "Sí, pero sin anotar", "Solo busqué en internet", "Nunca"],
+      minutos: "8-10",
+      notas: "Pide que escaneen el código con su celular. Mientras crecen las barras, comenta: esto es justo lo que hace un investigador, recoger datos y mirarlos juntos." },
+
     { tipo: "pregunta",
       pregunta: "Con tus palabras: ¿qué es investigar?",
       respuesta: "Es estudiar un problema **con orden**, **con sentido crítico** y **con datos de la realidad**, para generar conocimiento nuevo.",
@@ -60,6 +68,7 @@ const PRESENTACION = {
     { tipo: "diagramaPasos",
       titulo: "Investigar, según Sampieri",
       intro: "La investigación es un **conjunto de procesos sistemáticos, críticos y empíricos** que se aplican al estudio de un fenómeno o problema (Hernández Sampieri et al., 2014, p. 4). Avanza (→) y la armamos pieza por pieza.",
+      mascota: { accion: "asomar", lado: "izq", texto: "Tres palabras clave: <b>sistemático</b>, <b>crítico</b> y <b>empírico</b>." },
       notas: "Arma la definición pieza por pieza. En cada pieza, pregunta por un ejemplo de cocina antes de mostrar la tarjeta.",
       svg: `<svg viewBox="0 0 640 430" role="img" aria-label="Definición de investigación: procesos sistemáticos, críticos y empíricos aplicados a un fenómeno"><g font-family="Public Sans,sans-serif" text-anchor="middle"><g data-paso="0" data-anim="resaltar"><rect x="170" y="14" width="300" height="84" rx="16" fill="#E3ECF8" stroke="#1F4E8C" stroke-width="4"/><text x="320" y="52" font-size="26" font-weight="700" fill="#1F4E8C">Conjunto</text><text x="320" y="82" font-size="26" font-weight="700" fill="#1F4E8C">de procesos</text></g><g data-paso="1" data-anim="resaltar"><rect x="14" y="140" width="190" height="120" rx="16" fill="#FBF1D9" stroke="#B8860B" stroke-width="4"/><text x="109" y="190" font-size="38">🪜</text><text x="109" y="236" font-size="25" font-weight="700" fill="#252734">Sistemáticos</text></g><g data-paso="2" data-anim="resaltar"><rect x="225" y="140" width="190" height="120" rx="16" fill="#FBE3D2" stroke="#D9542B" stroke-width="4"/><text x="320" y="190" font-size="38">🔍</text><text x="320" y="236" font-size="25" font-weight="700" fill="#252734">Críticos</text></g><g data-paso="3" data-anim="resaltar"><rect x="436" y="140" width="190" height="120" rx="16" fill="#E2F1E6" stroke="#3F7A4F" stroke-width="4"/><text x="531" y="190" font-size="38">🥘</text><text x="531" y="236" font-size="25" font-weight="700" fill="#252734">Empíricos</text></g><g data-paso="4" data-anim="resaltar"><rect x="60" y="300" width="520" height="110" rx="16" fill="#EDEFF2" stroke="#252734" stroke-width="4"/><text x="320" y="345" font-size="24" font-weight="700" fill="#252734">aplicados al estudio de</text><text x="320" y="382" font-size="24" font-weight="700" fill="#252734">un fenómeno o problema</text></g></g></svg>`,
       pasos: [
@@ -128,10 +137,12 @@ const PRESENTACION = {
       titulo: "¡Pausa activa!",
       duracion: "2 minutos",
       texto: "De pie. Estira los brazos hacia arriba y respira hondo tres veces. Ahora, sin moverte de tu lugar: si tu platillo favorito es **salado**, levanta la mano derecha; si es **dulce**, la izquierda. Acabas de hacer una encuesta: ¿cuántos de cada uno? Eso fue **cuantitativo**.",
+      mascota: { accion: "saludar", texto: "¡A estirarse conmigo!" },
       minutos: "58-60" },
 
     { tipo: "tarea",
       titulo: "Dos miradas a un mismo tema",
+      cronometro: 25,
       etiqueta: "Actividad individual · 25 minutos",
       puntos: [
         "Elige un tema de gastronomía que te interese: un platillo, un negocio, un tipo de cliente.",
@@ -143,6 +154,13 @@ const PRESENTACION = {
       minutos: "60-85",
       evaluacion: "Participación (actividad de clase)",
       notas: "Pasa por los lugares. El error más común: escribir dos preguntas cuantitativas, una con «cuántos» y otra con «qué porcentaje». Pide que la cualitativa empiece con «cómo viven», «qué significa» o «por qué»." },
+
+
+    { tipo: "ruleta",
+      titulo: "¿Quién comparte sus preguntas?",
+      pregunta: "La ruleta elige quién lee sus dos preguntas.",
+      minutos: "85-86",
+      notas: "Gira cinco o seis veces. Quien sale lee su pregunta cuantitativa y su pregunta cualitativa, y el grupo decide si están bien clasificadas." },
 
     { tipo: "pregunta",
       pregunta: "Compartimos: ¿tu pregunta cualitativa de verdad busca comprender, o esconde un número?",
@@ -175,10 +193,11 @@ const PRESENTACION = {
       evidencia: "Dos preguntas, una cuantitativa y una cualitativa, sobre un mismo tema de gastronomía.",
       materiales: "Aula Virtual, cuaderno.",
       proxima: "**Jueves 7:** diferencias entre enfoques y el enfoque mixto. Lee en el compendio el tema uno punto uno. Tiempo estimado: cuarenta y cinco minutos.",
+      mascota: { accion: "celebrar", texto: "¡Ya sabes qué es <b>investigar</b>! Mañana, las tres rutas." },
       minutos: "114-120" }
   ]
 };
 </script>
-<script src="motor.js?v=2026123105"></script>
+<script src="motor.js?v=2026123106"></script>
 </body>
 </html>

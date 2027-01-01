@@ -118,6 +118,7 @@ const PRESENTACION = {
     { tipo: "plataforma",
       etiqueta: "Tarea en equipo en la plataforma", tipoAct: "Tarea · con calificación",
       titulo: "Cuadro de las tres rutas",
+      cronometro: 40,
       enlace: "../tareas.html#tres-rutas", textoEnlace: "Tareas → Cuadro de las tres rutas",
       pasos: [
         "Formen **equipos de tres o cuatro**. Cada quien entra desde su celular a **Tareas → Cuadro de las tres rutas**.",
@@ -129,6 +130,14 @@ const PRESENTACION = {
       pasoAPaso: true,
       minutos: "54-95", evaluacion: "Tareas (cuadro comparativo)",
       notas: "Antes de clase: Panel → Equipos, arma los equipos o deja que los formen. Mientras trabajan, mira el Monitor en vivo. Para la fila Investiga, recomiéndales Redalyc, SciELO y Dialnet." },
+
+
+    { tipo: "encuesta",
+      id: "s3-ruta-proyecto",
+      pregunta: "Hoy por hoy, ¿qué ruta te llama más para tu proyecto?",
+      opciones: ["Cuantitativa", "Cualitativa", "Mixta", "Todavía no sé"],
+      minutos: "95-97",
+      notas: "Recuerda: la institución sugiere la cuantitativa, pero ellos deciden. Esta encuesta solo es para ver cómo va pensando el grupo." },
 
     { tipo: "plataforma",
       etiqueta: "Juego en la plataforma", tipoAct: "Práctica · sin calificación",
@@ -143,11 +152,26 @@ const PRESENTACION = {
       minutos: "95-105", evaluacion: "Formativo",
       notas: "Comprueba el objetivo de la sesión. Los diseños mixtos son los que más fallan: retómalos en el juego de inicio del lunes." },
 
+
+    { tipo: "ruleta",
+      titulo: "¿Quién nos explica la diferencia?",
+      pregunta: "Quien salga explica con un ejemplo de cocina la diferencia entre dos rutas.",
+      minutos: "110-111" },
+
     { tipo: "pregunta",
       pregunta: "Entonces, ¿cuál ruta es la mejor?",
       respuesta: "**Ninguna es mejor que otra.** La mejor es la que responde **tu pregunta** (Hernández Sampieri et al., 2014, p. 15). El programa del ITES sugiere la cuantitativa; tú decidirás tu ruta en tu protocolo.",
+      mascota: { accion: "asomar", texto: "Sampieri dice: <b>ningún enfoque es mejor que otro</b>. El mejor es el que responde tu pregunta." },
       minutos: "105-110",
       evaluacion: "Participación" },
+
+
+    { tipo: "viajeMapa",
+      titulo: "El lunes empezamos el camino",
+      etapa: 1,
+      texto: "Arrancamos por la **etapa uno: la idea**. Piensa desde ya qué tema de gastronomía te gustaría investigar.",
+      minutos: "113-114",
+      mascota: { accion: "asomar", lado: "der", texto: "¡Aquí empieza tu <b>proyecto</b>!" } },
 
     { tipo: "palabrasHoy",
       titulo: "Palabras de hoy",
@@ -160,10 +184,11 @@ const PRESENTACION = {
       evidencia: "Cuadro comparativo de las tres rutas, en equipo.",
       materiales: "Aula Virtual, celular o computadora.",
       proxima: "**Lunes 11:** la investigación social cuantitativa y sus diez etapas. Repasa el mapa de las tres rutas. Tiempo estimado: treinta minutos.",
+      mascota: { accion: "celebrar", texto: "¡Ya conoces las <b>tres rutas</b>! El lunes empezamos el camino." },
       minutos: "114-120" }
   ]
 };
 </script>
-<script src="motor.js?v=2026123105"></script>
+<script src="motor.js?v=2026123106"></script>
 </body>
 </html>
