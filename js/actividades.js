@@ -23,16 +23,14 @@ const tarde = (p, n) => { const c = CIERRE_ACTIVIDADES[p], ms = fechaTema[n]; re
 // ------------------------------------------------------------ configuración
 const SESSION_KEY = 'mg_sesion_alumno';
 const TEMAS_INFO = [
-  { n: 1, nombre: 'Introducción a la epistemología', archivo: 'data/actividades_bloque1.json' },
-  { n: 2, nombre: 'Naturaleza del conocimiento', archivo: 'data/actividades_bloque2.json' },
-  { n: 3, nombre: 'La racionalidad científica clásica', archivo: 'data/actividades_bloque3.json' },
-  { n: 4, nombre: 'Concepción contemporánea de la ciencia', archivo: 'data/actividades_bloque4.json' },
-  { n: 5, nombre: 'Nuevo paradigma epistemológico de la ciencia', archivo: 'data/actividades_bloque5.json' },
-  { n: 6, nombre: 'Conocimiento científico y conocimiento ordinario', archivo: 'data/actividades_bloque6.json' },
-  { n: 7, nombre: 'El proceso de enseñanza-aprendizaje a la luz de la neurociencia', archivo: 'data/actividades_bloque7.json' },
-  { n: 8, nombre: 'Nuevo paradigma en orientación', archivo: 'data/actividades_bloque8.json' },
-  { n: 9, nombre: 'Nuevos enfoques paradigmáticos', archivo: 'data/actividades_bloque9.json' },
-  { n: 10, nombre: 'Integración: la pedagogía como ciencia en la NEM', archivo: 'data/actividades_bloque10.json' },
+  { n: 1, nombre: "¿Qué es investigar? Los enfoques cuantitativo y cualitativo", archivo: 'data/actividades_bloque1.json' },
+  { n: 2, nombre: "El enfoque mixto", archivo: 'data/actividades_bloque2.json' },
+  { n: 3, nombre: "La investigación social cuantitativa y sus diez etapas", archivo: 'data/actividades_bloque3.json' },
+  { n: 4, nombre: "Etapa uno: la idea y el tema delimitado", archivo: 'data/actividades_bloque4.json' },
+  { n: 5, nombre: "Etapa dos: el planteamiento del problema", archivo: 'data/actividades_bloque5.json' },
+  { n: 6, nombre: "Etapa tres: la literatura, el marco teórico y el formato APA", archivo: 'data/actividades_bloque6.json' },
+  { n: 7, nombre: "Etapa cuatro: el alcance de la investigación", archivo: 'data/actividades_bloque7.json' },
+  { n: 8, nombre: "Y si tu estudio es cualitativo: planteamiento e inmersión", archivo: 'data/actividades_bloque8.json' },
 ];
 // ---------------------------------------------------------------------------
 
@@ -138,7 +136,7 @@ function renderSelectorTemas() {
     const valor = p === 'final'
       ? 'cuentan dentro de «Tareas y participación»'
       : `<strong>${(hechos * ptsPorTema(p)).toFixed(2)} de ${PARTICIPACION_MIXTA.actividades} pts</strong>${actividadesAbiertas(p) ? (textoCierre(p) ? ` · se cierra el ${textoCierre(p)}` : '') : ' · ya cerrado'}`;
-    return `<div class="act-resumen-bloque"><b>${NOMBRES_PARCIAL[p]}</b> · ${hechos} de ${temas.length} temas terminados · ${valor}</div>`;
+    return `<div class="act-resumen-bloque"><b>${NOMBRES_PARCIAL[p]}</b> · ${hechos} de ${temas.length} actividades terminadas · ${valor}</div>`;
   }).join('');
   $('act-resumen-puntos').innerHTML = resumen;
 
@@ -152,7 +150,7 @@ function renderSelectorTemas() {
     return `
     <div class="act-tema-wrap${ex.entra ? ' act-entra' : ''}">
     <button type="button" class="act-tema-card${hecho ? ' act-terminado' : ''}${ex.entra ? ' act-examen' : ''}" data-tema="${t.n}">
-      <span class="act-tema-num">Tema ${t.n}${hecho ? ' · ✔ Terminado' : ''}</span>
+      <span class="act-tema-num">Actividad ${t.n}${hecho ? ' · ✔ Terminado' : ''}</span>
       <span class="act-tema-nombre">${esc(t.nombre)}</span>
       ${ex.html}
       ${etiqueta}
@@ -332,21 +330,21 @@ async function finDeRonda() {
       terminados.add(temaActivo);
       try { localStorage.removeItem(claveAvance(temaActivo)); } catch { /* nada */ }
     } catch (e) {
-      res.innerHTML = `<div class="resultado-hero res-bajo"><p class="res-etq">Tema ${temaActivo}</p><p class="res-sub">Terminaste, pero no se pudo guardar (${esc(e.message || e)}). Revisa tu conexión y vuelve a contestar la última ronda.</p></div>
+      res.innerHTML = `<div class="resultado-hero res-bajo"><p class="res-etq">Actividad ${temaActivo}</p><p class="res-sub">Terminaste, pero no se pudo guardar (${esc(e.message || e)}). Revisa tu conexión y vuelve a contestar la última ronda.</p></div>
         <button class="btn btn-primary btn-block" id="btn-otro-tema">Elegir otro tema</button>`;
       $('btn-otro-tema').addEventListener('click', volverASelector);
       return;
     }
     res.innerHTML = `
       <div class="resultado-hero res-ok act-celebra">
-        <p class="res-etq">Tema ${temaActivo} · ✔ Terminado</p>
+        <p class="res-etq">Actividad ${temaActivo} · ✔ Terminado</p>
         <p class="res-calif">${total} / ${total}</p>
         <p class="res-sub">${bloque === 'final' ? '¡Listo! Este tema ya cuenta en tu participación del Examen Final. Ya aparece en Mi progreso.' : bloque ? `¡Listo! Sumaste <strong>${ptsPorTema(bloque).toFixed(2)} puntos</strong> de participación del ${NOMBRES_PARCIAL[bloque]}. Ya aparece en Mi progreso.` : '¡Dominaste este tema! (Repaso libre: no suma puntos).'}</p>
       </div>
       <button class="btn btn-primary btn-block" id="btn-otro-tema">Elegir otro tema</button>`;
   } else if (yaEstaba) {
     res.innerHTML = `
-      <div class="resultado-hero res-ok"><p class="res-etq">Tema ${temaActivo} · repaso</p>
+      <div class="resultado-hero res-ok"><p class="res-etq">Actividad ${temaActivo} · repaso</p>
         <p class="res-calif">${correctasRonda} / ${ronda.length}</p>
         <p class="res-sub">Este tema ya lo tenías terminado: tu puntaje se queda igual, aunque en este repaso falles alguna.</p></div>
       <button class="btn btn-primary btn-block" id="btn-repetir">Repasarlo otra vez</button>
@@ -354,7 +352,7 @@ async function finDeRonda() {
   } else {
     res.innerHTML = `
       <div class="resultado-hero ${aciertos.size / total >= 0.8 ? 'res-riesgo' : 'res-bajo'}">
-        <p class="res-etq">Tema ${temaActivo} · fin de la ronda</p>
+        <p class="res-etq">Actividad ${temaActivo} · fin de la ronda</p>
         <p class="res-calif">${aciertos.size} / ${total}</p>
         <p class="res-sub">Te ${pendientes.length === 1 ? 'falta 1 pregunta' : `faltan ${pendientes.length} preguntas`}. El tema se termina cuando todas te salgan bien. Lee con calma la retroalimentación y vuelve a intentarlo.</p>
       </div>

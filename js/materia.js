@@ -20,8 +20,9 @@ export const MATERIA = {
   // Meta de participaciones en clase para los 10 puntos de cada parcial.
   metaParticipacion: {"p1": 4, "p2": 4, "final": 4},
   // Temas cuyas actividades de aprendizaje cuentan (15 pts) en cada parcial. Vacío = aún sin asignar.
-  actividadesParcial: {},
-  cierreActividades: {},
+  actividadesParcial: { p1: [1, 2, 3, 4, 5, 6, 7, 8] },
+  // Cierre de las actividades de cada parcial: la víspera del examen, a las 23:59.
+  cierreActividades: { p1: '2027-02-16T23:59' },
 };
 export const PARCIALES_M = MATERIA.parciales;
 export const NOMBRE_P = { p1: 'Parcial 1', p2: 'Parcial 2', final: 'Examen Final' };

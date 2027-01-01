@@ -1,0 +1,149 @@
+{
+ "bloque": 2,
+ "nombre": "El enfoque mixto",
+ "reactivos": [
+  {
+   "id": "mg2-001",
+   "subtema": "1.1.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué hace un estudio mixto?",
+   "opciones": [
+    "Reparte el trabajo entre dos equipos que no se comunican",
+    "Recoge y analiza datos cuantitativos y cualitativos, y los integra en conclusiones conjuntas",
+    "Aplica dos cuestionarios cerrados a grupos distintos y compara sus porcentajes al final del estudio",
+    "Usa entrevistas, pero nunca presenta números"
+   ],
+   "correcta": 1,
+   "explicacion": "La clave del mixto es integrar."
+  },
+  {
+   "id": "mg2-002",
+   "subtema": "1.1.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Un estudio es mixto solo porque tiene una encuesta y unas entrevistas, aunque presente los resultados por separado.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Si no integra los resultados en una conclusión conjunta, todavía no es mixto."
+  },
+  {
+   "id": "mg2-003",
+   "subtema": "1.1.1",
+   "tipo": "caso",
+   "pregunta": "Las ventas de postres bajaron un treinta por ciento y después entrevistas a ocho clientes para entender por qué. ¿Qué diseño es?",
+   "opciones": [
+    "Triangulación concurrente",
+    "Explicativo secuencial",
+    "Exploratorio secuencial",
+    "Cualitativo narrativo"
+   ],
+   "correcta": 1,
+   "explicacion": "Primero números y luego palabras para explicarlos."
+  },
+  {
+   "id": "mg2-004",
+   "subtema": "1.1.1",
+   "tipo": "caso",
+   "pregunta": "Primero haces grupos de enfoque y, con lo que dijeron, construyes un cuestionario para trescientas personas. ¿Qué diseño es?",
+   "opciones": [
+    "Triangulación concurrente",
+    "Exploratorio secuencial",
+    "Explicativo secuencial",
+    "Experimental puro"
+   ],
+   "correcta": 1,
+   "explicacion": "Primero se explora con palabras y luego se mide con números."
+  },
+  {
+   "id": "mg2-005",
+   "subtema": "1.1.1",
+   "tipo": "caso",
+   "pregunta": "En la misma semana cuentas los platos que regresan a la cocina y observas cómo trabajan los cocineros; al final comparas. ¿Qué diseño es?",
+   "opciones": [
+    "Explicativo secuencial",
+    "Triangulación concurrente",
+    "Preexperimento",
+    "Exploratorio secuencial"
+   ],
+   "correcta": 1,
+   "explicacion": "Los dos tipos de datos se recogen al mismo tiempo y se comparan."
+  },
+  {
+   "id": "mg2-006",
+   "subtema": "1.1.1",
+   "tipo": "relacionar",
+   "pregunta": "Relaciona cada diseño mixto con su orden.",
+   "pares": [
+    {
+     "izquierda": "Explicativo secuencial",
+     "derecha": "Primero números, después palabras"
+    },
+    {
+     "izquierda": "Exploratorio secuencial",
+     "derecha": "Primero palabras, después números"
+    },
+    {
+     "izquierda": "Triangulación concurrente",
+     "derecha": "Los dos al mismo tiempo"
+    }
+   ],
+   "explicacion": "Son los tres diseños mixtos básicos del compendio."
+  },
+  {
+   "id": "mg2-007",
+   "subtema": "1.1.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál es una ventaja del enfoque mixto?",
+   "opciones": [
+    "No necesita revisar la literatura",
+    "Evita tener que elegir una muestra",
+    "Da una visión más completa y compensa las debilidades de cada enfoque",
+    "Siempre es más rápido y más barato que los otros dos enfoques, porque divide el trabajo"
+   ],
+   "correcta": 2,
+   "explicacion": "Su costo es más tiempo y más trabajo."
+  },
+  {
+   "id": "mg2-008",
+   "subtema": "1.1.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál es un reto del enfoque mixto?",
+   "opciones": [
+    "No permite usar números en ningún momento",
+    "Exige más tiempo y dominar los dos enfoques",
+    "Prohíbe hacer entrevistas a profundidad",
+    "Solo sirve para estudios de laboratorio"
+   ],
+   "correcta": 1,
+   "explicacion": "Por eso hay que elegirlo solo si la pregunta lo necesita."
+  },
+  {
+   "id": "mg2-009",
+   "subtema": "1.1.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Conviene elegir el enfoque mixto solo porque «suena más completo», aunque la pregunta no lo necesite.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Es un error común: la ruta la decide la pregunta."
+  },
+  {
+   "id": "mg2-010",
+   "subtema": "1.1.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál pregunta necesita de verdad un enfoque mixto?",
+   "opciones": [
+    "¿Qué significa para el panadero su oficio familiar?",
+    "¿Cuántos clientes visitan la cafetería cada sábado y cuánto gastan en promedio por mesa?",
+    "¿Cuál es el gasto promedio por mesa en enero?",
+    "¿Cuántos clientes dejaron de venir y por qué razones lo hicieron?"
+   ],
+   "correcta": 3,
+   "explicacion": "Pide un número y también comprender razones."
+  }
+ ]
+}

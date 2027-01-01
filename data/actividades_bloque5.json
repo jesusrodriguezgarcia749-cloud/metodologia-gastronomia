@@ -1,0 +1,166 @@
+{
+ "bloque": 5,
+ "nombre": "Etapa dos: el planteamiento del problema",
+ "reactivos": [
+  {
+   "id": "mg5-001",
+   "subtema": "1.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es plantear el problema?",
+   "opciones": [
+    "Escribir el título definitivo del trabajo y elegir el diseño de la portada",
+    "Afinar y estructurar más formalmente la idea de investigación",
+    "Buscar una imagen para la portada",
+    "Aplicar el cuestionario a la muestra"
+   ],
+   "correcta": 1,
+   "explicacion": "Hernández Sampieri, página treinta y seis."
+  },
+  {
+   "id": "mg5-002",
+   "subtema": "1.3.1",
+   "tipo": "relacionar",
+   "pregunta": "Relaciona cada elemento del planteamiento con lo que responde.",
+   "pares": [
+    {
+     "izquierda": "Objetivos",
+     "derecha": "¿A dónde quiero llegar?"
+    },
+    {
+     "izquierda": "Preguntas",
+     "derecha": "¿Qué quiero responder?"
+    },
+    {
+     "izquierda": "Justificación",
+     "derecha": "¿Por qué vale la pena?"
+    },
+    {
+     "izquierda": "Viabilidad",
+     "derecha": "¿Se puede hacer?"
+    }
+   ],
+   "explicacion": "Son cuatro de los cinco elementos; el quinto son las deficiencias en el conocimiento."
+  },
+  {
+   "id": "mg5-003",
+   "subtema": "1.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Con qué se escribe un objetivo?",
+   "opciones": [
+    "Con un adjetivo que califique el tema",
+    "Con el nombre del autor más importante",
+    "Con una pregunta entre signos de interrogación, para que se pueda contestar",
+    "Con un verbo en infinitivo, como determinar o describir"
+   ],
+   "correcta": 3,
+   "explicacion": "El verbo anuncia qué tan lejos llegará tu estudio."
+  },
+  {
+   "id": "mg5-004",
+   "subtema": "1.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál objetivo está mejor escrito?",
+   "opciones": [
+    "Conocer todo lo relacionado con el desperdicio de la comida en las cocinas económicas del país",
+    "Determinar cuánto arroz se desperdicia en cinco cocinas económicas del centro durante febrero de 2027",
+    "Lograr que las cocinas económicas ya no desperdicien arroz",
+    "¿Cuánto arroz se desperdicia en las cocinas económicas?"
+   ],
+   "correcta": 1,
+   "explicacion": "Tiene verbo en infinitivo y se puede medir; el tercero es una meta del negocio y el cuarto, una pregunta."
+  },
+  {
+   "id": "mg5-005",
+   "subtema": "1.3.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Cada objetivo específico debería tener su pregunta de investigación.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Si un objetivo no tiene pregunta, o al revés, algo sobra o algo falta."
+  },
+  {
+   "id": "mg5-006",
+   "subtema": "1.3.1",
+   "tipo": "relacionar",
+   "pregunta": "Relaciona cada frase con su criterio de justificación.",
+   "pares": [
+    {
+     "izquierda": "Permitirá a los dueños ajustar cuánto preparar",
+     "derecha": "Implicaciones prácticas"
+    },
+    {
+     "izquierda": "Casi no hay datos de la región",
+     "derecha": "Valor teórico"
+    },
+    {
+     "izquierda": "Dejará un formato para registrar la merma",
+     "derecha": "Utilidad metodológica"
+    },
+    {
+     "izquierda": "Beneficia a negocios familiares pequeños",
+     "derecha": "Relevancia social"
+    }
+   ],
+   "explicacion": "No hace falta cumplir todos los criterios, pero entre más, mejor justificado."
+  },
+  {
+   "id": "mg5-007",
+   "subtema": "1.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué justificación está mal escrita?",
+   "opciones": [
+    "Ayudará a la cocina a reducir su costo mensual de arroz",
+    "Dejará un formato de registro que otros negocios podrán usar",
+    "Aportará datos que no existen sobre cocinas de la región",
+    "Es un tema muy importante que todos deberían conocer"
+   ],
+   "correcta": 3,
+   "explicacion": "Justificar con frases vacías es un error común."
+  },
+  {
+   "id": "mg5-008",
+   "subtema": "1.3.1",
+   "tipo": "caso",
+   "pregunta": "Quieres estudiar el desperdicio en todos los restaurantes de la península, pero tienes un cuatrimestre y sin presupuesto. ¿Qué criterio falla?",
+   "opciones": [
+    "Las deficiencias en el conocimiento",
+    "La justificación",
+    "La viabilidad",
+    "El valor teórico"
+   ],
+   "correcta": 2,
+   "explicacion": "Sin tiempo, dinero ni acceso, el estudio no se puede hacer."
+  },
+  {
+   "id": "mg5-009",
+   "subtema": "1.3.1",
+   "tipo": "completar",
+   "pregunta": "En el enfoque cualitativo, el planteamiento es abierto y se le agrega…",
+   "opciones": [
+    "un cálculo del tamaño de la muestra",
+    "una hipótesis estadística que se debe probar",
+    "una tabla de frecuencias",
+    "una definición inicial del ambiente o contexto"
+   ],
+   "correcta": 3,
+   "explicacion": "Hernández Sampieri, capítulo doce."
+  },
+  {
+   "id": "mg5-010",
+   "subtema": "1.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué pregunta de investigación se puede responder con datos?",
+   "opciones": [
+    "¿Qué calificación, del uno al diez, dan los clientes al sabor del menú del día?",
+    "¿La comida casera es siempre mejor que la de restaurante para las familias de Campeche?",
+    "¿Qué opino yo del servicio de mi restaurante favorito?",
+    "¿Por qué existe la gastronomía en el mundo?"
+   ],
+   "correcta": 0,
+   "explicacion": "Tiene algo concreto que se puede medir."
+  }
+ ]
+}

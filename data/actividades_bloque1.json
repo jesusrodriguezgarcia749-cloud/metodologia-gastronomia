@@ -1,4 +1,156 @@
 {
-  "bloque": 1,
-  "reactivos": []
+ "bloque": 1,
+ "nombre": "¿Qué es investigar? Los enfoques cuantitativo y cualitativo",
+ "reactivos": [
+  {
+   "id": "mg1-001",
+   "subtema": "1.0",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Por qué le sirve investigar a un profesional de la gastronomía?",
+   "opciones": [
+    "Para tomar decisiones con datos de la realidad y no solo con corazonadas",
+    "Para escribir recetas nuevas más rápido, sin tener que probarlas en la cocina",
+    "Solo para titularse al final de la carrera",
+    "Para no tener que preguntar nunca a los clientes"
+   ],
+   "correcta": 0,
+   "explicacion": "La investigación da información confiable para decidir: menú, precios, servicio, desperdicio."
+  },
+  {
+   "id": "mg1-002",
+   "subtema": "1.1",
+   "tipo": "completar",
+   "pregunta": "Según Hernández Sampieri, la investigación es un conjunto de procesos…",
+   "opciones": [
+    "rápidos, baratos y sencillos",
+    "creativos, intuitivos y personales",
+    "sistemáticos, críticos y empíricos",
+    "teóricos, filosóficos y abstractos"
+   ],
+   "correcta": 2,
+   "explicacion": "Sistemáticos porque siguen un orden, críticos porque se evalúan constantemente y empíricos porque usan datos de la realidad."
+  },
+  {
+   "id": "mg1-003",
+   "subtema": "1.1",
+   "tipo": "caso",
+   "pregunta": "Una estudiante prueba tres tiempos de horneado, mide cuál da el pan más esponjoso y anota todo. ¿Está investigando?",
+   "opciones": [
+    "Sí, pero solo si después lo publica en una revista",
+    "No: para investigar se necesita un laboratorio",
+    "No: hornear pan es parte del oficio del cocinero, no de la ciencia ni de la investigación",
+    "Sí: tiene una pregunta, un procedimiento ordenado y datos propios"
+   ],
+   "correcta": 3,
+   "explicacion": "Investigar no depende del lugar, sino de tener pregunta, método y datos."
+  },
+  {
+   "id": "mg1-004",
+   "subtema": "1.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Copiar de internet la definición de «gastronomía» para una tarea es investigar.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "No hay problema, ni método, ni datos propios: es solo consultar."
+  },
+  {
+   "id": "mg1-005",
+   "subtema": "1.1",
+   "tipo": "relacionar",
+   "pregunta": "Relaciona cada característica de la investigación con su significado.",
+   "pares": [
+    {
+     "izquierda": "Sistemática",
+     "derecha": "Sigue un orden y un procedimiento definido"
+    },
+    {
+     "izquierda": "Crítica",
+     "derecha": "Se evalúa y se revisa constantemente"
+    },
+    {
+     "izquierda": "Empírica",
+     "derecha": "Se basa en datos recogidos de la realidad"
+    }
+   ],
+   "explicacion": "Son las tres características que menciona Hernández Sampieri."
+  },
+  {
+   "id": "mg1-006",
+   "subtema": "1.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué tipo de datos recoge el enfoque cuantitativo?",
+   "opciones": [
+    "Datos numéricos que se miden y se analizan con estadística",
+    "Imágenes y videos sin ningún tipo de conteo",
+    "Palabras, historias y experiencias que se interpretan a profundidad",
+    "Solo las opiniones del investigador sobre el tema"
+   ],
+   "correcta": 0,
+   "explicacion": "El cuantitativo mide con números."
+  },
+  {
+   "id": "mg1-007",
+   "subtema": "1.1",
+   "tipo": "caso",
+   "pregunta": "«¿Qué significa para las cocineras tradicionales cocinar con leña?» ¿Qué enfoque responde mejor esta pregunta?",
+   "opciones": [
+    "El cuantitativo, porque todo se responde con números",
+    "Ninguno, porque es una pregunta sin respuesta posible",
+    "El cualitativo, porque busca comprender un significado",
+    "El cuantitativo, porque se puede contar a las cocineras"
+   ],
+   "correcta": 2,
+   "explicacion": "Comprender significados es lo propio del enfoque cualitativo."
+  },
+  {
+   "id": "mg1-008",
+   "subtema": "1.1",
+   "tipo": "relacionar",
+   "pregunta": "Relaciona cada rasgo con su ruta.",
+   "pares": [
+    {
+     "izquierda": "Secuencial y deductivo, con números",
+     "derecha": "Cuantitativo"
+    },
+    {
+     "izquierda": "Flexible e inductivo, con palabras",
+     "derecha": "Cualitativo"
+    },
+    {
+     "izquierda": "Integra números y palabras",
+     "derecha": "Mixto"
+    }
+   ],
+   "explicacion": "El cuantitativo es secuencial y deductivo; el cualitativo, flexible e inductivo; el mixto integra los dos."
+  },
+  {
+   "id": "mg1-009",
+   "subtema": "1.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Los resultados de un estudio cualitativo con seis entrevistas se pueden generalizar a toda la ciudad.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "El cualitativo no busca generalizar: busca comprender a fondo a pocos casos."
+  },
+  {
+   "id": "mg1-010",
+   "subtema": "1.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "Según el compendio, ¿cuál enfoque es mejor?",
+   "opciones": [
+    "El cuantitativo, porque usa estadística",
+    "El cualitativo, porque escucha a las personas",
+    "Ninguno: el mejor es el que responde tu pregunta",
+    "El mixto, porque siempre es más completo"
+   ],
+   "correcta": 2,
+   "explicacion": "Hernández Sampieri señala que ambos enfoques son igualmente valiosos."
+  }
+ ]
 }

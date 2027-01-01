@@ -1,0 +1,153 @@
+{
+ "bloque": 4,
+ "nombre": "Etapa uno: la idea y el tema delimitado",
+ "reactivos": [
+  {
+   "id": "mg4-001",
+   "subtema": "1.3",
+   "tipo": "relacionar",
+   "pregunta": "Relaciona cada idea con la fuente de la que salió.",
+   "pares": [
+    {
+     "izquierda": "Un cliente dice que ya no encuentra pan de cazón como el de antes",
+     "derecha": "Conversación"
+    },
+    {
+     "izquierda": "En tus prácticas ves que se tira mucho arroz",
+     "derecha": "Experiencia propia"
+    },
+    {
+     "izquierda": "Una nota del periódico sobre el cierre de fondas",
+     "derecha": "Materiales escritos"
+    },
+    {
+     "izquierda": "Cada vez hay más puestos veganos en el mercado",
+     "derecha": "Observación"
+    }
+   ],
+   "explicacion": "Son fuentes de ideas del capítulo dos de Hernández Sampieri."
+  },
+  {
+   "id": "mg4-002",
+   "subtema": "1.3",
+   "tipo": "verdadero_falso",
+   "pregunta": "Que una idea llegue vaga al principio es un error que hay que evitar.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Es lo normal: el trabajo de la etapa uno es volverla precisa."
+  },
+  {
+   "id": "mg4-003",
+   "subtema": "1.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Para qué sirve conocer los antecedentes de una idea?",
+   "opciones": [
+    "Para copiar el estudio anterior tal como está y así ahorrar tiempo en el protocolo",
+    "Para no repetir un estudio que ya se hizo y elegir desde qué mirada estudiarla",
+    "Para no tener que citar a otros autores",
+    "Para cambiar de tema cada semana"
+   ],
+   "correcta": 1,
+   "explicacion": "Hernández Sampieri, página veintiséis."
+  },
+  {
+   "id": "mg4-004",
+   "subtema": "1.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué hace novedosa una idea que ya se estudió?",
+   "opciones": [
+    "Usar exactamente el mismo cuestionario",
+    "Hacer el trabajo más largo que el original",
+    "Llevarla a otro lugar, otro negocio, otra época u otra población",
+    "Cambiarle el título por uno más llamativo y agregar más páginas al trabajo escrito"
+   ],
+   "correcta": 2,
+   "explicacion": "Medir el desperdicio en Cancún no es lo mismo que en cocinas económicas de Campeche."
+  },
+  {
+   "id": "mg4-005",
+   "subtema": "1.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estos NO es un criterio de una buena idea?",
+   "opciones": [
+    "Que te intrigue y te motive",
+    "Que suene importante aunque no te interese",
+    "Que sirva para resolver un problema",
+    "Que abra nuevas preguntas"
+   ],
+   "correcta": 1,
+   "explicacion": "Elegir una idea solo porque suena importante es un error común."
+  },
+  {
+   "id": "mg4-006",
+   "subtema": "1.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuáles son las cuatro preguntas del embudo para delimitar un tema?",
+   "opciones": [
+    "Cómo, cuánto, para qué y quién paga",
+    "Qué, con quiénes, dónde y cuándo",
+    "Quién, cuánto, cuál y por qué",
+    "Idea, título, índice y autor"
+   ],
+   "correcta": 1,
+   "explicacion": "Con ellas el tema amplio queda delimitado."
+  },
+  {
+   "id": "mg4-007",
+   "subtema": "1.3",
+   "tipo": "caso",
+   "pregunta": "«El desperdicio de arroz en cinco cocinas económicas del centro de Campeche.» ¿Qué le falta?",
+   "opciones": [
+    "El dónde",
+    "El cuándo",
+    "El qué",
+    "Con quiénes"
+   ],
+   "correcta": 1,
+   "explicacion": "No dice en qué periodo se hará el estudio."
+  },
+  {
+   "id": "mg4-008",
+   "subtema": "1.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál tema está delimitado?",
+   "opciones": [
+    "Los hábitos alimenticios de los mexicanos durante todo el siglo veintiuno en el país",
+    "El gasto promedio de los clientes de tres cafeterías del centro de Campeche en enero de 2027",
+    "La comida en México y su historia",
+    "El servicio en los restaurantes"
+   ],
+   "correcta": 1,
+   "explicacion": "Tiene qué, con quiénes, dónde y cuándo."
+  },
+  {
+   "id": "mg4-009",
+   "subtema": "1.3",
+   "tipo": "verdadero_falso",
+   "pregunta": "Primero se escribe el título llamativo del trabajo y después se delimita el tema.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Primero se delimita; el título se afina al final."
+  },
+  {
+   "id": "mg4-010",
+   "subtema": "1.3",
+   "tipo": "completar",
+   "pregunta": "«Lo que opina mi tía del pan de su panadería, el lunes pasado» es un tema…",
+   "opciones": [
+    "demasiado estrecho: no le sirve a nadie más",
+    "cuantitativo y fácil de generalizar",
+    "perfectamente delimitado para un protocolo",
+    "demasiado amplio para un cuatrimestre"
+   ],
+   "correcta": 0,
+   "explicacion": "Ni tan amplio ni tan estrecho: que se pueda estudiar y le sirva a alguien."
+  }
+ ]
+}

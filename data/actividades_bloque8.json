@@ -1,0 +1,153 @@
+{
+ "bloque": 8,
+ "nombre": "Y si tu estudio es cualitativo: planteamiento e inmersión",
+ "reactivos": [
+  {
+   "id": "mg8-001",
+   "subtema": "1.4",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cómo es el planteamiento cualitativo?",
+   "opciones": [
+    "Cerrado: se fija antes de recoger los datos y no cambia por nada durante el estudio",
+    "Abierto, expansivo y flexible: puede ajustarse durante el estudio",
+    "Igual al cuantitativo, con hipótesis estadísticas",
+    "Innecesario: se va directo a las entrevistas"
+   ],
+   "correcta": 1,
+   "explicacion": "Hernández Sampieri, página trescientos cincuenta y ocho."
+  },
+  {
+   "id": "mg8-002",
+   "subtema": "1.4",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué objetivo es cualitativo?",
+   "opciones": [
+    "Comprender qué significa para las cocineras del mercado conservar sus recetas",
+    "Medir el tiempo promedio de preparación del relleno negro",
+    "Comparar el gasto de dos mercados en febrero",
+    "Determinar el porcentaje de cocineras del mercado principal que todavía cocinan con leña"
+   ],
+   "correcta": 0,
+   "explicacion": "Busca comprender, no medir."
+  },
+  {
+   "id": "mg8-003",
+   "subtema": "1.4",
+   "tipo": "verdadero_falso",
+   "pregunta": "En la ruta cualitativa, el investigador es el instrumento: su observación, su escucha y sus notas recogen los datos.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Por eso importan las notas de campo."
+  },
+  {
+   "id": "mg8-004",
+   "subtema": "1.4",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Para qué sirve la inmersión inicial en el campo?",
+   "opciones": [
+    "Para aplicar de una vez el cuestionario final a todas las personas del lugar y terminar pronto",
+    "Para escribir las conclusiones antes de empezar",
+    "Para confirmar que el lugar y las personas son adecuados, ganar confianza y afinar el planteamiento",
+    "Para calcular el tamaño de la muestra probabilística"
+   ],
+   "correcta": 2,
+   "explicacion": "Se entra al ambiente antes de decidir todo."
+  },
+  {
+   "id": "mg8-005",
+   "subtema": "1.4",
+   "tipo": "relacionar",
+   "pregunta": "Relaciona cada paso de la inmersión con lo que se hace.",
+   "pares": [
+    {
+     "izquierda": "Elegir el ambiente",
+     "derecha": "Decidir el lugar donde ocurre el fenómeno"
+    },
+    {
+     "izquierda": "Obtener el permiso",
+     "derecha": "Pedir autorización a responsables y personas"
+    },
+    {
+     "izquierda": "Tomar notas de campo",
+     "derecha": "Registrar lo que ves y escuchas"
+    },
+    {
+     "izquierda": "Ajustar el planteamiento",
+     "derecha": "Afinarlo con lo que descubres"
+    }
+   ],
+   "explicacion": "Son pasos de la inmersión inicial del compendio."
+  },
+  {
+   "id": "mg8-006",
+   "subtema": "1.4",
+   "tipo": "completar",
+   "pregunta": "En las notas de campo hay que separar…",
+   "opciones": [
+    "las preguntas cerradas de las abiertas",
+    "los números pares de los impares",
+    "los nombres de los clientes de sus teléfonos",
+    "los hechos que observaste de tus impresiones"
+   ],
+   "correcta": 3,
+   "explicacion": "Mezclar lo que pasó con lo que opinas es un error común."
+  },
+  {
+   "id": "mg8-007",
+   "subtema": "1.4",
+   "tipo": "verdadero_falso",
+   "pregunta": "Llegar al campo con un cuestionario cerrado ya convierte el estudio en cualitativo.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Es un error común: lo cualitativo se define por su propósito y su forma de recoger y analizar datos."
+  },
+  {
+   "id": "mg8-008",
+   "subtema": "1.4",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué pregunta es propia de la ruta cualitativa?",
+   "opciones": [
+    "¿Cuántas cocineras trabajan en el mercado principal y cuántos años llevan en el oficio?",
+    "¿Cuál es el precio promedio de un plato en el mercado?",
+    "¿Cómo viven las cocineras del mercado la transmisión de sus recetas?",
+    "¿Qué porcentaje de cocineras vende antes del mediodía?"
+   ],
+   "correcta": 2,
+   "explicacion": "Pregunta por cómo viven una experiencia."
+  },
+  {
+   "id": "mg8-009",
+   "subtema": "1.4",
+   "tipo": "completar",
+   "pregunta": "Si tu estudio es mixto, en el planteamiento tienes que explicar además…",
+   "opciones": [
+    "por qué no entrevistarás a nadie",
+    "por qué no usarás ningún número ni ninguna tabla en la parte cualitativa del estudio",
+    "qué color tendrán tus gráficas",
+    "cómo se van a integrar la parte cuantitativa y la cualitativa"
+   ],
+   "correcta": 3,
+   "explicacion": "La integración es lo propio del mixto."
+  },
+  {
+   "id": "mg8-010",
+   "subtema": "1.4",
+   "tipo": "opcion_multiple",
+   "pregunta": "Antes de observar en una cocina tradicional, ¿qué es indispensable?",
+   "opciones": [
+    "Aplicar primero una prueba estadística",
+    "Grabar sin avisar a nadie, para que las cocineras actúen de forma natural",
+    "Llevar el reporte ya escrito",
+    "Pedir permiso y explicar para qué es el estudio"
+   ],
+   "correcta": 3,
+   "explicacion": "Entrar sin permiso es un error y una falta de ética."
+  }
+ ]
+}

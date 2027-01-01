@@ -1,0 +1,153 @@
+{
+ "bloque": 3,
+ "nombre": "La investigación social cuantitativa y sus diez etapas",
+ "reactivos": [
+  {
+   "id": "mg3-001",
+   "subtema": "1.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Por qué se llama «social» una investigación sobre gastronomía?",
+   "opciones": [
+    "Porque siempre se hace en equipo y se presenta frente a toda la sociedad",
+    "Porque estudia a personas: clientes, cocineros, familias y negocios",
+    "Porque solo estudia fiestas y eventos sociales",
+    "Porque se publica en redes sociales"
+   ],
+   "correcta": 1,
+   "explicacion": "Cuando estudias lo que las personas prefieren, hacen o piensan, haces investigación social."
+  },
+  {
+   "id": "mg3-002",
+   "subtema": "1.2",
+   "tipo": "relacionar",
+   "pregunta": "Relaciona cada etapa con su número.",
+   "pares": [
+    {
+     "izquierda": "La idea",
+     "derecha": "Uno"
+    },
+    {
+     "izquierda": "La revisión de la literatura",
+     "derecha": "Tres"
+    },
+    {
+     "izquierda": "La muestra",
+     "derecha": "Siete"
+    },
+    {
+     "izquierda": "El reporte",
+     "derecha": "Diez"
+    }
+   ],
+   "explicacion": "Son cuatro de las diez etapas de la figura 1.1 de Hernández Sampieri."
+  },
+  {
+   "id": "mg3-003",
+   "subtema": "1.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿En qué etapa se decide a quiénes y a cuántos estudiar?",
+   "opciones": [
+    "En la etapa nueve, el análisis",
+    "En la etapa siete, la muestra",
+    "En la etapa cinco, la hipótesis",
+    "En la etapa dos, el planteamiento"
+   ],
+   "correcta": 1,
+   "explicacion": "La muestra depende del problema ya planteado."
+  },
+  {
+   "id": "mg3-004",
+   "subtema": "1.2",
+   "tipo": "caso",
+   "pregunta": "Aplicas tu cuestionario en las cocinas durante las vacaciones. ¿En qué etapa estás?",
+   "opciones": [
+    "Nueve: el análisis de los datos",
+    "Seis: el diseño",
+    "Ocho: la recolección de los datos",
+    "Siete: la muestra"
+   ],
+   "correcta": 2,
+   "explicacion": "Aplicar el instrumento es recolectar los datos."
+  },
+  {
+   "id": "mg3-005",
+   "subtema": "1.2",
+   "tipo": "verdadero_falso",
+   "pregunta": "En la ruta cuantitativa se puede regresar a afinar una etapa, pero no brincarla.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Cada etapa se apoya en la anterior."
+  },
+  {
+   "id": "mg3-006",
+   "subtema": "1.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué etapas se trabajan en el primer parcial?",
+   "opciones": [
+    "Solo la nueve y la diez: análisis y reporte",
+    "De la cinco a la ocho: hipótesis, diseño, muestra y recolección de los datos",
+    "De la uno a la cuatro: idea, planteamiento, literatura y alcance",
+    "Todas a la vez, desde la primera semana"
+   ],
+   "correcta": 2,
+   "explicacion": "El segundo parcial va de la cinco a la ocho y el final, la nueve y la diez."
+  },
+  {
+   "id": "mg3-007",
+   "subtema": "1.2",
+   "tipo": "caso",
+   "pregunta": "Escribes: «A mayor número de clientes, menor desperdicio de arroz». ¿En qué etapa estás?",
+   "opciones": [
+    "Cinco: la hipótesis",
+    "Cuatro: el alcance",
+    "Uno: la idea",
+    "Diez: el reporte"
+   ],
+   "correcta": 0,
+   "explicacion": "Es una afirmación que pondrás a prueba."
+  },
+  {
+   "id": "mg3-008",
+   "subtema": "1.2",
+   "tipo": "completar",
+   "pregunta": "La etapa que sigue a la revisión de la literatura es…",
+   "opciones": [
+    "la idea",
+    "el reporte",
+    "la muestra",
+    "el alcance"
+   ],
+   "correcta": 3,
+   "explicacion": "Literatura (tres) y después alcance (cuatro)."
+  },
+  {
+   "id": "mg3-009",
+   "subtema": "1.2",
+   "tipo": "verdadero_falso",
+   "pregunta": "«Mi protocolo», en la plataforma, sigue las diez etapas del proceso cuantitativo.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Cada etapa es un paso del protocolo."
+  },
+  {
+   "id": "mg3-010",
+   "subtema": "1.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Por qué la muestra va después del planteamiento del problema?",
+   "opciones": [
+    "Porque primero hay que aplicar el cuestionario",
+    "Porque la muestra es la parte menos importante del estudio y puede decidirse al final de todo",
+    "Porque hasta saber qué investigas y con quiénes no puedes decidir a cuántos estudiar",
+    "Porque así lo ordenó la coordinación de la escuela"
+   ],
+   "correcta": 2,
+   "explicacion": "La muestra depende del problema."
+  }
+ ]
+}
