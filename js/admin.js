@@ -1376,12 +1376,8 @@ function filaIntentoHTML(parcial, { alumno, est, examenDoc }) {
 // la investigación, diag-c.. = Comprensión lectora, diag-d.. = Argumentación
 // y pensamiento crítico, diag-e.. = Vocabulario pedagógico).
 function pintarConcentradoDiag(contConcentrado, filas, bancoDiag) {
-  const NOMBRE_CATEGORIA = {
-    a: 'Cultura filosófica y científica general',
-    b: 'Metodología de la investigación',
-    c: 'Comprensión lectora',
-    d: 'Argumentación y pensamiento crítico',
-    e: 'Vocabulario pedagógico',
+  const NOMBRE_CATEGORIA = (bancoDiag.config && bancoDiag.config.secciones) || {
+    a: 'Sección A', b: 'Sección B', c: 'Sección C', d: 'Sección D', e: 'Sección E',
   };
   const categoriaDe = {};
   bancoDiag.reactivos.forEach(r => { categoriaDe[r.id] = (r.id.split('-')[1] || '')[0]; });
@@ -1406,7 +1402,8 @@ function pintarConcentradoDiag(contConcentrado, filas, bancoDiag) {
   }
   const filasCategoria = Object.keys(NOMBRE_CATEGORIA).map(cat => {
     const pct = totalPorCat[cat] ? (correctasPorCat[cat] / totalPorCat[cat] * 100) : 0;
-    return `<div class="res-row"><span>${NOMBRE_CATEGORIA[cat]}</span><strong>${pct.toFixed(0)}% de aciertos</strong></div>`;
+    const nivel = pct >= 80 ? 'Fortaleza' : (pct >= 60 ? 'En proceso' : 'A reforzar');
+    return `<div class="res-row"><span>${NOMBRE_CATEGORIA[cat]}</span><strong>${pct.toFixed(0)}% de aciertos · ${nivel}</strong></div>`;
   }).join('');
   contConcentrado.innerHTML = `
     <h4>Concentrado grupal — Examen Diagnóstico</h4>
