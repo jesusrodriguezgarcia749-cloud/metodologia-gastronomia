@@ -8,9 +8,11 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/fireba
 import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
 import { getFirestore, doc, getDoc, getDocFromServer, setDoc, updateDoc, onSnapshot, FieldPath, collection, getDocs, query, orderBy, serverTimestamp, increment } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 import { firebaseConfig } from "./firebase-config.js";
-import { TEMAS_TAREAS, TAREAS_DIG, califica, catalogoId, CUADROS, sugerirCuadro, MIN_PALABRAS_CELDA, QUE_PARADIGMA, PARADIGMAS_OP, QUE_ORIENTA, FUENTES_NEM, DE_DONDE_NEM, ARENA, COEV, COEV_NIV, TR_VER, TR_MIN_ARG, trLente, trPuntos, PRUEBA_ID, PRUEBA_NOMBRE, varianteDe, respuestasDe, AUTORES_T4, QUIEN_AVANZA, OBSTACULOS, QUE_OBSTACULO, NEURO_OP, NEUROMITOS, ES_INV_OP, ES_INVESTIGAR, ENFOQUE_OP, QUE_ENFOQUE, RUTA_OP, EN_QUE_RUTA, ETAPA_OP, QUE_ETAPA, FUENTE_IDEA_OP, DE_DONDE_IDEA, BUENA_IDEA_OP, BUENA_IDEA, DELIM_OP, AMPLIO_DELIMITADO, FALTA_OP, QUE_FALTA } from "./tareas-datos.js?v=2027010101";
+import { TEMAS_TAREAS, TAREAS_DIG, califica, catalogoId, CUADROS, sugerirCuadro, MIN_PALABRAS_CELDA, QUE_PARADIGMA, PARADIGMAS_OP, QUE_ORIENTA, FUENTES_NEM, DE_DONDE_NEM, ARENA, COEV, COEV_NIV, TR_VER, TR_MIN_ARG, trLente, trPuntos, PRUEBA_ID, PRUEBA_NOMBRE, varianteDe, respuestasDe, AUTORES_T4, QUIEN_AVANZA, OBSTACULOS, QUE_OBSTACULO, NEURO_OP, NEUROMITOS, ES_INV_OP, ES_INVESTIGAR, ENFOQUE_OP, QUE_ENFOQUE, RUTA_OP, EN_QUE_RUTA, ETAPA_OP, QUE_ETAPA, FUENTE_IDEA_OP, DE_DONDE_IDEA, BUENA_IDEA_OP, BUENA_IDEA, DELIM_OP, AMPLIO_DELIMITADO, FALTA_OP, QUE_FALTA } from "./tareas-datos.js?v=2027010102";
 import { cierreDe, prorrogaDe, estaAbierta } from "./cierre-tareas.js?v=2026120701";
 import { docCuadro } from "./cuadro-word.js?v=2026110601";
+import { clasificar, ordenar, memorama, armar, mision } from "./juegos-nuevos.js?v=2027010101";
+import { JUEGOS_NUEVOS } from "./juegos-datos.js?v=2027010101";
 import { RUTAS, sugerirRuta, MIN_SALIDA, MIN_BITACORA, bitacoraCompleta, bitacoraAvance } from "./ruta-datos.js?v=2026111002";
 import { brillar, descubrir, miCielo, estadoAutor, misionPorFecha, autoresEn, recordarAlumno, olvidarAlumno, cieloLocal, encendidas, rango, TOTAL_ESTRELLAS, BRILLA, NOVA, TIPOS_PARA_ENCENDER, NOMBRE_TIPO, CLAVES_AUTOR } from "./cielo.js";
 import { formacionDe, formaciones, formacionDeTarea, abiertas as inscAbiertas, equipoDe, tareasDeFormacion, enEquipo } from "./equipos.js";
@@ -181,14 +183,14 @@ async function estadoDe(a) {
   return out;
 }
 function insignia(a, st) {
-  if (a.tipo === 'practica') return '<span class="tq tq-practica">Práctica · sin calificación</span>';
+  if (a.tipo === 'practica') return '<span class="tq tq-practica">🎮 Juego · no cuenta para tu calificación</span>';
   if (a.tipo === 'coev' || a.tipo === 'vivo') return '<span class="tq tq-practica">En vivo · en clase</span>';
   if (a.tipo === 'pronto') return '<span class="tq tq-pronto">Próximamente</span>';
-  if (!st) return `<span class="tq">${abierta(a.id) ? 'Tarea' + (cierreTxt(a.id) ? ` · cierra ${esc(cierreTxt(a.id))}` : '') : '🔒 Cerrada'}</span>`;
+  if (!st) return `<span class="tq tq-cuenta">${abierta(a.id) ? '✅ Tarea · cuenta para tu calificación' + (cierreTxt(a.id) ? ` · cierra ${esc(cierreTxt(a.id))}` : '') : '🔒 Cerrada'}</span>`;
   if (st.cal !== null) return `<span class="tq tq-cal">Calificada: <b>${st.cal}</b></span>`;
   if (st.entregado) return `<span class="tq tq-ent">Entregada ✓ ${esc(fechaHora(st.entregado.t))}</span>`;
   if (!abierta(a.id)) return '<span class="tq tq-cerr">🔒 Cerrada</span>';
-  return st.avance ? '<span class="tq tq-prog">En progreso</span>' : '<span class="tq tq-pend">Pendiente</span>';
+  return st.avance ? '<span class="tq tq-prog">✅ Cuenta · en progreso</span>' : '<span class="tq tq-pend">✅ Cuenta · pendiente</span>';
 }
 function tarjetaCielo() {
   const n = encendidas(cieloLocal()), R = rango(n);
@@ -262,6 +264,7 @@ function ruta() {
   if (a.tipo === 'cuadro') actCuadro($('#cl-cuerpo'), a);
   else if (a.tipo === 'ruta') actRuta($('#cl-cuerpo'), a);
   else if (a.tipo === 'coev') actCoev($('#cl-cuerpo'));
+  else if (JUEGOS_NUEVOS[a.id]) juegoNuevo($('#cl-cuerpo'), a.id);
   else ({ 'que-paradigma': actQueParadigma, 'quien-lo-dijo': actQuienLoDijo, 'quien-avanza': actQuienAvanza, 'que-obstaculo': actQueObstaculo, neuromito: actNeuromito, 'es-investigar': actEsInvestigar, 'que-enfoque': actQueEnfoque, 'en-que-ruta': actEnQueRuta, 'que-etapa': actQueEtapa, 'de-donde-idea': actDeDondeIdea, 'buena-idea': actBuenaIdea, 'amplio-delimitado': actAmplioDelimitado, 'que-falta': actQueFalta, 'que-orienta': actQueOrienta, 'de-donde-nem': actDeDondeNem })[a.id]($('#cl-cuerpo'));
   window.scrollTo({ top: 0 });
 }
@@ -1225,4 +1228,20 @@ function actQueFalta(cont) {
     intro: 'Un tema casi delimitado: ¿qué le falta? ¿El <b>qué</b>, el <b>con quiénes</b>, el <b>dónde</b>, el <b>cuándo</b>, o ya está completo?',
     niveles: nivelesDe('Los casos más claros.', 'Todo mezclado.'),
     boton: 'Estudiar los temas', introEst: 'Los temas del juego con lo que les falta (compendio, 1.3).', uno: 'tema', varios: 'temas' });
+}
+
+// ============================================ juegos nuevos (clasificar, ordenar, memorama, armar, misión)
+
+function juegoNuevo(cont, id) {
+  const C = JUEGOS_NUEVOS[id];
+  const H = {
+    esc, lsGet, lsSet, increment,
+    reportar: d => reportarJuego(d),
+    detener: fn => { detener = fn; },
+    fallo: (x, correcta, elegida) => {
+      registrarFallo({ q: x.q, x: x.x }, esc(x.q || ''), { r: correcta, e: elegida, x: x.x });
+      try { anotar(db, sesion, { id: 'juego-' + id, nombre: 'Juego · ' + (JUEGO_NOMBRE || id) }, { t: x.q || '', r: correcta || '', e: elegida || '' }); } catch { /* */ }
+    },
+  };
+  ({ clasificar, ordenar, memorama, armar, mision })[C.motor](cont, C, H);
 }

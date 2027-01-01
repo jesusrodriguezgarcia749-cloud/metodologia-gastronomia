@@ -14,6 +14,7 @@ export const TEMAS_TAREAS = [
   ] },
   { tema: '1.2', titulo: 'La investigación social cuantitativa y sus diez etapas', fecha: '2027-01-11', fechaTexto: 'Lun 11 de enero', acts: [
     { id: 'que-etapa', tipo: 'practica', icono: '🪜', nombre: '¿En qué etapa estoy?', modo: 'Juego de 5 minutos', desc: 'Una acción del investigador: ¿a cuál de las diez etapas del proceso cuantitativo pertenece?' },
+    { id: 'ordena-camino', tipo: 'practica', icono: '🧩', nombre: 'Ordena el camino', modo: 'Juego de ordenar', desc: 'Acomoda las diez etapas del proceso cuantitativo en su orden, y un estudio completo de principio a fin.' },
   ] },
   { tema: '1.3', titulo: 'Etapa uno · La idea de investigación', fecha: '2027-01-13', fechaTexto: 'Mié 13 de enero', acts: [
     { id: 'de-donde-idea', tipo: 'practica', icono: '💡', nombre: '¿De dónde salió la idea?', modo: 'Juego de 5 minutos', desc: 'Ideas de investigación en gastronomía: ¿de qué fuente salieron? Calentamiento de la clase.' },
@@ -24,6 +25,19 @@ export const TEMAS_TAREAS = [
     { id: 'amplio-delimitado', tipo: 'practica', icono: '🔭', nombre: '¿Amplio o delimitado?', modo: 'Juego de 5 minutos', desc: 'Temas de investigación: ¿todavía son amplios o ya están delimitados? Calentamiento de la clase.' },
     { id: 'embudo', tipo: 'cuadro', icono: '🔻', nombre: 'El embudo: delimita tu tema', modo: 'En equipo · en vivo', desc: 'Tres temas amplios pasan por el embudo: qué, con quiénes, dónde y cuándo, hasta quedar delimitados.' },
     { id: 'que-falta', tipo: 'practica', icono: '🧩', nombre: '¿Qué le falta a este tema?', modo: 'Juego de cierre', desc: 'Temas casi delimitados: ¿les falta el qué, el con quiénes, el dónde, el cuándo, o ya están completos?' },
+  ] },
+  { tema: '1.3', titulo: 'Etapa dos · El planteamiento del problema y los objetivos', fecha: '2027-01-18', fechaTexto: 'Lun 18 de enero', acts: [
+    { id: 'tema-problema-objetivo', tipo: 'practica', icono: '🗂️', nombre: '¿Tema, pregunta u objetivo?', modo: 'Juego de clasificar', desc: 'Manda cada tarjeta a su cubeta: ¿es un tema, una pregunta de investigación o un objetivo?' },
+    { id: 'memorama-planteamiento', tipo: 'practica', icono: '🧠', nombre: 'Memorama del planteamiento', modo: 'Memorama', desc: 'Encuentra las parejas: cada elemento del planteamiento con lo que significa.' },
+  ] },
+  { tema: '1.3', titulo: 'Etapa dos · Preguntas, justificación y viabilidad', fecha: '2027-01-20', fechaTexto: 'Mié 20 de enero', acts: [
+    { id: 'arma-objetivo', tipo: 'practica', icono: '🧱', nombre: 'Arma el objetivo', modo: 'Juego de armar', desc: 'Construye objetivos bien escritos eligiendo la pieza correcta para cada hueco: verbo, qué, dónde y cuándo.' },
+    { id: 'clasifica-justificacion', tipo: 'practica', icono: '⚖️', nombre: '¿Qué criterio de justificación es?', modo: 'Juego de clasificar', desc: 'Manda cada frase a su criterio: conveniencia, relevancia social, implicaciones prácticas, valor teórico o utilidad metodológica.' },
+    { id: 'arena-sem3', tipo: 'vivo', vivo: 'arena', set: 'sem3', icono: '⚡', nombre: 'Arena en vivo', modo: 'En vivo · en clase', desc: 'Todo el grupo al mismo tiempo: preguntas del planteamiento, puntos por rapidez y podio al final.' },
+  ] },
+  { tema: '1.3', titulo: 'Etapa dos · Taller del planteamiento', fecha: '2027-01-21', fechaTexto: 'Jue 21 de enero', acts: [
+    { id: 'mision-protocolo', tipo: 'practica', icono: '🗝️', nombre: 'Misión: el protocolo perdido', modo: 'Cuarto de escape', desc: 'Abre cinco candados arreglando el planteamiento de la chef Marisol antes de que llegue el comité.' },
+    { id: 'ordena-planteamiento', tipo: 'practica', icono: '🧩', nombre: 'Ordena el planteamiento', modo: 'Juego de ordenar', desc: 'Acomoda las partes del planteamiento y las piezas de un objetivo en su orden.' },
   ] },
 ];
 
@@ -252,107 +266,341 @@ export const QUE_PARADIGMA = [
 
 // ---------- ⚡ Arena en vivo: conjuntos de preguntas (o[0] es la correcta; se barajan)
 export const ARENA = {
-  repasoP2b: { titulo: 'Repaso final del Parcial 2 · preguntas nuevas', preguntas: [
-    {"q": "Para Feyerabend, ¿qué muestra la historia real de la ciencia?", "o": ["Que no hay regla metodológica que no se haya violado alguna vez con éxito", "Que todos los científicos siguieron siempre el mismo método", "Que la ciencia avanza solo por verificación", "Que Galileo siguió estrictamente el método"], "x": "Por eso propuso el «todo vale»: ninguna regla fija garantiza el progreso."},
-    {"q": "¿Cómo llamó Feyerabend a su postura?", "o": ["Anarquismo epistemológico", "Falsacionismo", "Positivismo lógico", "Pensamiento complejo"], "x": "Defendía la proliferación de teorías y que la ciencia fuera una tradición más en una sociedad libre."},
-    {"q": "¿Qué riesgo tiene una lectura superficial de Feyerabend?", "o": ["Alimentar el relativismo extremo: creer que da igual la vacuna que el remedio milagroso", "Volver la ciencia demasiado rígida", "Prohibir la investigación cualitativa", "Eliminar la creatividad de la ciencia"], "x": "«Todo vale» no significa que cualquier opinión sea igual de buena."},
-    {"q": "Un salón demasiado ordenado no aprende y uno en caos tampoco. ¿Qué principio de Morin ilustra?", "o": ["El principio dialógico", "El principio hologramático", "La recursividad organizacional", "La reducción"], "x": "Mantiene unidos dos términos opuestos pero complementarios: orden y desorden."},
-    {"q": "«La sociedad produce a los individuos y los individuos producen la sociedad.» ¿Qué principio de Morin es?", "o": ["Recursividad organizacional", "Principio dialógico", "Principio hologramático", "Disyunción"], "x": "Los productos son, a la vez, causas de lo que los produce."},
-    {"q": "«Cada alumno lleva en sí la cultura de su comunidad.» ¿Qué principio de Morin es?", "o": ["Principio hologramático", "Principio dialógico", "Recursividad organizacional", "Abstracción"], "x": "No solo la parte está en el todo: el todo está en la parte."},
-    {"q": "Según Giddens, ¿qué es la doble hermenéutica?", "o": ["Las ciencias sociales interpretan un mundo ya interpretado por sus actores, y sus conceptos regresan y lo transforman", "Leer dos veces un texto antes de interpretarlo", "Usar dos métodos estadísticos a la vez", "Comparar dos paradigmas"], "x": "Ejemplo: cuando la palabra «bullying» entró a las escuelas, cambió cómo se viven los conflictos."},
-    {"q": "Siguiendo a Dilthey y Weber, ¿por qué las ciencias sociales no fracasan al no parecerse a la física?", "o": ["Porque su objeto, el ser humano que da sentido a sus acciones, exige métodos propios de comprensión", "Porque no buscan ningún rigor", "Porque usan los mismos experimentos que la física", "Porque no estudian hechos reales"], "x": "Distintos objetos, distintos métodos."},
-    {"q": "Bachelard: un alumno concluye que todos los perros muerden porque uno lo mordió. ¿Qué obstáculo es?", "o": ["Generalización apresurada", "Experiencia primera", "Obstáculo verbal", "Obstáculo animista"], "x": "Sacar conclusiones generales de pocos casos."},
-    {"q": "Para Bachelard, el conocimiento científico se construye…", "o": ["Contra conocimientos previos mal hechos", "Sobre una mente vacía", "Solo con la experiencia de los sentidos", "Repitiendo lo que dice el libro"], "x": "A esas barreras las llamó obstáculos epistemológicos."},
-    {"q": "Un médico ve una fractura en la radiografía y un lego solo ve manchas. ¿Qué idea de Hanson ilustra?", "o": ["Toda observación está cargada de teoría", "La observación es neutral", "El método es un algoritmo", "Solo vale lo medible"], "x": "Ambos miran lo mismo, pero no ven lo mismo."},
-    {"q": "Martínez Miguélez recupera el sentido de la palabra «método», del griego méthodos, que significa…", "o": ["Camino", "Regla", "Medida", "Verdad"], "x": "El camino depende del terreno: el método se adecua al objeto."},
-    {"q": "Desconstruir el método científico tradicional, en el sentido de Derrida, significa…", "o": ["Desarmarlo con cuidado para mostrar sus supuestos ocultos y lo que excluye", "Destruirlo y abandonar el rigor", "Aplicarlo con más pasos", "Prohibir su enseñanza"], "x": "Desconstruir no es destruir."},
-    {"q": "Para Maturana y Varela, ¿qué es conocer?", "o": ["Una actividad de todo ser vivo: todo hacer es conocer y todo conocer es hacer", "Copiar fielmente un mundo independiente", "Algo exclusivo de los científicos", "Memorizar información"], "x": "Lo que un ser vivo conoce depende de su estructura y su interacción con el medio."},
-    {"q": "¿Cuál fue el «error de Descartes» según Damasio?", "o": ["Separar la mente del cuerpo y la razón de la emoción", "Dudar de todo", "Usar demasiado la geometría", "Creer en la experiencia"], "x": "La emoción no es enemiga de la razón, sino su condición."},
-    {"q": "Para Gadamer, comprender a otro o a un texto es lograr…", "o": ["Una fusión de horizontes", "Abandonar el propio horizonte", "Una medición objetiva", "Un consenso por votación"], "x": "Ambos horizontes se amplían en el diálogo."},
-    {"q": "Para Freire, el diálogo en educación es…", "o": ["Una postura epistemológica: el educando también sabe y el conocimiento se construye entre ambos", "Una técnica para que los alumnos participen más", "Una forma de evitar los exámenes", "Una pérdida de tiempo de clase"], "x": "Exige humildad, fe en las personas, esperanza y pensamiento crítico."},
-    {"q": "Boaventura de Sousa Santos propuso la «ecología de saberes». ¿Qué plantea?", "o": ["Que el conocimiento científico dialogue con otros saberes sin jerarquías absolutas", "Que solo la ciencia es conocimiento válido", "Que hay que abandonar la ciencia", "Que los saberes locales deben desaparecer"], "x": "Diálogo entre saberes, reconociendo los límites de cada uno."},
-    {"q": "¿Por qué la milpa es un ejemplo de conocimiento local?", "o": ["El frijol aporta nitrógeno, el maíz lo sostiene y la calabaza conserva la humedad: lo sabían sin química", "Porque se aprendió en la universidad", "Porque es un saber sin ninguna utilidad práctica", "Porque nunca se ha estudiado científicamente"], "x": "Conocimiento ecológico desarrollado durante generaciones en su territorio."},
-    {"q": "Popper distinguía el contexto de descubrimiento del de…", "o": ["Justificación", "Aplicación", "Enseñanza", "Publicación"], "x": "La ciencia necesita imaginación para proponer y rigor para comprobar."},
-    {"q": "¿Cuáles son los cuatro pilares de la educación del informe Delors (1996)?", "o": ["Aprender a conocer, a hacer, a vivir juntos y a ser", "Leer, escribir, contar y pensar", "Atención, compromiso, error y consolidación", "Disyunción, reducción, abstracción y síntesis"], "x": "Junto con los siete saberes de Morin, inspiró reformas en América Latina."},
-    {"q": "¿Qué es la plasticidad cerebral?", "o": ["La capacidad del cerebro de modificar sus conexiones con la experiencia, durante toda la vida", "Que el cerebro deja de cambiar en la infancia", "Que cada recuerdo está en un lugar fijo", "Que solo usamos el 10 % del cerebro"], "x": "Consecuencia ética: nadie está condenado por su cerebro."},
-    {"q": "«Hay personas de hemisferio derecho y de hemisferio izquierdo.» Esto es…", "o": ["Un neuromito: en un cerebro sano ambos hemisferios trabajan juntos", "Evidencia sólida de la neurociencia", "Lo que demostró Sperry en personas sanas", "La base de los cuatro pilares de Dehaene"], "x": "Sperry estudió pacientes con el cuerpo calloso cortado: una condición excepcional."},
-    {"q": "El cerebro triuno de MacLean (reptiliano, límbico y neocorteza) hoy se considera…", "o": ["Una metáfora superada: emoción y razón son redes entrelazadas, no capas", "La explicación más actual del cerebro", "La base de la NEM", "Un descubrimiento de Dehaene"], "x": "La evolución no apiló cerebros."},
-    {"q": "¿Cuáles son los cuatro pilares del aprendizaje de Dehaene?", "o": ["Atención, compromiso activo, retroalimentación del error y consolidación", "Conocer, hacer, convivir y ser", "Leer, subrayar, resumir y releer", "Motivación, premio, castigo y repetición"], "x": "¿Cómo aprendemos? (2018/2019)."},
-    {"q": "Para Dehaene, el error en el aula es…", "o": ["Información: el cerebro aprende al detectar la diferencia entre lo esperado y lo ocurrido", "Un fracaso que hay que castigar", "Algo que conviene ocultar", "Señal de falta de capacidad"], "x": "Retroalimentación rápida y precisa, sin castigo."},
-    {"q": "Estudiar todo la noche antes del examen va contra…", "o": ["La práctica espaciada", "La práctica de recuperación", "El compromiso activo", "La plasticidad"], "x": "Distribuir el estudio en varias sesiones es más eficaz. ¡Ojo para el martes!"},
-    {"q": "Roediger y Karpicke (2006) mostraron que retiene más a largo plazo quien…", "o": ["Practica recordando (efecto de prueba)", "Relee el texto varias veces", "Subraya con colores", "Escucha música mientras estudia"], "x": "Por eso los juegos y el simulacro sirven más que releer."},
-  ] },
-  repasoP2: { titulo: 'Repaso del Parcial 2 · cierre del Tema 4 y Temas 5 a 7', preguntas: [
-    {"q": "Para Lakatos, ¿cuándo es progresivo un programa de investigación?", "o": ["Cuando sus ajustes permiten predecir hechos nuevos que luego se confirman", "Cuando ajusta el cinturón para explicar lo que ya sabía", "Cuando nadie lo ha refutado", "Cuando lo acepta toda la comunidad"], "x": "Si solo se justifica después, sin anticipar nada nuevo, es degenerativo."},
-    {"q": "Una maestra dice: «Todos los proyectos deben seguir exactamente los mismos pasos para ser científicos». ¿Qué autor del Tema 4 la cuestionaría con más fuerza?", "o": ["Paul Feyerabend", "Auguste Comte", "Ninguno, porque todos defendían un método único", "El Círculo de Viena"], "x": "Feyerabend sostuvo que imponer un método único empobrece el conocimiento."},
-    {"q": "¿Qué significa complexus, raíz de \"complejidad\" según Morin?", "o": ["Lo que está tejido junto", "Lo que es difícil de entender", "Lo que no tiene orden", "Lo que se divide en partes"], "x": "Un fenómeno complejo tiene elementos entrelazados de manera inseparable."},
-    {"q": "¿Qué criterios propios de rigor ha desarrollado la investigación cualitativa?", "o": ["Credibilidad, transferibilidad, consistencia y confirmabilidad", "Solo la validez estadística", "Rapidez, costo y popularidad", "Ninguno: la investigación cualitativa no tiene criterios de rigor"], "x": "No son los de la física, pero son exigentes."},
-    {"q": "¿Cómo se refleja la influencia de Morin en la Nueva Escuela Mexicana?", "o": ["En los campos formativos y los ejes articuladores que buscan superar la fragmentación", "En la desaparición de la evaluación", "En el uso exclusivo de exámenes estandarizados", "En la separación estricta de las asignaturas"], "x": "El Plan de Estudio 2022 integra saberes en torno a problemas."},
-    {"q": "¿Cuáles son las tres operaciones del paradigma de simplificación según Morin?", "o": ["Disyunción, reducción y abstracción", "Observación, hipótesis y experimentación", "Tesis, antítesis y síntesis", "Verificación, falsación y revolución"], "x": "Separar lo unido, explicar el todo por sus partes y aislar el objeto de su contexto."},
-    {"q": "¿Qué es la inercia mental?", "o": ["La tendencia a seguir pensando como siempre aunque aparezcan razones para cambiar", "La incapacidad biológica de aprender cosas nuevas", "El cansancio que produce estudiar mucho tiempo", "La velocidad con que una comunidad adopta ideas nuevas"], "x": "Martínez Miguélez la señala como uno de los mayores obstáculos para una nueva racionalidad."},
-    {"q": "Una tesista cambia sus preguntas de entrevista cuando descubre un tema inesperado. ¿Cómo se llama esto en investigación cualitativa?", "o": ["Diseño emergente", "Plagio", "Error de método", "Falsación"], "x": "El plan se ajusta conforme aparecen hallazgos."},
-    {"q": "¿Cuál es el aporte central de la neurociencia a la epistemología según el compendio?", "o": ["El cerebro no es un espejo de la realidad, sino un constructor activo de ella", "El cerebro guarda cada recuerdo en un lugar fijo, como un archivero", "El cerebro solo recibe pasivamente la información de los sentidos", "La emoción estorba siempre al razonamiento"], "x": "La percepción completa, interpreta y anticipa."},
-    {"q": "En una discusión de clase cada alumno defendió su opinión sin escuchar a los demás y ganó quien habló más fuerte. Según Habermas, ¿qué faltó?", "o": ["Que todos pudieran hablar y se impusiera el mejor argumento, no la fuerza ni la jerarquía", "Que el maestro diera la respuesta correcta desde el inicio", "Que hubiera menos participantes", "Que se votara para decidir quién tenía razón"], "x": "La situación ideal de habla sirve como criterio para evaluar los diálogos reales."},
-    {"q": "¿Qué dijo Max Planck sobre cómo triunfan las nuevas verdades científicas?", "o": ["Cuando crece una generación familiarizada con ellas", "En cuanto se publican en una revista", "Cuando las aprueba el gobierno", "Nunca llegan a triunfar"], "x": "La inercia mental también es colectiva."},
-    {"q": "Michael Polanyi resumió su idea de conocimiento tácito con la frase:", "o": ["Sabemos más de lo que podemos decir", "Solo sabemos lo que podemos demostrar", "Todo conocimiento puede escribirse en un manual", "Lo que no se dice no se sabe"], "x": "Reconocemos un rostro o andamos en bicicleta sin poder explicar cómo."},
-    {"q": "¿Cuál de estas es una característica del conocimiento ordinario o de sentido común?", "o": ["Es práctico y se transmite en la familia y la comunidad", "Siempre se pone a prueba en un laboratorio", "Se organiza en teorías explícitas", "Es universal y nunca falla"], "x": "Es práctico, compartido, poco sistemático, poco crítico y contextual."},
-    {"q": "¿Qué criticó Schön con la idea de «racionalidad técnica»?", "o": ["Que los profesionales solo aplican la teoría científica a la práctica", "El uso de computadoras en la escuela", "Que los maestros tengan vacaciones", "Que los alumnos lean mucho"], "x": "Esa visión no explica lo que hacen los buenos profesionales ante situaciones únicas."},
-    {"q": "¿Qué sostuvo Lawrence Stenhouse sobre el currículo?", "o": ["Que es una hipótesis que el maestro pone a prueba en su salón", "Que es un programa cerrado que solo se aplica", "Que debe diseñarse sin participación de los docentes", "Que no tiene relación con la investigación"], "x": "Para Stenhouse, no hay desarrollo del currículo sin desarrollo del profesor."},
-    {"q": "¿Qué ejemplos usa el compendio para ilustrar el conocimiento tácito?", "o": ["Andar en bicicleta y reconocer un rostro sin poder explicar cómo", "Resolver una ecuación", "Leer un manual", "Copiar un texto"], "x": "Polanyi (1966): sabemos más de lo que podemos decir."},
-    {"q": "¿Qué ocurre con la memoria durante el sueño?", "o": ["El cerebro reactiva y reorganiza lo aprendido, consolidándolo", "El cerebro borra todo lo aprendido durante el día", "No ocurre nada relevante para el aprendizaje", "Solo se consolidan los recuerdos emocionales negativos"], "x": "Dormir poco perjudica el aprendizaje."},
-    {"q": "Un maestro abre la clase preguntando por qué Campeche tenía murallas. ¿Por qué funciona según el tema?", "o": ["Despierta la curiosidad, y el cerebro se prepara para aprender y recordar mejor", "Porque los alumnos dejan de pensar en el tema", "Porque así se evita explicar el contenido", "Porque la curiosidad sustituye a la información"], "x": "La pregunta inicial no fue un truco motivacional: preparó el aprendizaje."},
-    {"q": "¿Qué estudió Roger Sperry, de donde surgió (mal interpretado) el mito de los hemisferios?", "o": ["Pacientes a quienes se había cortado el cuerpo calloso para tratar epilepsias graves", "Niños que aprendían a leer con música", "Estudiantes con estilos de aprendizaje distintos", "Personas que usaban solo el 10 % del cerebro"], "x": "En esas condiciones excepcionales cada hemisferio procesaba distinto, pero en un cerebro sano trabajan juntos."},
-    {"q": "Según la revisión de Dunlosky y colaboradores (2013), ¿qué técnicas de estudio tienen utilidad alta?", "o": ["La práctica de recuperación y la práctica espaciada", "Releer y subrayar", "Estudiar todo la noche anterior", "Escuchar música clásica mientras se lee"], "x": "Releer y subrayar, las más usadas, resultaron de baja utilidad."},
-    {"q": "¿Qué propuso Donald Hebb en 1949?", "o": ["Que las neuronas que se activan juntas tienden a conectarse entre sí", "Que solo usamos el 10 % del cerebro", "Que el cerebro tiene tres capas evolutivas", "Que cada recuerdo se guarda en un solo lugar"], "x": "Por eso la práctica repetida consolida un aprendizaje."},
-    {"q": "¿Qué sostuvieron Immordino-Yang y Damasio sobre la emoción en la educación?", "o": ["Que forma parte del aprendizaje: aprendemos lo que tiene significado emocional y social", "Que es un obstáculo que hay que dejar fuera del salón", "Que solo importa en el recreo", "Que no tiene relación con la memoria"], "x": "La separación entre salón para pensar y recreo para sentir es artificial."}
-  ] },
-  tema2: { titulo: 'Tema 2 · Naturaleza del conocimiento', preguntas: [
-    { q: 'El pescador de Champotón sabe en qué temporada sale el pulpo. ¿Qué tipo de conocimiento tiene?', o: ['Empírico o cotidiano', 'Científico', 'Filosófico', 'Religioso'], x: 'Práctico, útil y preciso, pero adquirido por experiencia y tradición, no sistematizado.' },
-    { q: '¿Qué tipo de conocimiento se valida por argumentación coherente?', o: ['Filosófico', 'Artístico', 'Empírico', 'Religioso'], x: 'Usa la razón y los argumentos, no los experimentos. La epistemología misma es conocimiento filosófico.' },
-    { q: 'El conjunto de comunidades, universidades, revistas y congresos es la ciencia como…', o: ['Institución', 'Producto', 'Proceso', 'Método'], x: 'Producto: los conocimientos acumulados. Proceso: la actividad de investigar. Institución: la práctica social.' },
-    { q: '¿Qué distingue a la ciencia, según la definición de trabajo del curso?', o: ['Somete sus afirmaciones a prueba y a crítica pública', 'Posee verdades eternas', 'Sigue siempre los mismos cinco pasos', 'Se hace en un laboratorio'], x: 'Lo que la distingue es que está organizada para detectar y corregir sus propios errores.' },
-    { q: 'El «método científico» de pasos fijos que se enseña en la escuela…', o: ['Es una herramienta didáctica que no describe cómo trabaja realmente la ciencia', 'Es el único método válido de todas las ciencias', 'Lo inventó Popper', 'Solo sirve en las ciencias sociales'], x: 'Un astrónomo no experimenta con galaxias ni un historiador repite la Independencia: cada ciencia adapta su método.' },
-    { q: 'En las ciencias sociales, en lugar de «objetividad» se prefiere hablar de…', o: ['Intersubjetividad', 'Provisionalidad', 'Neutralidad absoluta', 'Sistematicidad'], x: 'Que varias personas, siguiendo los mismos procedimientos, lleguen a conclusiones compatibles.' },
-    { q: '«Ninguna verdad científica es definitiva.» ¿Qué canon de cientificidad es?', o: ['Provisionalidad', 'Coherencia', 'Comunicabilidad', 'Sistematicidad'], x: 'La ciencia avanza corrigiéndose: no es una debilidad, sino su mayor fortaleza.' },
-    { q: 'Ante «está comprobado científicamente», la orientadora preguntó quién hizo el estudio, dónde se publicó y cuántos niños participaron. ¿Qué hizo?', o: ['Aplicó los cánones de cientificidad', 'Descalificó al papá', 'Aceptó la afirmación', 'Aplicó el método de Dilthey'], x: 'Una afirmación que no puede rastrearse hasta su fuente no puede evaluarse.' },
-    { q: 'Según Dilthey, las ciencias del espíritu buscan…', o: ['Comprender', 'Explicar', 'Demostrar', 'Medir'], x: 'Las ciencias de la naturaleza explican por leyes; las del espíritu comprenden desde dentro (Verstehen).' },
-    { q: 'Para Mario Bunge, la lógica y las matemáticas son ciencias…', o: ['Formales', 'Fácticas', 'Del espíritu', 'Naturales'], x: 'No estudian hechos del mundo, sino relaciones entre signos y formas.' },
-    { q: 'Las ciencias formales se validan por…', o: ['Demostración', 'Experiencia', 'Consenso', 'Revelación'], x: 'Las fácticas, en cambio, se validan por la experiencia.' },
-    { q: '¿Dónde queda la pedagogía en la clasificación de Bunge?', o: ['Ciencias fácticas sociales', 'Ciencias formales', 'Ciencias fácticas naturales', 'No es ciencia'], x: 'Junto a la sociología, la psicología, la historia, la economía y la antropología.' },
-    { q: '¿Cómo llamó Comte primero a la sociología?', o: ['Física social', 'Ciencia del espíritu', 'Pedagogía general', 'Filosofía positiva'], x: 'Para Comte, todas las ciencias debían seguir el modelo de las ciencias naturales.' },
-    { q: '¿Qué tradición impuso la expresión plural «ciencias de la educación»?', o: ['La francesa', 'La alemana', 'La inglesa', 'La estadounidense'], x: 'La alemana defendió la pedagogía como ciencia unitaria; la francesa, desde la segunda mitad del siglo XX, habló de ciencias de la educación.' },
-  ] },
-  tema4: { titulo: 'Tema 4 · Concepción contemporánea de la ciencia', preguntas: [
-    { q: 'Para el Círculo de Viena, una afirmación solo tiene sentido si…', o: ['Puede verificarse con la experiencia o es una verdad lógica', 'Puede refutarse', 'La acepta una comunidad científica', 'Tiene un núcleo duro'], x: 'Es el principio de verificación del positivismo lógico; lo demás sería un sinsentido.' },
-    { q: 'Los europeos vieron millones de cisnes blancos… hasta que encontraron cisnes negros en Australia. ¿Qué problema ilustra?', o: ['El problema de la inducción', 'La inconmensurabilidad', 'La doble hermenéutica', 'El anarquismo epistemológico'], x: 'Por muchos casos que observemos, nunca sabemos si el siguiente será igual. Ya lo había señalado Hume.' },
-    { q: 'Según Popper, una teoría es científica si…', o: ['Es falsable', 'Está verificada', 'Lo explica todo', 'La acepta la mayoría'], x: 'Debe ser posible imaginar una observación que la contradiga: es su criterio de demarcación.' },
-    { q: '«Mil cisnes blancos no prueban que todos sean blancos, pero uno negro prueba que no.» ¿Qué idea de Popper es?', o: ['La asimetría entre verificar y refutar', 'La ciencia normal', 'El cinturón protector', 'El principio hologramático'], x: 'Ningún número de observaciones verifica una teoría universal, pero una sola puede refutarla.' },
-    { q: '⚖️ Tribunal: la astrología, que cuando falla dice que «influyó otro planeta». Según Popper…', o: ['No es ciencia: nunca puede salir mal, no es falsable', 'Es ciencia, porque hace predicciones', 'Es ciencia normal', 'Es un programa progresivo'], x: 'Es su ejemplo clásico: lo que se reinterpreta para que nunca falle no es falsable.' },
-    { q: 'La predicción de Einstein que se comprobó en el eclipse de 1919 le servía a Popper como ejemplo de…', o: ['Una predicción arriesgada que podía fallar', 'Una anomalía', 'Un programa degenerativo', 'Un sinsentido'], x: 'La relatividad se exponía a ser refutada; eso, para Popper, la hacía científica.' },
-    { q: 'Para Kuhn, el periodo en que la comunidad resuelve «rompecabezas» dentro de un paradigma aceptado se llama…', o: ['Ciencia normal', 'Revolución', 'Preciencia', 'Crisis'], x: 'Los científicos no buscan refutar el paradigma, sino ampliarlo.' },
-    { q: 'El ciclo de Kuhn en orden es…', o: ['Preciencia → ciencia normal → anomalías → crisis → revolución', 'Conjetura → refutación → corroboración', 'Núcleo → cinturón → programa', 'Observación → hipótesis → ley'], x: 'Y después de la revolución empieza una nueva ciencia normal.' },
-    { q: 'El dibujo que puede verse como pato o como conejo le sirvió a Kuhn para explicar…', o: ['La inconmensurabilidad entre paradigmas', 'El problema de la inducción', 'La falsabilidad', 'El principio dialógico'], x: 'Los datos son los mismos, pero se ven de otra manera.' },
-    { q: 'Según Lakatos, las hipótesis que los investigadores deciden no poner en duda forman…', o: ['El núcleo duro', 'El cinturón protector', 'La heurística positiva', 'El paradigma'], x: 'El cinturón protector, en cambio, se ajusta cuando llegan datos contrarios.' },
-    { q: 'Un programa de investigación es progresivo cuando…', o: ['Predice hechos nuevos que luego se confirman', 'Solo explica después lo que ya pasó', 'Nunca cambia su cinturón', 'Lo apoya la mayoría'], x: 'Si solo hace ajustes para explicar a posteriori, es degenerativo.' },
-    { q: '«Todo vale» (anything goes) es la provocación de…', o: ['Paul Feyerabend', 'Karl Popper', 'Imre Lakatos', 'Rudolf Carnap'], x: 'Ninguna regla fija garantiza el progreso; no quería decir que cualquier opinión vale lo mismo.' },
-    { q: 'Morin recuerda que complexus significa…', o: ['Lo que está tejido junto', 'Lo que es difícil', 'Lo que se divide en partes', 'Lo que no se puede medir'], x: 'Un ser humano es a la vez biológico, psicológico, social, cultural e histórico.' },
-    { q: '«La sociedad produce a los individuos y los individuos producen la sociedad.» ¿Qué principio de Morin es?', o: ['Recursividad organizacional', 'Dialógico', 'Hologramático', 'Verificación'], x: 'Los productos son, a la vez, productores de aquello que los produce.' },
-    { q: 'Cuando la palabra «bullying» entró a las escuelas, cambió la manera de vivir ciertos conflictos. Es un ejemplo de…', o: ['La doble hermenéutica (Giddens)', 'El problema de la inducción', 'La ciencia normal', 'El cinturón protector'], x: 'Las ciencias sociales interpretan un mundo ya interpretado, y sus conceptos regresan a la sociedad y la transforman.' },
-  ] },
-  tema3: { titulo: 'Tema 3 · Racionalidad científica clásica', preguntas: [
-    { q: '¿Qué imagen del mundo surgió de la revolución científica de los siglos XVI y XVII?', o: ['Mecanicista: el universo como un reloj', 'Sistémica', 'Dialéctica', 'Hermenéutica'], x: 'Conocer era descomponer el todo en sus partes, medirlas y encontrar causas y efectos.' },
-    { q: '¿Quién propuso tratar «los hechos sociales como cosas»?', o: ['Durkheim', 'Weber', 'Dilthey', 'Habermas'], x: 'Normas, costumbres e instituciones existen fuera de los individuos y pueden estudiarse objetivamente.' },
-    { q: 'Los tres estadios del conocimiento (teológico, metafísico y positivo) son de…', o: ['Comte', 'Durkheim', 'Marx', 'Gadamer'], x: 'En el estadio positivo se renuncia a las causas últimas y se buscan leyes por observación.' },
-    { q: 'La sociología comprensiva y los tipos ideales son de…', o: ['Max Weber', 'Auguste Comte', 'Karl Marx', 'Ludwig von Bertalanffy'], x: 'Hay que interpretar el sentido que los actores dan a sus acciones.' },
-    { q: 'El interés emancipatorio de Habermas corresponde al paradigma…', o: ['Sociocrítico', 'Positivista', 'Interpretativo', 'Mecanicista'], x: 'Técnico → empírico-analíticas; práctico → hermenéuticas; emancipatorio → críticas.' },
-    { q: '«Entender cómo viven los docentes la reforma» es un ejemplo del paradigma…', o: ['Interpretativo', 'Positivista', 'Sociocrítico', 'Lineal'], x: 'Busca comprender significados, con entrevistas, observación o etnografía.' },
-    { q: '¿Quién propuso la Teoría General de los Sistemas?', o: ['Ludwig von Bertalanffy', 'Edgar Morin', 'René Descartes', 'Isaac Newton'], x: 'Un organismo es un sistema: el todo es más que la suma de las partes.' },
-    { q: 'El agua moja, pero ni el hidrógeno ni el oxígeno mojan por separado. Es un ejemplo de…', o: ['Propiedad emergente', 'Equifinalidad', 'Principio de identidad', 'Tercero excluido'], x: 'Cuando las partes se relacionan aparecen propiedades que no existen en ninguna por separado.' },
-    { q: 'En el caso de Kevin, ¿qué resolvió el problema?', o: ['Mirar el sistema completo: familia, empleo de la madre y escuela', 'Acumular más reportes', 'Suspenderlo una semana', 'Cambiarlo de grupo'], x: 'La solución —una vecina y un ajuste de horario— solo apareció con la mirada sistémica.' },
-    { q: '«Una afirmación es verdadera o falsa; no hay una tercera opción.» ¿Qué principio es?', o: ['Tercero excluido', 'Identidad', 'No contradicción', 'Retroalimentación'], x: 'Es uno de los tres principios de la lógica clásica de Aristóteles.' },
-    { q: '¿Quién propuso dividir cada dificultad en tantas partes como sea posible?', o: ['Descartes', 'Aristóteles', 'Galileo', 'Hegel'], x: 'Es el precepto que la ciencia clásica sumó al razonamiento lineal.' },
-    { q: '¿Para qué sí sirve el pensamiento lineal en educación?', o: ['Para planificar una secuencia didáctica e identificar prerrequisitos', 'Para entender el clima de una escuela', 'Para explicar relaciones circulares', 'Para nada'], x: 'Se queda corto ante fenómenos complejos, con causas múltiples que se influyen entre sí.' },
-  ] },
+ "sem1": {
+  "titulo": "Semana 1 · Qué es investigar y las tres rutas",
+  "preguntas": [
+   {
+    "q": "¿Qué tres características tiene la investigación, según Hernández Sampieri?",
+    "o": [
+     "Sistemática, crítica y empírica",
+     "Rápida, barata y sencilla",
+     "Opinión, intuición y gusto",
+     "Teórica, abstracta y filosófica"
+    ],
+    "x": "Sistemática porque sigue un orden, crítica porque se evalúa constantemente y empírica porque usa datos de la realidad."
+   },
+   {
+    "q": "Preguntar a cincuenta clientes qué salsa prefieren y anotar sus respuestas, ¿es investigar?",
+    "o": [
+     "Sí: hay pregunta, orden y datos de la realidad",
+     "No: solo es platicar con clientes",
+     "No: investigar solo se hace en laboratorios",
+     "Sí, pero solo si se publica"
+    ],
+    "x": "Tiene una pregunta clara, un procedimiento y datos propios."
+   },
+   {
+    "q": "¿Qué enfoque trabaja con números para medir y probar hipótesis?",
+    "o": [
+     "Cuantitativo",
+     "Cualitativo",
+     "Narrativo",
+     "Ninguno"
+    ],
+    "x": "El enfoque cuantitativo mide con números y es secuencial."
+   },
+   {
+    "q": "¿Qué enfoque busca comprender significados a profundidad con pocos casos?",
+    "o": [
+     "Cualitativo",
+     "Cuantitativo",
+     "Experimental",
+     "Estadístico"
+    ],
+    "x": "El cualitativo escucha y observa a fondo, sin buscar generalizar."
+   },
+   {
+    "q": "«¿Qué porcentaje de los clientes prefiere el picante?» ¿Qué enfoque es?",
+    "o": [
+     "Cuantitativo",
+     "Cualitativo",
+     "Mixto",
+     "Ninguno"
+    ],
+    "x": "Se responde con un número: es cuantitativo."
+   },
+   {
+    "q": "«¿Qué significa para un taquero su oficio?» ¿Qué enfoque es?",
+    "o": [
+     "Cualitativo",
+     "Cuantitativo",
+     "Experimental",
+     "Correlacional"
+    ],
+    "x": "Busca comprender un significado: es cualitativo."
+   },
+   {
+    "q": "¿Qué lógica sigue el enfoque cuantitativo?",
+    "o": [
+     "Deductiva: de lo general a lo particular",
+     "Inductiva: de lo particular a lo general",
+     "Circular y sin orden",
+     "Ninguna"
+    ],
+    "x": "Parte de teorías e hipótesis y las pone a prueba con datos."
+   },
+   {
+    "q": "¿Qué es lo propio del enfoque mixto?",
+    "o": [
+     "Integrar datos cuantitativos y cualitativos en conclusiones conjuntas",
+     "Aplicar dos cuestionarios distintos",
+     "Hacer la mitad del estudio en equipo",
+     "Usar solo entrevistas abiertas"
+    ],
+    "x": "No basta con tener dos instrumentos: hay que integrar los resultados."
+   },
+   {
+    "q": "Primero una encuesta a doscientos clientes y después entrevistas a diez para explicar los resultados. ¿Qué diseño mixto es?",
+    "o": [
+     "Explicativo secuencial",
+     "Exploratorio secuencial",
+     "Triangulación concurrente",
+     "Cualitativo puro"
+    ],
+    "x": "Primero números y luego palabras para explicarlos."
+   },
+   {
+    "q": "¿Cuál enfoque es mejor?",
+    "o": [
+     "El que responde tu pregunta",
+     "Siempre el cuantitativo",
+     "Siempre el cualitativo",
+     "Siempre el mixto"
+    ],
+    "x": "Hernández Sampieri señala que los enfoques son igualmente valiosos."
+   },
+   {
+    "q": "¿Cuántas etapas tiene la ruta cualitativa?",
+    "o": [
+     "Nueve",
+     "Diez",
+     "Cinco",
+     "Tres"
+    ],
+    "x": "La cuantitativa tiene diez; la cualitativa, nueve."
+   },
+   {
+    "q": "¿Cuál de estos NO es investigar?",
+    "o": [
+     "Copiar de una página web la definición de gastronomía",
+     "Probar tres tiempos de horneado y medir cuál da el mejor pan",
+     "Encuestar a clientes sobre el servicio",
+     "Registrar cada día cuánto arroz se tira"
+    ],
+    "x": "Copiar una definición no tiene pregunta, método ni datos propios."
+   }
+  ]
+ },
+ "sem2": {
+  "titulo": "Semana 2 · Las diez etapas, la idea y el tema delimitado",
+  "preguntas": [
+   {
+    "q": "¿Cuál es la primera etapa del proceso cuantitativo?",
+    "o": [
+     "La idea",
+     "El planteamiento del problema",
+     "La muestra",
+     "El reporte"
+    ],
+    "x": "Todo empieza con una idea, casi siempre vaga."
+   },
+   {
+    "q": "¿En qué etapa se decide a quiénes y a cuántos estudiar?",
+    "o": [
+     "Siete: la muestra",
+     "Dos: el planteamiento",
+     "Cinco: la hipótesis",
+     "Diez: el reporte"
+    ],
+    "x": "La muestra se decide en la etapa siete."
+   },
+   {
+    "q": "«Con más clientes se desperdicia menos arroz.» ¿En qué etapa se escribe algo así?",
+    "o": [
+     "Cinco: la hipótesis",
+     "Uno: la idea",
+     "Tres: la literatura",
+     "Ocho: los datos"
+    ],
+    "x": "Es una afirmación que se pondrá a prueba: una hipótesis."
+   },
+   {
+    "q": "¿Qué etapas se ven en el primer parcial?",
+    "o": [
+     "De la uno a la cuatro",
+     "De la cinco a la ocho",
+     "La nueve y la diez",
+     "Todas"
+    ],
+    "x": "Idea, planteamiento, literatura y alcance."
+   },
+   {
+    "q": "Un cliente te comenta que ya no encuentra pan de cazón como el de antes. ¿De qué fuente salió la idea?",
+    "o": [
+     "Conversación",
+     "Materiales escritos",
+     "Teorías",
+     "Intuición"
+    ],
+    "x": "Salió de una plática: conversación."
+   },
+   {
+    "q": "¿Qué hace novedosa a una idea que ya se investigó?",
+    "o": [
+     "Llevarla a otro lugar, negocio, época o población",
+     "Cambiarle el título",
+     "Hacerla más larga",
+     "Copiar el mismo estudio"
+    ],
+    "x": "Medir el desperdicio en Cancún no es lo mismo que en cocinas económicas de Campeche."
+   },
+   {
+    "q": "«La gastronomía mexicana» como tema de protocolo es…",
+    "o": [
+     "Demasiado amplio",
+     "Ya delimitado",
+     "Perfecto para un cuatrimestre",
+     "No es un tema"
+    ],
+    "x": "Hay que pasarlo por el embudo."
+   },
+   {
+    "q": "¿Cuáles son las cuatro preguntas del embudo para delimitar?",
+    "o": [
+     "Qué, con quiénes, dónde y cuándo",
+     "Quién, cómo, cuánto y por qué",
+     "Idea, tema, título y autor",
+     "Cuándo, cuánto, cuál y cómo"
+    ],
+    "x": "Con ellas el tema amplio queda delimitado."
+   },
+   {
+    "q": "«El desperdicio de arroz en cinco cocinas económicas del centro de Campeche.» ¿Qué le falta?",
+    "o": [
+     "El cuándo",
+     "El qué",
+     "El dónde",
+     "Con quiénes"
+    ],
+    "x": "No dice en qué periodo se hará."
+   },
+   {
+    "q": "¿Qué se escribe primero?",
+    "o": [
+     "El tema delimitado",
+     "El título llamativo",
+     "Las conclusiones",
+     "El índice"
+    ],
+    "x": "El título se afina al final."
+   },
+   {
+    "q": "Una idea muy interesante, pero sin permiso para entrar a las cocinas, falla en…",
+    "o": [
+     "La viabilidad",
+     "La novedad",
+     "La intriga",
+     "El título"
+    ],
+    "x": "Sin acceso, el estudio no se puede hacer."
+   },
+   {
+    "q": "«Demostrar que la cochinita campechana es la más rica del mundo» es…",
+    "o": [
+     "Todavía no investigable: es un juicio de gusto",
+     "Una buena idea",
+     "Un tema delimitado",
+     "Una hipótesis probada"
+    ],
+    "x": "Se podría volver investigable, por ejemplo, con una cata a ciegas."
+   }
+  ]
+ },
+ "sem3": {
+  "titulo": "Semana 3 · Planteamiento: objetivos, preguntas y justificación",
+  "preguntas": [
+   {
+    "q": "¿Qué es plantear el problema?",
+    "o": [
+     "Afinar y estructurar formalmente la idea de investigación",
+     "Escribir el título del trabajo",
+     "Buscar artículos en internet",
+     "Aplicar el cuestionario"
+    ],
+    "x": "Hernández Sampieri, capítulo tres."
+   },
+   {
+    "q": "¿Qué elementos lleva el planteamiento cuantitativo?",
+    "o": [
+     "Objetivos, preguntas, justificación, viabilidad y deficiencias",
+     "Título, índice y portada",
+     "Muestra, datos y análisis",
+     "Hipótesis y conclusiones"
+    ],
+    "x": "Son los cinco elementos del planteamiento."
+   },
+   {
+    "q": "¿Con qué se escribe un objetivo?",
+    "o": [
+     "Con un verbo en infinitivo",
+     "Con una pregunta",
+     "Con un adjetivo",
+     "Con un número"
+    ],
+    "x": "Determinar, describir, comparar, identificar."
+   },
+   {
+    "q": "¿Cuál objetivo está mejor escrito?",
+    "o": [
+     "Determinar el gasto promedio de los clientes de tres cafeterías del centro en enero de 2027",
+     "Conocer la comida",
+     "Hacer una encuesta bonita",
+     "Ver qué pasa en las cafeterías"
+    ],
+    "x": "Tiene verbo, qué, con quiénes, dónde y cuándo."
+   },
+   {
+    "q": "«Es conveniente porque ayudará a los dueños a reducir costos.» ¿Qué criterio de justificación es?",
+    "o": [
+     "Implicaciones prácticas",
+     "Valor teórico",
+     "Utilidad metodológica",
+     "Viabilidad"
+    ],
+    "x": "Ayuda a resolver un problema real."
+   },
+   {
+    "q": "«Dejará un formato sencillo para registrar la merma.» ¿Qué criterio es?",
+    "o": [
+     "Utilidad metodológica",
+     "Relevancia social",
+     "Valor teórico",
+     "Conveniencia"
+    ],
+    "x": "Deja una herramienta que otros pueden usar."
+   },
+   {
+    "q": "¿Qué pregunta la viabilidad?",
+    "o": [
+     "Si hay tiempo, dinero y acceso para hacer el estudio",
+     "Si el tema es bonito",
+     "Si ya existe el título",
+     "Si el maestro lo aprueba"
+    ],
+    "x": "Recursos financieros, humanos y materiales, tiempo y acceso."
+   },
+   {
+    "q": "¿Cuál pregunta de investigación se puede responder con datos?",
+    "o": [
+     "¿Qué calificación del uno al diez dan los clientes al sabor del menú del día?",
+     "¿La comida es arte?",
+     "¿Qué opino yo del servicio?",
+     "¿Por qué existe la cocina?"
+    ],
+    "x": "Tiene algo concreto que se puede medir."
+   }
+  ]
+ }
 };
 
 // ---------- ⚖️ Tribunal de la ciencia (en vivo): los casos y los veredictos vienen de data/laboratorio.json (casos, lentes).
@@ -875,28 +1123,7 @@ export const DE_DONDE_NEM = [
 ];
 
 // ---------- ⚡ Arena de repaso del Examen Final: sale del banco del Examen Final (bloque 2 y Temas 8 a 10; la primera opción es la correcta).
-ARENA.repasoFinal = { titulo: "Repaso del Examen Final · 4.5 a 7.4 y Temas 8 a 10", preguntas: [
-    {"q":"¿Por qué Feyerabend defendía la proliferación de teorías?","o":["Porque las teorías alternativas, incluso las que contradicen lo establecido, permiten ver los puntos débiles de la teoría dominante","Porque así se llega más rápido a una teoría verdadera y definitiva","Porque cada científico debe tener su propia teoría","Porque las teorías alternativas siempre son mejores que la dominante"],"x":"El pluralismo teórico sirve para criticar y poner a prueba lo establecido."},
-    {"q":"En la reunión del caso «Así lo hemos hecho siempre», ¿cuál de estas objeciones es un argumento razonable y no pura inercia?","o":["Que los grupos son numerosos y falta tiempo para revisar proyectos","Que a quien lo dice lo evaluaron así y salió bien","Que siempre se ha hecho de esta manera","Que los papás quieren ver un número"],"x":"El compendio distingue argumentos razonables (tiempo, grupos numerosos) de los que son pura inercia."},
-    {"q":"¿Qué distingue la desconstrucción del método, en el sentido que usa el compendio, de un simple rechazo de la ciencia?","o":["Que desarma los supuestos del método para entender mejor el rigor, sin abandonarlo","Que propone sustituir el método por la intuición personal del investigador","Que considera que toda observación es neutral si se hace con cuidado","Que reduce la investigación válida a lo que puede medirse"],"x":"Desconstruir (Derrida) no es destruir: es mostrar supuestos ocultos, tensiones y exclusiones."},
-    {"q":"¿Qué consecuencia tiene para la formación científica la idea de conocimiento tácito de Polanyi?","o":["Que no puede hacerse solo con libros: requiere aprender junto a un maestro, como en los talleres artesanales","Que basta con memorizar los manuales","Que la ciencia no necesita formación","Que solo se aprende de forma autodidacta"],"x":"El experto \"ve\" en sus datos lo que el principiante no ve."},
-    {"q":"En la milpa, ¿qué función cumple la calabaza?","o":["Cubre el suelo, conserva la humedad y limita la maleza","Aporta nitrógeno al suelo","Sirve de soporte para que el frijol trepe","Atrae a los polinizadores del maíz"],"x":"El frijol aporta nitrógeno; el maíz sirve de soporte; la calabaza cubre el suelo."},
-    {"q":"¿Qué consecuencia pedagógica y ética tiene la plasticidad cerebral?","o":["Nadie está condenado por su cerebro: las capacidades se desarrollan con experiencia y enseñanza adecuadas","La plasticidad solo existe en la infancia, por eso lo que no se aprende entonces ya no se recupera","Como la plasticidad es mayor en la infancia, la escuela debe concentrar los contenidos difíciles en preescolar","Como el cerebro cambia todo el tiempo, lo aprendido no se consolida y hay que repetirlo cada día"],"x":"La plasticidad dura toda la vida, aunque es mayor en la infancia."},
-    {"q":"¿Cuál era la base epistemológica del modelo de rasgos y factores?","o":["Positivista: rasgos estables y medibles, evaluados con instrumentos estandarizados","Sociocrítica: analizar las barreras y desigualdades que limitan la elección","Constructivista: la carrera como una historia que la persona va escribiendo","Interpretativa: comprender los significados que la persona da a su historia"],"x":"El modelo de Parsons buscaba la correspondencia entre rasgos medibles y requisitos de una ocupación."},
-    {"q":"Según el compendio, ¿cuál es la principal limitación del modelo clínico o de counseling?","o":["Llega a pocas personas y suele actuar cuando el problema ya existe","No permite entrevistas individuales","Se dirige solo a grupos y no a personas","Obliga a los docentes a intervenir en lugar del orientador"],"x":"Por eso surgieron los modelos de programas y de consulta."},
-    {"q":"¿Cuál de estos cambios en el papel del psicopedagogo NO corresponde al nuevo paradigma?","o":["Pasar de apoyar dentro del aula a atender al alumno fuera, en un espacio especializado","Pasar de etiquetar a identificar barreras y diseñar ajustes","Pasar de especialista que diagnostica a colaborador de docentes y familias","Pasar de trabajar con el alumno aislado a trabajar con el sistema escolar"],"x":"El cambio va al revés: de intervenir fuera del aula a apoyar dentro de ella."},
-    {"q":"¿Qué cambio epistemológico vivió la orientación vocacional?","o":["Del diagnóstico de rasgos para predecir una ocupación al acompañamiento del proyecto de vida","De la orientación grupal en la escuela a la atención exclusiva en consultorios","Del acompañamiento del proyecto de vida al diagnóstico de rasgos estables","De la entrevista clínica individual a la aplicación masiva de tests estandarizados"],"x":"Las personas cambian y el mundo del trabajo es inestable."},
-    {"q":"En la Nueva Escuela Mexicana, ¿con qué campo formativo se vincula el acompañamiento de los alumnos y su proyecto de vida?","o":["De lo humano y lo comunitario","Ética, naturaleza y sociedades","Lenguajes","Saberes y pensamiento científico"],"x":"Formar personas capaces de construir su proyecto de vida en relación con su comunidad (SEP, 2022)."},
-    {"q":"¿Cuál era la preocupación de fondo, de carácter epistemológico, de Van Rensselaer Potter al proponer la bioética?","o":["Que el conocimiento científico crecía más rápido que la reflexión sobre su uso","Que las decisiones sobre la vida debían quedar en manos de los científicos","Que la biología debía ocupar el lugar de la filosofía moral","Que la ética médica frenaba la investigación con nuevas tecnologías"],"x":"Potter (1971) la concibió como puente entre la ciencia y los valores."},
-    {"q":"¿Por qué el desarrollo sustentable es un problema \"complejo\" en el sentido de Morin?","o":["Porque sus dimensiones ambiental, social y económica están entrelazadas","Porque cada país lo define de manera distinta en sus leyes","Porque requiere modelos matemáticos que solo manejan los especialistas","Porque depende sobre todo de una causa ambiental que es difícil medir"],"x":"Una solución técnica a un problema ambiental puede generar problemas sociales."},
-    {"q":"Según Bowles y Gintis, ¿cómo reproduce la escuela las desigualdades?","o":["Por la correspondencia entre las relaciones sociales de la escuela y las del trabajo","Por el capital cultural que los alumnos privilegiados traen de casa","Por la inversión desigual en capital humano entre familias","Por la falta de libertades reales para elegir qué estudiar"],"x":"El capital cultural es la tesis de Bourdieu y Passeron, no la de Bowles y Gintis."},
-    {"q":"Además del software educativo, ¿a qué se refería el subtema de «programas computacionales» en el contexto de la epistemología de los noventa?","o":["A los programas de análisis de datos, sobre todo los de datos cualitativos","A los programas de diseño para elaborar materiales didácticos","A los sistemas de gestión escolar para registrar calificaciones","A las plataformas de aprendizaje en línea y sus foros"],"x":"Martínez Miguélez discutió si cambiaban la naturaleza de la interpretación o solo la facilitaban."},
-    {"q":"En el caso de la practicante que publicó fotos de los niños, ¿por qué el problema era más grave que un simple descuido de permisos?","o":["Porque algunos niños podían estar en riesgo y su ubicación no debía hacerse pública","Porque la escuela no había firmado un convenio de uso de imagen con la practicante","Porque las fotos mostraban las instalaciones de la escuela sin permiso","Porque publicó las fotos antes de terminar su informe de prácticas"],"x":"La bioética empieza en lo cotidiano."},
-    {"q":"¿Cuál de los siguientes NO es un campo formativo de la NEM?","o":["Matemáticas y tecnología","Lenguajes","Ética, naturaleza y sociedades","De lo humano y lo comunitario"],"x":"Los cuatro campos son Lenguajes; Saberes y pensamiento científico; Ética, naturaleza y sociedades; y De lo humano y lo comunitario."},
-    {"q":"¿Qué autor sustenta la idea de que el programa analítico convierte al docente en investigador de su contexto?","o":["Lawrence Stenhouse, con el currículo como hipótesis a poner a prueba","Auguste Comte, con la ley de los tres estadios","Frank Parsons, con el modelo de rasgos y factores","B. F. Skinner, con las máquinas de enseñar"],"x":"También se relacionan Elliott, Carr y Kemmis, y Schön."},
-    {"q":"¿Por qué algunos críticos señalan que es difícil saber si la NEM mejora los aprendizajes?","o":["Porque se requiere evidencia sistemática y cambiaron los instrumentos de medición","Porque la reforma lleva muy poco tiempo y aún no hay ningún dato","Porque los aprendizajes comunitarios no pueden estudiarse con método científico","Porque la NEM evalúa solo de forma cualitativa y eso no permite comparar"],"x":"Evaluar una reforma exige evidencia sistemática."},
-    {"q":"Según el Tema 10, ¿qué se espera del alumno frente a la respuesta posible a la pregunta guía?","o":["Que argumente su propia posición con autores y ejemplos, aunque no coincida con ella","Que la rechace y proponga una propia para demostrar pensamiento crítico","Que la contraste con la NEM y elija la que mejor se adapte","Que la adopte como la conclusión del curso y la defienda en su ensayo"],"x":"Puedes estar de acuerdo, matizarla o rechazarla, pero argumentando."},
-] };
+
 
 // ============================================ Métodos de la investigación aplicado a la gastronomía · semana 1
 export const ES_INV_OP = [['S', 'Ya es investigar', '#3F7A4F'], ['N', 'Todavía no', '#C0503F']];
