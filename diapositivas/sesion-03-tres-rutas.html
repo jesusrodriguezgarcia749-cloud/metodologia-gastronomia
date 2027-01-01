@@ -47,7 +47,7 @@ const PRESENTACION = {
         "Construir en equipo el **cuadro comparativo de las tres rutas**."
       ],
       pasoAPaso: true,
-      minutos: "6-8" },
+      minutos: "6-7" },
 
     { tipo: "repaso",
       titulo: "¿Qué recuerdas de ayer?",
@@ -56,7 +56,14 @@ const PRESENTACION = {
         { pregunta: "¿Qué enfoque plantea hipótesis antes y las pone a prueba?", respuesta: "**El cuantitativo.**" },
         { pregunta: "¿Qué enfoque puede ajustar sus preguntas durante el estudio?", respuesta: "**El cualitativo:** es flexible." }
       ],
-      minutos: "8-11" },
+      minutos: "7-10" },
+
+    { tipo: "pregunta",
+      pregunta: "Una encuesta dice que al setenta por ciento de los clientes no le gusta un platillo. ¿Ya sabes por qué?",
+      respuesta: "**No.** Los números te dicen **cuánto**, pero no **por qué**. Para eso tendrías que **escuchar** a los clientes. Cuando necesitas las dos cosas, aparece una **tercera ruta**.",
+      evaluacion: "Participación",
+      notas: "Pregunta de arranque del compendio, apartado uno punto uno punto uno.",
+      minutos: "10-12" },
 
     { tipo: "diagramaPasos",
       titulo: "El mapa de las tres rutas",
@@ -70,7 +77,22 @@ const PRESENTACION = {
         { num: "4", titulo: "Lo propio del mixto: integrar", color: "#A8541F",
           pregunta: "Encuestas a 200 clientes y entrevistas a diez. ¿Qué te falta para que sea un estudio mixto?",
           respuesta: "**Integrar:** unir los porcentajes con lo que dijeron en las entrevistas para sacar **conclusiones conjuntas**. Si solo los pones uno junto al otro, no es mixto." }
-      ] },
+      ],
+      minutos: "12-20" },
+
+    { tipo: "tabla",
+      titulo: "La ruta cualitativa: nueve etapas",
+      columnas: ["Etapa", "Qué pasa"],
+      filas: [
+        ["**1 a 2.** Idea y planteamiento", "Surge el tema y se plantea una pregunta abierta"],
+        ["**3.** Inmersión inicial en el campo", "Te acercas al lugar y a las personas antes de decidir todo"],
+        ["**4 a 5.** Diseño y muestra inicial", "Decides cómo estudiarás y a quiénes escucharás primero"],
+        ["**6 a 7.** Recolección y análisis", "Van **al mismo tiempo**: lo que encuentras cambia lo que preguntas"],
+        ["**8 a 9.** Interpretación y reporte", "Das sentido a lo encontrado y lo comunicas"]
+      ],
+      pasoAPaso: true,
+      notas: "Hernández Sampieri et al. (2014), figura 1.3. La revisión de la literatura acompaña todo el proceso cualitativo.",
+      minutos: "20-22" },
 
     { tipo: "tablaPasos",
       titulo: "Las diferencias, una por una",
@@ -85,8 +107,32 @@ const PRESENTACION = {
         ["**Análisis**", "Estadístico", "Categorías y temas", "Integración"]
       ],
       pie: "Antes de cada clic: **¿qué crees que dice cada columna?**",
-      minutos: "25-35",
+      minutos: "22-27",
       notas: "Hernández Sampieri et al. (2014), tabla 1.1, páginas 10 a 14, y capítulo 17 para la columna mixta." },
+
+    { tipo: "tema",
+      titulo: "No son contrarios en todo",
+      puntos: [
+        "Los dos enfoques **parten de una idea**.",
+        "Los dos **revisan lo que ya se sabe** del tema.",
+        "Los dos **recogen datos** de la realidad y **los analizan**.",
+        "La diferencia está en **cómo** lo hacen."
+      ],
+      pasoAPaso: true,
+      minutos: "27-28" },
+
+    { tipo: "tema",
+      etiqueta: "Complemento del docente",
+      titulo: "¿Qué es el enfoque mixto?",
+      imagen: "img/metodo/04-mixto.jpg",
+      puntos: [
+        "**Recolecta, analiza y vincula** datos cuantitativos y cualitativos **en un mismo estudio** (Hernández Sampieri et al., 2014, cap. 17).",
+        "Lo que lo hace mixto **no es tener dos instrumentos**.",
+        "Es **integrar** los resultados para sacar **conclusiones conjuntas**."
+      ],
+      pasoAPaso: true,
+      mascota: { accion: "asomar", texto: "La palabra clave del mixto: <b>integrar</b>." },
+      minutos: "28-30" },
 
     { tipo: "observa",
       titulo: "¿Cuándo conviene el mixto?",
@@ -99,14 +145,67 @@ const PRESENTACION = {
         "Cuesta **más tiempo y más trabajo**: piénsalo bien antes de elegirlo."
       ],
       pasoAPaso: true,
-      minutos: "35-42",
+      minutos: "30-33",
       notas: "Capítulo 17, páginas 536 a 539: por qué y cuándo usar métodos mixtos. Recuerda: la institución sugiere el cuantitativo; ellos deciden su ruta en el protocolo." },
+
+    { tipo: "tabla",
+      titulo: "Tres diseños mixtos básicos",
+      columnas: ["Diseño", "Cómo funciona", "Ejemplo en gastronomía"],
+      filas: [
+        ["**Explicativo secuencial**", "Primero números, luego palabras para explicarlos", "Encuesta a doscientos clientes y después entrevistas a diez"],
+        ["**Exploratorio secuencial**", "Primero palabras, luego números para medir", "Grupos de enfoque y, con lo que dijeron, un cuestionario para trescientas personas"],
+        ["**Triangulación concurrente**", "Los dos al mismo tiempo, y se comparan", "Ventas del mes y entrevistas a meseros, comparadas al final"]
+      ],
+      pasoAPaso: true,
+      notas: "Hernández Sampieri et al. (2014), páginas 551 a 567. Para empezar basta con estos tres.",
+      minutos: "33-36" },
+
+    { tipo: "pregunta",
+      pregunta: "Primero entrevistas a cocineras sobre qué valoran del relleno negro. Con eso haces un cuestionario para doscientos comensales. ¿Qué diseño es?",
+      respuesta: "**Exploratorio secuencial:** primero cualitativo para explorar, luego cuantitativo para medir.",
+      evaluacion: "Participación",
+      minutos: "36-37" },
+
+    { tipo: "pregunta",
+      pregunta: "Las ventas de postres bajaron un treinta por ciento. Después entrevistas a ocho clientes para entender por qué. ¿Qué diseño es?",
+      respuesta: "**Explicativo secuencial:** los números dicen qué pasó; las entrevistas explican por qué.",
+      evaluacion: "Participación",
+      minutos: "37-38" },
+
+    { tipo: "pregunta",
+      pregunta: "En la misma semana cuentas cuántos platillos regresan a la cocina y observas cómo trabajan los cocineros. Al final comparas. ¿Qué diseño es?",
+      respuesta: "**Triangulación concurrente:** los dos al mismo tiempo, y se comparan al final.",
+      evaluacion: "Participación",
+      minutos: "38-39" },
+
+    { tipo: "tema",
+      titulo: "Ventajas y retos del mixto",
+      puntos: [
+        "**Ventaja:** da una visión **más completa** y compensa las debilidades de cada enfoque.",
+        "**Reto:** exige **más tiempo** y **más trabajo**.",
+        "**Reto:** hay que **dominar los dos** enfoques.",
+        "**Error común:** elegirlo «porque suena más completo», sin que tu pregunta lo necesite."
+      ],
+      pasoAPaso: true,
+      minutos: "39-41" },
+
+    { tipo: "tablaPasos",
+      titulo: "Un mismo tema por las tres rutas",
+      revelar: "fila",
+      columnas: ["", "Las paleterías de Campeche"],
+      filas: [
+        ["**Cuantitativa**", "¿Qué sabores se venden más en verano y en qué porcentaje?"],
+        ["**Cualitativa**", "¿Qué significa para un paletero tradicional su oficio?"],
+        ["**Mixta**", "Se miden los sabores más vendidos y se entrevista a paleteros para entender por qué esos sabores, y se integran las dos respuestas"]
+      ],
+      pie: "Antes de cada clic: **¿cómo lo preguntarías tú?**",
+      minutos: "41-44" },
 
     { tipo: "video",
       titulo: "Las tres rutas en un video",
       youtube: "https://www.youtube.com/watch?v=XpODjddaAqg",
       pie: "Enfoque cualitativo, cuantitativo y mixto (Facultad de Estudios a Distancia, Universidad Militar Nueva Granada). Fíjate qué dice del enfoque mixto.",
-      minutos: "42-52",
+      minutos: "44-52",
       notas: "Video recomendado por la Universidad Abierta y a Distancia de México para este tema. Si no carga, usa el enlace para abrirlo en YouTube." },
 
     { tipo: "pausa",
@@ -115,10 +214,22 @@ const PRESENTACION = {
       texto: "De pie, en tu lugar. Cuando diga **cuantitativa**, cuenta en voz baja del uno al cinco tocándote los dedos. Cuando diga **cualitativa**, cierra los ojos y respira hondo. Cuando diga **mixta**, haz las dos cosas. ¡Listos!",
       minutos: "52-54" },
 
+    { tipo: "tema",
+      etiqueta: "Antes de empezar",
+      titulo: "Cómo llenar bien el cuadro",
+      puntos: [
+        "Escribe **con tus palabras**: no copies el compendio.",
+        "Los **ejemplos guía** usan otro tema para que veas qué se pide. **No los copies.**",
+        "En la fila de ejemplo, usa **un tema de gastronomía** distinto para cada ruta.",
+        "La fila **🔎 Investiga** pide un estudio real, con su referencia: busquen en **Redalyc**, **SciELO** o **Dialnet**."
+      ],
+      pasoAPaso: true,
+      minutos: "54-56" },
+
     { tipo: "plataforma",
       etiqueta: "Tarea en equipo en la plataforma", tipoAct: "Tarea · con calificación",
       titulo: "Cuadro de las tres rutas",
-      cronometro: 40,
+      cronometro: 35,
       enlace: "../tareas.html#tres-rutas", textoEnlace: "Tareas → Cuadro de las tres rutas",
       pasos: [
         "Formen **equipos de tres o cuatro**. Cada quien entra desde su celular a **Tareas → Cuadro de las tres rutas**.",
@@ -128,16 +239,44 @@ const PRESENTACION = {
         "Al terminar, **Enviar al maestro**. Se cierra hoy a las **once cincuenta y nueve de la noche**."
       ],
       pasoAPaso: true,
-      minutos: "54-95", evaluacion: "Tareas (cuadro comparativo)",
+      minutos: "56-91", evaluacion: "Tareas (cuadro comparativo)",
       notas: "Antes de clase: Panel → Equipos, arma los equipos o deja que los formen. Mientras trabajan, mira el Monitor en vivo. Para la fila Investiga, recomiéndales Redalyc, SciELO y Dialnet." },
 
+    { tipo: "ruleta",
+      titulo: "¿Quién comparte su ejemplo mixto?",
+      pregunta: "Quien salga lee el ejemplo mixto de su equipo.",
+      notas: "Gira tres o cuatro veces. Para cada ejemplo, el grupo revisa: ¿integra de verdad los números y las palabras?",
+      minutos: "91-92" },
+
+    { tipo: "pregunta",
+      pregunta: "En los ejemplos que escuchamos: ¿de verdad integran, o solo ponen una encuesta junto a unas entrevistas?",
+      respuesta: "Si al final **unen los dos resultados** para sacar **una conclusión**, es mixto. Si los presentan **por separado**, todavía no.",
+      evaluacion: "Participación",
+      minutos: "92-96" },
 
     { tipo: "encuesta",
       id: "s3-ruta-proyecto",
       pregunta: "Hoy por hoy, ¿qué ruta te llama más para tu proyecto?",
       opciones: ["Cuantitativa", "Cualitativa", "Mixta", "Todavía no sé"],
-      minutos: "95-97",
+      minutos: "96-98",
       notas: "Recuerda: la institución sugiere la cuantitativa, pero ellos deciden. Esta encuesta solo es para ver cómo va pensando el grupo." },
+
+    { tipo: "pregunta",
+      pregunta: "Entonces, ¿cuál ruta es la mejor?",
+      respuesta: "**Ninguna es mejor que otra.** La mejor es la que responde **tu pregunta** (Hernández Sampieri et al., 2014, p. 15). El programa del ITES sugiere la cuantitativa; tú decidirás tu ruta en tu protocolo.",
+      minutos: "98-100",
+      evaluacion: "Participación" },
+
+    { tipo: "tema",
+      etiqueta: "Tu protocolo",
+      titulo: "¿Por qué el ITES sugiere la cuantitativa?",
+      puntos: [
+        "Da **datos precisos para decidir**: cuánto producir, a qué precio vender, qué platillo promover.",
+        "Su proceso es **secuencial**: «Mi protocolo» sigue sus **diez etapas**.",
+        "Tú decides tu ruta. Si eliges otra, la **justificas** en el primer paso de tu protocolo."
+      ],
+      pasoAPaso: true,
+      minutos: "100-101" },
 
     { tipo: "plataforma",
       etiqueta: "Juego en la plataforma", tipoAct: "Práctica · sin calificación",
@@ -149,46 +288,40 @@ const PRESENTACION = {
         "¿Cuantitativa, cualitativa o mixta? Lee la explicación."
       ],
       pasoAPaso: true,
-      minutos: "95-105", evaluacion: "Formativo",
-      notas: "Comprueba el objetivo de la sesión. Los diseños mixtos son los que más fallan: retómalos en el juego de inicio del lunes." },
+      minutos: "101-110", evaluacion: "Formativo",
+      notas: "Tiempo flexible: si vas adelantado, dales hasta quince minutos; si vas atrasado, basta con cinco. Comprueba el objetivo de la sesión. Los diseños mixtos son los que más fallan: retómalos en el juego de inicio del lunes." },
 
-
-    { tipo: "ruleta",
-      titulo: "¿Quién nos explica la diferencia?",
-      pregunta: "Quien salga explica con un ejemplo de cocina la diferencia entre dos rutas.",
-      minutos: "110-111" },
-
-    { tipo: "pregunta",
-      pregunta: "Entonces, ¿cuál ruta es la mejor?",
-      respuesta: "**Ninguna es mejor que otra.** La mejor es la que responde **tu pregunta** (Hernández Sampieri et al., 2014, p. 15). El programa del ITES sugiere la cuantitativa; tú decidirás tu ruta en tu protocolo.",
-      mascota: { accion: "asomar", texto: "Sampieri dice: <b>ningún enfoque es mejor que otro</b>. El mejor es el que responde tu pregunta." },
-      minutos: "105-110",
-      evaluacion: "Participación" },
-
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [
+        { pregunta: "¿Cuántas etapas tiene la ruta cuantitativa? ¿Y la cualitativa?", respuesta: "**Diez** y **nueve**." },
+        { pregunta: "¿Qué es lo propio del enfoque mixto?", respuesta: "**Integrar** los dos tipos de datos en conclusiones conjuntas." },
+        { pregunta: "¿Qué ruta es la mejor?", respuesta: "**La que responde tu pregunta.**" }
+      ],
+      minutos: "110-112" },
 
     { tipo: "viajeMapa",
       titulo: "El lunes empezamos el camino",
       etapa: 1,
       texto: "Arrancamos por la **etapa uno: la idea**. Piensa desde ya qué tema de gastronomía te gustaría investigar.",
-      minutos: "113-114",
-      mascota: { accion: "asomar", lado: "der", texto: "¡Aquí empieza tu <b>proyecto</b>!" } },
+      minutos: "112-113" },
 
     { tipo: "palabrasHoy",
       titulo: "Palabras de hoy",
       pasoAPaso: false,
       notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
       terminos: ["Enfoque mixto", "Integración", "Inmersión en el campo", "Muestra", "Población", "Generalizar"],
-      minutos: "110-114" },
+      minutos: "113-116" },
 
     { tipo: "cierre",
       evidencia: "Cuadro comparativo de las tres rutas, en equipo.",
       materiales: "Aula Virtual, celular o computadora.",
       proxima: "**Lunes 11:** la investigación social cuantitativa y sus diez etapas. Repasa el mapa de las tres rutas. Tiempo estimado: treinta minutos.",
       mascota: { accion: "celebrar", texto: "¡Ya conoces las <b>tres rutas</b>! El lunes empezamos el camino." },
-      minutos: "114-120" }
+      minutos: "116-120" }
   ]
 };
 </script>
-<script src="motor.js?v=2026123106"></script>
+<script src="motor.js?v=2026123107"></script>
 </body>
 </html>
