@@ -85,6 +85,8 @@ async function renderHoy() {
 }
 
 // ------------------------------------------------------------- CALENDARIO
+const tiempoTexto = m => { const h = Math.floor(m / 60), r = m % 60; return h ? (r ? `${h} h ${r} min` : (h === 1 ? '1 hora' : `${h} horas`)) : `${r} minutos`; };
+
 // Etiquetas: lo que pide el programa del ITES y lo que agrega el docente.
 function etiquetasPrograma(it) {
   const partes = [];
@@ -129,7 +131,7 @@ async function renderCalendario() {
         ${it.subtemas.length ? linksSubtemas(it.subtemas) : ''}
         <details><summary>Ver el plan de la sesión</summary>
           <h4>En clase</h4><ul>${it.docente.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-          <h4>Trabajo independiente</h4><ul>${it.independiente.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+          <h4>Trabajo independiente${it.minIndep ? ` · tiempo estimado: ${tiempoTexto(it.minIndep)}` : ''}</h4><ul>${it.independiente.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
           ${it.proyecto.length ? `<h4>Proyecto · ${esc(curso.proyecto.nombre)}</h4><ul>${it.proyecto.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
           <h4>Se evalúa</h4><ul>${it.evaluacion.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
         </details>`;

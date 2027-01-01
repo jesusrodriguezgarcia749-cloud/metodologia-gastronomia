@@ -27,7 +27,8 @@
    "ites": [],
    "complemento": [],
    "sampieri": "",
-   "objetivo": "Conocer cómo se trabajará el curso y reconocer lo que ya sé sobre investigación."
+   "objetivo": "Conocer cómo se trabajará el curso y reconocer lo que ya sé sobre investigación.",
+   "minIndep": 20
   },
   {
    "n": 2,
@@ -57,7 +58,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 1, páginas 2 a 9",
-   "objetivo": "Definir qué es la investigación e identificar las características de los enfoques cuantitativo y cualitativo."
+   "objetivo": "Definir qué es la investigación e identificar las características de los enfoques cuantitativo y cualitativo.",
+   "minIndep": 45
   },
   {
    "n": 3,
@@ -89,7 +91,8 @@
     "Enfoque mixto"
    ],
    "sampieri": "Capítulo 1, páginas 10 a 17; capítulo 17, páginas 534 a 539",
-   "objetivo": "Comparar los tres enfoques y reconocer cuándo conviene cada uno."
+   "objetivo": "Comparar los tres enfoques y reconocer cuándo conviene cada uno.",
+   "minIndep": 30
   },
   {
    "n": 4,
@@ -119,7 +122,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 1, páginas 4 a 6",
-   "objetivo": "Explicar qué es la investigación social cuantitativa y ubicar sus diez etapas."
+   "objetivo": "Explicar qué es la investigación social cuantitativa y ubicar sus diez etapas.",
+   "minIndep": 30
   },
   {
    "n": 5,
@@ -151,7 +155,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 2, páginas 22 a 31",
-   "objetivo": "Generar ideas de investigación a partir de fuentes confiables y reconocer cuándo una idea es vaga."
+   "objetivo": "Generar ideas de investigación a partir de fuentes confiables y reconocer cuándo una idea es vaga.",
+   "minIndep": 60
   },
   {
    "n": 6,
@@ -183,7 +188,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 2, páginas 24 a 29; capítulo 3, página 47",
-   "objetivo": "Delimitar un tema de investigación en qué, quiénes, dónde y cuándo."
+   "objetivo": "Delimitar un tema de investigación en qué, quiénes, dónde y cuándo.",
+   "minIndep": 60
   },
   {
    "n": 7,
@@ -215,7 +221,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 3, páginas 34 a 38",
-   "objetivo": "Identificar los elementos del planteamiento y redactar objetivos con verbos adecuados."
+   "objetivo": "Identificar los elementos del planteamiento y redactar objetivos con verbos adecuados.",
+   "minIndep": 60
   },
   {
    "n": 8,
@@ -247,7 +254,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 3, páginas 38 a 43",
-   "objetivo": "Formular preguntas de investigación y justificar un estudio por su conveniencia, relevancia y viabilidad."
+   "objetivo": "Formular preguntas de investigación y justificar un estudio por su conveniencia, relevancia y viabilidad.",
+   "minIndep": 60
   },
   {
    "n": 9,
@@ -279,7 +287,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 3, páginas 43 a 52",
-   "objetivo": "Redactar el planteamiento completo del protocolo evitando los errores más frecuentes."
+   "objetivo": "Redactar el planteamiento completo del protocolo evitando los errores más frecuentes.",
+   "minIndep": 75
   },
   {
    "n": 10,
@@ -311,7 +320,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 4, páginas 58 a 68",
-   "objetivo": "Explicar las funciones del marco teórico y distinguir fuentes confiables de fuentes basura."
+   "objetivo": "Explicar las funciones del marco teórico y distinguir fuentes confiables de fuentes basura.",
+   "minIndep": 75
   },
   {
    "n": 11,
@@ -343,7 +353,8 @@
     "Citas y referencias en formato APA"
    ],
    "sampieri": "Capítulo 4, páginas 61 a 74",
-   "objetivo": "Extraer información de las fuentes y citarla correctamente en formato APA."
+   "objetivo": "Extraer información de las fuentes y citarla correctamente en formato APA.",
+   "minIndep": 90
   },
   {
    "n": 12,
@@ -375,7 +386,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 4, páginas 76 a 83",
-   "objetivo": "Organizar el marco teórico con el método de índices y redactar sus primeros apartados."
+   "objetivo": "Organizar el marco teórico con el método de índices y redactar sus primeros apartados.",
+   "minIndep": 120
   },
   {
    "n": 13,
@@ -405,7 +417,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 5, páginas 88 a 92",
-   "objetivo": "Distinguir los estudios de alcance exploratorio y descriptivo."
+   "objetivo": "Distinguir los estudios de alcance exploratorio y descriptivo.",
+   "minIndep": 45
   },
   {
    "n": 14,
@@ -437,7 +450,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 5, páginas 93 a 99",
-   "objetivo": "Distinguir los estudios correlacionales y explicativos y elegir el alcance de mi estudio."
+   "objetivo": "Distinguir los estudios correlacionales y explicativos y elegir el alcance de mi estudio.",
+   "minIndep": 60
   },
   {
    "n": 15,
@@ -467,7 +481,8 @@
     "Inicio del proceso cualitativo"
    ],
    "sampieri": "Capítulo 12, páginas 356 a 376",
-   "objetivo": "Comparar cómo cambian el planteamiento y la revisión de la literatura en el enfoque cualitativo."
+   "objetivo": "Comparar cómo cambian el planteamiento y la revisión de la literatura en el enfoque cualitativo.",
+   "minIndep": 45
   },
   {
    "n": 16,
@@ -495,7 +510,8 @@
    "ites": [],
    "complemento": [],
    "sampieri": "",
-   "objetivo": "Integrar lo aprendido de los enfoques y las etapas uno a cuatro."
+   "objetivo": "Integrar lo aprendido de los enfoques y las etapas uno a cuatro.",
+   "minIndep": 90
   },
   {
    "n": 17,
@@ -518,7 +534,8 @@
    "ites": [],
    "complemento": [],
    "sampieri": "",
-   "objetivo": "Resolver dudas del examen y del avance del protocolo."
+   "objetivo": "Resolver dudas del examen y del avance del protocolo.",
+   "minIndep": 60
   },
   {
    "n": 18,
@@ -541,7 +558,8 @@
    "ites": [],
    "complemento": [],
    "sampieri": "",
-   "objetivo": "Demostrar lo aprendido en el primer parcial."
+   "objetivo": "Demostrar lo aprendido en el primer parcial.",
+   "minIndep": 0
   },
   {
    "n": 19,
@@ -567,7 +585,8 @@
    "ites": [],
    "complemento": [],
    "sampieri": "",
-   "objetivo": "Revisar los errores del examen y ajustar el protocolo."
+   "objetivo": "Revisar los errores del examen y ajustar el protocolo.",
+   "minIndep": 45
   },
   {
    "n": 20,
@@ -597,7 +616,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 11, página 349",
-   "objetivo": "Explicar la utilidad del método cuantitativo y las partes de una propuesta de investigación."
+   "objetivo": "Explicar la utilidad del método cuantitativo y las partes de una propuesta de investigación.",
+   "minIndep": 45
   },
   {
    "n": 21,
@@ -629,7 +649,8 @@
     "Hipótesis y variables"
    ],
    "sampieri": "Capítulo 6, páginas 102 a 110",
-   "objetivo": "Definir qué es una hipótesis y una variable, y reconocer los tipos de hipótesis de investigación."
+   "objetivo": "Definir qué es una hipótesis y una variable, y reconocer los tipos de hipótesis de investigación.",
+   "minIndep": 60
   },
   {
    "n": 22,
@@ -661,7 +682,8 @@
     "Hipótesis y variables"
    ],
    "sampieri": "Capítulo 6, páginas 114 a 122; capítulo 12, página 365",
-   "objetivo": "Formular hipótesis y definir las variables en forma conceptual y operacional; comparar con el enfoque cualitativo."
+   "objetivo": "Formular hipótesis y definir las variables en forma conceptual y operacional; comparar con el enfoque cualitativo.",
+   "minIndep": 60
   },
   {
    "n": 23,
@@ -691,7 +713,8 @@
     "Diseños de investigación"
    ],
    "sampieri": "Capítulo 7, páginas 126 a 130 y 152 a 165",
-   "objetivo": "Distinguir los diseños experimentales de los no experimentales."
+   "objetivo": "Distinguir los diseños experimentales de los no experimentales.",
+   "minIndep": 45
   },
   {
    "n": 24,
@@ -723,7 +746,8 @@
     "Diseños de investigación"
    ],
    "sampieri": "Capítulo 7, páginas 129 a 162",
-   "objetivo": "Elegir el diseño adecuado para el estudio propio."
+   "objetivo": "Elegir el diseño adecuado para el estudio propio.",
+   "minIndep": 75
   },
   {
    "n": 25,
@@ -752,7 +776,8 @@
     "Diseños cualitativos y mixtos"
    ],
    "sampieri": "Capítulo 15, páginas 468 a 503; capítulo 17, páginas 545 a 567",
-   "objetivo": "Reconocer los principales diseños cualitativos y mixtos."
+   "objetivo": "Reconocer los principales diseños cualitativos y mixtos.",
+   "minIndep": 45
   },
   {
    "n": 26,
@@ -784,7 +809,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 8, páginas 170 a 177",
-   "objetivo": "Delimitar la población y distinguir las muestras probabilísticas de las no probabilísticas."
+   "objetivo": "Delimitar la población y distinguir las muestras probabilísticas de las no probabilísticas.",
+   "minIndep": 60
   },
   {
    "n": 27,
@@ -816,7 +842,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 8, páginas 177 a 190",
-   "objetivo": "Calcular el tamaño de una muestra y explicar los conceptos básicos de estadística que se usarán."
+   "objetivo": "Calcular el tamaño de una muestra y explicar los conceptos básicos de estadística que se usarán.",
+   "minIndep": 75
   },
   {
    "n": 28,
@@ -845,7 +872,8 @@
     "Muestreo cualitativo y mixto"
    ],
    "sampieri": "Capítulo 13, páginas 382 a 391; capítulo 17, página 567",
-   "objetivo": "Comparar la muestra cualitativa y la mixta con la cuantitativa."
+   "objetivo": "Comparar la muestra cualitativa y la mixta con la cuantitativa.",
+   "minIndep": 45
   },
   {
    "n": 29,
@@ -877,7 +905,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 9, páginas 196 a 216",
-   "objetivo": "Explicar qué es medir y convertir una variable en preguntas medibles."
+   "objetivo": "Explicar qué es medir y convertir una variable en preguntas medibles.",
+   "minIndep": 75
   },
   {
    "n": 30,
@@ -909,7 +938,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 9, páginas 217 a 250",
-   "objetivo": "Diseñar un cuestionario con preguntas cerradas, abiertas y escala de Likert."
+   "objetivo": "Diseñar un cuestionario con preguntas cerradas, abiertas y escala de Likert.",
+   "minIndep": 90
   },
   {
    "n": 31,
@@ -943,7 +973,8 @@
     "Entrevista y observación cualitativas"
    ],
    "sampieri": "Capítulo 9, páginas 233 a 236; capítulo 14, páginas 399 a 415",
-   "objetivo": "Diseñar una guía de entrevista y probar el instrumento con unas cuantas personas."
+   "objetivo": "Diseñar una guía de entrevista y probar el instrumento con unas cuantas personas.",
+   "minIndep": 75
   },
   {
    "n": 32,
@@ -969,7 +1000,8 @@
    "ites": [],
    "complemento": [],
    "sampieri": "",
-   "objetivo": "Integrar lo aprendido de las etapas cinco a ocho."
+   "objetivo": "Integrar lo aprendido de las etapas cinco a ocho.",
+   "minIndep": 90
   },
   {
    "n": 33,
@@ -992,7 +1024,8 @@
    "ites": [],
    "complemento": [],
    "sampieri": "",
-   "objetivo": "Demostrar lo aprendido en el segundo parcial."
+   "objetivo": "Demostrar lo aprendido en el segundo parcial.",
+   "minIndep": 0
   },
   {
    "n": 34,
@@ -1024,7 +1057,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 9, páginas 254 a 262",
-   "objetivo": "Codificar las respuestas de un instrumento y capturarlas en una hoja de cálculo."
+   "objetivo": "Codificar las respuestas de un instrumento y capturarlas en una hoja de cálculo.",
+   "minIndep": 180
   },
   {
    "n": 35,
@@ -1056,7 +1090,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 10, páginas 282 a 294",
-   "objetivo": "Obtener frecuencias, gráficas y medidas de tendencia central con una hoja de cálculo."
+   "objetivo": "Obtener frecuencias, gráficas y medidas de tendencia central con una hoja de cálculo.",
+   "minIndep": 150
   },
   {
    "n": 36,
@@ -1090,7 +1125,8 @@
     "Análisis cualitativo"
    ],
    "sampieri": "Capítulo 10, páginas 286 a 290; capítulo 14, páginas 418 a 425",
-   "objetivo": "Interpretar los resultados cuantitativos y comparar con el análisis cualitativo por categorías."
+   "objetivo": "Interpretar los resultados cuantitativos y comparar con el análisis cualitativo por categorías.",
+   "minIndep": 180
   },
   {
    "n": 37,
@@ -1122,7 +1158,8 @@
    ],
    "complemento": [],
    "sampieri": "Capítulo 11, páginas 336 a 350",
-   "objetivo": "Elaborar el informe de resultados de una investigación cuantitativa."
+   "objetivo": "Elaborar el informe de resultados de una investigación cuantitativa.",
+   "minIndep": 240
   },
   {
    "n": 38,
@@ -1150,7 +1187,8 @@
    "ites": [],
    "complemento": [],
    "sampieri": "",
-   "objetivo": "Integrar todo el curso y resolver dudas del protocolo."
+   "objetivo": "Integrar todo el curso y resolver dudas del protocolo.",
+   "minIndep": 210
   },
   {
    "n": 39,
@@ -1173,7 +1211,8 @@
    "ites": [],
    "complemento": [],
    "sampieri": "",
-   "objetivo": "Demostrar lo aprendido en el curso."
+   "objetivo": "Demostrar lo aprendido en el curso.",
+   "minIndep": 0
   },
   {
    "n": 40,
@@ -1199,7 +1238,8 @@
    "ites": [],
    "complemento": [],
    "sampieri": "",
-   "objetivo": "Entregar el protocolo completo y reflexionar sobre lo aprendido."
+   "objetivo": "Entregar el protocolo completo y reflexionar sobre lo aprendido.",
+   "minIndep": 60
   }
  ],
  "eventos": [
@@ -1239,7 +1279,8 @@
    "tipo": "aviso",
    "fecha": "2027-03-19",
    "titulo": "Trabajo de campo: aplica tu instrumento",
-   "detalle": "Aplica tu cuestionario o tu entrevista antes del lunes veintinueve de marzo, para tabular tus datos al regresar."
+   "detalle": "Aplica tu cuestionario o tu entrevista antes del lunes veintinueve de marzo, para tabular tus datos al regresar. Tiempo estimado: seis horas.",
+   "minIndep": 360
   },
   {
    "tipo": "descanso",
