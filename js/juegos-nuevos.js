@@ -122,14 +122,16 @@ export function clasificar(cont, C, H) {
           cont.querySelector('#jc-sig').focus({ preventScroll: true });
         } else {
           if (primerIntento) { fallos++; H.fallo(x, C.cubetas.find(k => k[0] === x.c)[1], C.cubetas.find(k => k[0] === c)[1]); }
-          primerIntento = false; carta.classList.remove('mal'); void carta.offsetWidth; carta.classList.add('mal');
+          primerIntento = false; carta.classList.remove('mal'); carta.style.animation = ''; void carta.offsetWidth; carta.classList.add('mal'); carta.addEventListener('animationend', () => { carta.style.animation = 'none'; }, { once: true });
           cont.querySelector('#jc-fb').innerHTML = `<div class="jn-fb mal"><b>No va ahí.</b> Piénsalo otra vez y elige otra cubeta.</div>`;
         }
       };
       cont.querySelectorAll('.jc-cub').forEach(b => b.addEventListener('click', () => soltar(b.dataset.c, b)));
       // Arrastrar con el dedo o el ratón (además de tocar la cubeta).
       let arr = null;
-      carta.addEventListener('pointerdown', e => { arr = { x: e.clientX, y: e.clientY }; carta.setPointerCapture(e.pointerId); carta.style.transition = 'none'; });
+      // La animación de entrada se queda «pegada» y le gana al movimiento: se suelta al terminar y al tocar la tarjeta.
+      carta.addEventListener('animationend', () => { carta.style.animation = 'none'; }, { once: true });
+      carta.addEventListener('pointerdown', e => { carta.style.animation = 'none'; arr = { x: e.clientX, y: e.clientY }; carta.setPointerCapture(e.pointerId); carta.style.transition = 'none'; });
       carta.addEventListener('pointermove', e => {
         if (!arr) return; carta.style.transform = `translate(${e.clientX - arr.x}px,${e.clientY - arr.y}px) rotate(${(e.clientX - arr.x) / 30}deg)`;
         cont.querySelectorAll('.jc-cub').forEach(b => { const r = b.getBoundingClientRect(); b.classList.toggle('sobre', e.clientX > r.left && e.clientX < r.right && e.clientY > r.top && e.clientY < r.bottom); });
