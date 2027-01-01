@@ -1,651 +1,1311 @@
 {
-  "inicio": "2027-01-04",
-  "fin": "2027-04-15",
-  "sesiones": [
-    {
-      "n": 1,
-      "horas": 1,
-      "fecha": "2027-01-04",
-      "fechaTexto": "Lun 4 de enero",
-      "hora": "10:30 a 11:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 2,
-      "horas": 2,
-      "fecha": "2027-01-06",
-      "fechaTexto": "Mié 6 de enero",
-      "hora": "10:30 a 12:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 3,
-      "horas": 2,
-      "fecha": "2027-01-07",
-      "fechaTexto": "Jue 7 de enero",
-      "hora": "7:00 a 9:00",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 4,
-      "horas": 1,
-      "fecha": "2027-01-11",
-      "fechaTexto": "Lun 11 de enero",
-      "hora": "10:30 a 11:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 5,
-      "horas": 2,
-      "fecha": "2027-01-13",
-      "fechaTexto": "Mié 13 de enero",
-      "hora": "10:30 a 12:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 6,
-      "horas": 2,
-      "fecha": "2027-01-14",
-      "fechaTexto": "Jue 14 de enero",
-      "hora": "7:00 a 9:00",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 7,
-      "horas": 1,
-      "fecha": "2027-01-18",
-      "fechaTexto": "Lun 18 de enero",
-      "hora": "10:30 a 11:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 8,
-      "horas": 2,
-      "fecha": "2027-01-20",
-      "fechaTexto": "Mié 20 de enero",
-      "hora": "10:30 a 12:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 9,
-      "horas": 2,
-      "fecha": "2027-01-21",
-      "fechaTexto": "Jue 21 de enero",
-      "hora": "7:00 a 9:00",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 10,
-      "horas": 1,
-      "fecha": "2027-01-25",
-      "fechaTexto": "Lun 25 de enero",
-      "hora": "10:30 a 11:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 11,
-      "horas": 2,
-      "fecha": "2027-01-27",
-      "fechaTexto": "Mié 27 de enero",
-      "hora": "10:30 a 12:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 12,
-      "horas": 2,
-      "fecha": "2027-01-28",
-      "fechaTexto": "Jue 28 de enero",
-      "hora": "7:00 a 9:00",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 13,
-      "horas": 2,
-      "fecha": "2027-02-03",
-      "fechaTexto": "Mié 3 de febrero",
-      "hora": "10:30 a 12:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 14,
-      "horas": 2,
-      "fecha": "2027-02-04",
-      "fechaTexto": "Jue 4 de febrero",
-      "hora": "7:00 a 9:00",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 15,
-      "horas": 2,
-      "fecha": "2027-02-10",
-      "fechaTexto": "Mié 10 de febrero",
-      "hora": "10:30 a 12:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 16,
-      "horas": 2,
-      "fecha": "2027-02-11",
-      "fechaTexto": "Jue 11 de febrero",
-      "hora": "7:00 a 9:00",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 17,
-      "horas": 1,
-      "fecha": "2027-02-15",
-      "fechaTexto": "Lun 15 de febrero",
-      "hora": "10:30 a 11:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 18,
-      "horas": 2,
-      "fecha": "2027-02-17",
-      "fechaTexto": "Mié 17 de febrero",
-      "hora": "10:30 a 12:30",
-      "tema": "Contenido por definir",
-      "titulo": "Examen Parcial 1 · fecha por confirmar",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": [
-        "Examen Parcial 1 (40 % del parcial)"
-      ]
-    },
-    {
-      "n": 19,
-      "horas": 2,
-      "fecha": "2027-02-18",
-      "fechaTexto": "Jue 18 de febrero",
-      "hora": "7:00 a 9:00",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 20,
-      "horas": 1,
-      "fecha": "2027-02-22",
-      "fechaTexto": "Lun 22 de febrero",
-      "hora": "10:30 a 11:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 21,
-      "horas": 2,
-      "fecha": "2027-02-24",
-      "fechaTexto": "Mié 24 de febrero",
-      "hora": "10:30 a 12:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 22,
-      "horas": 2,
-      "fecha": "2027-02-25",
-      "fechaTexto": "Jue 25 de febrero",
-      "hora": "7:00 a 9:00",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 23,
-      "horas": 1,
-      "fecha": "2027-03-01",
-      "fechaTexto": "Lun 1 de marzo",
-      "hora": "10:30 a 11:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 24,
-      "horas": 2,
-      "fecha": "2027-03-03",
-      "fechaTexto": "Mié 3 de marzo",
-      "hora": "10:30 a 12:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 25,
-      "horas": 2,
-      "fecha": "2027-03-04",
-      "fechaTexto": "Jue 4 de marzo",
-      "hora": "7:00 a 9:00",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 26,
-      "horas": 1,
-      "fecha": "2027-03-08",
-      "fechaTexto": "Lun 8 de marzo",
-      "hora": "10:30 a 11:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 27,
-      "horas": 2,
-      "fecha": "2027-03-10",
-      "fechaTexto": "Mié 10 de marzo",
-      "hora": "10:30 a 12:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 28,
-      "horas": 2,
-      "fecha": "2027-03-11",
-      "fechaTexto": "Jue 11 de marzo",
-      "hora": "7:00 a 9:00",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 29,
-      "horas": 1,
-      "fecha": "2027-03-15",
-      "fechaTexto": "Lun 15 de marzo",
-      "hora": "10:30 a 11:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 30,
-      "horas": 2,
-      "fecha": "2027-03-17",
-      "fechaTexto": "Mié 17 de marzo",
-      "hora": "10:30 a 12:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 31,
-      "horas": 2,
-      "fecha": "2027-03-18",
-      "fechaTexto": "Jue 18 de marzo",
-      "hora": "7:00 a 9:00",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 32,
-      "horas": 1,
-      "fecha": "2027-03-29",
-      "fechaTexto": "Lun 29 de marzo",
-      "hora": "10:30 a 11:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 33,
-      "horas": 2,
-      "fecha": "2027-03-31",
-      "fechaTexto": "Mié 31 de marzo",
-      "hora": "10:30 a 12:30",
-      "tema": "Contenido por definir",
-      "titulo": "Examen Parcial 2 · fecha por confirmar",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": [
-        "Examen Parcial 2 (40 % del parcial)"
-      ]
-    },
-    {
-      "n": 34,
-      "horas": 2,
-      "fecha": "2027-04-01",
-      "fechaTexto": "Jue 1 de abril",
-      "hora": "7:00 a 9:00",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 35,
-      "horas": 1,
-      "fecha": "2027-04-05",
-      "fechaTexto": "Lun 5 de abril",
-      "hora": "10:30 a 11:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 36,
-      "horas": 2,
-      "fecha": "2027-04-07",
-      "fechaTexto": "Mié 7 de abril",
-      "hora": "10:30 a 12:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 37,
-      "horas": 2,
-      "fecha": "2027-04-08",
-      "fechaTexto": "Jue 8 de abril",
-      "hora": "7:00 a 9:00",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 38,
-      "horas": 1,
-      "fecha": "2027-04-12",
-      "fechaTexto": "Lun 12 de abril",
-      "hora": "10:30 a 11:30",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    },
-    {
-      "n": 39,
-      "horas": 2,
-      "fecha": "2027-04-14",
-      "fechaTexto": "Mié 14 de abril",
-      "hora": "10:30 a 12:30",
-      "tema": "Contenido por definir",
-      "titulo": "Examen Final · fecha por confirmar",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": [
-        "Examen Final (40 % del Examen Final)"
-      ]
-    },
-    {
-      "n": 40,
-      "horas": 2,
-      "fecha": "2027-04-15",
-      "fechaTexto": "Jue 15 de abril",
-      "hora": "7:00 a 9:00",
-      "tema": "Contenido por definir",
-      "titulo": "Tema por definir",
-      "subtemas": [],
-      "docente": [],
-      "independiente": [],
-      "proyecto": [],
-      "evaluacion": []
-    }
-  ],
-  "eventos": [
-    {
-      "tipo": "descanso",
-      "fecha": "2027-02-01",
-      "titulo": "Día de descanso obligatorio · sin clase",
-      "fechaTexto": "Lunes 1 de febrero"
-    },
-    {
-      "tipo": "descanso",
-      "fecha": "2027-02-08",
-      "titulo": "Descanso · sin clase",
-      "fechaTexto": "Lunes 8 de febrero"
-    },
-    {
-      "tipo": "descanso",
-      "fecha": "2027-02-09",
-      "titulo": "Descanso · sin clase",
-      "fechaTexto": "Martes 9 de febrero"
-    },
-    {
-      "tipo": "examen",
-      "fecha": "2027-02-17",
-      "titulo": "Examen Parcial 1",
-      "detalle": "Semana de exámenes del Primer Parcial: del 15 al 19 de febrero. Día exacto por confirmar.",
-      "fechaTexto": "Miércoles 17 de febrero (por confirmar)"
-    },
-    {
-      "tipo": "descanso",
-      "fecha": "2027-03-22",
-      "titulo": "Semana de descanso · sin clase",
-      "fechaTexto": "Lunes 22 de marzo"
-    },
-    {
-      "tipo": "descanso",
-      "fecha": "2027-03-23",
-      "titulo": "Semana de descanso · sin clase",
-      "fechaTexto": "Martes 23 de marzo"
-    },
-    {
-      "tipo": "descanso",
-      "fecha": "2027-03-24",
-      "titulo": "Semana de descanso · sin clase",
-      "fechaTexto": "Miércoles 24 de marzo"
-    },
-    {
-      "tipo": "descanso",
-      "fecha": "2027-03-25",
-      "titulo": "Semana de descanso · sin clase",
-      "fechaTexto": "Jueves 25 de marzo"
-    },
-    {
-      "tipo": "descanso",
-      "fecha": "2027-03-26",
-      "titulo": "Semana de descanso · sin clase",
-      "fechaTexto": "Viernes 26 de marzo"
-    },
-    {
-      "tipo": "examen",
-      "fecha": "2027-03-31",
-      "titulo": "Examen Parcial 2",
-      "detalle": "Semana de exámenes del Segundo Parcial: del 29 de marzo al 2 de abril. Día exacto por confirmar.",
-      "fechaTexto": "Miércoles 31 de marzo (por confirmar)"
-    },
-    {
-      "tipo": "examen",
-      "fecha": "2027-04-14",
-      "titulo": "Examen Final",
-      "detalle": "Semana de exámenes finales: del 12 al 16 de abril. Día exacto por confirmar.",
-      "fechaTexto": "Miércoles 14 de abril (por confirmar)"
-    }
-  ],
-  "proyecto": {
-    "nombre": "Protocolo de investigación",
-    "lema": "Del tema a la pregunta, de la pregunta al método.",
-    "descripcion": "El proyecto del curso se construye paso a paso en la plataforma. Los detalles se publicarán al iniciar el cuatrimestre.",
-    "peso": "Vale 40 de los 100 puntos del Examen Final.",
-    "entregas": []
+ "inicio": "2027-01-04",
+ "fin": "2027-04-15",
+ "sesiones": [
+  {
+   "n": 1,
+   "horas": 1,
+   "fecha": "2027-01-04",
+   "fechaTexto": "Lun 4 de enero",
+   "hora": "10:30 a 11:30",
+   "tema": "",
+   "titulo": "Encuadre del curso y evaluación diagnóstica",
+   "subtemas": [],
+   "docente": [
+    "Presentación del curso, la forma de evaluar y la plataforma.",
+    "Evaluación diagnóstica en la plataforma.",
+    "¿Para qué te sirve esta materia? El perfil de egreso."
+   ],
+   "independiente": [
+    "Entrar a la plataforma con tu nombre y tu PIN y revisar el calendario."
+   ],
+   "proyecto": [],
+   "evaluacion": [
+    "Evaluación diagnóstica (no cuenta para la calificación)."
+   ],
+   "etapa": null,
+   "ites": [],
+   "complemento": [],
+   "sampieri": "",
+   "objetivo": "Conocer cómo se trabajará el curso y reconocer lo que ya sé sobre investigación."
   },
-  "rubricas": []
+  {
+   "n": 2,
+   "horas": 2,
+   "fecha": "2027-01-06",
+   "fechaTexto": "Mié 6 de enero",
+   "hora": "10:30 a 12:30",
+   "tema": "",
+   "titulo": "¿Qué es investigar? Los enfoques cuantitativo y cualitativo",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: qué es investigar y las características de cada enfoque.",
+    "Actividad: reconocer el enfoque en casos de gastronomía.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Leer en el compendio el tema uno punto uno."
+   ],
+   "proyecto": [],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": null,
+   "ites": [
+    "1.1"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 1, páginas 2 a 9",
+   "objetivo": "Definir qué es la investigación e identificar las características de los enfoques cuantitativo y cualitativo."
+  },
+  {
+   "n": 3,
+   "horas": 2,
+   "fecha": "2027-01-07",
+   "fechaTexto": "Jue 7 de enero",
+   "hora": "7:00 a 9:00",
+   "tema": "",
+   "titulo": "Diferencias entre enfoques y el enfoque mixto: el mapa de las tres rutas",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: diferencias entre enfoques y qué es el enfoque mixto.",
+    "Actividad en equipo: cuadro comparativo de las tres rutas.",
+    "Juego: ¿En qué ruta estoy?"
+   ],
+   "independiente": [
+    "Repasar el mapa de las tres rutas."
+   ],
+   "proyecto": [],
+   "evaluacion": [
+    "Cuadro comparativo en equipo."
+   ],
+   "etapa": null,
+   "ites": [
+    "1.1"
+   ],
+   "complemento": [
+    "Enfoque mixto"
+   ],
+   "sampieri": "Capítulo 1, páginas 10 a 17; capítulo 17, páginas 534 a 539",
+   "objetivo": "Comparar los tres enfoques y reconocer cuándo conviene cada uno."
+  },
+  {
+   "n": 4,
+   "horas": 1,
+   "fecha": "2027-01-11",
+   "fechaTexto": "Lun 11 de enero",
+   "hora": "10:30 a 11:30",
+   "tema": "",
+   "titulo": "La investigación social cuantitativa y sus diez etapas",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: la investigación social cuantitativa en la industria gastronómica y el recorrido de las diez etapas.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Observar a tu alrededor: anota tres situaciones de la gastronomía que te den curiosidad."
+   ],
+   "proyecto": [],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": null,
+   "ites": [
+    "1.2",
+    "2.2"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 1, páginas 4 a 6",
+   "objetivo": "Explicar qué es la investigación social cuantitativa y ubicar sus diez etapas."
+  },
+  {
+   "n": 5,
+   "horas": 2,
+   "fecha": "2027-01-13",
+   "fechaTexto": "Mié 13 de enero",
+   "hora": "10:30 a 12:30",
+   "tema": "Etapa 1 · La idea",
+   "titulo": "La idea de investigación",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: fuentes de ideas, vaguedad y criterios para una buena idea.",
+    "Actividad: de tres ideas, elegir la más prometedora.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Consultar dos antecedentes de tu idea en la lista de fuentes confiables."
+   ],
+   "proyecto": [
+    "Paso uno del protocolo: tu idea."
+   ],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": "Etapa 1 · La idea",
+   "ites": [
+    "1.3"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 2, páginas 22 a 31",
+   "objetivo": "Generar ideas de investigación a partir de fuentes confiables y reconocer cuándo una idea es vaga."
+  },
+  {
+   "n": 6,
+   "horas": 2,
+   "fecha": "2027-01-14",
+   "fechaTexto": "Jue 14 de enero",
+   "hora": "7:00 a 9:00",
+   "tema": "Etapa 1 · La idea",
+   "titulo": "De la idea al tema delimitado",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: cómo se delimita un tema y el método gráfico.",
+    "Taller: delimitar tu propio tema.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Terminar la delimitación de tu tema."
+   ],
+   "proyecto": [
+    "Paso uno del protocolo: tema delimitado."
+   ],
+   "evaluacion": [
+    "Tema delimitado en la plataforma."
+   ],
+   "etapa": "Etapa 1 · La idea",
+   "ites": [
+    "1.3"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 2, páginas 24 a 29; capítulo 3, página 47",
+   "objetivo": "Delimitar un tema de investigación en qué, quiénes, dónde y cuándo."
+  },
+  {
+   "n": 7,
+   "horas": 1,
+   "fecha": "2027-01-18",
+   "fechaTexto": "Lun 18 de enero",
+   "hora": "10:30 a 11:30",
+   "tema": "Etapa 2 · Planteamiento del problema",
+   "titulo": "El planteamiento del problema: qué es y los objetivos",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: qué es plantear un problema y cómo se redactan los objetivos.",
+    "Juego: el verbo débil.",
+    "Actividad: redactar tu objetivo general."
+   ],
+   "independiente": [
+    "Revisar tu objetivo con la lista de verbos de la plataforma."
+   ],
+   "proyecto": [
+    "Paso dos del protocolo: objetivos."
+   ],
+   "evaluacion": [
+    "Objetivos en la plataforma."
+   ],
+   "etapa": "Etapa 2 · Planteamiento del problema",
+   "ites": [
+    "1.3"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 3, páginas 34 a 38",
+   "objetivo": "Identificar los elementos del planteamiento y redactar objetivos con verbos adecuados."
+  },
+  {
+   "n": 8,
+   "horas": 2,
+   "fecha": "2027-01-20",
+   "fechaTexto": "Mié 20 de enero",
+   "hora": "10:30 a 12:30",
+   "tema": "Etapa 2 · Planteamiento del problema",
+   "titulo": "Preguntas, justificación y viabilidad",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: preguntas de investigación, justificación, viabilidad y consecuencias.",
+    "Actividad: convertir objetivos en preguntas.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Escribir la justificación de tu estudio."
+   ],
+   "proyecto": [
+    "Paso dos del protocolo: preguntas y justificación."
+   ],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": "Etapa 2 · Planteamiento del problema",
+   "ites": [
+    "1.3"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 3, páginas 38 a 43",
+   "objetivo": "Formular preguntas de investigación y justificar un estudio por su conveniencia, relevancia y viabilidad."
+  },
+  {
+   "n": 9,
+   "horas": 2,
+   "fecha": "2027-01-21",
+   "fechaTexto": "Jue 21 de enero",
+   "hora": "7:00 a 9:00",
+   "tema": "Etapa 2 · Planteamiento del problema",
+   "titulo": "Taller: redactar el planteamiento del problema",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: errores frecuentes en el planteamiento.",
+    "Taller: redactar y revisar el planteamiento completo.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Terminar tu planteamiento."
+   ],
+   "proyecto": [
+    "Paso dos del protocolo: planteamiento completo."
+   ],
+   "evaluacion": [
+    "Planteamiento en la plataforma."
+   ],
+   "etapa": "Etapa 2 · Planteamiento del problema",
+   "ites": [
+    "1.3"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 3, páginas 43 a 52",
+   "objetivo": "Redactar el planteamiento completo del protocolo evitando los errores más frecuentes."
+  },
+  {
+   "n": 10,
+   "horas": 1,
+   "fecha": "2027-01-25",
+   "fechaTexto": "Lun 25 de enero",
+   "hora": "10:30 a 11:30",
+   "tema": "Etapa 3 · Revisión de la literatura y marco teórico",
+   "titulo": "La revisión de la literatura: qué es y para qué sirve",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: funciones del marco teórico y tipos de fuentes.",
+    "Juego: ¿fuente confiable o basura?",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Buscar tres fuentes confiables sobre tu tema."
+   ],
+   "proyecto": [
+    "Paso tres del protocolo: fuentes."
+   ],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": "Etapa 3 · Revisión de la literatura y marco teórico",
+   "ites": [
+    "1.3"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 4, páginas 58 a 68",
+   "objetivo": "Explicar las funciones del marco teórico y distinguir fuentes confiables de fuentes basura."
+  },
+  {
+   "n": 11,
+   "horas": 2,
+   "fecha": "2027-01-27",
+   "fechaTexto": "Mié 27 de enero",
+   "hora": "10:30 a 12:30",
+   "tema": "Etapa 3 · Revisión de la literatura y marco teórico",
+   "titulo": "Buscar, consultar y citar en APA",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: cómo extraer información y citar en APA.",
+    "Actividad: fichas de tus fuentes con su referencia.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Completar las fichas de tus fuentes."
+   ],
+   "proyecto": [
+    "Paso tres del protocolo: fichas y referencias."
+   ],
+   "evaluacion": [
+    "Fichas en la plataforma."
+   ],
+   "etapa": "Etapa 3 · Revisión de la literatura y marco teórico",
+   "ites": [],
+   "complemento": [
+    "Citas y referencias en formato APA"
+   ],
+   "sampieri": "Capítulo 4, páginas 61 a 74",
+   "objetivo": "Extraer información de las fuentes y citarla correctamente en formato APA."
+  },
+  {
+   "n": 12,
+   "horas": 2,
+   "fecha": "2027-01-28",
+   "fechaTexto": "Jue 28 de enero",
+   "hora": "7:00 a 9:00",
+   "tema": "Etapa 3 · Revisión de la literatura y marco teórico",
+   "titulo": "Construir y redactar el marco teórico",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: método de mapeo y método por índices.",
+    "Taller: índice de tu marco teórico.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Redactar el primer apartado de tu marco teórico."
+   ],
+   "proyecto": [
+    "Paso tres del protocolo: índice y primer apartado."
+   ],
+   "evaluacion": [
+    "Índice del marco teórico."
+   ],
+   "etapa": "Etapa 3 · Revisión de la literatura y marco teórico",
+   "ites": [
+    "1.3"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 4, páginas 76 a 83",
+   "objetivo": "Organizar el marco teórico con el método de índices y redactar sus primeros apartados."
+  },
+  {
+   "n": 13,
+   "horas": 2,
+   "fecha": "2027-02-03",
+   "fechaTexto": "Mié 3 de febrero",
+   "hora": "10:30 a 12:30",
+   "tema": "Etapa 4 · Alcance de la investigación",
+   "titulo": "El alcance: exploratorio y descriptivo",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: qué es el alcance; estudios exploratorios y descriptivos.",
+    "Actividad: clasificar estudios de gastronomía por su alcance.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Leer en el compendio el tema uno punto dos."
+   ],
+   "proyecto": [],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": "Etapa 4 · Alcance de la investigación",
+   "ites": [
+    "1.2"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 5, páginas 88 a 92",
+   "objetivo": "Distinguir los estudios de alcance exploratorio y descriptivo."
+  },
+  {
+   "n": 14,
+   "horas": 2,
+   "fecha": "2027-02-04",
+   "fechaTexto": "Jue 4 de febrero",
+   "hora": "7:00 a 9:00",
+   "tema": "Etapa 4 · Alcance de la investigación",
+   "titulo": "El alcance: correlacional y explicativo; cuál elegir",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: estudios correlacionales y explicativos; de qué depende el alcance.",
+    "Actividad: definir el alcance de tu protocolo.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Justificar el alcance que elegiste."
+   ],
+   "proyecto": [
+    "Paso cuatro del protocolo: alcance."
+   ],
+   "evaluacion": [
+    "Alcance en la plataforma."
+   ],
+   "etapa": "Etapa 4 · Alcance de la investigación",
+   "ites": [
+    "1.2"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 5, páginas 93 a 99",
+   "objetivo": "Distinguir los estudios correlacionales y explicativos y elegir el alcance de mi estudio."
+  },
+  {
+   "n": 15,
+   "horas": 2,
+   "fecha": "2027-02-10",
+   "fechaTexto": "Mié 10 de febrero",
+   "hora": "10:30 a 12:30",
+   "tema": "",
+   "titulo": "Y si tu estudio es cualitativo: planteamiento e inmersión en el campo",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: el planteamiento cualitativo, la inmersión inicial y la bitácora de campo.",
+    "Juego: ¿entra o no entra?",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Repasar para el examen del primer parcial."
+   ],
+   "proyecto": [],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": null,
+   "ites": [],
+   "complemento": [
+    "Inicio del proceso cualitativo"
+   ],
+   "sampieri": "Capítulo 12, páginas 356 a 376",
+   "objetivo": "Comparar cómo cambian el planteamiento y la revisión de la literatura en el enfoque cualitativo."
+  },
+  {
+   "n": 16,
+   "horas": 2,
+   "fecha": "2027-02-11",
+   "fechaTexto": "Jue 11 de febrero",
+   "hora": "7:00 a 9:00",
+   "tema": "",
+   "titulo": "Repaso del primer parcial y revisión de avances",
+   "subtemas": [],
+   "docente": [
+    "Arena en vivo de repaso.",
+    "Revisión individual del avance del protocolo."
+   ],
+   "independiente": [
+    "Repasar para el examen."
+   ],
+   "proyecto": [
+    "Protocolo: pasos uno a cuatro listos para revisión."
+   ],
+   "evaluacion": [
+    "Participación en el repaso."
+   ],
+   "etapa": null,
+   "ites": [],
+   "complemento": [],
+   "sampieri": "",
+   "objetivo": "Integrar lo aprendido de los enfoques y las etapas uno a cuatro."
+  },
+  {
+   "n": 17,
+   "horas": 1,
+   "fecha": "2027-02-15",
+   "fechaTexto": "Lun 15 de febrero",
+   "hora": "10:30 a 11:30",
+   "tema": "",
+   "titulo": "Semana de exámenes: asesoría del protocolo",
+   "subtemas": [],
+   "docente": [
+    "Asesoría individual."
+   ],
+   "independiente": [
+    "Repasar para el examen."
+   ],
+   "proyecto": [],
+   "evaluacion": [],
+   "etapa": null,
+   "ites": [],
+   "complemento": [],
+   "sampieri": "",
+   "objetivo": "Resolver dudas del examen y del avance del protocolo."
+  },
+  {
+   "n": 18,
+   "horas": 2,
+   "fecha": "2027-02-17",
+   "fechaTexto": "Mié 17 de febrero",
+   "hora": "10:30 a 12:30",
+   "tema": "",
+   "titulo": "Examen del primer parcial",
+   "subtemas": [],
+   "docente": [
+    "Examen escrito del primer parcial (fecha por confirmar)."
+   ],
+   "independiente": [],
+   "proyecto": [],
+   "evaluacion": [
+    "Examen escrito."
+   ],
+   "etapa": null,
+   "ites": [],
+   "complemento": [],
+   "sampieri": "",
+   "objetivo": "Demostrar lo aprendido en el primer parcial."
+  },
+  {
+   "n": 19,
+   "horas": 2,
+   "fecha": "2027-02-18",
+   "fechaTexto": "Jue 18 de febrero",
+   "hora": "7:00 a 9:00",
+   "tema": "",
+   "titulo": "Retroalimentación del examen y del avance del protocolo",
+   "subtemas": [],
+   "docente": [
+    "Revisión del examen.",
+    "Retroalimentación del avance del protocolo."
+   ],
+   "independiente": [
+    "Corregir tu protocolo con la retroalimentación."
+   ],
+   "proyecto": [
+    "Protocolo: correcciones de los pasos uno a cuatro."
+   ],
+   "evaluacion": [],
+   "etapa": null,
+   "ites": [],
+   "complemento": [],
+   "sampieri": "",
+   "objetivo": "Revisar los errores del examen y ajustar el protocolo."
+  },
+  {
+   "n": 20,
+   "horas": 1,
+   "fecha": "2027-02-22",
+   "fechaTexto": "Lun 22 de febrero",
+   "hora": "10:30 a 11:30",
+   "tema": "",
+   "titulo": "Para qué sirve el método cuantitativo y cómo es una propuesta de investigación",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: utilidad del método cuantitativo en la industria gastronómica y partes del protocolo.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Revisar tu protocolo con la lista de partes de una propuesta."
+   ],
+   "proyecto": [],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": null,
+   "ites": [
+    "2.1",
+    "2.3"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 11, página 349",
+   "objetivo": "Explicar la utilidad del método cuantitativo y las partes de una propuesta de investigación."
+  },
+  {
+   "n": 21,
+   "horas": 2,
+   "fecha": "2027-02-24",
+   "fechaTexto": "Mié 24 de febrero",
+   "hora": "10:30 a 12:30",
+   "tema": "Etapa 5 · Hipótesis y variables",
+   "titulo": "Hipótesis y variables",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: hipótesis, variables y tipos de hipótesis.",
+    "Actividad: identificar variables en hipótesis de gastronomía.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Leer sobre hipótesis en el compendio."
+   ],
+   "proyecto": [
+    "Paso cinco del protocolo: tus variables."
+   ],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": "Etapa 5 · Hipótesis y variables",
+   "ites": [],
+   "complemento": [
+    "Hipótesis y variables"
+   ],
+   "sampieri": "Capítulo 6, páginas 102 a 110",
+   "objetivo": "Definir qué es una hipótesis y una variable, y reconocer los tipos de hipótesis de investigación."
+  },
+  {
+   "n": 22,
+   "horas": 2,
+   "fecha": "2027-02-25",
+   "fechaTexto": "Jue 25 de febrero",
+   "hora": "7:00 a 9:00",
+   "tema": "Etapa 5 · Hipótesis y variables",
+   "titulo": "Hipótesis nula y alternativa; definir las variables",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: hipótesis nula y alternativa; definición conceptual y operacional.",
+    "Actividad: formular tu hipótesis.",
+    "Juego: ¿entra o no entra?"
+   ],
+   "independiente": [
+    "Definir tus variables."
+   ],
+   "proyecto": [
+    "Paso cinco del protocolo: hipótesis y variables."
+   ],
+   "evaluacion": [
+    "Hipótesis en la plataforma."
+   ],
+   "etapa": "Etapa 5 · Hipótesis y variables",
+   "ites": [],
+   "complemento": [
+    "Hipótesis y variables"
+   ],
+   "sampieri": "Capítulo 6, páginas 114 a 122; capítulo 12, página 365",
+   "objetivo": "Formular hipótesis y definir las variables en forma conceptual y operacional; comparar con el enfoque cualitativo."
+  },
+  {
+   "n": 23,
+   "horas": 1,
+   "fecha": "2027-03-01",
+   "fechaTexto": "Lun 1 de marzo",
+   "hora": "10:30 a 11:30",
+   "tema": "Etapa 6 · Diseño",
+   "titulo": "El diseño de investigación: experimental y no experimental",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: qué es un diseño; experimental y no experimental.",
+    "Actividad: clasificar estudios por su diseño.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Leer sobre diseños en el compendio."
+   ],
+   "proyecto": [],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": "Etapa 6 · Diseño",
+   "ites": [],
+   "complemento": [
+    "Diseños de investigación"
+   ],
+   "sampieri": "Capítulo 7, páginas 126 a 130 y 152 a 165",
+   "objetivo": "Distinguir los diseños experimentales de los no experimentales."
+  },
+  {
+   "n": 24,
+   "horas": 2,
+   "fecha": "2027-03-03",
+   "fechaTexto": "Mié 3 de marzo",
+   "hora": "10:30 a 12:30",
+   "tema": "Etapa 6 · Diseño",
+   "titulo": "Experimentos, cuasiexperimentos y estudios transversales",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: experimentos, cuasiexperimentos, estudios transversales y longitudinales.",
+    "Actividad: elegir el diseño de tu protocolo.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Justificar tu diseño."
+   ],
+   "proyecto": [
+    "Paso seis del protocolo: diseño."
+   ],
+   "evaluacion": [
+    "Diseño en la plataforma."
+   ],
+   "etapa": "Etapa 6 · Diseño",
+   "ites": [],
+   "complemento": [
+    "Diseños de investigación"
+   ],
+   "sampieri": "Capítulo 7, páginas 129 a 162",
+   "objetivo": "Elegir el diseño adecuado para el estudio propio."
+  },
+  {
+   "n": 25,
+   "horas": 2,
+   "fecha": "2027-03-04",
+   "fechaTexto": "Jue 4 de marzo",
+   "hora": "7:00 a 9:00",
+   "tema": "Etapa 6 · Diseño",
+   "titulo": "Diseños cualitativos y mixtos",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: teoría fundamentada, etnografía, narrativa, y diseños mixtos secuenciales y concurrentes.",
+    "Juego: ¿En qué ruta estoy?"
+   ],
+   "independiente": [
+    "Repasar los diseños."
+   ],
+   "proyecto": [],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": "Etapa 6 · Diseño",
+   "ites": [],
+   "complemento": [
+    "Diseños cualitativos y mixtos"
+   ],
+   "sampieri": "Capítulo 15, páginas 468 a 503; capítulo 17, páginas 545 a 567",
+   "objetivo": "Reconocer los principales diseños cualitativos y mixtos."
+  },
+  {
+   "n": 26,
+   "horas": 1,
+   "fecha": "2027-03-08",
+   "fechaTexto": "Lun 8 de marzo",
+   "hora": "10:30 a 11:30",
+   "tema": "Etapa 7 · Muestra",
+   "titulo": "Población y muestra",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: población, muestra y tipos de muestra.",
+    "Juego: arma la muestra.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Delimitar la población de tu estudio."
+   ],
+   "proyecto": [
+    "Paso siete del protocolo: población."
+   ],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": "Etapa 7 · Muestra",
+   "ites": [
+    "2.4"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 8, páginas 170 a 177",
+   "objetivo": "Delimitar la población y distinguir las muestras probabilísticas de las no probabilísticas."
+  },
+  {
+   "n": 27,
+   "horas": 2,
+   "fecha": "2027-03-10",
+   "fechaTexto": "Mié 10 de marzo",
+   "hora": "10:30 a 12:30",
+   "tema": "Etapa 7 · Muestra",
+   "titulo": "Tamaño de la muestra y conceptos básicos de estadística",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: tamaño de muestra, selección y conceptos básicos de estadística.",
+    "Laboratorio de datos en vivo: la encuesta del grupo.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Calcular el tamaño de tu muestra."
+   ],
+   "proyecto": [
+    "Paso siete del protocolo: muestra."
+   ],
+   "evaluacion": [
+    "Cálculo de la muestra en la plataforma."
+   ],
+   "etapa": "Etapa 7 · Muestra",
+   "ites": [
+    "2.4"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 8, páginas 177 a 190",
+   "objetivo": "Calcular el tamaño de una muestra y explicar los conceptos básicos de estadística que se usarán."
+  },
+  {
+   "n": 28,
+   "horas": 2,
+   "fecha": "2027-03-11",
+   "fechaTexto": "Jue 11 de marzo",
+   "hora": "7:00 a 9:00",
+   "tema": "Etapa 7 · Muestra",
+   "titulo": "La muestra en el enfoque cualitativo y en el mixto",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: muestras de participantes voluntarios, de expertos, de casos tipo y por cuotas.",
+    "Juego: ¿entra o no entra?"
+   ],
+   "independiente": [
+    "Repasar los tipos de muestra."
+   ],
+   "proyecto": [],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": "Etapa 7 · Muestra",
+   "ites": [],
+   "complemento": [
+    "Muestreo cualitativo y mixto"
+   ],
+   "sampieri": "Capítulo 13, páginas 382 a 391; capítulo 17, página 567",
+   "objetivo": "Comparar la muestra cualitativa y la mixta con la cuantitativa."
+  },
+  {
+   "n": 29,
+   "horas": 1,
+   "fecha": "2027-03-15",
+   "fechaTexto": "Lun 15 de marzo",
+   "hora": "10:30 a 11:30",
+   "tema": "Etapa 8 · Recolección de datos",
+   "titulo": "Medir: confiabilidad, validez y de la variable a la pregunta",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: medir, confiabilidad, validez y operacionalización.",
+    "Actividad: de tu variable a tus preguntas.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Escribir las preguntas de tu instrumento."
+   ],
+   "proyecto": [
+    "Paso ocho del protocolo: operacionalización."
+   ],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": "Etapa 8 · Recolección de datos",
+   "ites": [
+    "2.5"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 9, páginas 196 a 216",
+   "objetivo": "Explicar qué es medir y convertir una variable en preguntas medibles."
+  },
+  {
+   "n": 30,
+   "horas": 2,
+   "fecha": "2027-03-17",
+   "fechaTexto": "Mié 17 de marzo",
+   "hora": "10:30 a 12:30",
+   "tema": "Etapa 8 · Recolección de datos",
+   "titulo": "El cuestionario y la escala de Likert",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: tipos de preguntas, características de una buena pregunta y escala de Likert.",
+    "Juego: pregunta tramposa.",
+    "Taller: armar tu cuestionario."
+   ],
+   "independiente": [
+    "Terminar tu cuestionario."
+   ],
+   "proyecto": [
+    "Paso ocho del protocolo: instrumento."
+   ],
+   "evaluacion": [
+    "Cuestionario en la plataforma."
+   ],
+   "etapa": "Etapa 8 · Recolección de datos",
+   "ites": [
+    "2.5"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 9, páginas 217 a 250",
+   "objetivo": "Diseñar un cuestionario con preguntas cerradas, abiertas y escala de Likert."
+  },
+  {
+   "n": 31,
+   "horas": 2,
+   "fecha": "2027-03-18",
+   "fechaTexto": "Jue 18 de marzo",
+   "hora": "7:00 a 9:00",
+   "tema": "Etapa 8 · Recolección de datos",
+   "titulo": "La entrevista, la observación y la prueba piloto",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: la entrevista, la observación y cómo hacer una prueba piloto.",
+    "Taller: prueba piloto entre compañeros.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Aplicar tu instrumento antes del lunes veintinueve de marzo."
+   ],
+   "proyecto": [
+    "Paso ocho del protocolo: instrumento probado y aplicado."
+   ],
+   "evaluacion": [
+    "Instrumento corregido en la plataforma."
+   ],
+   "etapa": "Etapa 8 · Recolección de datos",
+   "ites": [
+    "2.5"
+   ],
+   "complemento": [
+    "Entrevista y observación cualitativas"
+   ],
+   "sampieri": "Capítulo 9, páginas 233 a 236; capítulo 14, páginas 399 a 415",
+   "objetivo": "Diseñar una guía de entrevista y probar el instrumento con unas cuantas personas."
+  },
+  {
+   "n": 32,
+   "horas": 1,
+   "fecha": "2027-03-29",
+   "fechaTexto": "Lun 29 de marzo",
+   "hora": "10:30 a 11:30",
+   "tema": "",
+   "titulo": "Semana de exámenes: repaso del segundo parcial",
+   "subtemas": [],
+   "docente": [
+    "Arena en vivo de repaso.",
+    "Asesoría del protocolo."
+   ],
+   "independiente": [
+    "Repasar para el examen."
+   ],
+   "proyecto": [],
+   "evaluacion": [
+    "Participación en el repaso."
+   ],
+   "etapa": null,
+   "ites": [],
+   "complemento": [],
+   "sampieri": "",
+   "objetivo": "Integrar lo aprendido de las etapas cinco a ocho."
+  },
+  {
+   "n": 33,
+   "horas": 2,
+   "fecha": "2027-03-31",
+   "fechaTexto": "Mié 31 de marzo",
+   "hora": "10:30 a 12:30",
+   "tema": "",
+   "titulo": "Examen del segundo parcial",
+   "subtemas": [],
+   "docente": [
+    "Examen escrito del segundo parcial (fecha por confirmar)."
+   ],
+   "independiente": [],
+   "proyecto": [],
+   "evaluacion": [
+    "Examen escrito."
+   ],
+   "etapa": null,
+   "ites": [],
+   "complemento": [],
+   "sampieri": "",
+   "objetivo": "Demostrar lo aprendido en el segundo parcial."
+  },
+  {
+   "n": 34,
+   "horas": 2,
+   "fecha": "2027-04-01",
+   "fechaTexto": "Jue 1 de abril",
+   "hora": "7:00 a 9:00",
+   "tema": "Etapa 9 · Análisis de los datos",
+   "titulo": "Codificar y tabular los datos",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: codificación, valores perdidos y tabulación.",
+    "Taller: capturar tus datos en la hoja de cálculo.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Terminar la captura de tus datos."
+   ],
+   "proyecto": [
+    "Paso nueve del protocolo: base de datos."
+   ],
+   "evaluacion": [
+    "Base de datos capturada."
+   ],
+   "etapa": "Etapa 9 · Análisis de los datos",
+   "ites": [
+    "3.1"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 9, páginas 254 a 262",
+   "objetivo": "Codificar las respuestas de un instrumento y capturarlas en una hoja de cálculo."
+  },
+  {
+   "n": 35,
+   "horas": 1,
+   "fecha": "2027-04-05",
+   "fechaTexto": "Lun 5 de abril",
+   "hora": "10:30 a 11:30",
+   "tema": "Etapa 9 · Análisis de los datos",
+   "titulo": "Estadística descriptiva: frecuencias, gráficas y promedios",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: distribución de frecuencias, gráficas, media, mediana y moda.",
+    "Laboratorio de datos en vivo.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Obtener las frecuencias de tus variables."
+   ],
+   "proyecto": [
+    "Paso nueve del protocolo: tablas y gráficas."
+   ],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": "Etapa 9 · Análisis de los datos",
+   "ites": [
+    "3.2"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 10, páginas 282 a 294",
+   "objetivo": "Obtener frecuencias, gráficas y medidas de tendencia central con una hoja de cálculo."
+  },
+  {
+   "n": 36,
+   "horas": 2,
+   "fecha": "2027-04-07",
+   "fechaTexto": "Mié 7 de abril",
+   "hora": "10:30 a 12:30",
+   "tema": "Etapa 9 · Análisis de los datos",
+   "titulo": "Interpretar los resultados; y el análisis cualitativo",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: interpretar resultados; cómo se analizan los datos cualitativos.",
+    "Taller: interpretar tus resultados.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Redactar la interpretación de tus resultados."
+   ],
+   "proyecto": [
+    "Paso nueve del protocolo: interpretación."
+   ],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": "Etapa 9 · Análisis de los datos",
+   "ites": [
+    "3.2"
+   ],
+   "complemento": [
+    "Análisis cualitativo"
+   ],
+   "sampieri": "Capítulo 10, páginas 286 a 290; capítulo 14, páginas 418 a 425",
+   "objetivo": "Interpretar los resultados cuantitativos y comparar con el análisis cualitativo por categorías."
+  },
+  {
+   "n": 37,
+   "horas": 2,
+   "fecha": "2027-04-08",
+   "fechaTexto": "Jue 8 de abril",
+   "hora": "7:00 a 9:00",
+   "tema": "Etapa 10 · Reporte de resultados",
+   "titulo": "El reporte de resultados",
+   "subtemas": [],
+   "docente": [
+    "Juego de inicio de cinco minutos: activa lo que ya saben.",
+    "Diapositivas: apartados del reporte y recomendaciones para redactarlo.",
+    "Taller: armar tu reporte.",
+    "Juego de cierre ligado al objetivo de la sesión."
+   ],
+   "independiente": [
+    "Terminar tu reporte."
+   ],
+   "proyecto": [
+    "Paso diez del protocolo: reporte."
+   ],
+   "evaluacion": [
+    "Actividad de aprendizaje de la sesión."
+   ],
+   "etapa": "Etapa 10 · Reporte de resultados",
+   "ites": [
+    "3.3"
+   ],
+   "complemento": [],
+   "sampieri": "Capítulo 11, páginas 336 a 350",
+   "objetivo": "Elaborar el informe de resultados de una investigación cuantitativa."
+  },
+  {
+   "n": 38,
+   "horas": 1,
+   "fecha": "2027-04-12",
+   "fechaTexto": "Lun 12 de abril",
+   "hora": "10:30 a 11:30",
+   "tema": "",
+   "titulo": "Repaso final y asesoría del protocolo",
+   "subtemas": [],
+   "docente": [
+    "Arena en vivo de repaso final.",
+    "Asesoría del protocolo."
+   ],
+   "independiente": [
+    "Repasar para el examen final."
+   ],
+   "proyecto": [
+    "Protocolo completo listo para entregar."
+   ],
+   "evaluacion": [
+    "Participación en el repaso."
+   ],
+   "etapa": null,
+   "ites": [],
+   "complemento": [],
+   "sampieri": "",
+   "objetivo": "Integrar todo el curso y resolver dudas del protocolo."
+  },
+  {
+   "n": 39,
+   "horas": 2,
+   "fecha": "2027-04-14",
+   "fechaTexto": "Mié 14 de abril",
+   "hora": "10:30 a 12:30",
+   "tema": "",
+   "titulo": "Examen final",
+   "subtemas": [],
+   "docente": [
+    "Examen final escrito (fecha por confirmar)."
+   ],
+   "independiente": [],
+   "proyecto": [],
+   "evaluacion": [
+    "Examen final."
+   ],
+   "etapa": null,
+   "ites": [],
+   "complemento": [],
+   "sampieri": "",
+   "objetivo": "Demostrar lo aprendido en el curso."
+  },
+  {
+   "n": 40,
+   "horas": 2,
+   "fecha": "2027-04-15",
+   "fechaTexto": "Jue 15 de abril",
+   "hora": "7:00 a 9:00",
+   "tema": "",
+   "titulo": "Entrega final del protocolo y cierre del curso",
+   "subtemas": [],
+   "docente": [
+    "Entrega del protocolo completo.",
+    "Cierre del curso."
+   ],
+   "independiente": [],
+   "proyecto": [
+    "Entrega final del protocolo."
+   ],
+   "evaluacion": [
+    "Protocolo de investigación (cuarenta puntos del final)."
+   ],
+   "etapa": null,
+   "ites": [],
+   "complemento": [],
+   "sampieri": "",
+   "objetivo": "Entregar el protocolo completo y reflexionar sobre lo aprendido."
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "descanso",
+   "fecha": "2027-02-01",
+   "titulo": "Día de descanso obligatorio · sin clase",
+   "fechaTexto": "Lunes 1 de febrero"
+  },
+  {
+   "tipo": "descanso",
+   "fecha": "2027-02-08",
+   "titulo": "Descanso · sin clase",
+   "fechaTexto": "Lunes 8 de febrero"
+  },
+  {
+   "tipo": "descanso",
+   "fecha": "2027-02-09",
+   "titulo": "Descanso · sin clase",
+   "fechaTexto": "Martes 9 de febrero"
+  },
+  {
+   "tipo": "examen",
+   "fecha": "2027-02-17",
+   "titulo": "Examen Parcial 1",
+   "detalle": "Semana de exámenes del Primer Parcial: del 15 al 19 de febrero. Día exacto por confirmar.",
+   "fechaTexto": "Miércoles 17 de febrero (por confirmar)"
+  },
+  {
+   "tipo": "entrega",
+   "fecha": "2027-02-18",
+   "titulo": "Avance del protocolo: etapas uno a cuatro",
+   "fechaTexto": "Jueves 18 de febrero",
+   "detalle": "Idea, planteamiento, marco teórico y alcance, para retroalimentación."
+  },
+  {
+   "tipo": "aviso",
+   "fecha": "2027-03-19",
+   "titulo": "Trabajo de campo: aplica tu instrumento",
+   "detalle": "Aplica tu cuestionario o tu entrevista antes del lunes veintinueve de marzo, para tabular tus datos al regresar."
+  },
+  {
+   "tipo": "descanso",
+   "fecha": "2027-03-22",
+   "titulo": "Semana de descanso · sin clase",
+   "fechaTexto": "Lunes 22 de marzo"
+  },
+  {
+   "tipo": "descanso",
+   "fecha": "2027-03-23",
+   "titulo": "Semana de descanso · sin clase",
+   "fechaTexto": "Martes 23 de marzo"
+  },
+  {
+   "tipo": "descanso",
+   "fecha": "2027-03-24",
+   "titulo": "Semana de descanso · sin clase",
+   "fechaTexto": "Miércoles 24 de marzo"
+  },
+  {
+   "tipo": "descanso",
+   "fecha": "2027-03-25",
+   "titulo": "Semana de descanso · sin clase",
+   "fechaTexto": "Jueves 25 de marzo"
+  },
+  {
+   "tipo": "descanso",
+   "fecha": "2027-03-26",
+   "titulo": "Semana de descanso · sin clase",
+   "fechaTexto": "Viernes 26 de marzo"
+  },
+  {
+   "tipo": "examen",
+   "fecha": "2027-03-31",
+   "titulo": "Examen Parcial 2",
+   "detalle": "Semana de exámenes del Segundo Parcial: del 29 de marzo al 2 de abril. Día exacto por confirmar.",
+   "fechaTexto": "Miércoles 31 de marzo (por confirmar)"
+  },
+  {
+   "tipo": "entrega",
+   "fecha": "2027-04-01",
+   "titulo": "Avance del protocolo: etapas cinco a ocho",
+   "fechaTexto": "Jueves 1 de abril",
+   "detalle": "Hipótesis, diseño, muestra e instrumento aplicado."
+  },
+  {
+   "tipo": "examen",
+   "fecha": "2027-04-14",
+   "titulo": "Examen Final",
+   "detalle": "Semana de exámenes finales: del 12 al 16 de abril. Día exacto por confirmar.",
+   "fechaTexto": "Miércoles 14 de abril (por confirmar)"
+  },
+  {
+   "tipo": "entrega",
+   "fecha": "2027-04-15",
+   "titulo": "Entrega final del protocolo",
+   "fechaTexto": "Jueves 15 de abril",
+   "detalle": "El protocolo completo, con análisis y reporte de resultados."
+  }
+ ],
+ "proyecto": {
+  "nombre": "Protocolo de investigación",
+  "lema": "Del tema a la pregunta, de la pregunta al método.",
+  "descripcion": "El proyecto del curso se construye paso a paso en la plataforma. Los detalles se publicarán al iniciar el cuatrimestre.",
+  "peso": "Vale 40 de los 100 puntos del Examen Final.",
+  "entregas": []
+ },
+ "rubricas": []
 }

@@ -321,3 +321,13 @@ html[data-theme="dark"] :is(#cl-form, #ma-form, #act-form-login, #form-login, #f
     order:3; width:100%; gap:6px 20px; padding:0; max-height:none; overflow:visible;}
   .nav-toggle{display:none !important;}
 }
+
+/* Etiquetas del calendario: programa del ITES y complemento del docente */
+.et-fila{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 8px}
+.et{display:inline-block;font-size:.85rem;font-weight:700;padding:3px 10px;border-radius:999px;line-height:1.4}
+.et-ites{background:#E3ECF8;color:#1F4E8C;border:1px solid #9DB8DE}
+.et-docente{background:#FBF1D9;color:#7A5A0E;border:1px solid #E2C57A}
+.et-etapa{background:#EDEFF2;color:#333;border:1px solid #C9CED6}
+.cal-obj{margin:4px 0}
+.cal-ref{margin:2px 0 6px;font-size:.9rem;opacity:.8;font-style:italic}
+.cal-leyenda .ley-et{display:inline-flex;align-items:center;gap:6px}
