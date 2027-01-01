@@ -15,243 +15,247 @@
   {
    "id": "diag-a1",
    "tipo": "opcion_multiple",
-   "pregunta": "¿Qué es, en términos generales, una investigación científica?",
+   "pregunta": "¿Cuál de estas descripciones corresponde mejor a una investigación científica?",
    "opciones": [
-    "Un proceso sistemático y ordenado para estudiar un problema y generar conocimiento",
-    "Buscar información en internet y copiarla en un trabajo",
-    "Dar una opinión personal bien redactada sobre un tema",
-    "Un experimento que solo se hace en un laboratorio"
+    "Un proceso ordenado, crítico y basado en datos para estudiar un problema",
+    "Un proceso ordenado para reunir toda la información publicada sobre un tema",
+    "Un estudio basado en la experiencia personal de un experto reconocido",
+    "Un experimento controlado que se realiza siempre en un laboratorio"
    ],
    "correcta": 0,
-   "explicacion": "Investigar es un proceso sistemático, crítico y empírico para estudiar un fenómeno o problema."
+   "explicacion": "Investigar es un proceso sistemático, crítico y empírico. Reunir información no basta, la experiencia sola no es método y no todo es laboratorio."
   },
   {
    "id": "diag-a2",
    "tipo": "opcion_multiple",
    "pregunta": "Una estudiante pregunta a 200 comensales cuánto gastan al comer fuera y calcula el promedio. ¿Qué enfoque usa?",
    "opciones": [
-    "Cuantitativo",
     "Cualitativo",
-    "Filosófico",
-    "Narrativo"
+    "Exploratorio",
+    "Cuantitativo",
+    "Mixto"
    ],
-   "correcta": 0,
-   "explicacion": "Mide con números y los analiza con estadística: enfoque cuantitativo."
+   "correcta": 2,
+   "explicacion": "Mide con números y los resume con un promedio: enfoque cuantitativo. «Exploratorio» es un alcance, no un enfoque."
   },
   {
    "id": "diag-a3",
    "tipo": "opcion_multiple",
-   "pregunta": "Un estudiante conversa a fondo con cinco cocineras tradicionales para entender qué significa para ellas el recado negro. ¿Qué enfoque usa?",
+   "pregunta": "Un estudiante conversa a fondo con cinco cocineras tradicionales para entender qué significa para ellas preparar el relleno negro. ¿Qué enfoque usa?",
    "opciones": [
-    "Cualitativo",
+    "Descriptivo",
+    "Mixto",
     "Cuantitativo",
-    "Experimental",
-    "Estadístico"
+    "Cualitativo"
    ],
-   "correcta": 0,
-   "explicacion": "Busca comprender significados a profundidad con pocas personas: enfoque cualitativo."
+   "correcta": 3,
+   "explicacion": "Pocos casos, a profundidad, para comprender significados: cualitativo. «Descriptivo» es un alcance, no un enfoque."
   },
   {
    "id": "diag-a4",
-   "tipo": "verdadero_falso",
-   "pregunta": "En una investigación, el enfoque mixto combina datos numéricos y datos de entrevistas u observaciones.",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué caracteriza a un estudio con enfoque mixto?",
    "opciones": [
-    "Verdadero",
-    "Falso"
+    "Recoge datos numéricos y no numéricos y los integra en sus conclusiones",
+    "Usa una muestra grande en una etapa y una pequeña en otra",
+    "Aplica dos cuestionarios distintos para comparar sus resultados",
+    "Combina la opinión del investigador con la de los participantes del estudio"
    ],
    "correcta": 0,
-   "explicacion": "El enfoque mixto integra lo cuantitativo y lo cualitativo en un mismo estudio."
+   "explicacion": "Lo propio del mixto es combinar datos cuantitativos y cualitativos e integrarlos. Dos cuestionarios siguen siendo cuantitativos."
   },
   {
    "id": "diag-a5",
    "tipo": "opcion_multiple",
-   "pregunta": "¿Cuál de estas afirmaciones es una opinión y NO un dato comprobado?",
+   "pregunta": "¿Cuál de estas afirmaciones es una opinión y NO un dato que se pueda comprobar?",
    "opciones": [
-    "Los tacos de cochinita son los más ricos de Campeche",
-    "El restaurante atendió a 340 clientes en marzo",
-    "El 60 % de los encuestados prefiere pagar con tarjeta",
-    "La cocina abre a las ocho de la mañana"
+    "La cochinita se vende más los domingos que los lunes",
+    "El 60 % de los encuestados prefirió la cochinita",
+    "La cochinita del mercado principal es la mejor de Campeche",
+    "El mercado principal tiene cuarenta puestos de comida y tres fondas"
    ],
-   "correcta": 0,
-   "explicacion": "«Los más ricos» es un juicio personal; los demás se pueden verificar."
+   "correcta": 2,
+   "explicacion": "«La mejor» es un juicio de gusto. Las otras tres se pueden verificar contando o registrando ventas."
   },
   {
    "id": "diag-b1",
    "tipo": "opcion_multiple",
-   "pregunta": "¿Con qué suele empezar una investigación?",
+   "pregunta": "En una investigación, ¿qué suele venir primero?",
    "opciones": [
-    "Con una idea o una situación que despierta curiosidad",
-    "Con las conclusiones",
-    "Con las gráficas de resultados",
-    "Con la bibliografía final"
+    "La elección del instrumento con el que se van a recoger los datos",
+    "La redacción de las conclusiones que se esperan",
+    "Una idea que se afina hasta volverse un problema",
+    "La selección de la muestra que se va a estudiar"
    ],
-   "correcta": 0,
-   "explicacion": "Toda investigación nace de una idea que después se afina hasta volverse un problema."
+   "correcta": 2,
+   "explicacion": "Toda investigación nace de una idea. El instrumento, la muestra y las conclusiones vienen después."
   },
   {
    "id": "diag-b2",
    "tipo": "opcion_multiple",
    "pregunta": "¿Cuál de estos temas está mejor delimitado para investigar?",
    "opciones": [
+    "Preferencias de postres de los jóvenes mexicanos en la actualidad",
     "Preferencias de postres de los clientes de tres cafeterías del centro de Campeche en 2027",
-    "La comida en México",
-    "Los restaurantes del mundo",
-    "La gastronomía y la salud"
+    "La importancia de los postres tradicionales en la gastronomía de México y de otros países del mundo",
+    "Los postres que más se venden en las cafeterías del sureste"
    ],
-   "correcta": 0,
-   "explicacion": "Dice qué, quiénes, dónde y cuándo. Los demás son demasiado amplios."
+   "correcta": 1,
+   "explicacion": "Solo el de las tres cafeterías dice qué, quiénes, dónde y cuándo con precisión. Los demás siguen siendo muy amplios."
   },
   {
    "id": "diag-b3",
    "tipo": "opcion_multiple",
-   "pregunta": "¿Qué verbo es más adecuado para el objetivo de una investigación?",
+   "pregunta": "¿Qué verbo es más adecuado para redactar el objetivo de una investigación?",
    "opciones": [
+    "Entender",
     "Identificar",
-    "Entender bien",
-    "Saber",
-    "Ver"
+    "Conocer",
+    "Reflexionar"
    ],
-   "correcta": 0,
-   "explicacion": "Identificar es una acción observable y evaluable; entender, saber o ver son vagos."
+   "correcta": 1,
+   "explicacion": "Identificar es una acción que se puede observar y evaluar. Conocer, entender y reflexionar son vagos: ¿cómo sabrías que ya lo lograste?"
   },
   {
    "id": "diag-b4",
    "tipo": "opcion_multiple",
-   "pregunta": "¿Cuál de estas es una pregunta de investigación?",
+   "pregunta": "¿Cuál de estas es una pregunta de investigación bien planteada?",
    "opciones": [
-    "¿Qué factores influyen en que los clientes regresen a una cocina económica de Campeche?",
-    "¿Te gusta la comida yucateca?",
-    "¿Cuánto cuesta un kilo de tortillas hoy?",
-    "¿Dónde queda el mercado principal?"
+    "¿Por qué la comida de las cocinas económicas del centro es mejor que la comida rápida de las plazas comerciales?",
+    "¿Qué factores se relacionan con que los clientes regresen a las cocinas económicas del centro de Campeche?",
+    "¿Cuántas cocinas económicas hay en el centro de Campeche?",
+    "¿Es importante que los clientes regresen a una cocina económica?"
    ],
-   "correcta": 0,
-   "explicacion": "Una pregunta de investigación es clara, se puede estudiar y no se responde con un solo dato."
+   "correcta": 1,
+   "explicacion": "Es clara, delimitada y no se responde con un solo dato. La que compara con la comida rápida ya supone la respuesta, la de cuántas cocinas se responde con un número y la de si es importante, con un sí."
   },
   {
    "id": "diag-b5",
-   "tipo": "verdadero_falso",
-   "pregunta": "La justificación de una investigación explica por qué vale la pena hacer el estudio y a quién le sirve.",
+   "tipo": "opcion_multiple",
+   "pregunta": "En un proyecto de investigación, ¿qué explica la justificación?",
    "opciones": [
-    "Verdadero",
-    "Falso"
+    "Qué pasos se van a seguir para recoger y analizar los datos del estudio",
+    "Por qué vale la pena hacer el estudio y a quién le será útil",
+    "Qué resultados espera encontrar el investigador",
+    "Qué teorías y autores sostienen el tema de estudio"
    ],
-   "correcta": 0,
-   "explicacion": "Justificar es argumentar la conveniencia y la utilidad del estudio."
+   "correcta": 1,
+   "explicacion": "La justificación argumenta la conveniencia y la utilidad. Los pasos son el método, las teorías son el marco teórico y lo que se espera son las hipótesis."
   },
   {
    "id": "diag-c1",
    "tipo": "opcion_multiple",
    "pregunta": "¿Cuál de estas fuentes es más confiable para una investigación académica?",
    "opciones": [
-    "Un artículo de una revista científica con autores y fecha",
-    "Un video sin autor en redes sociales",
-    "Un comentario en un foro",
-    "Una imagen con una frase compartida en WhatsApp"
+    "Una página de una empresa de alimentos que explica sus productos",
+    "Un resumen de un tema hecho por una inteligencia artificial",
+    "Un artículo de una revista científica, con autores, fecha y referencias",
+    "Un artículo de un blog de cocina muy visitado, con fotos, recetas y comentarios de lectores"
    ],
-   "correcta": 0,
-   "explicacion": "Las revistas científicas revisan los artículos y dicen quién los escribió y cuándo."
+   "correcta": 2,
+   "explicacion": "La revista científica revisa los artículos y muestra quién lo escribió y en qué se basa. Un blog o una empresa pueden tener intereses o errores, y la IA puede inventar datos."
   },
   {
    "id": "diag-c2",
    "tipo": "opcion_multiple",
-   "pregunta": "¿Para qué sirve citar las fuentes en un trabajo?",
+   "pregunta": "¿Para qué sirve, sobre todo, citar las fuentes en un trabajo?",
    "opciones": [
-    "Para dar crédito a los autores y que el lector pueda verificar la información",
-    "Para que el trabajo se vea más largo",
-    "Solo para cumplir con el maestro",
-    "Para no tener que escribir con tus palabras"
+    "Para que el trabajo tenga más páginas y se vea más completo",
+    "Para reconocer a los autores y que el lector pueda comprobar la información",
+    "Para poder usar el texto de otros sin tener que redactar",
+    "Para demostrar al maestro que se leyó mucho sobre el tema antes de escribir"
    ],
-   "correcta": 0,
-   "explicacion": "Citar reconoce el trabajo ajeno, evita el plagio y permite comprobar lo que dices."
+   "correcta": 1,
+   "explicacion": "Citar da crédito, evita el plagio y permite verificar. No es para rellenar ni para evitar escribir."
   },
   {
    "id": "diag-c3",
    "tipo": "opcion_multiple",
-   "pregunta": "En el formato APA, ¿cuál es una cita correcta dentro del texto?",
+   "pregunta": "En formato APA, ¿cuál es la forma correcta de citar dentro del texto un libro de tres autores?",
    "opciones": [
-    "(Hernández Sampieri et al., 2014)",
-    "(Libro de metodología)",
-    "(Página 25 de internet)",
-    "[Sampieri, Roberto, libro azul]"
+    "(Hernández Sampieri y otros, p. 2014)",
+    "(Hernández Sampieri, Roberto, 2014)",
+    "(Metodología de la investigación, 2014)",
+    "(Hernández Sampieri et al., 2014)"
    ],
-   "correcta": 0,
-   "explicacion": "APA usa el apellido del autor y el año; con tres autores o más, se escribe et al."
+   "correcta": 3,
+   "explicacion": "APA usa el apellido del primer autor, «et al.» cuando son tres o más, y el año. No lleva el nombre de pila ni el título."
   },
   {
    "id": "diag-c4",
    "tipo": "verdadero_falso",
-   "pregunta": "Copiar un párrafo de internet y ponerlo en tu trabajo sin citarlo es plagio, aunque cambies dos o tres palabras.",
+   "pregunta": "Si copias un párrafo de internet y le cambias dos o tres palabras, ya no es plagio.",
    "opciones": [
     "Verdadero",
     "Falso"
    ],
-   "correcta": 0,
-   "explicacion": "Cambiar unas palabras no lo vuelve tuyo: hay que citar o redactar de verdad con tus palabras."
+   "correcta": 1,
+   "explicacion": "Sigue siendo plagio: la idea y casi todo el texto son de otra persona. Hay que citar o redactar de verdad con tus palabras."
   },
   {
    "id": "diag-c5",
    "tipo": "opcion_multiple",
-   "pregunta": "Quieres saber cuántos restaurantes hay en Campeche. ¿Qué fuente es la mejor?",
+   "pregunta": "Quieres saber cuántos restaurantes hay en Campeche. ¿Cuál es la mejor fuente?",
    "opciones": [
-    "Los datos oficiales del INEGI",
-    "La opinión de un amigo",
-    "Una publicación de un influencer",
-    "Un meme"
+    "Una nota de un periódico local sobre el turismo en la ciudad",
+    "El Directorio Estadístico Nacional de Unidades Económicas del INEGI",
+    "El conteo de restaurantes que aparecen en un mapa en línea",
+    "La lista de restaurantes de una aplicación de entregas a domicilio de la ciudad"
    ],
-   "correcta": 0,
-   "explicacion": "El INEGI es la fuente oficial de estadísticas de México."
+   "correcta": 1,
+   "explicacion": "El INEGI es la fuente oficial. Las aplicaciones y los mapas solo muestran los negocios registrados en ellos."
   },
   {
    "id": "diag-d1",
    "tipo": "opcion_multiple",
    "pregunta": "De 50 clientes encuestados, 20 prefieren pescado. ¿Qué porcentaje es?",
    "opciones": [
+    "30 %",
     "40 %",
-    "20 %",
-    "50 %",
-    "25 %"
+    "25 %",
+    "20 %"
    ],
-   "correcta": 0,
-   "explicacion": "20 entre 50 es 0.4, es decir, 40 por ciento."
+   "correcta": 1,
+   "explicacion": "20 entre 50 da 0.4, es decir, 40 por ciento."
   },
   {
    "id": "diag-d2",
    "tipo": "opcion_multiple",
    "pregunta": "Cinco platillos cuestan 80, 90, 100, 110 y 120 pesos. ¿Cuál es el precio promedio?",
    "opciones": [
-    "100 pesos",
-    "90 pesos",
     "110 pesos",
-    "500 pesos"
+    "90 pesos",
+    "100 pesos",
+    "120 pesos"
    ],
-   "correcta": 0,
+   "correcta": 2,
    "explicacion": "Se suman (500) y se divide entre 5: 100 pesos."
   },
   {
    "id": "diag-d3",
    "tipo": "opcion_multiple",
-   "pregunta": "¿Qué tipo de gráfica conviene más para comparar cuántos clientes prefirieron cada uno de cuatro postres?",
+   "pregunta": "Quieres comparar cuántos clientes prefirieron cada uno de cuatro postres. ¿Qué gráfica conviene más?",
    "opciones": [
+    "Diagrama de dispersión",
+    "Gráfica de líneas",
     "Gráfica de barras",
-    "Un mapa",
-    "Una fotografía",
-    "Una receta"
+    "Histograma"
    ],
-   "correcta": 0,
-   "explicacion": "Las barras comparan cantidades entre categorías de un vistazo."
+   "correcta": 2,
+   "explicacion": "Las barras comparan cantidades entre categorías. Las líneas muestran cambios en el tiempo, la dispersión relaciona dos variables numéricas y el histograma agrupa valores numéricos."
   },
   {
    "id": "diag-d4",
    "tipo": "opcion_multiple",
-   "pregunta": "En una tabla, la calificación más frecuente que dieron los clientes al servicio fue 9. ¿Cómo se llama ese valor?",
+   "pregunta": "En una encuesta, la calificación que más veces dieron los clientes al servicio fue 9. ¿Cómo se llama ese valor?",
    "opciones": [
     "Moda",
+    "Mediana",
     "Media",
-    "Rango",
-    "Total"
+    "Rango"
    ],
    "correcta": 0,
-   "explicacion": "La moda es el valor que más se repite."
+   "explicacion": "La moda es el valor que más se repite. La media es el promedio, la mediana el valor del centro y el rango la distancia entre el mayor y el menor."
   },
   {
    "id": "diag-d5",
@@ -262,70 +266,72 @@
     "Falso"
    ],
    "correcta": 1,
-   "explicacion": "Tus amigos no representan a todos; para generalizar se necesita una muestra bien elegida."
+   "explicacion": "Tus amigos no representan a todos: comparten edad, gustos y lugares. Para generalizar se necesita una muestra bien elegida."
   },
   {
    "id": "diag-e1",
    "tipo": "opcion_multiple",
-   "pregunta": "Lee: «En el estudio, los clientes que esperaron más de veinte minutos calificaron peor el servicio». ¿Qué se puede concluir?",
+   "pregunta": "Lee: «En el estudio, los clientes que esperaron más de veinte minutos calificaron peor el servicio». ¿Qué se puede concluir con seguridad?",
    "opciones": [
-    "Que el tiempo de espera parece relacionarse con la calificación del servicio",
-    "Que la comida estaba fría",
-    "Que todos los meseros eran nuevos",
-    "Que el restaurante va a cerrar"
+    "Que si se reduce la espera, la calificación subirá de inmediato",
+    "Que los meseros atienden peor a quienes llegan al restaurante más tarde",
+    "Que la espera es la única causa de la mala calificación del servicio",
+    "Que esperar más de veinte minutos se relaciona con una peor calificación"
    ],
-   "correcta": 0,
-   "explicacion": "Solo se puede afirmar lo que dice el texto: hay relación entre espera y calificación."
+   "correcta": 3,
+   "explicacion": "Solo se puede afirmar la relación que dice el texto. Hablar de causa única, de lo que pasará o de los meseros va más allá de los datos."
   },
   {
    "id": "diag-e2",
    "tipo": "opcion_multiple",
-   "pregunta": "Un anuncio dice: «Nueve de cada diez chefs recomiendan nuestra sal». ¿Qué deberías preguntarte primero?",
+   "pregunta": "Un anuncio dice: «Nueve de cada diez chefs recomiendan nuestra sal». ¿Qué conviene preguntarse primero?",
    "opciones": [
-    "¿Cuántos chefs y cómo los eligieron?",
-    "¿De qué color es el empaque?",
-    "¿Cuánto cuesta la sal?",
-    "¿Dónde se vende?"
+    "¿Cuánto tiempo tiene la marca en el mercado?",
+    "¿Qué tan famosos son los chefs que aparecen recomendando la sal?",
+    "¿Cuántos chefs participaron y cómo fueron elegidos?",
+    "¿En qué platillos usan la sal esos chefs?"
    ],
-   "correcta": 0,
-   "explicacion": "Sin saber cuántos y cómo se eligieron, el dato puede engañar."
+   "correcta": 2,
+   "explicacion": "Sin saber cuántos y cómo se eligieron, el dato puede engañar: quizá fueron diez chefs pagados por la marca."
   },
   {
    "id": "diag-e3",
    "tipo": "opcion_multiple",
-   "pregunta": "Lee: «La cocina campechana mezcla técnicas mayas con ingredientes llegados por el puerto». ¿Cuál es la idea principal?",
+   "pregunta": "Lee: «La cocina campechana combina técnicas mayas con ingredientes llegados por el puerto, como especias y productos del mar del Caribe». ¿Cuál es la idea principal?",
    "opciones": [
-    "La cocina campechana es resultado de una mezcla de influencias",
-    "Los mayas no cocinaban",
-    "El puerto es muy grande",
-    "Los ingredientes son caros"
+    "El puerto de Campeche fue importante para el comercio del Caribe",
+    "La cocina campechana es resultado de la mezcla de influencias",
+    "Las especias llegaron a Campeche por el mar del Caribe",
+    "Las técnicas mayas siguen siendo la base de toda la cocina de México"
    ],
-   "correcta": 0,
-   "explicacion": "La idea central es la mezcla de influencias en la cocina campechana."
+   "correcta": 1,
+   "explicacion": "La idea central es la mezcla. Las otras opciones son detalles del texto o van más allá de lo que dice."
   },
   {
    "id": "diag-e4",
-   "tipo": "verdadero_falso",
-   "pregunta": "Si en una encuesta a los clientes que llegan en la tarde se les pregunta también por la comida del desayuno, los datos del desayuno pueden ser poco confiables.",
+   "tipo": "opcion_multiple",
+   "pregunta": "Quieres saber qué opinan los clientes del desayuno de un restaurante. ¿A quiénes conviene encuestar?",
    "opciones": [
-    "Verdadero",
-    "Falso"
+    "A cualquier persona que pase frente al restaurante",
+    "A los meseros que sirven el desayuno",
+    "A clientes que hayan desayunado en el restaurante",
+    "A los clientes que llegan a comer por la tarde"
    ],
-   "correcta": 0,
-   "explicacion": "Se debe preguntar a quienes realmente viven lo que se estudia."
+   "correcta": 2,
+   "explicacion": "Se debe preguntar a quienes viven lo que se estudia. Los meseros dan su punto de vista, pero no son los clientes."
   },
   {
    "id": "diag-e5",
    "tipo": "opcion_multiple",
-   "pregunta": "Dos restaurantes venden más cuando hace calor. ¿Qué es lo más prudente afirmar?",
+   "pregunta": "En una ciudad, los restaurantes venden más helado en los meses de más calor. ¿Qué es lo más prudente afirmar?",
    "opciones": [
-    "Que hay una relación entre calor y ventas que habría que estudiar",
-    "Que el calor obliga a la gente a comer",
-    "Que los restaurantes controlan el clima",
-    "Que en invierno cierran"
+    "Que el calor es la causa comprobada del aumento en la venta de helado en la ciudad",
+    "Que hay una relación entre el calor y la venta de helado que conviene estudiar",
+    "Que en los meses fríos los restaurantes no venden helado",
+    "Que los restaurantes suben el precio del helado cuando hace calor"
    ],
-   "correcta": 0,
-   "explicacion": "Una relación no prueba por sí sola que una cosa cause la otra."
+   "correcta": 1,
+   "explicacion": "Una relación no prueba por sí sola una causa. Las otras afirmaciones no se desprenden de los datos."
   }
  ]
 }
