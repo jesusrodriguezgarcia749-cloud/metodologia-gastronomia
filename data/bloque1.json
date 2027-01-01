@@ -1,17 +1,134 @@
 {
-  "bloque": 1,
-  "nombre": "Contenido en preparación",
-  "descripcion": "El compendio se publicará cuando llegue el programa oficial de la asignatura.",
-  "subtemas": [
-    {
-      "id": "1.1",
-      "titulo": "Muy pronto",
-      "contenido": [
-        {
-          "tipo": "p",
-          "texto": "Aquí aparecerán los temas del curso."
-        }
-      ]
-    }
-  ]
+ "bloque": 1,
+ "nombre": "Definición y utilidad de la investigación social cuantitativa",
+ "descripcion": "Qué es investigar, los enfoques cuantitativo, cualitativo y mixto, y el recorrido de las diez etapas del proceso cuantitativo que seguirás en tu protocolo. Basado en Hernández Sampieri, Fernández y Baptista (2014).",
+ "subtemas": [
+  {
+   "id": "1.0",
+   "titulo": "¿Para qué investiga un gastrónomo?",
+   "complemento": [
+    "Introducción al curso"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿Alguna vez un negocio de comida que conoces cerró sin que nadie supiera bien por qué? ¶ • Si tuvieras que decidir el menú de un restaurante nuevo, ¿en qué te basarías? ¶ • ¿Qué diferencia hay entre «me late que esto se va a vender» y «sé que esto se va a vender»?",
+    "§ Decidir con datos, no con corazonadas",
+    "Imagina que abres una cocina económica cerca del centro de Campeche. Las primeras semanas llega mucha gente; al tercer mes, las mesas se quedan vacías a mediodía. Tu socio dice que es por el precio, tu cocinera asegura que es por el estacionamiento y un amigo jura que la gente se aburrió del menú. Todos hablan con seguridad, pero ninguno **sabe**. Cada respuesta llevaría a una decisión distinta: bajar precios, rentar un terreno o cambiar el menú. Si eliges mal, pierdes dinero y tiempo.",
+    "Investigar es la manera ordenada de salir de esa duda. En lugar de adivinar, haces una pregunta clara, recoges información de la realidad —por ejemplo, preguntas a tus clientes o revisas tus ventas— y la analizas con cuidado para llegar a una respuesta en la que puedas confiar. Eso es lo que vas a aprender en este curso.",
+    "IDEA CLAVE: Investigar no es solo cosa de científicos en un laboratorio. Es una herramienta para **tomar mejores decisiones** en la cocina, en el negocio y en la carrera.",
+    "§ Dónde aparece la investigación en la industria gastronómica",
+    "La investigación está detrás de muchas decisiones que parecen simples. Una cadena de cafeterías que lanza una bebida nueva primero la prueba con grupos de clientes. Un hotel que cambia su desayuno revisa qué platillos se quedan en el bufé. Una marca de salsas que quiere entrar a un mercado nuevo estudia qué nivel de picante prefiere la gente de esa región. Una fonda que quiere saber por qué no regresan sus clientes puede hacer algo tan sencillo como una encuesta corta en la mesa.",
+    "EN LA INDUSTRIA GASTRONÓMICA: ¶ ¶ • **Desarrollo de producto:** ¿qué receta de marquesita prefieren los clientes en una cata a ciegas? ¶ • **Servicio:** ¿qué tanto influye el tiempo de espera en la calificación que dan los comensales? ¶ • **Mercado:** ¿qué tipo de cocina hace falta en una colonia? ¶ • **Cultura:** ¿cómo se transmite la receta del pan de cazón entre generaciones? ¶ • **Sostenibilidad:** ¿cuánta comida se desperdicia en un comedor escolar y por qué?",
+    "§ Qué vas a lograr este cuatrimestre",
+    "A lo largo del curso vas a construir tu propio **protocolo de investigación**: el plan completo de un estudio sobre un tema de la industria gastronómica que tú elijas. Lo harás paso a paso en la plataforma, siguiendo las diez etapas del proceso de investigación que propone Roberto Hernández Sampieri, el autor del libro base del curso (Hernández Sampieri et al., 2014). Aplicarás tu instrumento, analizarás tus datos con una hoja de cálculo y redactarás tu reporte.",
+    "El programa del ITES pide que la investigación sea **cuantitativa**, es decir, que mida con números. En este compendio también verás los enfoques **cualitativo** y **mixto**, para que entiendas bien las diferencias y puedas decidir con fundamento qué ruta conviene a tu pregunta. En el calendario y en este compendio, cada tema lleva una etiqueta: **Programa ITES** para lo que marca el programa oficial y **Complemento del docente** para lo que agregamos.",
+    "CONEXIÓN CON TU CARRERA: Tu perfil de egreso pide que sepas tomar decisiones sobre un negocio gastronómico con responsabilidad. Investigar te da esa capacidad: saber preguntar, buscar información confiable, recoger datos y sacar conclusiones honestas. Además, tu protocolo puede ser la base de tu **titulación**.",
+    "PARA PENSAR: Piensa en un negocio de comida que conozcas bien. Escribe una decisión que hayan tomado «por corazonada». ¿Qué datos habrían necesitado para decidir mejor?"
+   ]
+  },
+  {
+   "id": "1.1",
+   "titulo": "Métodos de la investigación cuantitativa y cualitativa: definiciones y diferencias",
+   "ites": [
+    "1.1"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿Qué es investigar y en qué se diferencia de buscar información en internet? ¶ • Si quieres saber qué platillo se vende más, ¿cómo lo averiguarías? ¶ • ¿Y si quieres saber qué significa para una cocinera tradicional preparar el relleno negro?",
+    "§ ¿Qué es investigar?",
+    "Hernández Sampieri, Fernández y Baptista (2014) definen la investigación como un **conjunto de procesos sistemáticos, críticos y empíricos que se aplican al estudio de un fenómeno o problema** (p. 4). Vale la pena detenernos en cada palabra, porque juntas separan la investigación de la simple opinión.",
+    "• **Conjunto de procesos:** investigar no es un solo acto. Son varios pasos encadenados, desde la idea inicial hasta el reporte final.",
+    "• **Sistemáticos:** siguen un orden y un método; no se hacen «como salga», y otra persona podría revisar y repetir lo que hiciste.",
+    "• **Críticos:** no aceptan una afirmación sin pruebas; se preguntan siempre cómo sabemos lo que decimos saber.",
+    "• **Empíricos:** se basan en datos de la realidad, es decir, en lo que se observa, se pregunta o se mide.",
+    "• **Un fenómeno o problema:** siempre hay algo que se quiere entender o resolver.",
+    "Por eso, copiar la definición de «gastronomía» de una página web no es investigar: no hay un problema, ni un método, ni datos propios. En cambio, preguntar a cien clientes por qué eligen una fonda y analizar sus respuestas con orden sí lo es.",
+    "IDEA CLAVE: Investigar = estudiar un problema **con orden**, **con sentido crítico** y **con datos de la realidad**.",
+    "§ Dos grandes caminos",
+    "Con el tiempo, las distintas corrientes de pensamiento sobre cómo se produce el conocimiento se fueron agrupando en dos grandes aproximaciones: el **enfoque cuantitativo** y el **enfoque cualitativo** (Hernández Sampieri et al., 2014, p. 4). Ninguno es mejor que el otro; los dos usan procesos cuidadosos y empíricos para generar conocimiento, pero miran la realidad de manera distinta y responden preguntas distintas.",
+    "§ El enfoque cuantitativo: medir para explicar",
+    "El enfoque cuantitativo **recoge datos numéricos para probar hipótesis**, con base en la medición y el análisis estadístico (Hernández Sampieri et al., 2014, p. 4). Sus rasgos principales son los siguientes.",
+    "• **Es secuencial y probatorio:** sigue un orden de etapas, y cada una precede a la siguiente; no se brinca pasos.",
+    "• **Plantea hipótesis antes de recoger los datos** y luego las pone a prueba.",
+    "• **Mide:** convierte lo que estudia en números, como el gasto por persona, la calificación del servicio del uno al diez o el número de visitas al mes.",
+    "• **Usa la estadística** para analizar esos números.",
+    "• **Sigue una lógica deductiva:** va de lo general, la teoría y la hipótesis, a lo particular, los datos.",
+    "• **Busca generalizar:** estudia una muestra para sacar conclusiones sobre toda la población.",
+    "• **Procura la objetividad:** que las creencias del investigador no influyan en los resultados.",
+    "EN LA INDUSTRIA GASTRONÓMICA: Una estudiante quiere saber si los clientes de la tarde gastan más que los de la mañana en una cafetería del centro. Plantea la hipótesis «los clientes de la tarde gastan más», registra el ticket de 200 clientes en cada turno, calcula el promedio de cada grupo y los compara. Eso es investigación cuantitativa.",
+    "§ El enfoque cualitativo: comprender significados",
+    "El enfoque cualitativo **recoge datos sin medición numérica** —palabras, relatos, observaciones, imágenes— para **comprender** los fenómenos desde la mirada de las personas que los viven (Hernández Sampieri et al., 2014, pp. 7-9). Sus rasgos principales son estos.",
+    "• **Es flexible y circular:** las preguntas pueden ajustarse mientras se recogen los datos, y el investigador va y viene entre los datos y su interpretación.",
+    "• **No prueba hipótesis:** estas pueden surgir durante el estudio, como resultado.",
+    "• **Trabaja con pocos casos, a profundidad:** no busca representar a toda la población, sino entender bien a quienes estudia.",
+    "• **Sigue una lógica inductiva:** va de lo particular, lo que observa y escucha, a lo general, las ideas que propone.",
+    "• **Su análisis es interpretativo:** organiza lo que dijeron u observaron en categorías y temas.",
+    "• **Reconoce el papel del investigador:** su mirada forma parte del estudio y debe reflexionar sobre ella.",
+    "EN LA INDUSTRIA GASTRONÓMICA: Un estudiante quiere entender qué significa para las cocineras tradicionales de Campeche cocinar con leña. Visita a seis cocineras, las entrevista a fondo, observa cómo trabajan y toma notas de campo. Después organiza lo que le contaron en temas como «el sabor», «la herencia familiar» y «el esfuerzo». Eso es investigación cualitativa.",
+    "§ Las diferencias, lado a lado",
+    "TABLA: Aspecto | Enfoque cuantitativo | Enfoque cualitativo ¶ Qué busca | Medir, explicar y predecir | Comprender e interpretar ¶ Tipo de datos | Números | Palabras, imágenes, observaciones ¶ Proceso | Secuencial: una etapa tras otra | Flexible: va y viene ¶ Hipótesis | Se plantean antes y se prueban | Surgen durante el estudio, no se prueban ¶ Lógica | Deductiva: de lo general a lo particular | Inductiva: de lo particular a lo general ¶ Muestra | Muchos casos, representativa | Pocos casos, elegidos por lo que aportan ¶ Análisis | Estadístico | Por categorías y temas ¶ Resultados | Se buscan generalizar | Profundos, no se generalizan",
+    "La tabla resume las diferencias que Hernández Sampieri et al. (2014) describen con detalle en las páginas 10 a 14. Fíjate en que no son contrarios en todo: los dos enfoques parten de una idea, revisan la literatura, recogen datos y los analizan. La diferencia está en **cómo** lo hacen.",
+    "§ El mismo restaurante, visto de dos maneras",
+    "Supón que te interesa por qué los clientes regresan a un restaurante de mariscos en Campeche. Con el enfoque cuantitativo preguntarías: ¿qué porcentaje de clientes regresa al menos una vez al mes y qué factores se relacionan con que regresen? Aplicarías un cuestionario a doscientos clientes y tu resultado sería algo como «el 62 % regresa al menos una vez al mes, y los que califican mejor el servicio regresan más».",
+    "Con el enfoque cualitativo preguntarías: ¿qué hace que un cliente sienta que vale la pena regresar? Entrevistarías a fondo a ocho clientes frecuentes y tu resultado sería algo como «regresan porque se sienten como en casa: el dueño los saluda por su nombre y les guarda su mesa». Las dos respuestas son valiosas, y se complementan.",
+    "§ ¿Cuál es mejor?",
+    "Ninguno. Hernández Sampieri et al. (2014, p. 15) lo dicen con claridad: los dos enfoques son igualmente valiosos y han contribuido al avance del conocimiento. El mejor es el que **responde tu pregunta**. Si quieres saber cuántos, cuánto o con qué frecuencia, el cuantitativo es tu ruta. Si quieres saber cómo viven, qué significa o por qué lo hacen, el cualitativo te sirve mejor. Y cuando necesitas las dos cosas, existe una tercera ruta: el **enfoque mixto**, que verás en el siguiente apartado.",
+    "ERRORES COMUNES: ¶ ¶ • Creer que lo cualitativo es «menos científico»: tiene su propio rigor. ¶ • Llamar cualitativa a una pregunta que se responde con un número: «¿qué porcentaje prefiere el picante?» es cuantitativa. ¶ • Pensar que una encuesta con preguntas abiertas ya es un estudio cualitativo: lo que cuenta es el propósito y el análisis. ¶ • Querer generalizar a toda la ciudad lo que dijeron cinco entrevistados.",
+    "TU PROTOCOLO: En el primer paso de «Mi protocolo» vas a elegir tu enfoque. El programa del ITES sugiere el **cuantitativo**; si eliges otro, tendrás que justificar por qué responde mejor tu pregunta. Empieza a pensar: ¿tu tema se presta más a medir o a comprender?",
+    "PARA PENSAR: Elige un tema de gastronomía que te interese. Escribe una pregunta cuantitativa y una cualitativa sobre ese tema. ¿Cuál te parece más útil para tomar una decisión en un negocio?",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 1, páginas 2 a 21."
+   ]
+  },
+  {
+   "id": "1.1.1",
+   "titulo": "El enfoque mixto: cuando una sola ruta no basta",
+   "complemento": [
+    "Enfoque mixto"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿Se pueden usar números y entrevistas en un mismo estudio? ¶ • Si una encuesta te dice que al 70 % no le gusta un platillo, ¿ya sabes por qué no le gusta?",
+    "§ Qué es el enfoque mixto",
+    "Los métodos mixtos son un conjunto de procesos que **recolectan, analizan y vinculan datos cuantitativos y cualitativos en un mismo estudio**, para responder un planteamiento del problema de manera más completa (Hernández Sampieri et al., 2014, p. 534). No se trata de hacer dos investigaciones separadas y ponerlas juntas, sino de **integrar** lo que dicen los números con lo que dicen las personas.",
+    "IDEA CLAVE: Lo que hace mixto a un estudio no es tener dos instrumentos, sino **integrar** los resultados cuantitativos y cualitativos para sacar **conclusiones conjuntas**.",
+    "§ Cuándo conviene",
+    "El enfoque mixto conviene cuando una sola ruta se queda corta (Hernández Sampieri et al., 2014, pp. 536-539). Algunos casos típicos son los siguientes.",
+    "• **Para explicar números:** una encuesta muestra que las ventas de postres bajaron, y después entrevistas a algunos clientes para entender por qué.",
+    "• **Para explorar y luego medir:** primero entrevistas a cocineras y comensales para saber qué valoran de un platillo tradicional, y con lo que dijeron construyes un cuestionario que aplicas a muchas personas.",
+    "• **Para confirmar desde dos ángulos:** al mismo tiempo recoges las ventas del mes y observas el servicio, y al final comparas si ambos resultados coinciden.",
+    "§ Los diseños mixtos básicos",
+    "Hernández Sampieri et al. (2014) describen varios diseños mixtos (pp. 551-567). Para empezar, basta con conocer tres ideas.",
+    "TABLA: Diseño | Cómo funciona | Ejemplo en gastronomía ¶ Explicativo secuencial | Primero cuantitativo, luego cualitativo para explicar | Encuesta a 200 clientes y después entrevistas a 10 para entender sus respuestas ¶ Exploratorio secuencial | Primero cualitativo, luego cuantitativo para medir | Grupos de enfoque y, con lo que dijeron, un cuestionario para 300 personas ¶ De triangulación concurrente | Los dos al mismo tiempo y luego se comparan | Ventas del mes y entrevistas a meseros, comparadas al final",
+    "§ Ventajas y retos",
+    "El enfoque mixto da una visión más completa y permite compensar las debilidades de cada enfoque. Pero también exige **más tiempo, más trabajo y dominar los dos enfoques** (Hernández Sampieri et al., 2014, p. 578). Para un protocolo de un cuatrimestre, es una ruta posible, pero hay que planearla con cuidado.",
+    "Y SI TU ESTUDIO ES MIXTO: En «Mi protocolo» tendrás que decir qué parte de tu estudio es cuantitativa, cuál es cualitativa, en qué orden las harás y, sobre todo, **cómo vas a integrar** los resultados.",
+    "ERRORES COMUNES: ¶ ¶ • Llamar mixto a un estudio que solo aplica un cuestionario con unas preguntas abiertas. ¶ • Presentar los resultados de la encuesta y los de las entrevistas por separado, sin unirlos. ¶ • Elegir el enfoque mixto «porque suena más completo», sin que la pregunta lo necesite.",
+    "PARA PENSAR: Piensa en el tema que elegiste en el apartado anterior. ¿Qué te diría una encuesta? ¿Qué te diría una entrevista? ¿Te hace falta integrar ambas cosas?",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 17, páginas 532 a 588."
+   ]
+  },
+  {
+   "id": "1.2",
+   "titulo": "La investigación social cuantitativa y sus diez etapas",
+   "ites": [
+    "1.2",
+    "2.2"
+   ],
+   "contenido": [
+    "PREGUNTAS DE ARRANQUE: ¶ ¶ • ¿Por qué hablamos de investigación «social» si estudiamos gastronomía? ¶ • ¿Qué pasos crees que hay entre tener una idea y presentar resultados?",
+    "§ ¿Por qué «social»?",
+    "La gastronomía no es solo química y técnica: también es **gente**. Los clientes que eligen un platillo, los cocineros que trabajan en equipo, las familias que conservan una receta y los negocios que compiten en una colonia son fenómenos sociales. La **investigación social cuantitativa** estudia esos fenómenos midiéndolos: cuántos clientes prefieren algo, cuánto gastan, con qué frecuencia regresan, qué tan satisfechos están o qué factores se relacionan con sus decisiones.",
+    "EN LA INDUSTRIA GASTRONÓMICA: Son ejemplos de investigación social cuantitativa: medir la satisfacción de los huéspedes con el desayuno de un hotel, conocer el gasto promedio en comida de los turistas en el centro histórico, comparar la preferencia por ingredientes orgánicos entre jóvenes y adultos, o saber qué porcentaje de fondas usa ya el pago con tarjeta.",
+    "§ Las diez etapas del proceso cuantitativo",
+    "Hernández Sampieri et al. (2014) describen el proceso cuantitativo en **diez etapas** que siguen un orden: cada una se apoya en la anterior (figura 1.1). Este curso y tu protocolo siguen exactamente ese recorrido.",
+    "TABLA: Etapa | Qué se hace | Capítulo del libro ¶ 1. La idea | Surge y se afina una idea de investigación | Capítulo 2 ¶ 2. Planteamiento del problema | Se precisan los objetivos, las preguntas y la justificación | Capítulo 3 ¶ 3. Revisión de la literatura y marco teórico | Se busca lo que ya se sabe del tema y se construye la base teórica | Capítulo 4 ¶ 4. Alcance | Se define si el estudio será exploratorio, descriptivo, correlacional o explicativo | Capítulo 5 ¶ 5. Hipótesis y variables | Se formulan las hipótesis y se definen las variables | Capítulo 6 ¶ 6. Diseño | Se elige el plan para responder: experimental o no experimental | Capítulo 7 ¶ 7. Muestra | Se define la población y se elige la muestra | Capítulo 8 ¶ 8. Recolección de datos | Se construye y aplica el instrumento, como un cuestionario | Capítulo 9 ¶ 9. Análisis de los datos | Se codifican, tabulan y analizan los datos | Capítulo 10 ¶ 10. Reporte de resultados | Se elabora el informe | Capítulo 11",
+    "IDEA CLAVE: El proceso cuantitativo es **secuencial**: no puedes elegir tu muestra si todavía no sabes qué quieres investigar, ni analizar datos que aún no has recogido.",
+    "§ Cómo se reparten en el cuatrimestre",
+    "En el **primer parcial** recorremos las etapas uno a cuatro: de la idea al alcance. En el **segundo parcial**, las etapas cinco a ocho: hipótesis, diseño, muestra y la construcción y aplicación de tu instrumento. En el **examen final**, las etapas nueve y diez: el análisis de tus datos en una hoja de cálculo y el reporte. Al inicio de cada clase verás el mapa de las tres rutas con la etapa del día encendida.",
+    "Y SI TU ESTUDIO ES CUALITATIVO: El proceso cualitativo tiene **nueve etapas**: idea, planteamiento, inmersión inicial en el campo, concepción del diseño, muestra inicial, recolección de datos, análisis, interpretación y reporte (Hernández Sampieri et al., 2014, figura 1.3). No van en línea: mientras recoges datos ya los analizas, y eso puede hacerte ajustar el planteamiento o la muestra. La revisión de la literatura acompaña todo el proceso.",
+    "§ Para qué sirve el método cuantitativo",
+    "El método cuantitativo es especialmente útil cuando necesitas **datos precisos para decidir**: cuánto producir, a qué precio vender, qué platillo conviene promover o qué aspecto del servicio mejorar primero. Como trabaja con muestras representativas, sus resultados pueden extenderse a toda la población estudiada, y como usa procedimientos estandarizados, otros pueden revisar y repetir lo que hiciste.",
+    "TU PROTOCOLO: «Mi protocolo» está organizado con estas mismas diez etapas. Cada etapa es un paso que vas a completar en la plataforma, con ejemplos y ayudas. Al final, tendrás tu protocolo completo y listo para descargar en Word con formato APA.",
+    "PARA PENSAR: Sin ver la tabla, ¿podrías decir en orden las diez etapas? Intenta explicarle a un compañero por qué la muestra va después del planteamiento y no antes.",
+    "PARA SABER MÁS: Hernández Sampieri, R., Fernández, C. y Baptista, P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill. Capítulo 1, páginas 4 a 7, y figura 1.1."
+   ]
+  }
+ ]
 }
