@@ -56,6 +56,7 @@ const RECUADROS = {
   'IDEA CLAVE': 'idea',
   'RESUMEN DEL TEMA': 'resumen',
   'EN LA INDUSTRIA GASTRONÓMICA': 'aula',
+  'EN LA INDUSTRIA DEL SOFTWARE': 'aula',
   'Y SI TU ESTUDIO ES CUALITATIVO': 'pensar',
   'Y SI TU ESTUDIO ES MIXTO': 'pensar',
   'ERRORES COMUNES': 'apa',
