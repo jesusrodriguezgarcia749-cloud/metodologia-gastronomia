@@ -1,0 +1,234 @@
+{
+ "bloque": "Etapa cinco: hipótesis y variables",
+ "nombre": "Etapa cinco: hipótesis y variables",
+ "reactivos": [
+  {
+   "id": "mg10-001",
+   "subtema": "2.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una hipótesis?",
+   "opciones": [
+    "Una explicación tentativa que se pone a prueba con datos",
+    "Un hecho ya comprobado",
+    "La conclusión del estudio",
+    "Una opinión personal"
+   ],
+   "correcta": 0,
+   "explicacion": "Es tentativa: los datos dirán si se sostiene."
+  },
+  {
+   "id": "mg10-002",
+   "subtema": "2.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una variable?",
+   "opciones": [
+    "Algo que nunca cambia",
+    "El título del estudio",
+    "Una propiedad que puede cambiar y que se puede medir",
+    "Una pregunta cerrada"
+   ],
+   "correcta": 2,
+   "explicacion": "Por ejemplo, el tiempo de espera o la satisfacción."
+  },
+  {
+   "id": "mg10-003",
+   "subtema": "2.3.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Todos los estudios cuantitativos llevan hipótesis.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Los exploratorios y muchos descriptivos no la necesitan; los correlacionales y explicativos sí."
+  },
+  {
+   "id": "mg10-004",
+   "subtema": "2.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es la variable independiente?",
+   "opciones": [
+    "La que se supone que influye o causa el cambio",
+    "La que recibe el efecto",
+    "La que no cambia",
+    "La del título"
+   ],
+   "correcta": 0,
+   "explicacion": "Por ejemplo, la temperatura del horno."
+  },
+  {
+   "id": "mg10-005",
+   "subtema": "2.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es la hipótesis nula?",
+   "opciones": [
+    "La que no sirve",
+    "La que siempre es verdadera",
+    "La que no tiene variables",
+    "La que niega la relación o la diferencia que se propone"
+   ],
+   "correcta": 3,
+   "explicacion": "Por ejemplo: «no hay relación entre espera y satisfacción»."
+  },
+  {
+   "id": "mg10-006",
+   "subtema": "2.3.1",
+   "tipo": "completar",
+   "pregunta": "La hipótesis alternativa es…",
+   "opciones": [
+    "igual a la nula",
+    "la conclusión del estudio",
+    "la pregunta de investigación",
+    "una explicación distinta a la de investigación y a la nula"
+   ],
+   "correcta": 3,
+   "explicacion": "Ofrece otra posible respuesta."
+  },
+  {
+   "id": "mg10-007",
+   "subtema": "2.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es la definición conceptual de una variable?",
+   "opciones": [
+    "Cómo se mide",
+    "Lo que significa, como en un diccionario o en un libro",
+    "Su valor promedio",
+    "Su gráfica"
+   ],
+   "correcta": 1,
+   "explicacion": "Dice qué es la variable."
+  },
+  {
+   "id": "mg10-008",
+   "subtema": "2.3.1",
+   "tipo": "caso",
+   "pregunta": "«Satisfacción: calificación del uno al cinco que da el cliente al terminar su comida.» ¿Qué definición es?",
+   "opciones": [
+    "Conceptual",
+    "Operacional",
+    "Teórica",
+    "Cualitativa"
+   ],
+   "correcta": 1,
+   "explicacion": "Dice cómo se mide."
+  },
+  {
+   "id": "mg10-009",
+   "subtema": "2.3.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Una hipótesis debe poder ponerse a prueba con datos.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Si no se puede probar, no sirve como hipótesis."
+  },
+  {
+   "id": "mg10-010",
+   "subtema": "2.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una dimensión de una variable?",
+   "opciones": [
+    "Su tamaño en centímetros",
+    "Una de las partes en que se divide una variable compleja",
+    "Su promedio",
+    "Su hipótesis nula"
+   ],
+   "correcta": 1,
+   "explicacion": "Por ejemplo, la satisfacción tiene dimensiones: sabor, servicio, precio."
+  },
+  {
+   "id": "mg10-011",
+   "subtema": "2.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es un indicador?",
+   "opciones": [
+    "La conclusión del estudio",
+    "El título de la variable",
+    "El autor más citado",
+    "Lo observable que permite medir una dimensión"
+   ],
+   "correcta": 3,
+   "explicacion": "Por ejemplo, la calificación del sabor del uno al cinco."
+  },
+  {
+   "id": "mg10-012",
+   "subtema": "2.3.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "En la ruta cualitativa, las hipótesis suelen surgir durante el estudio.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "No se prueban al inicio: se construyen con los datos."
+  },
+  {
+   "id": "mg10-013",
+   "subtema": "2.3.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Las hipótesis pueden salir del marco teórico y de estudios anteriores.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Lo que otros encontraron se puede poner a prueba en tu contexto."
+  },
+  {
+   "id": "mg10-014",
+   "subtema": "2.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una hipótesis correlacional?",
+   "opciones": [
+    "La que afirma que dos variables se relacionan",
+    "La que niega toda relación",
+    "La que describe una sola variable",
+    "La que no se puede probar"
+   ],
+   "correcta": 0,
+   "explicacion": "Por ejemplo: a más espera, menos satisfacción."
+  },
+  {
+   "id": "mg10-015",
+   "subtema": "2.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una hipótesis descriptiva?",
+   "opciones": [
+    "La que pronostica un valor o una característica",
+    "La que busca causas",
+    "La que relaciona variables",
+    "La que no usa datos"
+   ],
+   "correcta": 0,
+   "explicacion": "Por ejemplo: el gasto promedio será mayor a cien pesos."
+  },
+  {
+   "id": "mg10-016",
+   "subtema": "2.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una hipótesis causal?",
+   "opciones": [
+    "La que niega la relación",
+    "La que describe un valor",
+    "La que sale al final",
+    "La que afirma que una variable provoca un efecto en otra"
+   ],
+   "correcta": 3,
+   "explicacion": "Se prueba con un experimento."
+  },
+  {
+   "id": "mg10-017",
+   "subtema": "2.3.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Una variable que no se puede medir de ninguna forma no sirve para una hipótesis cuantitativa.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Tiene que poder observarse y medirse."
+  }
+ ]
+}

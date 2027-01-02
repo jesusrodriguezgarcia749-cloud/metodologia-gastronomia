@@ -1,0 +1,250 @@
+{
+ "bloque": "Etapa ocho: cuestionarios y entrevistas para cuantificar datos",
+ "nombre": "Etapa ocho: cuestionarios y entrevistas para cuantificar datos",
+ "reactivos": [
+  {
+   "id": "mg13-001",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es medir?",
+   "opciones": [
+    "Opinar sobre un tema",
+    "Adivinar un resultado",
+    "Asignar números o categorías a las variables según reglas",
+    "Copiar un cuestionario"
+   ],
+   "correcta": 2,
+   "explicacion": "Se mide con un instrumento."
+  },
+  {
+   "id": "mg13-002",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es la confiabilidad de un instrumento?",
+   "opciones": [
+    "Que da resultados consistentes si se aplica otra vez",
+    "Que mide lo que dice medir",
+    "Que es muy largo",
+    "Que es bonito"
+   ],
+   "correcta": 0,
+   "explicacion": "Es la consistencia."
+  },
+  {
+   "id": "mg13-003",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es la validez de un instrumento?",
+   "opciones": [
+    "Que da siempre el mismo resultado",
+    "Que es corto",
+    "Que tiene muchas preguntas",
+    "Que mide realmente lo que pretende medir"
+   ],
+   "correcta": 3,
+   "explicacion": "Es la puntería."
+  },
+  {
+   "id": "mg13-004",
+   "subtema": "2.5",
+   "tipo": "verdadero_falso",
+   "pregunta": "Un instrumento puede ser confiable y, aun así, no ser válido.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Puede dar siempre el mismo resultado, pero de otra cosa."
+  },
+  {
+   "id": "mg13-005",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una pregunta cerrada?",
+   "opciones": [
+    "La que no tiene respuesta",
+    "La que tiene opciones de respuesta ya definidas",
+    "La que se contesta libremente",
+    "La que no se puede contar"
+   ],
+   "correcta": 1,
+   "explicacion": "Facilita contar y comparar."
+  },
+  {
+   "id": "mg13-006",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una pregunta abierta?",
+   "opciones": [
+    "La que se contesta libremente, con tus palabras",
+    "La que tiene cuatro opciones",
+    "La que solo admite sí o no",
+    "La que es una escala del uno al cinco"
+   ],
+   "correcta": 0,
+   "explicacion": "Da información más rica, pero cuesta más analizarla."
+  },
+  {
+   "id": "mg13-007",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es la escala de Likert?",
+   "opciones": [
+    "Afirmaciones con opciones de acuerdo o desacuerdo",
+    "Una báscula de cocina",
+    "Un tipo de muestra",
+    "Un diseño experimental"
+   ],
+   "correcta": 0,
+   "explicacion": "Por ejemplo: totalmente de acuerdo hasta totalmente en desacuerdo."
+  },
+  {
+   "id": "mg13-008",
+   "subtema": "2.5",
+   "tipo": "verdadero_falso",
+   "pregunta": "En una escala de Likert conviene escribir afirmaciones que induzcan la respuesta, como «la deliciosa comida me gustó».",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Las afirmaciones deben ser neutras para no sesgar."
+  },
+  {
+   "id": "mg13-009",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué error tiene «¿Le gustaron la comida y el servicio?»?",
+   "opciones": [
+    "Es demasiado corta",
+    "No tiene signos",
+    "No habla de comida",
+    "Pregunta dos cosas a la vez"
+   ],
+   "correcta": 3,
+   "explicacion": "Una pregunta, una sola idea."
+  },
+  {
+   "id": "mg13-010",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Para qué sirve la prueba piloto?",
+   "opciones": [
+    "Para aplicar el instrumento final",
+    "Para probar el instrumento con unas cuantas personas antes de aplicarlo",
+    "Para escribir el reporte",
+    "Para elegir el tema"
+   ],
+   "correcta": 1,
+   "explicacion": "Detecta preguntas confusas y tiempos."
+  },
+  {
+   "id": "mg13-011",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una entrevista semiestructurada?",
+   "opciones": [
+    "Una guía de preguntas con libertad para agregar otras",
+    "Un cuestionario cerrado",
+    "Una plática sin ninguna guía",
+    "Una escala de Likert"
+   ],
+   "correcta": 0,
+   "explicacion": "Tiene guía, pero es flexible."
+  },
+  {
+   "id": "mg13-012",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cómo se pasa de una variable a una pregunta?",
+   "opciones": [
+    "Copiando un cuestionario de internet",
+    "Definiendo la variable, sus dimensiones e indicadores, y escribiendo preguntas para cada indicador",
+    "Escribiendo las preguntas que se te ocurran",
+    "Preguntando al final qué opinan del estudio"
+   ],
+   "correcta": 1,
+   "explicacion": "Es la operacionalización."
+  },
+  {
+   "id": "mg13-013",
+   "subtema": "2.5",
+   "tipo": "verdadero_falso",
+   "pregunta": "En una encuesta conviene empezar por las preguntas más sencillas y dejar al final las más personales.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Así la persona entra en confianza."
+  },
+  {
+   "id": "mg13-014",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es la observación como técnica de recolección?",
+   "opciones": [
+    "Ver sin anotar nada",
+    "Adivinar lo que pasó",
+    "Registrar de manera sistemática lo que ocurre",
+    "Preguntar por teléfono"
+   ],
+   "correcta": 2,
+   "explicacion": "Puede ser cuantitativa, con una hoja de registro."
+  },
+  {
+   "id": "mg13-015",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es un grupo de enfoque?",
+   "opciones": [
+    "Un grupo de control en un experimento",
+    "Una muestra al azar",
+    "Un tipo de gráfica",
+    "Una entrevista en grupo sobre un tema, guiada por un moderador"
+   ],
+   "correcta": 3,
+   "explicacion": "Se conversa en grupo para conocer opiniones y experiencias."
+  },
+  {
+   "id": "mg13-016",
+   "subtema": "2.5",
+   "tipo": "verdadero_falso",
+   "pregunta": "Antes de aplicar un instrumento, hay que pedir el consentimiento de las personas.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Deben saber para qué es y aceptar participar."
+  },
+  {
+   "id": "mg13-017",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué escala tiene la pregunta «¿Cuántas veces al mes come fuera?»?",
+   "opciones": [
+    "Una escala de Likert",
+    "Una pregunta abierta",
+    "Una escala nominal de colores",
+    "Una escala numérica de razón: cuenta veces"
+   ],
+   "correcta": 3,
+   "explicacion": "Es un conteo con cero real."
+  },
+  {
+   "id": "mg13-018",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuántas opciones suele tener una escala de Likert?",
+   "opciones": [
+    "Dos: sí o no",
+    "Diez, siempre numeradas",
+    "Ninguna: es abierta",
+    "Cinco, de totalmente de acuerdo a totalmente en desacuerdo"
+   ],
+   "correcta": 3,
+   "explicacion": "A veces se usan siete, pero cinco es lo más común."
+  }
+ ]
+}

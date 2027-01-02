@@ -1,0 +1,248 @@
+{
+ "bloque": "Para qué sirve la metodología cuantitativa y cómo es una propuesta",
+ "nombre": "Para qué sirve la metodología cuantitativa y cómo es una propuesta",
+ "reactivos": [
+  {
+   "id": "mg9-001",
+   "subtema": "2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Para qué le sirve a un restaurante la metodología cuantitativa?",
+   "opciones": [
+    "Para decidir, comparar y predecir con datos precisos",
+    "Para escribir recetas sin probarlas",
+    "Para no tener que atender a los clientes",
+    "Para evitar pagar impuestos"
+   ],
+   "correcta": 0,
+   "explicacion": "Produce datos precisos que ayudan a tomar decisiones del negocio."
+  },
+  {
+   "id": "mg9-002",
+   "subtema": "2.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Los resultados cuantitativos se pueden generalizar a la población cuando la muestra es representativa.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Es una de sus ventajas principales."
+  },
+  {
+   "id": "mg9-003",
+   "subtema": "2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué límite tiene la metodología cuantitativa?",
+   "opciones": [
+    "No permite usar números",
+    "No sirve para tomar decisiones",
+    "Dice cuánto y con qué frecuencia, pero no siempre por qué",
+    "Solo se usa en laboratorios"
+   ],
+   "correcta": 2,
+   "explicacion": "Para comprender significados está la ruta cualitativa."
+  },
+  {
+   "id": "mg9-004",
+   "subtema": "2.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Que el proceso cuantitativo sea ordenado permite que otros revisen y repitan el estudio.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Esa es una de sus fortalezas."
+  },
+  {
+   "id": "mg9-005",
+   "subtema": "2.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué etapas se trabajan en el segundo parcial?",
+   "opciones": [
+    "De la cinco a la ocho",
+    "De la uno a la cuatro",
+    "La nueve y la diez",
+    "Solo la tres"
+   ],
+   "correcta": 0,
+   "explicacion": "Hipótesis, diseño, muestra y recolección."
+  },
+  {
+   "id": "mg9-006",
+   "subtema": "2.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿De dónde sale la hipótesis?",
+   "opciones": [
+    "Del cuestionario ya aplicado",
+    "Del planteamiento y del marco teórico",
+    "Del reporte final",
+    "De la portada"
+   ],
+   "correcta": 1,
+   "explicacion": "Cada etapa se apoya en la anterior."
+  },
+  {
+   "id": "mg9-007",
+   "subtema": "2.2",
+   "tipo": "completar",
+   "pregunta": "En el segundo parcial construyes el…",
+   "opciones": [
+    "qué de tu estudio",
+    "título de tu estudio",
+    "cómo de tu estudio",
+    "reporte de tu estudio"
+   ],
+   "correcta": 2,
+   "explicacion": "El primer parcial fue el qué y el por qué; el segundo, el cómo."
+  },
+  {
+   "id": "mg9-008",
+   "subtema": "2.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una propuesta de investigación?",
+   "opciones": [
+    "El documento que cuenta lo que encontraste",
+    "La lista de referencias",
+    "El documento que describe lo que vas a hacer antes de hacerlo",
+    "El cuestionario"
+   ],
+   "correcta": 2,
+   "explicacion": "También se llama protocolo o proyecto."
+  },
+  {
+   "id": "mg9-009",
+   "subtema": "2.3",
+   "tipo": "verdadero_falso",
+   "pregunta": "La propuesta se escribe en futuro: «se aplicará», «se medirá».",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "El reporte se escribe en pasado."
+  },
+  {
+   "id": "mg9-010",
+   "subtema": "2.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué parte de la propuesta dice qué se hará y cuándo?",
+   "opciones": [
+    "El presupuesto",
+    "El cronograma",
+    "El marco teórico",
+    "El título"
+   ],
+   "correcta": 1,
+   "explicacion": "Se arma como una tabla con actividades y semanas."
+  },
+  {
+   "id": "mg9-011",
+   "subtema": "2.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué va en la parte de método de la propuesta?",
+   "opciones": [
+    "Las conclusiones y las recomendaciones",
+    "Solo el título y el índice",
+    "La historia del investigador",
+    "El diseño, la población y la muestra, el instrumento y el procedimiento"
+   ],
+   "correcta": 3,
+   "explicacion": "Corresponde a las etapas seis a ocho."
+  },
+  {
+   "id": "mg9-012",
+   "subtema": "2.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué parte de la propuesta dice cuánto costará el estudio?",
+   "opciones": [
+    "El cronograma",
+    "El presupuesto",
+    "La justificación",
+    "El alcance"
+   ],
+   "correcta": 1,
+   "explicacion": "Enlista lo que necesitas: impresiones, pasajes, ingredientes."
+  },
+  {
+   "id": "mg9-013",
+   "subtema": "2.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué parte de la propuesta corresponde a la etapa nueve?",
+   "opciones": [
+    "El marco teórico",
+    "El título",
+    "El cronograma",
+    "El plan de análisis"
+   ],
+   "correcta": 3,
+   "explicacion": "Dice cómo se procesarán los datos."
+  },
+  {
+   "id": "mg9-014",
+   "subtema": "2.3",
+   "tipo": "verdadero_falso",
+   "pregunta": "El título de la propuesta es lo primero que se decide y ya no cambia.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Se afina al final, cuando el estudio está claro."
+  },
+  {
+   "id": "mg9-015",
+   "subtema": "2.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿En qué etapa del protocolo van las referencias?",
+   "opciones": [
+    "Al principio, antes del título",
+    "En el cronograma",
+    "Al final, con todas las fuentes citadas en APA",
+    "En la muestra"
+   ],
+   "correcta": 2,
+   "explicacion": "Todas las fuentes citadas, en orden alfabético."
+  },
+  {
+   "id": "mg9-016",
+   "subtema": "2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué decisión de un restaurante se puede tomar con un estudio cuantitativo?",
+   "opciones": [
+    "Qué platillos conservar en el menú según ventas y preferencias",
+    "Qué significa la cocina para el chef",
+    "Cómo vive el mesero su trabajo",
+    "Qué recuerdos despierta un platillo"
+   ],
+   "correcta": 0,
+   "explicacion": "Ventas y preferencias son datos que se miden."
+  },
+  {
+   "id": "mg9-017",
+   "subtema": "2.2",
+   "tipo": "verdadero_falso",
+   "pregunta": "Cambiar de tema en el segundo parcial obliga a rehacer todas las etapas anteriores.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Cada etapa se apoya en la anterior."
+  },
+  {
+   "id": "mg9-018",
+   "subtema": "2.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué forma práctica tiene un cronograma?",
+   "opciones": [
+    "Una tabla con las actividades en filas y las semanas en columnas",
+    "Un párrafo largo",
+    "Una gráfica de pastel",
+    "Una lista de referencias"
+   ],
+   "correcta": 0,
+   "explicacion": "Así se ve qué se hace y cuándo."
+  }
+ ]
+}

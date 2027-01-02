@@ -1,0 +1,250 @@
+{
+ "bloque": "Etapa nueve: codificar y tabular los datos",
+ "nombre": "Etapa nueve: codificar y tabular los datos",
+ "reactivos": [
+  {
+   "id": "mg14-001",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es codificar las respuestas?",
+   "opciones": [
+    "Escribir las respuestas en clave secreta",
+    "Asignar un número a cada respuesta para poder contarla",
+    "Borrar las respuestas raras",
+    "Copiar las respuestas en el reporte"
+   ],
+   "correcta": 1,
+   "explicacion": "Por ejemplo: sí = 1, no = 2."
+  },
+  {
+   "id": "mg14-002",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es el libro de códigos?",
+   "opciones": [
+    "El libro de recetas del restaurante",
+    "La lista de referencias",
+    "El documento que dice qué número corresponde a cada respuesta",
+    "El cuestionario en blanco"
+   ],
+   "correcta": 2,
+   "explicacion": "Sirve para capturar sin confusiones."
+  },
+  {
+   "id": "mg14-003",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es la matriz de datos?",
+   "opciones": [
+    "Una tabla con un caso por fila y una variable por columna",
+    "Un dibujo del restaurante",
+    "La portada del reporte",
+    "El índice del marco teórico"
+   ],
+   "correcta": 0,
+   "explicacion": "Es la base de todo el análisis."
+  },
+  {
+   "id": "mg14-004",
+   "subtema": "3.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "En la matriz de datos, cada fila es un caso, por ejemplo un cliente.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Y cada columna es una variable."
+  },
+  {
+   "id": "mg14-005",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es limpiar los datos?",
+   "opciones": [
+    "Borrar los datos que no gustan",
+    "Revisar y corregir errores de captura antes de analizar",
+    "Lavar los cuestionarios",
+    "Inventar los datos que faltan"
+   ],
+   "correcta": 1,
+   "explicacion": "Por ejemplo, un 7 en una escala del uno al cinco."
+  },
+  {
+   "id": "mg14-006",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una tabla de frecuencias?",
+   "opciones": [
+    "La lista de referencias",
+    "La que dice cuántas veces aparece cada respuesta",
+    "El cronograma",
+    "El presupuesto"
+   ],
+   "correcta": 1,
+   "explicacion": "Con su porcentaje."
+  },
+  {
+   "id": "mg14-007",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cómo se calcula un porcentaje?",
+   "opciones": [
+    "El total entre la frecuencia",
+    "La frecuencia por el total",
+    "El total menos la frecuencia",
+    "La frecuencia entre el total, por cien"
+   ],
+   "correcta": 3,
+   "explicacion": "Por ejemplo: 30 de 120 es 25 %."
+  },
+  {
+   "id": "mg14-008",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es tabular?",
+   "opciones": [
+    "Pegar los cuestionarios en la pared",
+    "Hacer una receta",
+    "Escribir la introducción",
+    "Ordenar los datos en tablas para poder leerlos"
+   ],
+   "correcta": 3,
+   "explicacion": "Las tablas resumen los datos."
+  },
+  {
+   "id": "mg14-009",
+   "subtema": "3.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Las preguntas abiertas también se pueden codificar agrupando respuestas parecidas en categorías.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Se crean categorías y a cada una se le da un código."
+  },
+  {
+   "id": "mg14-010",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué herramienta sencilla sirve para capturar y tabular?",
+   "opciones": [
+    "Un procesador de texto",
+    "Una red social",
+    "Un editor de fotos",
+    "Una hoja de cálculo"
+   ],
+   "correcta": 3,
+   "explicacion": "Permite contar, sacar porcentajes y gráficas."
+  },
+  {
+   "id": "mg14-011",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué se hace con los cuestionarios incompletos?",
+   "opciones": [
+    "Se completan inventando",
+    "Se esconden",
+    "Se copian de otro",
+    "Se decide con un criterio claro si se usan o se descartan, y se informa"
+   ],
+   "correcta": 3,
+   "explicacion": "Nunca se inventan respuestas."
+  },
+  {
+   "id": "mg14-012",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una tabla cruzada?",
+   "opciones": [
+    "La que tiene una sola variable",
+    "La que no tiene números",
+    "El índice",
+    "La que combina dos variables para compararlas"
+   ],
+   "correcta": 3,
+   "explicacion": "Por ejemplo, bebida preferida por edad."
+  },
+  {
+   "id": "mg14-013",
+   "subtema": "3.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Antes de capturar, conviene numerar cada cuestionario para poder revisarlo después.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Así puedes regresar al original si hay un error."
+  },
+  {
+   "id": "mg14-014",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué código se suele dar a una respuesta que no se contestó?",
+   "opciones": [
+    "El mismo que la respuesta más común",
+    "Un cero que se cuenta como respuesta",
+    "Un código especial, como noventa y nueve",
+    "Ninguno: se deja la fila vacía sin avisar"
+   ],
+   "correcta": 2,
+   "explicacion": "Así se distingue de las respuestas reales."
+  },
+  {
+   "id": "mg14-015",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una frecuencia acumulada?",
+   "opciones": [
+    "La frecuencia de la última categoría",
+    "El total de la muestra",
+    "El promedio",
+    "La suma de las frecuencias hasta cierta categoría"
+   ],
+   "correcta": 3,
+   "explicacion": "Sirve para ver cuántos quedan por debajo de un valor."
+  },
+  {
+   "id": "mg14-016",
+   "subtema": "3.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Para capturar una escala de Likert se suele codificar del uno al cinco.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Por ejemplo, totalmente en desacuerdo igual a uno."
+  },
+  {
+   "id": "mg14-017",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué conviene hacer después de capturar todos los datos?",
+   "opciones": [
+    "Revisar una muestra de cuestionarios contra la matriz",
+    "Tirar los cuestionarios",
+    "Empezar el reporte sin revisar",
+    "Cambiar el libro de códigos"
+   ],
+   "correcta": 0,
+   "explicacion": "Así detectas errores de captura."
+  },
+  {
+   "id": "mg14-018",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Dónde se anota qué significa cada columna de la matriz?",
+   "opciones": [
+    "En el cronograma",
+    "En el libro de códigos",
+    "En la portada",
+    "En el marco teórico"
+   ],
+   "correcta": 1,
+   "explicacion": "Nombre de la variable, pregunta y códigos."
+  }
+ ]
+}

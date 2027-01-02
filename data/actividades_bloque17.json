@@ -1,0 +1,236 @@
+{
+ "bloque": "Etapa diez: el reporte de resultados",
+ "nombre": "Etapa diez: el reporte de resultados",
+ "reactivos": [
+  {
+   "id": "mg17-001",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es el reporte de investigación?",
+   "opciones": [
+    "El plan antes de hacer el estudio",
+    "El documento que comunica lo que se hizo y lo que se encontró",
+    "El cuestionario",
+    "La portada"
+   ],
+   "correcta": 1,
+   "explicacion": "Se escribe al final."
+  },
+  {
+   "id": "mg17-002",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué va en el apartado de método del reporte?",
+   "opciones": [
+    "Las conclusiones",
+    "Cómo se hizo el estudio: diseño, muestra, instrumento y procedimiento",
+    "Las referencias",
+    "Los agradecimientos"
+   ],
+   "correcta": 1,
+   "explicacion": "Permite que otros lo repitan."
+  },
+  {
+   "id": "mg17-003",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué va en el apartado de resultados?",
+   "opciones": [
+    "Lo que opina el autor",
+    "El marco teórico",
+    "Lo que se encontró, con tablas y gráficas",
+    "El cronograma"
+   ],
+   "correcta": 2,
+   "explicacion": "Se presentan los datos, sin interpretarlos todavía."
+  },
+  {
+   "id": "mg17-004",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué se hace en la discusión?",
+   "opciones": [
+    "Repetir las tablas",
+    "Presentar el cuestionario",
+    "Interpretar los resultados y compararlos con otros estudios",
+    "Poner la portada"
+   ],
+   "correcta": 2,
+   "explicacion": "Se conecta con el marco teórico."
+  },
+  {
+   "id": "mg17-005",
+   "subtema": "3.3",
+   "tipo": "verdadero_falso",
+   "pregunta": "Las limitaciones del estudio se deben reconocer en el reporte.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Da honestidad y ayuda a futuros estudios."
+  },
+  {
+   "id": "mg17-006",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué son las conclusiones?",
+   "opciones": [
+    "La respuesta a tus preguntas y objetivos",
+    "Un resumen del marco teórico",
+    "La lista de fuentes",
+    "El índice"
+   ],
+   "correcta": 0,
+   "explicacion": "Se responde lo que se preguntó al inicio."
+  },
+  {
+   "id": "mg17-007",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cómo se numeran las tablas en formato APA?",
+   "opciones": [
+    "Con letras",
+    "Tabla 1, Tabla 2…, con su título arriba",
+    "Sin número",
+    "Con el nombre del autor"
+   ],
+   "correcta": 1,
+   "explicacion": "Cada tabla con número y título."
+  },
+  {
+   "id": "mg17-008",
+   "subtema": "3.3",
+   "tipo": "verdadero_falso",
+   "pregunta": "En los resultados conviene explicar con palabras lo más importante de cada tabla.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "La tabla no habla sola: se describe lo principal."
+  },
+  {
+   "id": "mg17-009",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es el resumen de un reporte?",
+   "opciones": [
+    "La lista de referencias",
+    "El índice",
+    "El cuestionario",
+    "Un texto breve con el propósito, el método, los resultados y la conclusión"
+   ],
+   "correcta": 3,
+   "explicacion": "Va al inicio."
+  },
+  {
+   "id": "mg17-010",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué se recomienda al final de un reporte?",
+   "opciones": [
+    "Sugerencias para el negocio y para futuros estudios",
+    "Repetir todo el marco teórico",
+    "Poner más tablas",
+    "No escribir nada"
+   ],
+   "correcta": 0,
+   "explicacion": "Las recomendaciones salen de los resultados."
+  },
+  {
+   "id": "mg17-011",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué apartado va entre los resultados y las conclusiones?",
+   "opciones": [
+    "El método",
+    "El marco teórico",
+    "La justificación",
+    "La discusión"
+   ],
+   "correcta": 3,
+   "explicacion": "Resultados, discusión, conclusiones."
+  },
+  {
+   "id": "mg17-012",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué va en la introducción del reporte?",
+   "opciones": [
+    "Las tablas de resultados",
+    "Las conclusiones",
+    "El problema, los objetivos y por qué importa el estudio",
+    "El cuestionario completo"
+   ],
+   "correcta": 2,
+   "explicacion": "Presenta el estudio."
+  },
+  {
+   "id": "mg17-013",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Dónde va el cuestionario completo en el reporte?",
+   "opciones": [
+    "En la portada",
+    "En el resumen",
+    "En la introducción",
+    "En los anexos"
+   ],
+   "correcta": 3,
+   "explicacion": "Los materiales de apoyo van en anexos."
+  },
+  {
+   "id": "mg17-014",
+   "subtema": "3.3",
+   "tipo": "verdadero_falso",
+   "pregunta": "Al presentar el reporte oralmente conviene mostrar solo los resultados más importantes.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Lo demás se deja para el documento escrito."
+  },
+  {
+   "id": "mg17-015",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué son las recomendaciones para futuros estudios?",
+   "opciones": [
+    "La lista de referencias",
+    "El resumen",
+    "El índice",
+    "Lo que otros podrían investigar después"
+   ],
+   "correcta": 3,
+   "explicacion": "Salen de las limitaciones y de lo que quedó pendiente."
+  },
+  {
+   "id": "mg17-016",
+   "subtema": "3.3",
+   "tipo": "verdadero_falso",
+   "pregunta": "En el reporte se deben citar en APA todas las fuentes del marco teórico.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Y aparecer en la lista de referencias."
+  },
+  {
+   "id": "mg17-017",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué diferencia hay entre los resultados y la discusión?",
+   "opciones": [
+    "Son lo mismo",
+    "Los resultados presentan los datos; la discusión los interpreta",
+    "La discusión va antes del método",
+    "Los resultados no llevan tablas"
+   ],
+   "correcta": 1,
+   "explicacion": "Primero se muestra, después se interpreta."
+  }
+ ]
+}

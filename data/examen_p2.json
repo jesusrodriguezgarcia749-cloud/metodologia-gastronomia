@@ -1,9 +1,1349 @@
 {
-  "parcial": "p2",
-  "titulo": "Examen Parcial 2",
-  "config": {
-    "preguntasPorExamen": 30,
-    "minutos": 60
+ "parcial": "p2",
+ "titulo": "Examen Parcial 2",
+ "config": {
+  "preguntasPorExamen": 30,
+  "minutos": 60,
+  "seleccion": "por_subtema",
+  "maxPorTipo": {
+   "verdadero_falso": 5
+  }
+ },
+ "reactivos": [
+  {
+   "id": "p2-001",
+   "tipo": "caso",
+   "pregunta": "Un hotel quiere saber si conviene abrir su restaurante en la noche. ¿Qué podría medir un estudio cuantitativo?",
+   "opciones": [
+    "Cuántos clientes potenciales hay y cuánto gastarían en la cena",
+    "Qué significa para los huéspedes cenar fuera del hotel",
+    "Cómo viven los meseros el cambio de turno a la noche",
+    "Qué historias cuentan los huéspedes sobre sus viajes"
+   ],
+   "correcta": 0,
+   "explicacion": "Cuántos y cuánto son datos numéricos que ayudan a decidir.",
+   "subtema": "2.1",
+   "gemela": "mg9-001"
   },
-  "reactivos": []
+  {
+   "id": "p2-002",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuándo se pueden generalizar a toda la población los resultados de un estudio cuantitativo?",
+   "opciones": [
+    "Cuando la muestra es representativa de esa población",
+    "Cuando el cuestionario tiene más de veinte preguntas",
+    "Cuando el investigador tiene mucha experiencia en el tema",
+    "Cuando los resultados coinciden con lo que se esperaba"
+   ],
+   "correcta": 0,
+   "explicacion": "La representatividad de la muestra permite generalizar.",
+   "subtema": "2.1",
+   "gemela": "mg9-002"
+  },
+  {
+   "id": "p2-003",
+   "tipo": "caso",
+   "pregunta": "Una encuesta muestra que las ventas de postre bajaron un treinta por ciento, pero no explica la razón. ¿Qué muestra esto?",
+   "opciones": [
+    "Que la encuesta estuvo mal aplicada y hay que repetirla",
+    "Que los números dicen cuánto cambió algo, pero no siempre por qué",
+    "Que el cuantitativo no sirve para estudiar restaurantes",
+    "Que las ventas no se pueden medir con precisión"
+   ],
+   "correcta": 1,
+   "explicacion": "Es un límite propio del cuantitativo; las entrevistas ayudarían a entender el porqué.",
+   "subtema": "2.1",
+   "gemela": "mg9-003"
+  },
+  {
+   "id": "p2-004",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Por qué un estudio cuantitativo se puede repetir y revisar?",
+   "opciones": [
+    "Porque siempre usa a las mismas personas en la muestra, sin cambiar a nadie",
+    "Porque sus resultados ya se conocen antes de empezar a recoger los datos",
+    "Porque no necesita revisar la literatura ni citar a otros autores",
+    "Porque su proceso y su instrumento quedan descritos con orden y precisión"
+   ],
+   "correcta": 3,
+   "explicacion": "Un método bien descrito permite que otros lo repitan.",
+   "subtema": "2.1",
+   "gemela": "mg9-004"
+  },
+  {
+   "id": "p2-005",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué tendrás en tu protocolo al terminar el segundo parcial?",
+   "opciones": [
+    "Idea, planteamiento del problema, marco teórico y alcance del estudio",
+    "Análisis de tus datos, tablas, gráficas y el reporte final completo",
+    "Hipótesis y variables, diseño, muestra e instrumento aplicado",
+    "Solo el título, la portada y el índice del trabajo escrito"
+   ],
+   "correcta": 2,
+   "explicacion": "Son las etapas cinco a ocho.",
+   "subtema": "2.2",
+   "gemela": "mg9-005"
+  },
+  {
+   "id": "p2-006",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué error se comete si diseñas el cuestionario antes de tener claras tus variables?",
+   "opciones": [
+    "Ninguno: el cuestionario siempre va primero",
+    "Tener una muestra demasiado grande",
+    "Preguntar cosas que no miden lo que necesitas",
+    "Elegir un alcance exploratorio"
+   ],
+   "correcta": 2,
+   "explicacion": "El instrumento sale de las variables.",
+   "subtema": "2.2",
+   "gemela": "mg9-006"
+  },
+  {
+   "id": "p2-007",
+   "tipo": "caso",
+   "pregunta": "Ya tienes tu hipótesis. ¿Qué decisión viene después, según la cadena del segundo parcial?",
+   "opciones": [
+    "Escribir el reporte con los resultados y las conclusiones",
+    "Elegir el tema delimitado con las preguntas del embudo",
+    "Calcular la media y la mediana de todos tus datos",
+    "Elegir el diseño: si vas a intervenir o solo a observar"
+   ],
+   "correcta": 3,
+   "explicacion": "Hipótesis, diseño, muestra e instrumento.",
+   "subtema": "2.2",
+   "gemela": "mg9-007"
+  },
+  {
+   "id": "p2-008",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué diferencia hay entre una propuesta y un reporte de investigación?",
+   "opciones": [
+    "La propuesta es más larga y más detallada, y el reporte es más corto",
+    "La propuesta describe lo que se hará; el reporte cuenta lo que se encontró",
+    "La propuesta no lleva marco teórico y el reporte sí lo tiene completo",
+    "No hay diferencia: son el mismo documento con dos nombres distintos"
+   ],
+   "correcta": 1,
+   "explicacion": "Una se escribe antes; el otro, al final.",
+   "subtema": "2.3",
+   "gemela": "mg9-008"
+  },
+  {
+   "id": "p2-009",
+   "tipo": "caso",
+   "pregunta": "En tu protocolo escribes «se aplicó el cuestionario a ciento veinte clientes». ¿Qué error hay?",
+   "opciones": [
+    "La propuesta se escribe en futuro, porque describe lo que se hará",
+    "Ninguno: la propuesta siempre se escribe en pasado, como el reporte",
+    "Que ciento veinte clientes son muy pocos para cualquier estudio",
+    "Que el cuestionario no se menciona en ninguna parte de la propuesta"
+   ],
+   "correcta": 0,
+   "explicacion": "«Se aplicará», no «se aplicó».",
+   "subtema": "2.3",
+   "gemela": "mg9-009"
+  },
+  {
+   "id": "p2-010",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué muestran juntos el cronograma y el presupuesto de una propuesta?",
+   "opciones": [
+    "Que el estudio es viable en tiempo y en recursos",
+    "Que el estudio ya tiene resultados listos para el reporte",
+    "Que el marco teórico está completo y bien citado en APA",
+    "Que la hipótesis del estudio es verdadera desde el inicio"
+   ],
+   "correcta": 0,
+   "explicacion": "Son la prueba de la viabilidad.",
+   "subtema": "2.3",
+   "gemela": "mg9-010"
+  },
+  {
+   "id": "p2-011",
+   "tipo": "caso",
+   "pregunta": "En tu propuesta escribes que aplicarás un cuestionario a ciento cincuenta clientes elegidos al azar. ¿En qué parte va?",
+   "opciones": [
+    "En el planteamiento del problema",
+    "En el marco teórico",
+    "En el método",
+    "En las referencias"
+   ],
+   "correcta": 2,
+   "explicacion": "Muestra e instrumento son parte del método.",
+   "subtema": "2.3",
+   "gemela": "mg9-011"
+  },
+  {
+   "id": "p2-012",
+   "tipo": "caso",
+   "pregunta": "Tu estudio necesita ingredientes para una cata y pasajes para ir a tres cocinas. ¿Dónde lo anotas?",
+   "opciones": [
+    "En el cronograma",
+    "En el presupuesto",
+    "En el marco teórico",
+    "En la hipótesis"
+   ],
+   "correcta": 1,
+   "explicacion": "El presupuesto dice qué necesitas y cuánto cuesta.",
+   "subtema": "2.3",
+   "gemela": "mg9-012"
+  },
+  {
+   "id": "p2-013",
+   "tipo": "caso",
+   "pregunta": "Escribes en tu protocolo: «se calcularán porcentajes y la media de cada variable». ¿En qué parte va?",
+   "opciones": [
+    "En el planteamiento del problema",
+    "En la justificación",
+    "En las referencias",
+    "En el plan de análisis"
+   ],
+   "correcta": 3,
+   "explicacion": "Es cómo se procesarán los datos: etapa nueve.",
+   "subtema": "2.3",
+   "gemela": "mg9-013"
+  },
+  {
+   "id": "p2-014",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Para qué sirve una propuesta antes de hacer el estudio?",
+   "opciones": [
+    "Para presentar los resultados finales a los clientes del negocio",
+    "Para que otros evalúen si vale la pena y si está bien planeado",
+    "Para sustituir la recolección de los datos cuando no hay tiempo",
+    "Para publicar el estudio en una revista académica de inmediato"
+   ],
+   "correcta": 1,
+   "explicacion": "Un comité, un maestro o una empresa la revisan antes de aprobarla.",
+   "subtema": "2.3",
+   "gemela": "mg9-014"
+  },
+  {
+   "id": "p2-015",
+   "tipo": "caso",
+   "pregunta": "Una cadena de cafeterías quiere probar una bebida nueva y pide una propuesta. ¿Qué espera ver en ella?",
+   "opciones": [
+    "Los resultados de la cata, las tablas y las conclusiones finales del estudio",
+    "La receta de la bebida, sus ingredientes y el precio de venta al público",
+    "Las opiniones personales del investigador sobre el sabor de la bebida nueva",
+    "Qué se medirá, a cuántos clientes, con qué instrumento, en cuánto tiempo y con qué costo"
+   ],
+   "correcta": 3,
+   "explicacion": "La propuesta describe el plan completo antes de hacerlo.",
+   "subtema": "2.3",
+   "gemela": "mg9-015"
+  },
+  {
+   "id": "p2-016",
+   "tipo": "caso",
+   "pregunta": "Una cadena quiere saber si un cambio en el menú funcionó. ¿Qué mediría un estudio cuantitativo?",
+   "opciones": [
+    "La satisfacción o las ventas antes y después del cambio",
+    "Qué sienten los cocineros al preparar el nuevo menú",
+    "Cómo cuentan los clientes su experiencia en el restaurante",
+    "Qué historias hay detrás de cada platillo del menú"
+   ],
+   "correcta": 0,
+   "explicacion": "Comparar antes y después con números dice si funcionó.",
+   "subtema": "2.1",
+   "gemela": "mg9-016"
+  },
+  {
+   "id": "p2-017",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Por qué no conviene cambiar de tema en el segundo parcial?",
+   "opciones": [
+    "Porque el segundo parcial no tiene nada que ver con el tema que ya elegiste",
+    "Porque el maestro no permite ningún tipo de cambio en todo el cuatrimestre",
+    "Porque habría que rehacer la idea, el planteamiento, el marco teórico y el alcance",
+    "Porque el tema se elige hasta el final del curso, cuando ya hay resultados"
+   ],
+   "correcta": 2,
+   "explicacion": "Las etapas forman una cadena.",
+   "subtema": "2.2",
+   "gemela": "mg9-017"
+  },
+  {
+   "id": "p2-018",
+   "tipo": "caso",
+   "pregunta": "Tu cronograma pone la aplicación del cuestionario antes de la prueba piloto. ¿Qué error tiene?",
+   "opciones": [
+    "El orden: la prueba piloto va antes de aplicar el cuestionario a la muestra",
+    "Ninguno: el orden de las actividades en un cronograma no importa",
+    "Que el cuestionario no debe aparecer en ninguna parte del cronograma",
+    "Que la prueba piloto se hace después del reporte, para confirmar todo"
+   ],
+   "correcta": 0,
+   "explicacion": "Primero se prueba y se corrige; después se aplica.",
+   "subtema": "2.3",
+   "gemela": "mg9-018"
+  },
+  {
+   "id": "p2-019",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué distingue a una hipótesis de una conclusión?",
+   "opciones": [
+    "La hipótesis es más larga y detallada, y la conclusión es más corta y breve",
+    "La hipótesis la escribe el maestro y la conclusión la escribe el alumno",
+    "No hay diferencia: las dos se escriben al final, cuando ya hay datos",
+    "La hipótesis se plantea antes y se pone a prueba; la conclusión sale de los datos"
+   ],
+   "correcta": 3,
+   "explicacion": "La hipótesis es tentativa; la conclusión llega después del análisis.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-001"
+  },
+  {
+   "id": "p2-020",
+   "tipo": "caso",
+   "pregunta": "En «a mayor tiempo de espera, menor satisfacción», ¿cuáles son las variables?",
+   "opciones": [
+    "Los clientes y los meseros del restaurante",
+    "El restaurante y la ciudad donde está",
+    "El tiempo de espera y la satisfacción",
+    "La hipótesis y la conclusión del estudio"
+   ],
+   "correcta": 2,
+   "explicacion": "Son las propiedades que cambian y se miden.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-002"
+  },
+  {
+   "id": "p2-021",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué estudios suelen llevar hipótesis?",
+   "opciones": [
+    "Solo los exploratorios",
+    "Los correlacionales y los explicativos",
+    "Solo los cualitativos",
+    "Ninguno: la hipótesis es opcional siempre"
+   ],
+   "correcta": 1,
+   "explicacion": "Si el estudio busca relaciones o causas, la hipótesis guía la prueba.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-003"
+  },
+  {
+   "id": "p2-022",
+   "tipo": "caso",
+   "pregunta": "«La temperatura del horno afecta la textura del pan.» ¿Cuál es la variable dependiente?",
+   "opciones": [
+    "La temperatura del horno",
+    "El tipo de horno",
+    "El panadero",
+    "La textura del pan"
+   ],
+   "correcta": 3,
+   "explicacion": "La dependiente es la que recibe el efecto.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-004"
+  },
+  {
+   "id": "p2-023",
+   "tipo": "caso",
+   "pregunta": "Hipótesis de investigación: «los clientes que esperan más califican peor el servicio». ¿Cuál es la hipótesis nula?",
+   "opciones": [
+    "Los clientes que esperan más califican mejor el servicio que los demás",
+    "Todos los clientes califican igual de mal el servicio, esperen o no",
+    "No hay relación entre el tiempo de espera y la calificación del servicio",
+    "El tiempo de espera es la causa directa de la mala calificación"
+   ],
+   "correcta": 2,
+   "explicacion": "La nula niega la relación que propone la de investigación.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-005"
+  },
+  {
+   "id": "p2-024",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Para qué se plantea una hipótesis nula?",
+   "opciones": [
+    "Para poner a prueba la hipótesis de investigación frente a la idea de que no hay relación",
+    "Para tener algo que escribir en la conclusión cuando no hay resultados",
+    "Para no tener que recoger datos y terminar el estudio más rápido",
+    "Para que el estudio parezca más largo y más completo ante el comité"
+   ],
+   "correcta": 0,
+   "explicacion": "Los datos deciden si se rechaza la nula.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-006"
+  },
+  {
+   "id": "p2-025",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué diferencia hay entre la definición conceptual y la operacional de una variable?",
+   "opciones": [
+    "La conceptual es más corta y la operacional más larga",
+    "La conceptual dice qué es; la operacional dice cómo se va a medir",
+    "La conceptual es del investigador y la operacional del autor",
+    "No hay diferencia: son lo mismo con otro nombre"
+   ],
+   "correcta": 1,
+   "explicacion": "Primero qué es; después cómo se mide.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-007"
+  },
+  {
+   "id": "p2-026",
+   "tipo": "caso",
+   "pregunta": "«Tiempo de espera: minutos que pasan desde que el cliente ordena hasta que recibe su plato.» ¿Qué tipo de definición es?",
+   "opciones": [
+    "Conceptual, porque dice qué significa la espera",
+    "Teórica, porque sale de un libro",
+    "Operacional, porque dice cómo se va a medir",
+    "Cualitativa, porque habla de la experiencia"
+   ],
+   "correcta": 2,
+   "explicacion": "Indica qué contar y desde cuándo hasta cuándo.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-008"
+  },
+  {
+   "id": "p2-027",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estas hipótesis está mal planteada?",
+   "opciones": [
+    "A mayor tiempo de espera, menor satisfacción",
+    "Los clientes jóvenes piden más bebidas frías que los mayores",
+    "Las mesas con más personas dejan más propina",
+    "La comida casera es mejor que la de restaurante"
+   ],
+   "correcta": 3,
+   "explicacion": "«Mejor» es un juicio de valor que no se puede medir así.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-009"
+  },
+  {
+   "id": "p2-028",
+   "tipo": "caso",
+   "pregunta": "La satisfacción del cliente se divide en sabor, servicio, limpieza y precio. ¿Qué son esas partes?",
+   "opciones": [
+    "Hipótesis alternativas",
+    "Dimensiones de la variable",
+    "Poblaciones distintas",
+    "Diseños de investigación"
+   ],
+   "correcta": 1,
+   "explicacion": "Las dimensiones ayudan a medir una variable compleja.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-010"
+  },
+  {
+   "id": "p2-029",
+   "tipo": "caso",
+   "pregunta": "Para medir la dimensión «servicio», preguntas «¿el mesero le atendió en menos de cinco minutos?». ¿Qué es esa pregunta?",
+   "opciones": [
+    "Un indicador de la dimensión",
+    "Una hipótesis nula",
+    "Una variable independiente",
+    "Un diseño experimental"
+   ],
+   "correcta": 0,
+   "explicacion": "El indicador es lo que se observa o se pregunta para medir.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-011"
+  },
+  {
+   "id": "p2-030",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué pasa con las hipótesis en la ruta cualitativa?",
+   "opciones": [
+    "Se plantean al inicio y se prueban con estadística",
+    "No existen: está prohibido plantearlas",
+    "Se copian de otro estudio cuantitativo",
+    "Surgen y se afinan durante el estudio, a partir de los datos"
+   ],
+   "correcta": 3,
+   "explicacion": "En lo cualitativo la hipótesis es emergente.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-012"
+  },
+  {
+   "id": "p2-031",
+   "tipo": "caso",
+   "pregunta": "Un estudio encontró en Mérida que la espera baja la satisfacción. ¿Cómo te sirve para tu hipótesis?",
+   "opciones": [
+    "Puedes proponer que lo mismo ocurre en Campeche y ponerlo a prueba",
+    "Ya no necesitas hacer tu estudio, porque la respuesta ya se conoce",
+    "Debes proponer justo lo contrario para que tu estudio sea novedoso",
+    "No sirve: solo valen los estudios que se hicieron en Campeche"
+   ],
+   "correcta": 0,
+   "explicacion": "Las hipótesis salen del marco teórico.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-013"
+  },
+  {
+   "id": "p2-032",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estas es una hipótesis correlacional?",
+   "opciones": [
+    "El precio promedio del platillo es de ochenta pesos",
+    "A mayor precio del platillo, menor número de pedidos",
+    "El cambio de precio provoca que bajen los pedidos",
+    "No existe relación entre el precio y los pedidos"
+   ],
+   "correcta": 1,
+   "explicacion": "Afirma que dos variables van juntas.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-014"
+  },
+  {
+   "id": "p2-033",
+   "tipo": "caso",
+   "pregunta": "«El gasto promedio por persona en las cafeterías del centro será mayor a cien pesos.» ¿Qué tipo de hipótesis es?",
+   "opciones": [
+    "Correlacional",
+    "Causal",
+    "Descriptiva",
+    "Nula"
+   ],
+   "correcta": 2,
+   "explicacion": "Pronostica un valor de una variable.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-015"
+  },
+  {
+   "id": "p2-034",
+   "tipo": "caso",
+   "pregunta": "«Servir el pan caliente aumenta la calificación del desayuno.» ¿Qué tipo de hipótesis es y qué se necesita para probarla?",
+   "opciones": [
+    "Descriptiva; basta con una encuesta a los clientes sobre el desayuno",
+    "Nula; no hace falta probarla con datos porque ya se sabe la respuesta",
+    "Causal; se necesita un experimento que compare pan caliente y pan frío",
+    "Correlacional; basta con observar lo que ya pasa en el restaurante"
+   ],
+   "correcta": 2,
+   "explicacion": "Para probar una causa hay que manipular y comparar.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-016"
+  },
+  {
+   "id": "p2-035",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué requisito debe cumplir una variable para una hipótesis cuantitativa?",
+   "opciones": [
+    "Que se pueda observar y medir",
+    "Que tenga un nombre llamativo",
+    "Que la hayan estudiado muchos autores",
+    "Que sea igual en todos los casos"
+   ],
+   "correcta": 0,
+   "explicacion": "Si no se mide, no se puede poner a prueba.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-017"
+  },
+  {
+   "id": "p2-036",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué decide el diseño de investigación?",
+   "opciones": [
+    "Cuántas páginas tendrá el trabajo escrito y cómo será su portada",
+    "Si vas a intervenir o solo observar, y cuántas veces vas a medir",
+    "Qué autores vas a citar en el marco teórico y en qué orden",
+    "Qué título le pondrás al protocolo y cómo lo vas a presentar"
+   ],
+   "correcta": 1,
+   "explicacion": "Es el plan para responder la pregunta.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-001"
+  },
+  {
+   "id": "p2-037",
+   "tipo": "caso",
+   "pregunta": "Un chef hornea el mismo pan a dos temperaturas distintas, a propósito, y mide cuál queda más suave. ¿Qué diseño usa?",
+   "opciones": [
+    "No experimental transversal",
+    "No experimental longitudinal",
+    "Etnográfico",
+    "Experimental"
+   ],
+   "correcta": 3,
+   "explicacion": "Manipula una variable a propósito.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-002"
+  },
+  {
+   "id": "p2-038",
+   "tipo": "caso",
+   "pregunta": "Mides cuánto esperan los clientes y cómo califican el servicio, sin cambiar nada del restaurante. ¿Qué diseño es?",
+   "opciones": [
+    "No experimental",
+    "Experimental puro",
+    "Cuasiexperimental",
+    "Preexperimental"
+   ],
+   "correcta": 0,
+   "explicacion": "No manipulas nada: solo observas.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-003"
+  },
+  {
+   "id": "p2-039",
+   "tipo": "caso",
+   "pregunta": "A la mitad de las mesas les das un menú con fotos y a la otra mitad el menú de siempre. ¿Qué papel tienen las mesas del menú de siempre?",
+   "opciones": [
+    "Son el grupo experimental",
+    "Son el grupo de control",
+    "Son la población del estudio",
+    "Son la variable independiente"
+   ],
+   "correcta": 1,
+   "explicacion": "El grupo de control no recibe el cambio.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-004"
+  },
+  {
+   "id": "p2-040",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué distingue a un cuasiexperimento de un experimento puro?",
+   "opciones": [
+    "Que no manipula ninguna variable, solo observa lo que pasa",
+    "Que no tiene grupo experimental, solo un grupo de control",
+    "Que solo usa entrevistas y notas de campo para recoger datos",
+    "Que los grupos ya estaban formados y no se asignaron al azar"
+   ],
+   "correcta": 3,
+   "explicacion": "En el cuasiexperimento se trabaja con grupos que ya existían.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-005"
+  },
+  {
+   "id": "p2-041",
+   "tipo": "caso",
+   "pregunta": "Un restaurante cambia su menú en una sucursal y deja igual la otra, y compara las ventas. ¿Qué diseño es?",
+   "opciones": [
+    "Experimental puro, porque hay grupo de control",
+    "No experimental, porque no hay azar",
+    "Cuasiexperimental, porque los grupos ya existían",
+    "Longitudinal, porque mide dos veces"
+   ],
+   "correcta": 2,
+   "explicacion": "Manipula el menú, pero las sucursales no se asignaron al azar.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-006"
+  },
+  {
+   "id": "p2-042",
+   "tipo": "caso",
+   "pregunta": "Aplicas tu cuestionario una sola vez, en la última semana de febrero. ¿Qué diseño tienes?",
+   "opciones": [
+    "Longitudinal",
+    "Experimental",
+    "Cuasiexperimental",
+    "Transversal"
+   ],
+   "correcta": 3,
+   "explicacion": "Un solo momento de medición.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-007"
+  },
+  {
+   "id": "p2-043",
+   "tipo": "caso",
+   "pregunta": "Registras cada mes, durante un año, cuánto pan se desperdicia en una panadería. ¿Qué diseño es?",
+   "opciones": [
+    "Transversal",
+    "Longitudinal",
+    "Experimental puro",
+    "Preexperimental"
+   ],
+   "correcta": 1,
+   "explicacion": "Mide varias veces para ver el cambio.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-008"
+  },
+  {
+   "id": "p2-044",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Por qué la mayoría de los protocolos de un cuatrimestre usan un diseño no experimental transversal?",
+   "opciones": [
+    "Porque basta con medir una vez, sin intervenir, y cabe en el tiempo disponible",
+    "Porque es el único diseño que permite usar cuestionarios con clientes",
+    "Porque los diseños experimentales están prohibidos en los protocolos",
+    "Porque no necesita muestra ni instrumento para recoger los datos"
+   ],
+   "correcta": 0,
+   "explicacion": "Es el más viable para un cuatrimestre.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-009"
+  },
+  {
+   "id": "p2-045",
+   "tipo": "caso",
+   "pregunta": "Convives durante semanas con las cocineras de un mercado para entender sus costumbres y su forma de trabajar. ¿Qué diseño es?",
+   "opciones": [
+    "Narrativo",
+    "Fenomenológico",
+    "Etnográfico",
+    "Teoría fundamentada"
+   ],
+   "correcta": 2,
+   "explicacion": "Se estudia la cultura de un grupo.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-010"
+  },
+  {
+   "id": "p2-046",
+   "tipo": "caso",
+   "pregunta": "Reconstruyes la historia de vida de un panadero que lleva cuarenta años en el oficio. ¿Qué diseño es?",
+   "opciones": [
+    "Etnográfico",
+    "Fenomenológico",
+    "Experimental",
+    "Narrativo"
+   ],
+   "correcta": 3,
+   "explicacion": "Se centra en la historia de una persona.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-011"
+  },
+  {
+   "id": "p2-047",
+   "tipo": "caso",
+   "pregunta": "Quieres comprender qué significa para varios cocineros perder su restaurante en la pandemia. ¿Qué diseño conviene?",
+   "opciones": [
+    "Etnográfico",
+    "Narrativo",
+    "Fenomenológico",
+    "Cuasiexperimental"
+   ],
+   "correcta": 2,
+   "explicacion": "Busca la esencia de una experiencia que varios compartieron.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-012"
+  },
+  {
+   "id": "p2-048",
+   "tipo": "caso",
+   "pregunta": "Con entrevistas a dueños de fondas, un investigador construye una explicación nueva de por qué sobreviven algunos negocios. ¿Qué diseño usa?",
+   "opciones": [
+    "Diseño narrativo",
+    "Teoría fundamentada",
+    "Diseño experimental",
+    "Diseño transversal"
+   ],
+   "correcta": 1,
+   "explicacion": "La explicación surge de los datos.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-013"
+  },
+  {
+   "id": "p2-049",
+   "tipo": "caso",
+   "pregunta": "Aplicas una encuesta a doscientos clientes y después entrevistas a diez para entender sus respuestas. ¿Qué diseño mixto es?",
+   "opciones": [
+    "Explicativo secuencial",
+    "Exploratorio secuencial",
+    "Triangulación concurrente",
+    "Etnográfico"
+   ],
+   "correcta": 0,
+   "explicacion": "Números primero, palabras después.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-014"
+  },
+  {
+   "id": "p2-050",
+   "tipo": "caso",
+   "pregunta": "Mides la satisfacción, cambias el menú y vuelves a medir, con el mismo grupo y sin grupo de comparación. ¿Qué diseño es?",
+   "opciones": [
+    "Experimental puro",
+    "Cuasiexperimental",
+    "Transversal correlacional",
+    "Preexperimental"
+   ],
+   "correcta": 3,
+   "explicacion": "Tiene manipulación, pero muy poco control.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-015"
+  },
+  {
+   "id": "p2-051",
+   "tipo": "caso",
+   "pregunta": "Tu alcance es descriptivo y solo quieres saber cuánto gastan los clientes. ¿Qué diseño corresponde?",
+   "opciones": [
+    "Experimental puro con grupo de control",
+    "Cuasiexperimental con dos sucursales",
+    "No experimental transversal",
+    "Preexperimental con antes y después"
+   ],
+   "correcta": 2,
+   "explicacion": "Para describir no hace falta manipular.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-016"
+  },
+  {
+   "id": "p2-052",
+   "tipo": "caso",
+   "pregunta": "Con las cocineras de una fonda analizas por qué se tira tanta comida y, juntas, prueban soluciones. ¿Qué diseño es?",
+   "opciones": [
+    "Narrativo",
+    "Investigación-acción",
+    "Fenomenológico",
+    "Experimental puro"
+   ],
+   "correcta": 1,
+   "explicacion": "Se investiga para resolver un problema con los participantes.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-017"
+  },
+  {
+   "id": "p2-053",
+   "tipo": "caso",
+   "pregunta": "Primero entrevistas a ocho turistas sobre la comida local y, con eso, armas una encuesta para trescientos. ¿Qué diseño mixto es?",
+   "opciones": [
+    "Exploratorio secuencial",
+    "Explicativo secuencial",
+    "Triangulación concurrente",
+    "Cuasiexperimental"
+   ],
+   "correcta": 0,
+   "explicacion": "Palabras primero para saber qué medir.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-018"
+  },
+  {
+   "id": "p2-054",
+   "tipo": "caso",
+   "pregunta": "Tu estudio es sobre los clientes de tres cafeterías del centro en febrero. ¿Cuál es tu población?",
+   "opciones": [
+    "Los ciento cincuenta clientes que contesten el cuestionario",
+    "Todas las personas que viven en el centro de Campeche",
+    "Todos los clientes de esas tres cafeterías en febrero",
+    "Los dueños y los meseros de las tres cafeterías"
+   ],
+   "correcta": 2,
+   "explicacion": "La población son todos los casos; la muestra, los que estudias.",
+   "subtema": "2.4",
+   "gemela": "mg12-001"
+  },
+  {
+   "id": "p2-055",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Por qué casi siempre se estudia una muestra y no toda la población?",
+   "opciones": [
+    "Porque la población nunca se puede definir",
+    "Porque estudiar a todos cuesta demasiado tiempo y dinero",
+    "Porque la muestra siempre da resultados distintos",
+    "Porque así se evita tener que analizar los datos"
+   ],
+   "correcta": 1,
+   "explicacion": "Una buena muestra permite conocer a la población con menos recursos.",
+   "subtema": "2.4",
+   "gemela": "mg12-002"
+  },
+  {
+   "id": "p2-056",
+   "tipo": "caso",
+   "pregunta": "En un estudio sobre desperdicio, pesas lo que sobra cada día en cinco cocinas. ¿Cuál es la unidad de análisis?",
+   "opciones": [
+    "Cada cliente que come en las cocinas",
+    "Cada cocinero que trabaja ahí",
+    "Cada receta del menú",
+    "Cada día de trabajo en cada cocina"
+   ],
+   "correcta": 3,
+   "explicacion": "Es lo que se mide: los días de cada cocina.",
+   "subtema": "2.4",
+   "gemela": "mg12-003"
+  },
+  {
+   "id": "p2-057",
+   "tipo": "caso",
+   "pregunta": "Numeras los tickets de febrero y eliges ciento cincuenta con una tabla de números al azar. ¿Qué tipo de muestra es?",
+   "opciones": [
+    "Probabilística aleatoria simple",
+    "No probabilística por conveniencia",
+    "Estratificada",
+    "Por racimos"
+   ],
+   "correcta": 0,
+   "explicacion": "Todos los tickets tenían la misma posibilidad.",
+   "subtema": "2.4",
+   "gemela": "mg12-004"
+  },
+  {
+   "id": "p2-058",
+   "tipo": "caso",
+   "pregunta": "Encuestas a los clientes que pasan por la cafetería el martes en la mañana, porque es cuando puedes ir. ¿Qué muestra es?",
+   "opciones": [
+    "Probabilística aleatoria simple",
+    "Probabilística estratificada",
+    "Probabilística por racimos",
+    "No probabilística por conveniencia"
+   ],
+   "correcta": 3,
+   "explicacion": "Elegiste a quien estaba a tu alcance.",
+   "subtema": "2.4",
+   "gemela": "mg12-005"
+  },
+  {
+   "id": "p2-059",
+   "tipo": "caso",
+   "pregunta": "Divides a los huéspedes en nacionales y extranjeros y eliges al azar en cada grupo según su proporción. ¿Qué muestra es?",
+   "opciones": [
+    "Por racimos",
+    "Estratificada",
+    "Por conveniencia",
+    "Aleatoria simple sin grupos"
+   ],
+   "correcta": 1,
+   "explicacion": "Grupos primero, azar dentro de cada grupo.",
+   "subtema": "2.4",
+   "gemela": "mg12-006"
+  },
+  {
+   "id": "p2-060",
+   "tipo": "caso",
+   "pregunta": "Sorteas cinco fondas de las veinte del mercado y encuestas a todos sus clientes de un día. ¿Qué muestra es?",
+   "opciones": [
+    "Estratificada",
+    "Por conveniencia",
+    "Por racimos",
+    "Aleatoria simple de clientes"
+   ],
+   "correcta": 2,
+   "explicacion": "Se eligieron grupos completos al azar.",
+   "subtema": "2.4",
+   "gemela": "mg12-007"
+  },
+  {
+   "id": "p2-061",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué se puede afirmar con una muestra por conveniencia de treinta clientes?",
+   "opciones": [
+    "Cómo respondieron esos clientes, sin generalizar a toda la población",
+    "Cómo piensan todos los clientes de la ciudad",
+    "Cuál es el porcentaje exacto de toda la población",
+    "Que los resultados se repetirán en cualquier restaurante"
+   ],
+   "correcta": 0,
+   "explicacion": "Sin azar no se puede generalizar.",
+   "subtema": "2.4",
+   "gemela": "mg12-008"
+  },
+  {
+   "id": "p2-062",
+   "tipo": "caso",
+   "pregunta": "Cinco clientes esperaron 4, 6, 5, 7 y 8 minutos. ¿Cuál es la media?",
+   "opciones": [
+    "Cinco minutos",
+    "Siete minutos",
+    "Treinta minutos",
+    "Seis minutos"
+   ],
+   "correcta": 3,
+   "explicacion": "La suma es treinta; entre cinco, seis.",
+   "subtema": "2.4",
+   "gemela": "mg12-009"
+  },
+  {
+   "id": "p2-063",
+   "tipo": "caso",
+   "pregunta": "Tiempos de espera: 3, 4, 4, 5 y 40 minutos. ¿Por qué describe mejor la mediana que la media?",
+   "opciones": [
+    "Porque la mediana no se ve afectada por el valor extremo de cuarenta",
+    "Porque la mediana siempre es más grande que la media en cualquier caso",
+    "Porque la media no se puede calcular cuando solo hay cinco datos",
+    "Porque la mediana usa todos los valores y la media solo usa algunos"
+   ],
+   "correcta": 0,
+   "explicacion": "La media sale de once punto dos; la mediana, cuatro, describe mejor a casi todos.",
+   "subtema": "2.4",
+   "gemela": "mg12-010"
+  },
+  {
+   "id": "p2-064",
+   "tipo": "caso",
+   "pregunta": "Los clientes pidieron: café, té, café, jugo, café y té. ¿Cuál es la moda?",
+   "opciones": [
+    "El té",
+    "El jugo",
+    "El café",
+    "No tiene moda"
+   ],
+   "correcta": 2,
+   "explicacion": "Es la bebida que más se repite.",
+   "subtema": "2.4",
+   "gemela": "mg12-011"
+  },
+  {
+   "id": "p2-065",
+   "tipo": "caso",
+   "pregunta": "Los precios del menú del día van de cincuenta a noventa pesos. ¿Cuál es el rango?",
+   "opciones": [
+    "Setenta pesos",
+    "Cuarenta pesos",
+    "Noventa pesos",
+    "Ciento cuarenta pesos"
+   ],
+   "correcta": 1,
+   "explicacion": "Noventa menos cincuenta.",
+   "subtema": "2.4",
+   "gemela": "mg12-012"
+  },
+  {
+   "id": "p2-066",
+   "tipo": "caso",
+   "pregunta": "En dos cafeterías la espera promedio es de seis minutos, pero en una la desviación estándar es de un minuto y en la otra de cinco. ¿Qué significa?",
+   "opciones": [
+    "En la segunda los tiempos son mucho más variables, aunque el promedio sea igual",
+    "En la segunda los clientes esperan más en promedio que en la primera",
+    "En la primera el servicio es mucho más lento que en la segunda cafetería",
+    "Las dos cafeterías dan exactamente el mismo servicio, minuto por minuto"
+   ],
+   "correcta": 0,
+   "explicacion": "La desviación mide la dispersión, no el promedio.",
+   "subtema": "2.4",
+   "gemela": "mg12-013"
+  },
+  {
+   "id": "p2-067",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuándo se deja de agregar casos en una muestra cualitativa?",
+   "opciones": [
+    "Cuando se llega exactamente a cien personas, como marca la regla",
+    "Cuando hay saturación: los nuevos casos ya no aportan información nueva",
+    "Cuando se acaba el presupuesto que se tenía para el estudio",
+    "Cuando el investigador se cansa de entrevistar a más personas"
+   ],
+   "correcta": 1,
+   "explicacion": "La saturación indica que ya se comprendió el fenómeno.",
+   "subtema": "2.4",
+   "gemela": "mg12-014"
+  },
+  {
+   "id": "p2-068",
+   "tipo": "caso",
+   "pregunta": "Quieres un margen de error más pequeño para tu encuesta. ¿Qué le pasa al tamaño de tu muestra?",
+   "opciones": [
+    "Puede ser más pequeña",
+    "No cambia en nada",
+    "Tiene que ser no probabilística",
+    "Tiene que ser más grande"
+   ],
+   "correcta": 3,
+   "explicacion": "Más precisión exige más casos.",
+   "subtema": "2.4",
+   "gemela": "mg12-015"
+  },
+  {
+   "id": "p2-069",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué nivel de confianza se usa con frecuencia al calcular una muestra?",
+   "opciones": [
+    "Diez por ciento",
+    "Cincuenta por ciento",
+    "Noventa y cinco por ciento",
+    "Cien por ciento exacto"
+   ],
+   "correcta": 2,
+   "explicacion": "Es el más común en ciencias sociales.",
+   "subtema": "2.4",
+   "gemela": "mg12-016"
+  },
+  {
+   "id": "p2-070",
+   "tipo": "caso",
+   "pregunta": "Con tu muestra de ciento cincuenta clientes calculas que el gasto promedio es de ciento diez pesos. ¿Qué es ese valor?",
+   "opciones": [
+    "El parámetro exacto de toda la población, sin ningún error",
+    "Un estadístico que estima el parámetro de la población",
+    "El margen de error de la encuesta aplicada a los clientes",
+    "El nivel de confianza con el que se calculó la muestra"
+   ],
+   "correcta": 1,
+   "explicacion": "Se calcula en la muestra para estimar a la población.",
+   "subtema": "2.4",
+   "gemela": "mg12-017"
+  },
+  {
+   "id": "p2-071",
+   "tipo": "caso",
+   "pregunta": "Tu estudio es sobre las doce cocineras de un mercado. ¿Qué conviene hacer?",
+   "opciones": [
+    "Sortear a tres con una tabla de azar",
+    "Elegir solo a las que conoces mejor",
+    "Sumar cocineras de otros mercados para agrandarla",
+    "Estudiar a las doce, porque la población es pequeña"
+   ],
+   "correcta": 3,
+   "explicacion": "Con una población pequeña se estudia a todos.",
+   "subtema": "2.4",
+   "gemela": "mg12-018"
+  },
+  {
+   "id": "p2-072",
+   "tipo": "caso",
+   "pregunta": "Preguntas a cada cliente «del uno al cinco, ¿qué tan satisfecho está con el sabor?». ¿Qué estás haciendo?",
+   "opciones": [
+    "Opinar sobre el sabor del platillo que probó cada cliente",
+    "Calcular el tamaño de la muestra probabilística del estudio",
+    "Medir la variable satisfacción con una regla de asignación de números",
+    "Plantear la hipótesis nula de la satisfacción de los clientes"
+   ],
+   "correcta": 2,
+   "explicacion": "Medir es asignar números según una regla.",
+   "subtema": "2.5",
+   "gemela": "mg13-001"
+  },
+  {
+   "id": "p2-073",
+   "tipo": "caso",
+   "pregunta": "Aplicas la misma báscula dos veces al mismo plato y marca 350 gramos y luego 410. ¿Qué problema tiene el instrumento?",
+   "opciones": [
+    "No es confiable: no da resultados consistentes",
+    "No es válido: no mide el peso",
+    "Ninguno: las básculas siempre varían así",
+    "Que el plato cambió de peso entre una vez y otra"
+   ],
+   "correcta": 0,
+   "explicacion": "La confiabilidad es dar lo mismo cuando nada cambió.",
+   "subtema": "2.5",
+   "gemela": "mg13-002"
+  },
+  {
+   "id": "p2-074",
+   "tipo": "caso",
+   "pregunta": "Quieres medir la satisfacción con la comida, pero tu cuestionario solo pregunta por el estacionamiento. ¿Qué falla?",
+   "opciones": [
+    "La confiabilidad: da resultados distintos cada vez",
+    "La muestra: hay pocos clientes",
+    "La validez: no mide lo que pretende medir",
+    "El diseño: debería ser experimental"
+   ],
+   "correcta": 2,
+   "explicacion": "Mide otra cosa, no la satisfacción con la comida.",
+   "subtema": "2.5",
+   "gemela": "mg13-003"
+  },
+  {
+   "id": "p2-075",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Por qué un instrumento puede ser confiable pero no válido?",
+   "opciones": [
+    "Porque la confiabilidad y la validez son exactamente lo mismo",
+    "Porque un instrumento válido nunca es confiable",
+    "Porque la validez solo importa en lo cualitativo",
+    "Porque puede dar siempre el mismo resultado, pero midiendo otra cosa"
+   ],
+   "correcta": 3,
+   "explicacion": "Consistente no significa acertado.",
+   "subtema": "2.5",
+   "gemela": "mg13-004"
+  },
+  {
+   "id": "p2-076",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué ventaja tiene una pregunta cerrada frente a una abierta?",
+   "opciones": [
+    "Da respuestas más profundas y con más detalles",
+    "Es fácil de contestar, de codificar y de comparar",
+    "No necesita que se definan opciones de respuesta",
+    "Permite que el encuestado diga cualquier cosa"
+   ],
+   "correcta": 1,
+   "explicacion": "Las cerradas se analizan más rápido.",
+   "subtema": "2.5",
+   "gemela": "mg13-005"
+  },
+  {
+   "id": "p2-077",
+   "tipo": "caso",
+   "pregunta": "«¿Qué le cambiaría al menú?» ¿Qué tipo de pregunta es y qué reto tiene?",
+   "opciones": [
+    "Abierta; hay que agrupar después las respuestas para poder contarlas",
+    "Cerrada; no permite que el cliente diga lo que piensa del menú",
+    "Abierta; no sirve para ningún tipo de estudio con números",
+    "Cerrada; hay que hacerla siempre al final del cuestionario"
+   ],
+   "correcta": 0,
+   "explicacion": "Las abiertas se codifican en categorías.",
+   "subtema": "2.5",
+   "gemela": "mg13-006"
+  },
+  {
+   "id": "p2-078",
+   "tipo": "caso",
+   "pregunta": "«El platillo llegó caliente a mi mesa.» Opciones: de «totalmente de acuerdo» a «totalmente en desacuerdo». ¿Qué instrumento es?",
+   "opciones": [
+    "Una pregunta abierta",
+    "Una guía de entrevista",
+    "Una nota de campo del investigador",
+    "Un reactivo de escala de Likert"
+   ],
+   "correcta": 3,
+   "explicacion": "Afirmación con grados de acuerdo.",
+   "subtema": "2.5",
+   "gemela": "mg13-007"
+  },
+  {
+   "id": "p2-079",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estas afirmaciones de Likert está mejor escrita?",
+   "opciones": [
+    "El tiempo de espera fue adecuado",
+    "El deliciosísimo platillo del chef me encantó",
+    "La comida y el servicio fueron excelentes y rápidos",
+    "No es cierto que el servicio no haya sido malo"
+   ],
+   "correcta": 0,
+   "explicacion": "Neutra, con una sola idea y sin doble negación.",
+   "subtema": "2.5",
+   "gemela": "mg13-008"
+  },
+  {
+   "id": "p2-080",
+   "tipo": "caso",
+   "pregunta": "«¿No le pareció que el servicio no fue lento?» ¿Qué error tiene esta pregunta?",
+   "opciones": [
+    "Pregunta dos cosas al mismo tiempo",
+    "Es una pregunta abierta en un cuestionario cerrado",
+    "Usa una doble negación que confunde al que contesta",
+    "No tiene relación con ninguna variable"
+   ],
+   "correcta": 2,
+   "explicacion": "Las dobles negaciones confunden.",
+   "subtema": "2.5",
+   "gemela": "mg13-009"
+  },
+  {
+   "id": "p2-081",
+   "tipo": "caso",
+   "pregunta": "Aplicas tu cuestionario a cinco compañeros y notas que dos preguntas las entienden de forma distinta. ¿Qué haces?",
+   "opciones": [
+    "Dejarlas así, porque los cuestionarios ya están impresos",
+    "Corregir esas preguntas antes de aplicarlo a tu muestra",
+    "Quitar a esos compañeros de la muestra para que no estorben",
+    "Aplicarlo igual a la muestra y corregir todo en el análisis"
+   ],
+   "correcta": 1,
+   "explicacion": "Para eso es la prueba piloto.",
+   "subtema": "2.5",
+   "gemela": "mg13-010"
+  },
+  {
+   "id": "p2-082",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿En qué se distingue una entrevista semiestructurada de un cuestionario?",
+   "opciones": [
+    "Tiene solo preguntas cerradas con opciones de respuesta fijas, como un examen",
+    "No tiene ninguna pregunta preparada de antemano: se platica de lo que salga",
+    "Tiene una guía, pero permite repreguntar y profundizar según lo que dice la persona",
+    "Se contesta por escrito, en papel, y sin que el investigador esté presente"
+   ],
+   "correcta": 2,
+   "explicacion": "La guía orienta; la conversación profundiza.",
+   "subtema": "2.5",
+   "gemela": "mg13-011"
+  },
+  {
+   "id": "p2-083",
+   "tipo": "caso",
+   "pregunta": "Tu variable es «satisfacción» con las dimensiones sabor y servicio. ¿Qué sigue para armar tu cuestionario?",
+   "opciones": [
+    "Aplicar el cuestionario a toda la población",
+    "Calcular la media de la satisfacción",
+    "Elegir el título definitivo del protocolo",
+    "Escribir indicadores y preguntas para cada dimensión"
+   ],
+   "correcta": 3,
+   "explicacion": "De la variable a las dimensiones, a los indicadores y a las preguntas.",
+   "subtema": "2.5",
+   "gemela": "mg13-012"
+  },
+  {
+   "id": "p2-084",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué conviene poner al inicio de un cuestionario?",
+   "opciones": [
+    "Una breve presentación, para qué es y preguntas sencillas",
+    "Las preguntas más difíciles y personales, para terminar pronto",
+    "Los resultados que esperas obtener con el cuestionario aplicado",
+    "La lista de referencias del marco teórico, en formato APA"
+   ],
+   "correcta": 0,
+   "explicacion": "Se empieza explicando y con preguntas fáciles.",
+   "subtema": "2.5",
+   "gemela": "mg13-013"
+  },
+  {
+   "id": "p2-085",
+   "tipo": "caso",
+   "pregunta": "Con una hoja de registro cuentas cuántos platos regresan a la cocina cada hora. ¿Qué técnica usas?",
+   "opciones": [
+    "Entrevista a profundidad con los cocineros",
+    "Observación cuantitativa con hoja de registro",
+    "Grupo de enfoque con los clientes del lugar",
+    "Escala de Likert aplicada a los meseros"
+   ],
+   "correcta": 1,
+   "explicacion": "Se registra de forma sistemática lo que ocurre.",
+   "subtema": "2.5",
+   "gemela": "mg13-014"
+  },
+  {
+   "id": "p2-086",
+   "tipo": "caso",
+   "pregunta": "Reúnes a siete clientes para conversar, guiados por ti, sobre qué esperan de un desayuno regional. ¿Qué técnica usas?",
+   "opciones": [
+    "Un cuestionario cerrado",
+    "Una escala de Likert",
+    "Una hoja de registro",
+    "Un grupo de enfoque"
+   ],
+   "correcta": 3,
+   "explicacion": "Es una entrevista grupal guiada.",
+   "subtema": "2.5",
+   "gemela": "mg13-015"
+  },
+  {
+   "id": "p2-087",
+   "tipo": "caso",
+   "pregunta": "Vas a aplicar tu cuestionario en una cafetería. ¿Qué es indispensable antes de empezar?",
+   "opciones": [
+    "Aplicarlo rápido a todos los clientes para que nadie haga preguntas",
+    "Pedir permiso al dueño y explicar a cada cliente para qué es el estudio",
+    "Pedir el nombre completo y el teléfono de cada cliente que conteste",
+    "Ofrecer dinero o un postre gratis a los que contesten todo el cuestionario"
+   ],
+   "correcta": 1,
+   "explicacion": "La ética pide permiso y consentimiento.",
+   "subtema": "2.5",
+   "gemela": "mg13-016"
+  },
+  {
+   "id": "p2-088",
+   "tipo": "caso",
+   "pregunta": "«Sexo: hombre, mujer.» «Bebida: café, té, jugo.» ¿Qué tienen en común estas variables?",
+   "opciones": [
+    "Son de razón: números con cero real",
+    "Son ordinales: categorías con orden",
+    "Son nominales: categorías sin orden",
+    "Son de intervalo: números sin cero real"
+   ],
+   "correcta": 2,
+   "explicacion": "Las categorías sin orden son nominales.",
+   "subtema": "2.5",
+   "gemela": "mg13-017"
+  },
+  {
+   "id": "p2-089",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Por qué conviene incluir la opción «ni de acuerdo ni en desacuerdo» en una escala de Likert?",
+   "opciones": [
+    "Para que quien no tiene una postura no se vea obligado a elegir un extremo",
+    "Para que el cuestionario se vea más largo y más completo",
+    "Para que todos elijan la misma opción y sea más fácil contar",
+    "Para poder calcular el tamaño de la muestra con esa respuesta"
+   ],
+   "correcta": 0,
+   "explicacion": "La opción neutra evita respuestas forzadas.",
+   "subtema": "2.5",
+   "gemela": "mg13-018"
+  }
+ ]
 }

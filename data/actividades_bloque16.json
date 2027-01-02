@@ -1,0 +1,220 @@
+{
+ "bloque": "Y si tu estudio es cualitativo: el análisis de los datos",
+ "nombre": "Y si tu estudio es cualitativo: el análisis de los datos",
+ "reactivos": [
+  {
+   "id": "mg16-001",
+   "subtema": "3.2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es transcribir una entrevista?",
+   "opciones": [
+    "Resumir en una línea",
+    "Traducir al inglés",
+    "Contar las palabras",
+    "Pasar a texto, palabra por palabra, lo que se grabó"
+   ],
+   "correcta": 3,
+   "explicacion": "Es el primer paso del análisis cualitativo."
+  },
+  {
+   "id": "mg16-002",
+   "subtema": "3.2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es un código en el análisis cualitativo?",
+   "opciones": [
+    "Un número de teléfono",
+    "Una etiqueta que se pone a un fragmento del texto",
+    "Una contraseña",
+    "Un porcentaje"
+   ],
+   "correcta": 1,
+   "explicacion": "Resume de qué habla ese fragmento."
+  },
+  {
+   "id": "mg16-003",
+   "subtema": "3.2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una categoría en el análisis cualitativo?",
+   "opciones": [
+    "Un tipo de gráfica",
+    "Un nivel de la muestra",
+    "Un grupo de códigos que hablan de lo mismo",
+    "Una pregunta cerrada"
+   ],
+   "correcta": 2,
+   "explicacion": "Agrupa códigos parecidos."
+  },
+  {
+   "id": "mg16-004",
+   "subtema": "3.2.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "En el análisis cualitativo, las categorías surgen de los datos.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "No se fijan todas de antemano."
+  },
+  {
+   "id": "mg16-005",
+   "subtema": "3.2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es la saturación?",
+   "opciones": [
+    "Cuando el cuestionario es muy largo",
+    "Cuando hay demasiada sal",
+    "Cuando los nuevos datos ya no aportan información nueva",
+    "Cuando falta tiempo"
+   ],
+   "correcta": 2,
+   "explicacion": "Indica que se puede dejar de recoger datos."
+  },
+  {
+   "id": "mg16-006",
+   "subtema": "3.2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es triangular en lo cualitativo?",
+   "opciones": [
+    "Comparar varias fuentes o métodos sobre lo mismo",
+    "Dibujar un triángulo",
+    "Usar solo una entrevista",
+    "Calcular la media"
+   ],
+   "correcta": 0,
+   "explicacion": "Da más solidez a lo que encuentras."
+  },
+  {
+   "id": "mg16-007",
+   "subtema": "3.2.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "En lo cualitativo, el análisis empieza mientras todavía se recogen los datos.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Recolección y análisis van juntos."
+  },
+  {
+   "id": "mg16-008",
+   "subtema": "3.2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cómo se presentan los resultados cualitativos?",
+   "opciones": [
+    "Solo con porcentajes",
+    "Solo con una gráfica de pastel",
+    "Con las categorías, descritas y con citas textuales de los participantes",
+    "Sin ninguna cita"
+   ],
+   "correcta": 2,
+   "explicacion": "Las voces de los participantes sostienen el análisis."
+  },
+  {
+   "id": "mg16-009",
+   "subtema": "3.2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué se debe cuidar al citar a un participante?",
+   "opciones": [
+    "Poner su dirección",
+    "Corregirle las palabras",
+    "Su anonimato: no usar su nombre real sin permiso",
+    "Inventar lo que dijo"
+   ],
+   "correcta": 2,
+   "explicacion": "Se usan seudónimos o claves."
+  },
+  {
+   "id": "mg16-010",
+   "subtema": "3.2.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "En el análisis cualitativo se busca comprender significados, no calcular promedios.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Es interpretativo."
+  },
+  {
+   "id": "mg16-011",
+   "subtema": "3.2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es la codificación abierta?",
+   "opciones": [
+    "La primera lectura, en la que se ponen códigos a los fragmentos",
+    "El cálculo de porcentajes",
+    "La elección de la muestra",
+    "El título"
+   ],
+   "correcta": 0,
+   "explicacion": "Es el primer nivel de codificación."
+  },
+  {
+   "id": "mg16-012",
+   "subtema": "3.2.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "En el análisis cualitativo se puede regresar al campo si falta información.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "El proceso es circular."
+  },
+  {
+   "id": "mg16-013",
+   "subtema": "3.2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué son los memos analíticos?",
+   "opciones": [
+    "Notas del investigador sobre ideas que surgen al analizar",
+    "Mensajes a los participantes",
+    "Facturas del estudio",
+    "Las preguntas de la entrevista"
+   ],
+   "correcta": 0,
+   "explicacion": "Registran el razonamiento del análisis."
+  },
+  {
+   "id": "mg16-014",
+   "subtema": "3.2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué programa puede ayudar a codificar entrevistas?",
+   "opciones": [
+    "Un programa de contabilidad",
+    "Un programa de análisis cualitativo, o incluso una hoja de cálculo",
+    "Un juego",
+    "Un editor de video"
+   ],
+   "correcta": 1,
+   "explicacion": "Ayuda, pero quien interpreta es el investigador."
+  },
+  {
+   "id": "mg16-015",
+   "subtema": "3.2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es un tema en el análisis cualitativo?",
+   "opciones": [
+    "El título del estudio",
+    "Un porcentaje",
+    "Una idea central que une varias categorías",
+    "Una pregunta cerrada"
+   ],
+   "correcta": 2,
+   "explicacion": "Es el nivel más amplio del análisis."
+  },
+  {
+   "id": "mg16-016",
+   "subtema": "3.2.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "En el reporte cualitativo conviene explicar cómo se llegó a las categorías.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Da transparencia al análisis."
+  }
+ ]
+}

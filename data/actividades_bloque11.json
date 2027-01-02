@@ -1,0 +1,250 @@
+{
+ "bloque": "Etapa seis: el diseño de la investigación",
+ "nombre": "Etapa seis: el diseño de la investigación",
+ "reactivos": [
+  {
+   "id": "mg11-001",
+   "subtema": "2.3.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es el diseño de investigación?",
+   "opciones": [
+    "El plan para obtener la información que responde tu pregunta",
+    "El formato de la portada",
+    "La tipografía del trabajo",
+    "La lista de referencias"
+   ],
+   "correcta": 0,
+   "explicacion": "Dice cómo vas a recoger los datos."
+  },
+  {
+   "id": "mg11-002",
+   "subtema": "2.3.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué hace un diseño experimental?",
+   "opciones": [
+    "Solo observa sin cambiar nada",
+    "Solo entrevista",
+    "Manipula a propósito una variable para ver su efecto",
+    "Solo revisa libros"
+   ],
+   "correcta": 2,
+   "explicacion": "Cambia la independiente y mide la dependiente."
+  },
+  {
+   "id": "mg11-003",
+   "subtema": "2.3.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué hace un diseño no experimental?",
+   "opciones": [
+    "Cambia las variables a propósito",
+    "Usa solo grupos de control",
+    "Observa las variables tal como ocurren, sin manipularlas",
+    "Inventa los datos"
+   ],
+   "correcta": 2,
+   "explicacion": "Se mide lo que pasa, sin intervenir."
+  },
+  {
+   "id": "mg11-004",
+   "subtema": "2.3.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es un grupo de control?",
+   "opciones": [
+    "El grupo que dirige el estudio",
+    "El grupo que no recibe el cambio, para comparar",
+    "El grupo más grande",
+    "El grupo que contesta primero"
+   ],
+   "correcta": 1,
+   "explicacion": "Sirve para saber si el cambio tuvo efecto."
+  },
+  {
+   "id": "mg11-005",
+   "subtema": "2.3.2",
+   "tipo": "verdadero_falso",
+   "pregunta": "En un experimento puro, los participantes se asignan a los grupos al azar.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "El azar hace que los grupos sean comparables."
+  },
+  {
+   "id": "mg11-006",
+   "subtema": "2.3.2",
+   "tipo": "caso",
+   "pregunta": "Comparas dos grupos de la escuela que ya existían: uno prueba una receta nueva y el otro no. ¿Qué diseño es?",
+   "opciones": [
+    "Cuasiexperimental",
+    "Experimental puro",
+    "No experimental transversal",
+    "Narrativo"
+   ],
+   "correcta": 0,
+   "explicacion": "Hay manipulación, pero los grupos no se formaron al azar."
+  },
+  {
+   "id": "mg11-007",
+   "subtema": "2.3.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es un diseño transversal?",
+   "opciones": [
+    "El que mide varias veces a lo largo del tiempo",
+    "El que manipula variables",
+    "El que mide las variables en un solo momento",
+    "El que solo usa entrevistas"
+   ],
+   "correcta": 2,
+   "explicacion": "Como una fotografía de un momento."
+  },
+  {
+   "id": "mg11-008",
+   "subtema": "2.3.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es un diseño longitudinal?",
+   "opciones": [
+    "El que mide una sola vez",
+    "El que no mide nada",
+    "El que mide varias veces a lo largo del tiempo",
+    "El que solo observa un día"
+   ],
+   "correcta": 2,
+   "explicacion": "Sirve para ver cambios."
+  },
+  {
+   "id": "mg11-009",
+   "subtema": "2.3.2",
+   "tipo": "verdadero_falso",
+   "pregunta": "Para un protocolo de un cuatrimestre, lo más común es un diseño no experimental transversal.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Se aplica el instrumento una vez, sin manipular nada."
+  },
+  {
+   "id": "mg11-010",
+   "subtema": "2.3.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué diseño cualitativo estudia la cultura de un grupo?",
+   "opciones": [
+    "El narrativo",
+    "El etnográfico",
+    "El experimental",
+    "El transversal"
+   ],
+   "correcta": 1,
+   "explicacion": "Describe y analiza las costumbres de un grupo."
+  },
+  {
+   "id": "mg11-011",
+   "subtema": "2.3.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué diseño cualitativo estudia historias de vida?",
+   "opciones": [
+    "El etnográfico",
+    "El longitudinal",
+    "El narrativo",
+    "El cuasiexperimental"
+   ],
+   "correcta": 2,
+   "explicacion": "Se reconstruye la historia de personas."
+  },
+  {
+   "id": "mg11-012",
+   "subtema": "2.3.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué diseño cualitativo busca la esencia de una experiencia compartida?",
+   "opciones": [
+    "El narrativo",
+    "El transversal",
+    "El preexperimental",
+    "El fenomenológico"
+   ],
+   "correcta": 3,
+   "explicacion": "Qué significa vivir algo para varias personas."
+  },
+  {
+   "id": "mg11-013",
+   "subtema": "2.3.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué hace la teoría fundamentada?",
+   "opciones": [
+    "Prueba una teoría con estadística",
+    "Copia una teoría de un libro",
+    "Construye una teoría a partir de los datos del campo",
+    "No usa datos"
+   ],
+   "correcta": 2,
+   "explicacion": "La teoría surge de lo que se encuentra."
+  },
+  {
+   "id": "mg11-014",
+   "subtema": "2.3.2",
+   "tipo": "verdadero_falso",
+   "pregunta": "En un diseño mixto explicativo secuencial, primero se recogen los datos numéricos.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Primero números y después palabras que los explican."
+  },
+  {
+   "id": "mg11-015",
+   "subtema": "2.3.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es un preexperimento?",
+   "opciones": [
+    "Un experimento puro",
+    "Un estudio cualitativo",
+    "Un diseño con muy poco control, por ejemplo sin grupo de comparación",
+    "Una encuesta"
+   ],
+   "correcta": 2,
+   "explicacion": "Sirve como primer acercamiento."
+  },
+  {
+   "id": "mg11-016",
+   "subtema": "2.3.2",
+   "tipo": "verdadero_falso",
+   "pregunta": "El diseño debe corresponder al alcance y a la hipótesis del estudio.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Si buscas causas, necesitas un experimento; si describes, basta un no experimental."
+  },
+  {
+   "id": "mg11-017",
+   "subtema": "2.3.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es un diseño de investigación-acción?",
+   "opciones": [
+    "Un diseño cualitativo que estudia un problema para cambiarlo junto con las personas",
+    "Un experimento de laboratorio",
+    "Una encuesta transversal",
+    "Un análisis estadístico"
+   ],
+   "correcta": 0,
+   "explicacion": "Investiga y transforma."
+  },
+  {
+   "id": "mg11-018",
+   "subtema": "2.3.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué diseño mixto recoge datos numéricos y de palabras al mismo tiempo?",
+   "opciones": [
+    "El explicativo secuencial",
+    "El exploratorio secuencial",
+    "El narrativo",
+    "La triangulación concurrente"
+   ],
+   "correcta": 3,
+   "explicacion": "Se recogen juntos y se comparan."
+  }
+ ]
+}
