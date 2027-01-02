@@ -1824,4 +1824,422 @@ export const JUEGOS_NUEVOS = {
     }
    ]
   },
+  'ordena-captura': {
+   "clave": "ordena-captura",
+   "motor": "ordenar",
+   "intro": "Ordena los pasos. Toca una pieza y luego otra para cambiarlas de lugar.",
+   "rondas": [
+    {
+     "titulo": "De los cuestionarios a la primera tabla",
+     "pasos": [
+      "Numerar cada cuestionario",
+      "Escribir el libro de códigos",
+      "Capturar los datos en la matriz",
+      "Limpiar los datos",
+      "Obtener las tablas de frecuencias"
+     ],
+     "x": "Numerar, codificar, capturar, limpiar y tabular."
+    },
+    {
+     "titulo": "Cómo se limpia un dato raro",
+     "pasos": [
+      "Encontrar un valor imposible, como un 8 en una escala del 1 al 5",
+      "Buscar el número del cuestionario",
+      "Revisar la respuesta en el papel",
+      "Corregir la celda en la matriz",
+      "Anotar la corrección"
+     ],
+     "x": "Nunca se inventa: se regresa al original."
+    }
+   ]
+  },
+  'que-grafica': {
+   "clave": "que-grafica",
+   "motor": "clasificar",
+   "n": 8,
+   "intro": "¿Qué <b>gráfica</b> conviene para mostrar cada cosa? Toca o arrastra.",
+   "cubetas": [
+    [
+     "bar",
+     "Barras",
+     "#2E6FA8",
+     "📊",
+     "Comparar categorías"
+    ],
+    [
+     "lin",
+     "Líneas",
+     "#3F7A4F",
+     "📈",
+     "Cambio en el tiempo"
+    ],
+    [
+     "pas",
+     "Pastel",
+     "#E07B39",
+     "🥧",
+     "Partes de un todo, pocas"
+    ],
+    [
+     "his",
+     "Histograma",
+     "#8E5BA8",
+     "📶",
+     "Una variable en intervalos"
+    ],
+    [
+     "dis",
+     "Dispersión",
+     "#C0503F",
+     "✴️",
+     "Dos variables numéricas"
+    ]
+   ],
+   "items": [
+    {
+     "e": "🍹",
+     "q": "Cuántos clientes eligieron cada una de cinco bebidas.",
+     "c": "bar",
+     "x": "Comparar categorías."
+    },
+    {
+     "e": "📅",
+     "q": "El desperdicio de pan cada semana durante tres meses.",
+     "c": "lin",
+     "x": "Un cambio en el tiempo."
+    },
+    {
+     "e": "🥧",
+     "q": "El porcentaje de clientes que paga en efectivo, con tarjeta o por transferencia.",
+     "c": "pas",
+     "x": "Tres partes de un todo."
+    },
+    {
+     "e": "⏱️",
+     "q": "Cuántos clientes esperaron de cero a cinco, de cinco a diez y de diez a quince minutos.",
+     "c": "his",
+     "x": "Intervalos de una variable numérica."
+    },
+    {
+     "e": "✴️",
+     "q": "Si el tiempo de espera de cada cliente se relaciona con su calificación.",
+     "c": "dis",
+     "x": "Dos variables numéricas, un punto por cliente."
+    },
+    {
+     "e": "🍽️",
+     "q": "Los diez platillos más pedidos del mes.",
+     "c": "bar",
+     "x": "Muchas categorías: mejor barras que pastel."
+    },
+    {
+     "e": "💰",
+     "q": "Cómo cambiaron las ventas de postres de enero a abril.",
+     "c": "lin",
+     "x": "Tendencia en el tiempo."
+    },
+    {
+     "e": "🧓",
+     "q": "Cuántos clientes hay en cada rango de edad: dieciocho a veinticinco, veintiséis a treinta y cinco…",
+     "c": "his",
+     "x": "Una variable numérica agrupada."
+    },
+    {
+     "e": "💵",
+     "q": "Si el gasto de cada mesa se relaciona con el número de personas.",
+     "c": "dis",
+     "x": "Dos variables numéricas."
+    },
+    {
+     "e": "🏨",
+     "q": "El porcentaje de huéspedes nacionales y extranjeros.",
+     "c": "pas",
+     "x": "Dos partes de un todo."
+    }
+   ]
+  },
+  'dato-interpretacion': {
+   "clave": "dato-interpretacion",
+   "motor": "clasificar",
+   "n": 8,
+   "intro": "Cada frase salió de un reporte. ¿Presenta un <b>dato</b> o lo <b>interpreta</b>?",
+   "cubetas": [
+    [
+     "dato",
+     "Presenta un dato",
+     "#2E6FA8",
+     "🔢",
+     "Qué se encontró"
+    ],
+    [
+     "int",
+     "Interpreta",
+     "#3F7A4F",
+     "💡",
+     "Qué significa"
+    ]
+   ],
+   "items": [
+    {
+     "e": "🔢",
+     "q": "El sesenta por ciento de los clientes esperó más de diez minutos.",
+     "c": "dato",
+     "x": "Solo dice qué se encontró."
+    },
+    {
+     "e": "💡",
+     "q": "Como la mayoría espera más de diez minutos, la cocina no alcanza en las horas pico.",
+     "c": "int",
+     "x": "Dice qué significa el dato."
+    },
+    {
+     "e": "🔢",
+     "q": "La media de gasto fue de ciento doce pesos por persona.",
+     "c": "dato",
+     "x": "Es el resultado."
+    },
+    {
+     "e": "💡",
+     "q": "El gasto promedio indica que los clientes ven la cafetería como un lugar para desayunar, no solo para tomar café.",
+     "c": "int",
+     "x": "Le da sentido al número."
+    },
+    {
+     "e": "🔢",
+     "q": "La correlación entre espera y satisfacción fue de menos cero punto setenta.",
+     "c": "dato",
+     "x": "Presenta el coeficiente."
+    },
+    {
+     "e": "💡",
+     "q": "Esto coincide con Ramírez (2022): reducir la espera podría mejorar la satisfacción.",
+     "c": "int",
+     "x": "Compara e interpreta."
+    },
+    {
+     "e": "🔢",
+     "q": "Veinticuatro de los cuarenta clientes eligieron el café americano.",
+     "c": "dato",
+     "x": "Frecuencia."
+    },
+    {
+     "e": "💡",
+     "q": "La preferencia por el café americano sugiere que conviene tenerlo siempre listo a primera hora.",
+     "c": "int",
+     "x": "Saca una consecuencia."
+    },
+    {
+     "e": "🔢",
+     "q": "La tabla tres muestra las ventas por día de la semana.",
+     "c": "dato",
+     "x": "Describe qué contiene la tabla."
+    },
+    {
+     "e": "💡",
+     "q": "Los lunes se desperdicia más porque se hornea igual que el fin de semana.",
+     "c": "int",
+     "x": "Propone una explicación."
+    }
+   ]
+  },
+  'que-correl': {
+   "clave": "que-correl",
+   "motor": "clasificar",
+   "n": 8,
+   "intro": "Cada número es un <b>coeficiente de correlación</b> entre dos variables. ¿Qué tan fuerte es y hacia dónde va?",
+   "cubetas": [
+    [
+     "pf",
+     "Positiva fuerte",
+     "#3F7A4F",
+     "⬆️"
+    ],
+    [
+     "pd",
+     "Positiva débil",
+     "#8BB89A",
+     "↗️"
+    ],
+    [
+     "nula",
+     "Casi nula",
+     "#9A9A9A",
+     "➖"
+    ],
+    [
+     "nd",
+     "Negativa débil",
+     "#E5A48E",
+     "↘️"
+    ],
+    [
+     "nf",
+     "Negativa fuerte",
+     "#C0503F",
+     "⬇️"
+    ]
+   ],
+   "items": [
+    {
+     "e": "🍦",
+     "q": "Temperatura del día y ventas de helado: cero punto ochenta y cinco.",
+     "c": "pf",
+     "x": "Cerca de uno: positiva fuerte."
+    },
+    {
+     "e": "⏱️",
+     "q": "Tiempo de espera y satisfacción: menos cero punto setenta y ocho.",
+     "c": "nf",
+     "x": "Cerca de menos uno: negativa fuerte."
+    },
+    {
+     "e": "🎂",
+     "q": "Edad del cliente y propina: cero punto cero tres.",
+     "c": "nula",
+     "x": "Cerca de cero: casi no hay relación."
+    },
+    {
+     "e": "👥",
+     "q": "Personas en la mesa y gasto total: cero punto veinticinco.",
+     "c": "pd",
+     "x": "Positiva, pero débil."
+    },
+    {
+     "e": "💰",
+     "q": "Precio del platillo y número de pedidos: menos cero punto treinta.",
+     "c": "nd",
+     "x": "Negativa, pero débil."
+    },
+    {
+     "e": "☕",
+     "q": "Tazas de café y horas de sueño: menos cero punto ochenta.",
+     "c": "nf",
+     "x": "Negativa fuerte."
+    },
+    {
+     "e": "📷",
+     "q": "Fotos en el menú y postres pedidos: cero punto setenta.",
+     "c": "pf",
+     "x": "Positiva fuerte."
+    },
+    {
+     "e": "🎵",
+     "q": "Volumen de la música y tiempo en la mesa: menos cero punto dos.",
+     "c": "nd",
+     "x": "Negativa débil."
+    },
+    {
+     "e": "📏",
+     "q": "Estatura del mesero y propina: menos cero punto cero cinco.",
+     "c": "nula",
+     "x": "Casi nula."
+    },
+    {
+     "e": "⭐",
+     "q": "Años de experiencia del chef y calificación del platillo: cero punto treinta y cinco.",
+     "c": "pd",
+     "x": "Positiva débil."
+    }
+   ]
+  },
+  'en-que-apartado': {
+   "clave": "en-que-apartado",
+   "motor": "clasificar",
+   "n": 8,
+   "intro": "Cada frase salió de un reporte. ¿En qué <b>apartado</b> va? Toca o arrastra.",
+   "cubetas": [
+    [
+     "met",
+     "Método",
+     "#8E5BA8",
+     "🧪"
+    ],
+    [
+     "res",
+     "Resultados",
+     "#2E6FA8",
+     "📊"
+    ],
+    [
+     "dis",
+     "Discusión",
+     "#3F7A4F",
+     "💬"
+    ],
+    [
+     "con",
+     "Conclusiones",
+     "#E07B39",
+     "🏁"
+    ],
+    [
+     "lim",
+     "Limitaciones",
+     "#C0503F",
+     "⚠️"
+    ]
+   ],
+   "items": [
+    {
+     "e": "🧪",
+     "q": "Se aplicó un cuestionario de quince reactivos a ciento veinte clientes elegidos al azar.",
+     "c": "met",
+     "x": "Describe cómo se hizo."
+    },
+    {
+     "e": "📊",
+     "q": "El sesenta por ciento de los clientes esperó más de diez minutos (tabla dos).",
+     "c": "res",
+     "x": "Presenta un hallazgo con su tabla."
+    },
+    {
+     "e": "💬",
+     "q": "Este resultado coincide con Ramírez (2022), quien también encontró esperas largas en horas pico.",
+     "c": "dis",
+     "x": "Compara con otros estudios."
+    },
+    {
+     "e": "🏁",
+     "q": "Se concluye que la espera es el principal motivo de insatisfacción en las cafeterías estudiadas.",
+     "c": "con",
+     "x": "Responde a la pregunta."
+    },
+    {
+     "e": "⚠️",
+     "q": "La muestra fue por conveniencia y solo de una cafetería, por lo que no se puede generalizar.",
+     "c": "lim",
+     "x": "Reconoce un límite."
+    },
+    {
+     "e": "🧪",
+     "q": "El diseño fue no experimental y transversal.",
+     "c": "met",
+     "x": "Describe el diseño."
+    },
+    {
+     "e": "📊",
+     "q": "La media de satisfacción fue de tres punto ocho, en una escala del uno al cinco.",
+     "c": "res",
+     "x": "Presenta un dato."
+    },
+    {
+     "e": "💬",
+     "q": "A diferencia de lo que esperábamos, los clientes jóvenes no fueron los más exigentes.",
+     "c": "dis",
+     "x": "Interpreta y contrasta con lo esperado."
+    },
+    {
+     "e": "⚠️",
+     "q": "Solo se aplicó entre semana; los fines de semana podrían dar otros resultados.",
+     "c": "lim",
+     "x": "Es una limitación."
+    },
+    {
+     "e": "🏁",
+     "q": "Se cumplió el objetivo de describir el perfil de los clientes de las tres cafeterías.",
+     "c": "con",
+     "x": "Dice si se cumplió el objetivo."
+    }
+   ]
+  },
 };

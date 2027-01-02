@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 34 · Codificar y tabular los datos · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 34: Jueves 1 de abril · 7:00 a 9:00 · 2 horas
+     Programa ITES 3.1 · Etapa 9
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 9, páginas 254 a 262
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 3.1 · Etapa 9",
+      dia: "Jueves 1 de abril · Sesión 34 de 40",
+      titulo: "Del papel a la tabla",
+      subtitulo: "Codificar y tabular los datos",
+      duracion: "2 horas",
+      imagen: "img/metodo/11-analisis.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Bienvenidos a la <b>recta final</b>!", "Hoy tus cuestionarios se convierten en <b>números</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: Ordena la captura",
+      enlace: "../tareas.html#ordena-captura",
+      textoEnlace: "Tareas → Ordena la captura",
+      pasos: ["Entra a **Tareas → Ordena la captura**.", "Acomoda los pasos en su orden."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Es diagnóstico.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ya aplicaste tu instrumento. Hoy preparas tus datos para analizarlos.",
+      puntos: ["Codificar las respuestas con un **libro de códigos**.", "Capturar los datos en una **matriz**.", "**Limpiar** los datos.", "Obtener tus primeras **tablas de frecuencias**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas de la etapa ocho?",
+      preguntas: [{"pregunta": "¿Para qué sirvió la prueba piloto?", "respuesta": "Para **corregir** el instrumento antes de aplicarlo."}, {"pregunta": "¿Cómo se codifica una escala de Likert?", "respuesta": "Del **uno al cinco**."}],
+      minutos: "7-9" },
+
+    { tipo: "viajeMapa",
+      titulo: "Hoy: etapa nueve",
+      etapa: 9,
+      texto: "Con tus datos recogidos, empieza el **análisis**: primero hay que **ordenarlos**.",
+      minutos: "9-10" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 3.1 · Etapa nueve",
+      titulo: "Codificar",
+      puntos: ["Es **asignar un número** a cada respuesta para poder contarla.", "Café = 1, té = 2, chocolate = 3.", "Las **abiertas** se agrupan en **categorías** y cada una recibe un código.", "Todo se anota en el **libro de códigos**."],
+      pasoAPaso: true,
+      notas: "Capítulo 9, páginas 254 a 258. Compendio, apartado tres punto uno.",
+      minutos: "10-12" },
+
+    { tipo: "tablaPasos",
+      titulo: "Un libro de códigos",
+      revelar: "fila",
+      columnas: ["Columna", "Pregunta", "Códigos"],
+      filas: [["**P1_bebida**", "¿Qué bebida pidió hoy?", "1 café · 2 té · 3 chocolate · 4 jugo · 99 sin respuesta"], ["**P2_visitas**", "¿Cuántas veces al mes viene?", "El número tal cual · 99 sin respuesta"], ["**P5_rapidez**", "«El servicio fue rápido.»", "1 totalmente en desacuerdo … 5 totalmente de acuerdo · 99 sin respuesta"]],
+      minutos: "12-16" },
+
+    { tipo: "observa",
+      titulo: "La matriz de datos",
+      etiqueta: "Una fila por caso",
+      imagen: "img/metodo/11-analisis.jpg",
+      puntos: ["Una **fila** por cada caso: cada cliente, cada día, cada cocina.", "Una **columna** por cada variable o pregunta.", "En cada celda, **el código** de la respuesta.", "Se hace en una **hoja de cálculo**."],
+      pasoAPaso: true,
+      notas: "Capítulo 9, página 259.",
+      minutos: "16-19" },
+
+    { tipo: "tablaPasos",
+      titulo: "Así se ve una matriz",
+      revelar: "fila",
+      columnas: ["Caso", "P1_bebida", "P2_visitas", "P5_rapidez"],
+      filas: [["Cliente 1", "1", "4", "5"], ["Cliente 2", "3", "2", "4"], ["Cliente 3", "1", "99", "2"], ["Cliente 4", "2", "1", "4"]],
+      notas: "Pregunta: ¿qué significa el noventa y nueve del cliente tres?",
+      minutos: "19-22" },
+
+    { tipo: "pregunta",
+      pregunta: "En la columna P5_rapidez, del uno al cinco, aparece un 8. ¿Qué haces?",
+      respuesta: "**Revisar el cuestionario original** y corregir. Nunca se inventa: se regresa al papel.",
+      evaluacion: "Participación",
+      minutos: "22-23" },
+
+    { tipo: "tema",
+      titulo: "Limpiar los datos",
+      puntos: ["Busca **valores imposibles**: un 8 en una escala del uno al cinco.", "Revisa **al azar** algunos cuestionarios contra la matriz.", "Decide qué hacer con los **incompletos** y dilo en tu reporte.", "**Nunca** inventes una respuesta que falta."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": ["Antes de cocinar los datos…", "…hay que <b>lavarlos</b> bien."]},
+      minutos: "23-26" },
+
+    { tipo: "tablaPasos",
+      titulo: "La tabla de frecuencias",
+      revelar: "fila",
+      columnas: ["Bebida", "Frecuencia", "Porcentaje"],
+      filas: [["Café", "48", "40 %"], ["Chocolate", "36", "30 %"], ["Jugo", "24", "20 %"], ["Té", "12", "10 %"], ["**Total**", "**120**", "**100 %**"]],
+      notas: "Porcentaje: frecuencia entre el total, por cien. Cuarenta y ocho entre ciento veinte, por cien, da cuarenta.",
+      minutos: "26-30" },
+
+    { tipo: "pregunta",
+      pregunta: "De ciento veinte clientes, treinta pidieron postre. ¿Qué porcentaje es?",
+      respuesta: "**Veinticinco por ciento:** treinta entre ciento veinte, por cien.",
+      evaluacion: "Participación",
+      minutos: "30-31" },
+
+    { tipo: "plataforma",
+      etiqueta: "En la hoja de cálculo",
+      tipoAct: "Práctica guiada",
+      titulo: "Contar con la hoja de cálculo",
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso nueve",
+      pasos: ["Abre una **hoja de cálculo** con tu matriz.", "Usa **contar si** para saber cuántos eligieron cada código.", "Divide entre el total para sacar el **porcentaje**.", "Haz lo mismo con una segunda variable."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Hazlo en vivo con la matriz de ejemplo. La función en español es CONTAR.SI.",
+      minutos: "31-40" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Juego: Ordena la captura",
+      enlace: "../tareas.html#ordena-captura",
+      textoEnlace: "Tareas → Ordena la captura",
+      pasos: ["Vuelve a **Tareas → Ordena la captura**.", "Compara con tu resultado del inicio."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Seis minutos.",
+      minutos: "40-46" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "46-48" },
+
+    { tipo: "tema",
+      titulo: "Antes de tu cuadro",
+      puntos: ["Es **individual**: con tus propios datos.", "Elige **tres variables** de tu instrumento.", "Para cada una: pregunta, códigos, código de sin respuesta, nombre de la columna y **primera frecuencia**.", "El **ejemplo guía** es de una cafetería de donas: **no lo copies**."],
+      pasoAPaso: true,
+      minutos: "48-50" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tarea individual en la plataforma",
+      tipoAct: "Tarea · con calificación",
+      titulo: "Mi libro de códigos",
+      cronometro: 42,
+      enlace: "../tareas.html#libro-codigos",
+      textoEnlace: "Tareas → Mi libro de códigos",
+      pasos: ["Entra a **Tareas → Mi libro de códigos**.", "Llena las **tres columnas**, una por variable.", "La última fila pide **tu primera frecuencia**: sácala de tu matriz.", "Al terminar, **Enviar al maestro**. Se cierra hoy a las **once cincuenta y nueve de la noche**."],
+      pasoAPaso: true,
+      evaluacion: "Tareas (cuadro individual)",
+      notas: "Mira el Monitor en vivo. A quien no aplicó su instrumento, pídele que use los datos de su prueba piloto para practicar.",
+      minutos: "50-92" },
+
+    { tipo: "tema",
+      etiqueta: "Y si tu estudio es cualitativo",
+      titulo: "Y si tu estudio es cualitativo",
+      puntos: ["Tu primer paso es **transcribir** tus entrevistas.", "Después, **numera** las transcripciones y guarda el audio.", "El miércoles vemos cómo **codificarlas**."],
+      pasoAPaso: true,
+      minutos: "92-94" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Tus datos en «Mi protocolo»",
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso nueve",
+      pasos: ["Entra a **Mi protocolo**, paso nueve.", "Anota **cuántos casos** capturaste y cuántos descartaste.", "Sube o describe tu **matriz** y tu **libro de códigos**.", "Dale **Guardar**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      minutos: "94-106" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿Qué es codificar?", "respuesta": "Asignar **un número** a cada respuesta."}, {"pregunta": "¿Qué va en cada fila de la matriz?", "respuesta": "**Un caso.**"}, {"pregunta": "¿Cómo se calcula un porcentaje?", "respuesta": "Frecuencia **entre el total**, **por cien**."}],
+      minutos: "106-110" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Codificar", "Libro de códigos", "Matriz de datos", "Limpiar los datos"],
+      minutos: "110-112" },
+
+    { tipo: "cierre",
+      evidencia: "Cuadro «Mi libro de códigos», individual; datos capturados.",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Lunes 5:** estadística descriptiva: frecuencias, gráficas y promedios. Termina la captura de tus datos. Tiempo estimado: tres horas.",
+      mascota: {"accion": "celebrar", "texto": ["¡Tus datos ya están en <b>orden</b>!", "El lunes los convertimos en <b>gráficas</b>."]},
+      minutos: "112-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 36 · Interpretar los resultados y el análisis cualitativo · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 36: Miércoles 7 de abril · 10:30 a 12:30 · 2 horas
+     Programa ITES 3.2 y complemento del docente · Etapa 9
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 10, páginas 286 a 290; capítulo 14, páginas 418 a 425
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 3.2 · Etapa 9",
+      dia: "Miércoles 7 de abril · Sesión 36 de 40",
+      titulo: "¿Y eso qué significa?",
+      subtitulo: "Interpretar los resultados y el análisis cualitativo",
+      duracion: "2 horas",
+      imagen: "img/metodo/11-analisis.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Buenos días! Hoy les preguntamos a tus datos <b>qué significan</b>.", "Un número sin interpretar es un ingrediente <b>sin cocinar</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Dato o interpretación?",
+      enlace: "../tareas.html#dato-interpretacion",
+      textoEnlace: "Tareas → ¿Dato o interpretación?",
+      pasos: ["Entra a **Tareas → ¿Dato o interpretación?**", "¿La frase **presenta un dato** o lo **interpreta**?"],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ya tienes tablas y gráficas. Hoy explicas qué significan.",
+      puntos: ["Leer un **coeficiente de correlación**.", "Entender qué es un resultado **estadísticamente significativo**.", "**Interpretar** tus resultados y compararlos con tu marco teórico.", "Conocer el **análisis cualitativo**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas del lunes?",
+      preguntas: [{"pregunta": "¿Qué gráfica compara categorías?", "respuesta": "La de **barras**."}, {"pregunta": "¿Qué muestra una tabla cruzada?", "respuesta": "Cómo se combinan **dos variables**."}],
+      minutos: "7-9" },
+
+    { tipo: "tablaPasos",
+      titulo: "Cómo leer una correlación",
+      revelar: "fila",
+      columnas: ["Valor", "Significa"],
+      filas: [["Cerca de **uno**", "Relación positiva fuerte: suben juntas"], ["Cerca de **cero**", "Casi no hay relación"], ["Cerca de **menos uno**", "Relación negativa fuerte: una sube y la otra baja"]],
+      notas: "Capítulo 10, páginas 310 a 313.",
+      minutos: "9-13" },
+
+    { tipo: "pregunta",
+      pregunta: "Entre la espera y la satisfacción sale menos cero punto setenta y ocho. ¿Qué significa?",
+      respuesta: "Una relación **negativa fuerte**: a más espera, menos satisfacción. Pero **no prueba** que la espera la cause.",
+      evaluacion: "Participación",
+      minutos: "13-14" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Juego: ¿Qué tan fuerte?",
+      enlace: "../tareas.html#que-correl",
+      textoEnlace: "Tareas → ¿Qué tan fuerte?",
+      pasos: ["Entra a **Tareas → ¿Qué tan fuerte?**", "Clasifica cada coeficiente por su **fuerza** y su **dirección**."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Seis minutos.",
+      minutos: "14-20" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 3.2",
+      titulo: "Estadísticamente significativo",
+      puntos: ["Quiere decir que es **poco probable** que el resultado se deba a la **casualidad**.", "Se usa el **valor p**: si es **menor a cero punto cero cinco**, es significativo.", "**Significativo** no es lo mismo que **importante**, ni que **causa**."],
+      pasoAPaso: true,
+      notas: "Capítulo 8, página 302. Preséntalo como concepto: la prueba la hace el programa.",
+      minutos: "20-22" },
+
+    { tipo: "tablaPasos",
+      titulo: "Del dato a la interpretación",
+      revelar: "fila",
+      columnas: ["Dato", "Interpretación"],
+      filas: [["El 60 % esperó más de diez minutos", "La cocina no alcanza en las horas pico"], ["Media de gasto: ciento doce pesos", "Los clientes la ven como lugar para desayunar, no solo para tomar café"], ["Correlación de menos cero punto setenta entre espera y satisfacción", "Reducir la espera podría mejorar la satisfacción, como encontró Ramírez (2022)"]],
+      minutos: "22-27" },
+
+    { tipo: "tema",
+      titulo: "Cómo interpretar",
+      puntos: ["Conecta cada resultado con **tu pregunta** de investigación.", "**Compáralo** con tu marco teórico: ¿coincide o difiere?", "Si tu hipótesis **no se confirmó**, dilo y explica por qué pudo pasar.", "Saca **recomendaciones** que salgan de los datos."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": ["Si tu hipótesis no se cumplió…", "…también es un <b>hallazgo</b>. Nunca cambies los datos."]},
+      minutos: "27-30" },
+
+    { tipo: "observa",
+      titulo: "El análisis cualitativo",
+      etiqueta: "De las palabras a los temas",
+      imagen: "img/metodo/03-cualitativo.jpg",
+      puntos: ["**Transcribes** las entrevistas palabra por palabra.", "Lees y pones **códigos**: etiquetas a los fragmentos.", "Agrupas los códigos en **categorías** y las categorías en **temas**.", "Presentas cada tema con **citas textuales** de los participantes."],
+      pasoAPaso: true,
+      notas: "Capítulo 14, páginas 418 a 425. Compendio, apartado tres punto dos punto uno.",
+      minutos: "30-34" },
+
+    { tipo: "tablaPasos",
+      titulo: "Un ejemplo de codificación",
+      revelar: "fila",
+      columnas: ["Fragmento", "Código", "Categoría"],
+      filas: [["«Aprendí viendo a mi abuela, sin medir nada»", "Aprendizaje familiar", "Cómo se aprende el oficio"], ["«En el mercado las mayores nos corrigen»", "Aprender en el mercado", "Cómo se aprende el oficio"], ["«Esta receta no se la doy a cualquiera»", "Receta como secreto", "La receta como herencia"]],
+      minutos: "34-38" },
+
+    { tipo: "tema",
+      etiqueta: "Y si tu estudio es cualitativo",
+      titulo: "Saturación y triangulación",
+      puntos: ["Sigues analizando hasta que **ya no aparece nada nuevo**: saturación.", "Comparas **varias fuentes**: entrevistas, observación y documentos.", "Así tus resultados son más **creíbles**."],
+      pasoAPaso: true,
+      minutos: "38-40" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "40-42" },
+
+    { tipo: "tema",
+      titulo: "Antes de tu cuadro",
+      puntos: ["Es **individual**: con **tus** resultados.", "Elige **tres resultados**: el dato, qué significa, cómo se compara con tu marco teórico y qué recomiendas.", "Si tu estudio es cualitativo, usa **una categoría y una cita**.", "El **ejemplo guía** es de un restaurante de sushi: **no lo copies**."],
+      pasoAPaso: true,
+      minutos: "42-44" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tarea individual en la plataforma",
+      tipoAct: "Tarea · con calificación",
+      titulo: "Interpreta tus resultados",
+      cronometro: 42,
+      enlace: "../tareas.html#interpreta-resultados",
+      textoEnlace: "Tareas → Interpreta tus resultados",
+      pasos: ["Entra a **Tareas → Interpreta tus resultados**.", "Llena las **tres columnas**, una por resultado.", "En la comparación, **cita** a los autores de tu marco teórico.", "Al terminar, **Enviar al maestro**. Se cierra hoy a las **once cincuenta y nueve de la noche**."],
+      pasoAPaso: true,
+      evaluacion: "Tareas (cuadro individual)",
+      notas: "Mira el Monitor en vivo. Revisa que la interpretación no repita el dato en palabras, sino que diga qué significa.",
+      minutos: "44-86" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién comparte un resultado?",
+      pregunta: "Quien salga lee un dato y su interpretación. El grupo revisa: ¿dice qué significa o solo repite el número?",
+      minutos: "86-88" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Tus resultados e interpretación en «Mi protocolo»",
+      cronometro: 18,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso nueve",
+      pasos: ["Entra a **Mi protocolo**, paso nueve.", "Pega tus **tablas y gráficas** con su número y título.", "Escribe la **interpretación** de cada resultado.", "Dale **Guardar**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Tiempo flexible.",
+      minutos: "88-106" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿Qué significa una correlación cercana a menos uno?", "respuesta": "Una relación **negativa fuerte**."}, {"pregunta": "¿Significativo quiere decir que hay causa?", "respuesta": "**No.** Solo que es poco probable que sea casualidad."}, {"pregunta": "¿Qué se agrupa en las categorías cualitativas?", "respuesta": "Los **códigos**."}],
+      minutos: "106-110" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Coeficiente de correlación", "Estadísticamente significativa", "Categoría", "Triangulación"],
+      minutos: "110-112" },
+
+    { tipo: "cierre",
+      evidencia: "Cuadro «Interpreta tus resultados», individual; resultados en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Jueves 8:** etapa diez, el reporte de resultados. Redacta la interpretación de tus resultados. Tiempo estimado: tres horas.",
+      mascota: {"accion": "celebrar", "texto": ["¡Tus datos ya <b>tienen sentido</b>!", "Mañana los contamos en el <b>reporte</b>."]},
+      minutos: "112-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

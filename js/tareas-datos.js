@@ -113,6 +113,25 @@ export const TEMAS_TAREAS = [
   { tema: "2.3.1", titulo: "Semana de exámenes: repaso del segundo parcial", fecha: "2027-03-29", fechaTexto: "Lun 29 de marzo", acts: [
     { id: "arena-repaso-p2", tipo: "vivo", icono: "⚡", nombre: "Arena en vivo: repaso del segundo parcial", modo: "En vivo · en clase", desc: "Todo el grupo al mismo tiempo: quince preguntas de las etapas cinco a ocho, puntos por rapidez y podio al final.", vivo: "arena", set: "repaso-p2" },
   ] },
+  { tema: "3.1", titulo: "Etapa nueve · Codificar y tabular los datos", fecha: "2027-04-01", fechaTexto: "Jue 1 de abril", acts: [
+    { id: "libro-codigos", tipo: "cuadro", individual: true, icono: "📒", nombre: "Mi libro de códigos", modo: "Individual · en vivo", desc: "Tres variables de tu instrumento: la pregunta, los códigos de cada respuesta, el código de sin respuesta y cómo queda en la matriz." },
+    { id: "ordena-captura", tipo: "practica", icono: "🧩", nombre: "Ordena la captura", modo: "Juego de ordenar", desc: "Acomoda los pasos para pasar de los cuestionarios contestados a la primera tabla." },
+  ] },
+  { tema: "3.2", titulo: "Etapa nueve · Frecuencias, gráficas y promedios", fecha: "2027-04-05", fechaTexto: "Lun 5 de abril", acts: [
+    { id: "que-grafica", tipo: "practica", icono: "📊", nombre: "¿Qué gráfica uso?", modo: "Juego de clasificar", desc: "Cada dato que quieres mostrar: ¿barras, líneas, pastel, histograma o dispersión?" },
+  ] },
+  { tema: "3.2", titulo: "Etapa nueve · Interpretar los resultados; y el análisis cualitativo", fecha: "2027-04-07", fechaTexto: "Mié 7 de abril", acts: [
+    { id: "interpreta-resultados", tipo: "cuadro", individual: true, icono: "🔍", nombre: "Interpreta tus resultados", modo: "Individual · en vivo", desc: "Tres resultados de tus datos: el dato, qué significa para tu pregunta, cómo se compara con tu marco teórico y qué recomendarías." },
+    { id: "dato-interpretacion", tipo: "practica", icono: "💡", nombre: "¿Dato o interpretación?", modo: "Juego de clasificar", desc: "Cada frase de un reporte: ¿presenta un dato o lo interpreta?" },
+    { id: "que-correl", tipo: "practica", icono: "🔗", nombre: "¿Qué tan fuerte?", modo: "Juego de clasificar", desc: "Cada coeficiente de correlación: ¿positiva fuerte, positiva débil, casi nula, negativa débil o negativa fuerte?" },
+  ] },
+  { tema: "3.3", titulo: "Etapa diez · El reporte de resultados", fecha: "2027-04-08", fechaTexto: "Jue 8 de abril", acts: [
+    { id: "resumen-reporte", tipo: "cuadro", individual: true, icono: "📄", nombre: "El resumen de mi reporte", modo: "Individual · en vivo", desc: "Tu reporte en cinco partes breves: propósito, método, resultados principales, conclusión y una limitación." },
+    { id: "en-que-apartado", tipo: "practica", icono: "🗂️", nombre: "¿En qué apartado va?", modo: "Juego de clasificar", desc: "Cada frase de un reporte: ¿va en el método, los resultados, la discusión, las conclusiones o las limitaciones?" },
+  ] },
+  { tema: "3.2", titulo: "Repaso final y asesoría del protocolo", fecha: "2027-04-12", fechaTexto: "Lun 12 de abril", acts: [
+    { id: "arena-repaso-final", tipo: "vivo", icono: "⚡", nombre: "Arena en vivo: repaso final", modo: "En vivo · en clase", desc: "Todo el grupo al mismo tiempo: quince preguntas de todo el curso, con énfasis en el análisis y el reporte.", vivo: "arena", set: "repaso-final" },
+  ] },
 ];
 
 export const TAREAS_DIG = Object.fromEntries(TEMAS_TAREAS.flatMap(t => t.acts.map(a => [a.id, { ...a, tema: t.tema, titulo: t.titulo, fecha: t.fecha, fechaTexto: t.fechaTexto, ...(t.cierre && a.tipo === 'cuadro' ? { cierre: t.cierre } : {}) }])));
@@ -340,48 +359,263 @@ export const QUE_PARADIGMA = [
 
 // ---------- ⚡ Arena en vivo: conjuntos de preguntas (o[0] es la correcta; se barajan)
 export const ARENA = {
+ "repaso-final": {
+  "titulo": "Repaso final · todo el curso, con énfasis en las etapas nueve y diez",
+  "preguntas": [
+   {
+    "q": "¿Qué es la población?",
+    "o": [
+     "Todos los casos que cumplen las características del estudio",
+     "Solo los que contestan el cuestionario",
+     "Los habitantes de México",
+     "El investigador y su equipo"
+    ],
+    "x": "Es el conjunto completo."
+   },
+   {
+    "q": "¿Qué es una corazonada?",
+    "o": [
+     "Una opinión o sospecha que todavía no se ha comprobado con datos",
+     "Un resultado que ya se midió con cuidado",
+     "Una conclusión publicada en una revista",
+     "Una pregunta de investigación bien escrita"
+    ],
+    "x": "La corazonada es el punto de partida; la investigación la pone a prueba."
+   },
+   {
+    "q": "¿Qué es el margen de error?",
+    "o": [
+     "Cuánto pueden variar los resultados de la muestra respecto a la población",
+     "El número de errores de ortografía",
+     "Los cuestionarios perdidos",
+     "La diferencia entre dos muestras"
+    ],
+    "x": "Con un margen menor, la muestra necesita ser más grande."
+   },
+   {
+    "q": "Según el compendio, ¿cuál enfoque es mejor?",
+    "o": [
+     "Ninguno: el mejor es el que responde tu pregunta",
+     "El cuantitativo, porque usa estadística",
+     "El cualitativo, porque escucha a las personas",
+     "El mixto, porque siempre es más completo"
+    ],
+    "x": "Hernández Sampieri señala que ambos enfoques son igualmente valiosos."
+   },
+   {
+    "q": "¿Qué es transcribir una entrevista?",
+    "o": [
+     "Pasar a texto, palabra por palabra, lo que se grabó",
+     "Resumir en una línea",
+     "Traducir al inglés",
+     "Contar las palabras"
+    ],
+    "x": "Es el primer paso del análisis cualitativo."
+   },
+   {
+    "q": "¿Qué son las «deficiencias en el conocimiento»?",
+    "o": [
+     "Lo que todavía no se sabe del tema y tu estudio puede aportar",
+     "Los errores de ortografía del protocolo",
+     "Las fallas del cuestionario",
+     "Las faltas del alumno"
+    ],
+    "x": "Señalan el hueco que tu estudio va a llenar."
+   },
+   {
+    "q": "¿Qué es triangular en lo cualitativo?",
+    "o": [
+     "Comparar varias fuentes o métodos sobre lo mismo",
+     "Dibujar un triángulo",
+     "Usar solo una entrevista",
+     "Calcular la media"
+    ],
+    "x": "Da más solidez a lo que encuentras."
+   },
+   {
+    "q": "¿Qué es un indicador?",
+    "o": [
+     "Lo observable que permite medir una dimensión",
+     "La conclusión del estudio",
+     "El título de la variable",
+     "El autor más citado"
+    ],
+    "x": "Por ejemplo, la calificación del sabor del uno al cinco."
+   },
+   {
+    "q": "¿Qué es la escala de Likert?",
+    "o": [
+     "Afirmaciones con opciones de acuerdo o desacuerdo",
+     "Una báscula de cocina",
+     "Un tipo de muestra",
+     "Un diseño experimental"
+    ],
+    "x": "Por ejemplo: totalmente de acuerdo hasta totalmente en desacuerdo."
+   },
+   {
+    "q": "¿Qué es el resumen de un reporte?",
+    "o": [
+     "Un texto breve con el propósito, el método, los resultados y la conclusión",
+     "La lista de referencias",
+     "El índice",
+     "El cuestionario"
+    ],
+    "x": "Va al inicio."
+   },
+   {
+    "q": "¿Qué indica un coeficiente de correlación cercano a uno?",
+    "o": [
+     "Una relación positiva fuerte",
+     "Ninguna relación",
+     "Una relación negativa fuerte",
+     "Un error de captura"
+    ],
+    "x": "Cerca de menos uno sería negativa fuerte."
+   },
+   {
+    "q": "¿Qué es limpiar los datos?",
+    "o": [
+     "Revisar y corregir errores de captura antes de analizar",
+     "Borrar los datos que no gustan",
+     "Lavar los cuestionarios",
+     "Inventar los datos que faltan"
+    ],
+    "x": "Por ejemplo, un 7 en una escala del uno al cinco."
+   },
+   {
+    "q": "¿Qué gráfica conviene para mostrar un cambio a lo largo del tiempo?",
+    "o": [
+     "La de líneas",
+     "La de pastel",
+     "La de barras apiladas",
+     "Ninguna"
+    ],
+    "x": "Las líneas muestran tendencias."
+   },
+   {
+    "q": "¿Qué se recomienda al final de un reporte?",
+    "o": [
+     "Sugerencias para el negocio y para futuros estudios",
+     "Repetir todo el marco teórico",
+     "Poner más tablas",
+     "No escribir nada"
+    ],
+    "x": "Las recomendaciones salen de los resultados."
+   },
+   {
+    "q": "¿Qué es codificar las respuestas?",
+    "o": [
+     "Asignar un número a cada respuesta para poder contarla",
+     "Escribir las respuestas en clave secreta",
+     "Borrar las respuestas raras",
+     "Copiar las respuestas en el reporte"
+    ],
+    "x": "Por ejemplo: sí = 1, no = 2."
+   }
+  ]
+ },
  "repaso-p2": {
   "titulo": "Repaso del segundo parcial · etapas cinco a ocho",
   "preguntas": [
    {
-    "q": "¿Qué es un grupo de control?",
+    "q": "La hipótesis alternativa es…",
     "o": [
-     "El grupo que no recibe el cambio, para comparar",
-     "El grupo que dirige el estudio",
-     "El grupo más grande",
-     "El grupo que contesta primero"
+     "una explicación distinta a la de investigación y a la nula",
+     "igual a la nula",
+     "la conclusión del estudio",
+     "la pregunta de investigación"
     ],
-    "x": "Sirve para saber si el cambio tuvo efecto."
+    "x": "Ofrece otra posible respuesta."
    },
    {
-    "q": "¿Cuántas opciones suele tener una escala de Likert?",
+    "q": "¿Qué escala tiene la pregunta «¿Cuántas veces al mes come fuera?»?",
     "o": [
-     "Cinco, de totalmente de acuerdo a totalmente en desacuerdo",
-     "Dos: sí o no",
-     "Diez, siempre numeradas",
-     "Ninguna: es abierta"
+     "Una escala numérica de razón: cuenta veces",
+     "Una escala de Likert",
+     "Una pregunta abierta",
+     "Una escala nominal de colores"
     ],
-    "x": "A veces se usan siete, pero cinco es lo más común."
+    "x": "Es un conteo con cero real."
    },
    {
-    "q": "¿Qué es una hipótesis descriptiva?",
+    "q": "¿Qué es la muestra?",
     "o": [
-     "La que pronostica un valor o una característica",
-     "La que busca causas",
-     "La que relaciona variables",
-     "La que no usa datos"
+     "El subgrupo de la población que de verdad estudias",
+     "Toda la población",
+     "El resultado del estudio",
+     "El cuestionario"
     ],
-    "x": "Por ejemplo: el gasto promedio será mayor a cien pesos."
+    "x": "Se estudia una parte para conocer el todo."
    },
    {
-    "q": "¿Qué caracteriza a una muestra no probabilística?",
+    "q": "¿Qué es un grupo de enfoque?",
     "o": [
-     "Se elige según criterios del investigador, no al azar",
-     "Se elige al azar",
-     "Incluye a toda la población",
-     "Siempre es más grande"
+     "Una entrevista en grupo sobre un tema, guiada por un moderador",
+     "Un grupo de control en un experimento",
+     "Una muestra al azar",
+     "Un tipo de gráfica"
     ],
-    "x": "Sus resultados no se generalizan."
+    "x": "Se conversa en grupo para conocer opiniones y experiencias."
+   },
+   {
+    "q": "¿Qué forma práctica tiene un cronograma?",
+    "o": [
+     "Una tabla con las actividades en filas y las semanas en columnas",
+     "Un párrafo largo",
+     "Una gráfica de pastel",
+     "Una lista de referencias"
+    ],
+    "x": "Así se ve qué se hace y cuándo."
+   },
+   {
+    "q": "¿En qué etapa del protocolo van las referencias?",
+    "o": [
+     "Al final, con todas las fuentes citadas en APA",
+     "Al principio, antes del título",
+     "En el cronograma",
+     "En la muestra"
+    ],
+    "x": "Todas las fuentes citadas, en orden alfabético."
+   },
+   {
+    "q": "¿Qué es la hipótesis nula?",
+    "o": [
+     "La que niega la relación o la diferencia que se propone",
+     "La que no sirve",
+     "La que siempre es verdadera",
+     "La que no tiene variables"
+    ],
+    "x": "Por ejemplo: «no hay relación entre espera y satisfacción»."
+   },
+   {
+    "q": "¿Qué es una dimensión de una variable?",
+    "o": [
+     "Una de las partes en que se divide una variable compleja",
+     "Su tamaño en centímetros",
+     "Su promedio",
+     "Su hipótesis nula"
+    ],
+    "x": "Por ejemplo, la satisfacción tiene dimensiones: sabor, servicio, precio."
+   },
+   {
+    "q": "Comparas dos grupos de la escuela que ya existían: uno prueba una receta nueva y el otro no. ¿Qué diseño es?",
+    "o": [
+     "Cuasiexperimental",
+     "Experimental puro",
+     "No experimental transversal",
+     "Narrativo"
+    ],
+    "x": "Hay manipulación, pero los grupos no se formaron al azar."
+   },
+   {
+    "q": "¿Qué caracteriza a una muestra probabilística?",
+    "o": [
+     "Todos tienen la misma posibilidad de ser elegidos",
+     "Se elige a los conocidos",
+     "Se elige a quien quiera",
+     "Se elige a los más cercanos"
+    ],
+    "x": "El azar la hace representativa."
    },
    {
     "q": "¿Qué parte de la propuesta corresponde a la etapa nueve?",
@@ -404,44 +638,34 @@ export const ARENA = {
     "x": "Describe y analiza las costumbres de un grupo."
    },
    {
-    "q": "¿Para qué sirve la prueba piloto?",
+    "q": "¿Qué es una entrevista semiestructurada?",
     "o": [
-     "Para probar el instrumento con unas cuantas personas antes de aplicarlo",
-     "Para aplicar el instrumento final",
-     "Para escribir el reporte",
-     "Para elegir el tema"
+     "Una guía de preguntas con libertad para agregar otras",
+     "Un cuestionario cerrado",
+     "Una plática sin ninguna guía",
+     "Una escala de Likert"
     ],
-    "x": "Detecta preguntas confusas y tiempos."
+    "x": "Tiene guía, pero es flexible."
    },
    {
-    "q": "¿Qué caracteriza a una muestra probabilística?",
+    "q": "¿Qué es un grupo de control?",
     "o": [
-     "Todos tienen la misma posibilidad de ser elegidos",
-     "Se elige a los conocidos",
-     "Se elige a quien quiera",
-     "Se elige a los más cercanos"
+     "El grupo que no recibe el cambio, para comparar",
+     "El grupo que dirige el estudio",
+     "El grupo más grande",
+     "El grupo que contesta primero"
     ],
-    "x": "El azar la hace representativa."
+    "x": "Sirve para saber si el cambio tuvo efecto."
    },
    {
-    "q": "¿Qué forma práctica tiene un cronograma?",
+    "q": "¿Qué es el rango?",
     "o": [
-     "Una tabla con las actividades en filas y las semanas en columnas",
-     "Un párrafo largo",
-     "Una gráfica de pastel",
-     "Una lista de referencias"
+     "La diferencia entre el valor más alto y el más bajo",
+     "El promedio",
+     "El valor más repetido",
+     "El número de datos"
     ],
-    "x": "Así se ve qué se hace y cuándo."
-   },
-   {
-    "q": "La hipótesis alternativa es…",
-    "o": [
-     "una explicación distinta a la de investigación y a la nula",
-     "igual a la nula",
-     "la conclusión del estudio",
-     "la pregunta de investigación"
-    ],
-    "x": "Ofrece otra posible respuesta."
+    "x": "Es una medida sencilla de variabilidad."
    }
   ]
  },
@@ -2815,6 +3039,296 @@ CUADROS['prueba-piloto'] = {
    "final_uno": "La escala tenía tres opciones y todos elegían la de en medio.",
    "final_dos": "Pasarla a cinco opciones.",
    "final_tres": "Escala de Likert de cinco puntos."
+  }
+ }
+};
+
+CUADROS['libro-codigos'] = {
+ "id": "act-libro-codigos",
+ "ind": "tarea-libro-codigos",
+ "clave": "libroCodigos",
+ "titulo": "Mi libro de códigos",
+ "kicker": "Programa ITES 3.1 · Etapa nueve: codificar y tabular",
+ "archivo": "Libro_codigos",
+ "ayuda": "Individual. Elige tres variables de tu instrumento. Para cada una escribe la pregunta, qué número le toca a cada respuesta, qué código usarás cuando no contesten, el nombre corto de la columna y la primera frecuencia que obtuviste (compendio, subtema 3.1).",
+ "columnas": [
+  [
+   "uno",
+   "Variable uno",
+   "#2E6FA8"
+  ],
+  [
+   "dos",
+   "Variable dos",
+   "#3F7A4F"
+  ],
+  [
+   "tres",
+   "Variable tres",
+   "#8E5BA8"
+  ]
+ ],
+ "filas": [
+  [
+   "pregunta",
+   "Pregunta del instrumento",
+   "Tal como aparece en tu cuestionario."
+  ],
+  [
+   "codigos",
+   "Códigos de cada respuesta",
+   "Qué número le toca a cada opción."
+  ],
+  [
+   "sin",
+   "Código de sin respuesta",
+   "El número que usarás si no contestaron."
+  ],
+  [
+   "columna",
+   "Nombre de la columna",
+   "Corto y claro, como P3_bebida."
+  ],
+  [
+   "frecuencia",
+   "Primera frecuencia",
+   "Cuántos eligieron cada respuesta, con su porcentaje."
+  ]
+ ],
+ "respuestas": {
+  "pregunta": [
+   "La pregunta textual.",
+   "La pregunta textual.",
+   "La pregunta textual."
+  ],
+  "codigos": [
+   "Un código para cada respuesta.",
+   "Un código para cada respuesta.",
+   "Un código para cada respuesta."
+  ],
+  "sin": [
+   "Un código especial, como noventa y nueve.",
+   "Un código especial, como noventa y nueve.",
+   "Un código especial, como noventa y nueve."
+  ],
+  "columna": [
+   "Un nombre de columna claro.",
+   "Un nombre de columna claro.",
+   "Un nombre de columna claro."
+  ],
+  "frecuencia": [
+   "Frecuencias y porcentajes de la variable.",
+   "Frecuencias y porcentajes de la variable.",
+   "Frecuencias y porcentajes de la variable."
+  ]
+ },
+ "ejemplo": {
+  "caso": "🍩 Una cafetería de donas (tú escribe sobre tus propios datos)",
+  "celdas": {
+   "pregunta_uno": "¿Qué bebida pidió hoy?",
+   "pregunta_dos": "¿Cuántas veces al mes viene?",
+   "pregunta_tres": "«El servicio fue rápido.»",
+   "codigos_uno": "1 = café, 2 = té, 3 = chocolate, 4 = jugo.",
+   "codigos_dos": "Número tal cual: cero, uno, dos…",
+   "codigos_tres": "1 = totalmente en desacuerdo … 5 = totalmente de acuerdo.",
+   "sin_uno": "99.",
+   "sin_dos": "99.",
+   "sin_tres": "99.",
+   "columna_uno": "P1_bebida",
+   "columna_dos": "P2_visitas",
+   "columna_tres": "P5_rapidez",
+   "frecuencia_uno": "Café 48 (40 %), té 12 (10 %), chocolate 36 (30 %), jugo 24 (20 %).",
+   "frecuencia_dos": "Media de 3.2 visitas; mediana de 3.",
+   "frecuencia_tres": "De acuerdo o totalmente de acuerdo: 70 %."
+  }
+ }
+};
+
+CUADROS['interpreta-resultados'] = {
+ "id": "act-interpreta-resultados",
+ "ind": "tarea-interpreta-resultados",
+ "clave": "interpretaResultados",
+ "titulo": "Interpreta tus resultados",
+ "kicker": "Programa ITES 3.2 · Etapa nueve: el análisis",
+ "archivo": "Interpreta_resultados",
+ "ayuda": "Individual. Elige tres resultados de tus propios datos. De cada uno escribe el dato, qué significa para tu pregunta de investigación, cómo se compara con lo que dice tu marco teórico y qué recomendarías (compendio, subtema 3.2). Si tu estudio es cualitativo, en lugar del dato escribe una categoría y una cita textual.",
+ "columnas": [
+  [
+   "uno",
+   "Resultado uno",
+   "#2E6FA8"
+  ],
+  [
+   "dos",
+   "Resultado dos",
+   "#3F7A4F"
+  ],
+  [
+   "tres",
+   "Resultado tres",
+   "#8E5BA8"
+  ]
+ ],
+ "filas": [
+  [
+   "dato",
+   "El dato",
+   "El número, la tabla o la gráfica; o la categoría con una cita textual."
+  ],
+  [
+   "significa",
+   "Qué significa para mi pregunta",
+   "Conéctalo con tu objetivo o tu hipótesis."
+  ],
+  [
+   "compara",
+   "Cómo se compara con mi marco teórico",
+   "¿Coincide o difiere de lo que encontraron otros? Cítalos."
+  ],
+  [
+   "recomienda",
+   "Qué recomendaría",
+   "Una acción concreta para el negocio o un estudio futuro."
+  ]
+ ],
+ "respuestas": {
+  "dato": [
+   "Un resultado concreto.",
+   "Un resultado concreto.",
+   "Un resultado concreto."
+  ],
+  "significa": [
+   "Interpretación conectada con la pregunta.",
+   "Interpretación conectada con la pregunta.",
+   "Interpretación conectada con la pregunta."
+  ],
+  "compara": [
+   "Comparación con la literatura, citada.",
+   "Comparación con la literatura, citada.",
+   "Comparación con la literatura, citada."
+  ],
+  "recomienda": [
+   "Una recomendación coherente con el dato.",
+   "Una recomendación coherente con el dato.",
+   "Una recomendación coherente con el dato."
+  ]
+ },
+ "ejemplo": {
+  "caso": "🍣 Un restaurante de sushi (tú escribe sobre tus propios datos)",
+  "celdas": {
+   "dato_uno": "El 62 % de los clientes esperó más de quince minutos.",
+   "dato_dos": "Correlación de menos cero punto sesenta y cinco entre espera y satisfacción.",
+   "dato_tres": "Categoría «la frescura»: «aquí el pescado sí sabe a mar».",
+   "significa_uno": "La espera es un problema en la mayoría de las visitas.",
+   "significa_dos": "Mi hipótesis se sostiene: a más espera, menos satisfacción.",
+   "significa_tres": "Los clientes valoran más la frescura que el precio.",
+   "compara_uno": "Es más alto que lo que encontró López (2021) en Mérida, un 40 %.",
+   "compara_dos": "Coincide con Cruz y Pech (2021), que hallaron una relación parecida.",
+   "compara_tres": "Se parece a lo que describe Chi (2023) sobre mariscos frescos.",
+   "recomienda_uno": "Preparar antes los rollos más pedidos en las horas pico.",
+   "recomienda_dos": "Medir otra vez después de reorganizar la cocina.",
+   "recomienda_tres": "Destacar el origen del pescado en el menú."
+  }
+ }
+};
+
+CUADROS['resumen-reporte'] = {
+ "id": "act-resumen-reporte",
+ "ind": "tarea-resumen-reporte",
+ "clave": "resumenReporte",
+ "titulo": "El resumen de mi reporte",
+ "kicker": "Programa ITES 3.3 · Etapa diez: el reporte",
+ "archivo": "Resumen_reporte",
+ "ayuda": "Individual. Escribe el resumen de tu reporte en cinco partes breves. En la primera columna, la versión larga; en la segunda, la versión de una sola oración para tu presentación; en la tercera, qué tabla o gráfica lo respalda (compendio, subtema 3.3).",
+ "columnas": [
+  [
+   "uno",
+   "Lo que va en el reporte",
+   "#2E6FA8"
+  ],
+  [
+   "dos",
+   "En una oración para presentar",
+   "#3F7A4F"
+  ],
+  [
+   "tres",
+   "Qué tabla o gráfica lo respalda",
+   "#8E5BA8"
+  ]
+ ],
+ "filas": [
+  [
+   "proposito",
+   "Propósito",
+   "Qué se quiso saber y por qué."
+  ],
+  [
+   "metodo",
+   "Método",
+   "Diseño, muestra e instrumento, en pasado."
+  ],
+  [
+   "resultados",
+   "Resultados principales",
+   "Los dos o tres hallazgos más importantes."
+  ],
+  [
+   "conclusion",
+   "Conclusión",
+   "La respuesta a tu pregunta de investigación."
+  ],
+  [
+   "limitacion",
+   "Una limitación",
+   "Algo que no salió como se planeó o que limita lo que puedes afirmar."
+  ]
+ ],
+ "respuestas": {
+  "proposito": [
+   "El objetivo y su razón.",
+   "El objetivo y su razón.",
+   "El objetivo y su razón."
+  ],
+  "metodo": [
+   "Cómo se hizo, en pasado.",
+   "Cómo se hizo, en pasado.",
+   "Cómo se hizo, en pasado."
+  ],
+  "resultados": [
+   "Hallazgos con datos.",
+   "Hallazgos con datos.",
+   "Hallazgos con datos."
+  ],
+  "conclusion": [
+   "Respuesta a la pregunta.",
+   "Respuesta a la pregunta.",
+   "Respuesta a la pregunta."
+  ],
+  "limitacion": [
+   "Una limitación honesta.",
+   "Una limitación honesta.",
+   "Una limitación honesta."
+  ]
+ },
+ "ejemplo": {
+  "caso": "🥗 Una barra de ensaladas (tú escribe sobre tu propio estudio)",
+  "celdas": {
+   "proposito_uno": "Se quiso describir qué ingredientes eligen más los clientes, para ajustar las compras.",
+   "proposito_dos": "Saber qué ingredientes piden más para comprar mejor.",
+   "proposito_tres": "—",
+   "metodo_uno": "Diseño no experimental transversal; se registraron los pedidos de ciento veinte clientes durante dos semanas.",
+   "metodo_dos": "Registramos ciento veinte pedidos en dos semanas.",
+   "metodo_tres": "Tabla uno: la muestra.",
+   "resultados_uno": "La lechuga y el pollo aparecieron en el 80 % de los pedidos; la quinoa, en el 10 %.",
+   "resultados_dos": "Casi todos piden pollo; casi nadie, quinoa.",
+   "resultados_tres": "Figura uno: gráfica de barras por ingrediente.",
+   "conclusion_uno": "Conviene comprar más pollo y menos quinoa.",
+   "conclusion_dos": "Hay que comprar distinto.",
+   "conclusion_tres": "Figura uno.",
+   "limitacion_uno": "Solo se registraron días entre semana.",
+   "limitacion_dos": "Faltan los fines de semana.",
+   "limitacion_tres": "—"
   }
  }
 };

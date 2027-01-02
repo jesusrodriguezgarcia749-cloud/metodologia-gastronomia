@@ -14,7 +14,7 @@ export const MATERIA = {
   turno: 'escolarizado',
   parciales: ["p1", "p2", "final"],
   // Clases hasta esta fecha (inclusive) cuentan para ese parcial; después, para el Examen Final.
-  cortes: [["2027-02-19", "p1"], ["2027-04-02", "p2"]],
+  cortes: [["2027-02-19", "p1"], ["2027-03-31", "p2"]],
   inicio: '2027-01-04',
   fin: '2027-04-15',
   // Meta de participaciones en clase para los 10 puntos de cada parcial.

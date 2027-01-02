@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 37 · El reporte de resultados · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 37: Jueves 8 de abril · 7:00 a 9:00 · 2 horas
+     Programa ITES 3.3 · Etapa 10
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 11, páginas 336 a 350
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 3.3 · Etapa 10",
+      dia: "Jueves 8 de abril · Sesión 37 de 40",
+      titulo: "Contar lo que encontraste",
+      subtitulo: "El reporte de resultados",
+      duracion: "2 horas",
+      imagen: "img/metodo/12-reporte.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hola! Llegamos a la <b>etapa diez</b>.", "Hoy <b>servimos</b> el platillo que cocinamos todo el cuatrimestre."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿En qué apartado va?",
+      enlace: "../tareas.html#en-que-apartado",
+      textoEnlace: "Tareas → ¿En qué apartado va?",
+      pasos: ["Entra a **Tareas → ¿En qué apartado va?**", "Manda cada frase a su apartado."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Es diagnóstico.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ya interpretaste tus resultados. Hoy armas el reporte.",
+      puntos: ["Conocer las **partes del reporte**.", "Escribir en **pasado** y con **tablas y figuras** en APA.", "Redactar el **resumen** de tu reporte."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas de ayer?",
+      preguntas: [{"pregunta": "¿Qué es interpretar?", "respuesta": "Decir **qué significan** los datos para tu pregunta."}, {"pregunta": "¿Qué haces si tu hipótesis no se confirmó?", "respuesta": "**Reportarlo** y explicar por qué pudo pasar."}],
+      minutos: "7-9" },
+
+    { tipo: "viajeMapa",
+      titulo: "Hoy: etapa diez",
+      etapa: 10,
+      texto: "Última etapa: el **reporte**. Cuentas qué hiciste, qué encontraste y qué significa.",
+      minutos: "9-10" },
+
+    { tipo: "tablaPasos",
+      titulo: "Las partes del reporte",
+      revelar: "fila",
+      columnas: ["Parte", "Qué lleva"],
+      filas: [["**Resumen**", "Propósito, método, resultados y conclusión en pocas líneas"], ["**Introducción**", "El problema, los objetivos y por qué importa"], ["**Marco teórico**", "Lo que ya se sabía, con citas"], ["**Método**", "Diseño, muestra, instrumento y procedimiento"], ["**Resultados**", "Tablas, gráficas y su descripción"], ["**Discusión**", "Qué significan y cómo se comparan con otros"], ["**Conclusiones**", "La respuesta a tus preguntas, limitaciones y recomendaciones"], ["**Referencias y anexos**", "Fuentes en APA; el instrumento y el libro de códigos"]],
+      notas: "Capítulo 11, páginas 336 a 348. Compendio, apartado tres punto tres.",
+      minutos: "10-16" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 3.3 · Etapa diez",
+      titulo: "El reporte se escribe en pasado",
+      puntos: ["La propuesta: «**se aplicará**».", "El reporte: «**se aplicó**», «**se encontró**».", "Tu protocolo ya tiene casi todo: ahora lo **cambias a pasado** y agregas resultados."],
+      pasoAPaso: true,
+      mascota: {"accion": "cruzar", "texto": ["La propuesta decía <b>se hará</b>…", "…el reporte dice <b>se hizo</b>."]},
+      minutos: "16-18" },
+
+    { tipo: "tablaPasos",
+      titulo: "Resultados, discusión y conclusiones",
+      revelar: "fila",
+      columnas: ["Apartado", "Ejemplo"],
+      filas: [["**Resultados**", "El 60 % de los clientes esperó más de diez minutos (tabla dos)."], ["**Discusión**", "Esto coincide con Ramírez (2022), quien también encontró esperas largas en horas pico."], ["**Conclusiones**", "La espera es el principal motivo de insatisfacción en las cafeterías estudiadas."]],
+      minutos: "18-22" },
+
+    { tipo: "pregunta",
+      pregunta: "«La muestra fue por conveniencia y solo de una cafetería.» ¿Dónde va?",
+      respuesta: "En las **limitaciones**, dentro de las conclusiones. Reconocerlas es parte del rigor.",
+      evaluacion: "Participación",
+      minutos: "22-24" },
+
+    { tipo: "tablaPasos",
+      titulo: "Tablas y figuras en APA",
+      revelar: "fila",
+      columnas: ["Elemento", "Cómo va"],
+      filas: [["**Número**", "Tabla 1, Figura 1, en negritas"], ["**Título**", "Debajo del número, en cursiva"], ["**Nota**", "Debajo, si hace falta: la fuente de los datos"], ["**En el texto**", "Se menciona: «como se ve en la tabla 1…»"]],
+      notas: "La Guía APA de la plataforma tiene ejemplos.",
+      minutos: "24-27" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Juego: ¿En qué apartado va?",
+      enlace: "../tareas.html#en-que-apartado",
+      textoEnlace: "Tareas → ¿En qué apartado va?",
+      pasos: ["Vuelve a **Tareas → ¿En qué apartado va?**", "Compara con tu resultado del inicio."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Siete minutos.",
+      minutos: "27-34" },
+
+    { tipo: "tema",
+      etiqueta: "Y si tu estudio es cualitativo",
+      titulo: "Y si tu estudio es cualitativo",
+      puntos: ["Los resultados se organizan por **temas**.", "Cada tema con **citas textuales**, con seudónimo.", "La discusión **contrasta** tus temas con la literatura."],
+      pasoAPaso: true,
+      minutos: "34-36" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "36-38" },
+
+    { tipo: "tema",
+      titulo: "Antes de tu cuadro",
+      puntos: ["Es **individual**: el resumen de **tu** reporte.", "Cinco partes: **propósito, método, resultados, conclusión y una limitación**.", "En la segunda columna, **una oración** para tu presentación; en la tercera, qué tabla o figura lo respalda.", "El **ejemplo guía** es de una barra de ensaladas: **no lo copies**."],
+      pasoAPaso: true,
+      minutos: "38-40" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tarea individual en la plataforma",
+      tipoAct: "Tarea · con calificación",
+      titulo: "El resumen de mi reporte",
+      cronometro: 38,
+      enlace: "../tareas.html#resumen-reporte",
+      textoEnlace: "Tareas → El resumen de mi reporte",
+      pasos: ["Entra a **Tareas → El resumen de mi reporte**.", "Escribe **en pasado**.", "Pon **datos** en los resultados, no solo palabras.", "Al terminar, **Enviar al maestro**. Se cierra hoy a las **once cincuenta y nueve de la noche**."],
+      pasoAPaso: true,
+      evaluacion: "Tareas (cuadro individual)",
+      notas: "Mira el Monitor en vivo. La segunda columna les sirve para la presentación del jueves quince.",
+      minutos: "40-78" },
+
+    { tipo: "tema",
+      titulo: "La presentación del jueves quince",
+      puntos: ["**Cinco minutos** por alumno.", "El problema, cómo lo hiciste, **los resultados más importantes** y tu conclusión.", "Una o dos **gráficas**, no todas.", "Ensaya: **cinco minutos se van rápido**."],
+      pasoAPaso: true,
+      minutos: "78-81" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Tu reporte en «Mi protocolo»",
+      cronometro: 25,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso diez",
+      pasos: ["Entra a **Mi protocolo**, paso diez.", "Escribe tu **discusión** y tus **conclusiones**.", "Agrega **limitaciones** y **recomendaciones**.", "Revisa que todo esté **en pasado**. Dale **Guardar**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Recuérdales la rúbrica del protocolo: está en el menú, en «Rúbricas».",
+      minutos: "81-106" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿En qué tiempo se escribe el reporte?", "respuesta": "En **pasado**."}, {"pregunta": "¿Qué apartado compara tus resultados con otros estudios?", "respuesta": "La **discusión**."}, {"pregunta": "¿Dónde van el cuestionario y el libro de códigos?", "respuesta": "En los **anexos**."}],
+      minutos: "106-110" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Reporte de investigación", "Discusión", "Limitaciones", "Figura"],
+      minutos: "110-112" },
+
+    { tipo: "cierre",
+      evidencia: "Cuadro «El resumen de mi reporte», individual; discusión y conclusiones en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Lunes 12:** repaso final y asesoría del protocolo. Termina tu reporte. Tiempo estimado: cuatro horas.",
+      mascota: {"accion": "celebrar", "texto": ["¡Tu reporte ya tiene <b>forma</b>!", "El lunes, el último <b>repaso</b>."]},
+      minutos: "112-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

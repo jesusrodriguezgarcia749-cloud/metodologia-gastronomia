@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 35 · Estadística descriptiva · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 35: Lunes 5 de abril · 10:30 a 11:30 · 1 hora
+     Programa ITES 3.2 · Etapa 9
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 10, páginas 282 a 294
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 3.2 · Etapa 9",
+      dia: "Lunes 5 de abril · Sesión 35 de 40",
+      titulo: "Lo que dicen los números",
+      subtitulo: "Frecuencias, gráficas y promedios",
+      duracion: "1 hora",
+      imagen: "img/metodo/11-analisis.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hola! Hoy tus números se vuelven <b>gráficas</b>.", "Una buena gráfica vale más que <b>mil tablas</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Qué gráfica uso?",
+      enlace: "../tareas.html#que-grafica",
+      textoEnlace: "Tareas → ¿Qué gráfica uso?",
+      pasos: ["Entra a **Tareas → ¿Qué gráfica uso?**", "Elige la gráfica para cada dato."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Es diagnóstico.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "El jueves capturaste tus datos. Hoy los describes.",
+      puntos: ["Elegir la **gráfica** adecuada para cada dato.", "Calcular **media, mediana y moda** en la hoja de cálculo.", "Leer una **tabla cruzada**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas del jueves?",
+      preguntas: [{"pregunta": "¿Qué va en el libro de códigos?", "respuesta": "Qué **número** corresponde a cada **respuesta**."}, {"pregunta": "¿Qué es limpiar los datos?", "respuesta": "Revisar y **corregir errores** de captura."}],
+      minutos: "7-9" },
+
+    { tipo: "tablaPasos",
+      titulo: "Qué gráfica usar",
+      revelar: "fila",
+      columnas: ["Gráfica", "Para qué"],
+      filas: [["**Barras**", "Comparar categorías"], ["**Líneas**", "Ver un cambio en el tiempo"], ["**Pastel**", "Partes de un todo, con pocas categorías"], ["**Histograma**", "Una variable numérica en intervalos"], ["**Dispersión**", "Dos variables numéricas"]],
+      notas: "Capítulo 10, páginas 286 a 290. Compendio, apartado tres punto dos.",
+      minutos: "9-14" },
+
+    { tipo: "pregunta",
+      pregunta: "Quieres mostrar los diez platillos más pedidos. ¿Pastel o barras?",
+      respuesta: "**Barras:** con diez categorías, el pastel queda en rebanadas que no se distinguen.",
+      evaluacion: "Participación",
+      minutos: "14-15" },
+
+    { tipo: "tema",
+      titulo: "Toda gráfica lleva",
+      puntos: ["Un **título** que diga qué muestra.", "Los **nombres de los ejes**.", "Un **número** en APA: Figura 1.", "La **fuente**: «elaboración propia con datos del estudio»."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": ["Una gráfica sin <b>título</b>…", "…es un platillo sin <b>nombre</b> en el menú."]},
+      minutos: "15-17" },
+
+    { tipo: "tablaPasos",
+      titulo: "Las medidas en la hoja de cálculo",
+      revelar: "fila",
+      columnas: ["Medida", "Función"],
+      filas: [["**Media**", "PROMEDIO"], ["**Mediana**", "MEDIANA"], ["**Moda**", "MODA"], ["**Desviación estándar**", "DESVEST"], ["**Contar respuestas**", "CONTAR.SI"]],
+      notas: "Hazlo en vivo con una columna de tiempos de espera.",
+      minutos: "17-21" },
+
+    { tipo: "tablaPasos",
+      titulo: "Una tabla cruzada",
+      revelar: "fila",
+      columnas: ["Bebida", "Jóvenes", "Adultos"],
+      filas: [["Fría", "70 %", "30 %"], ["Caliente", "30 %", "70 %"], ["**Total**", "**100 %**", "**100 %**"]],
+      notas: "Lee con el grupo: ¿qué grupo prefiere las bebidas frías? ¿Es suficiente para decir que la edad causa la preferencia?",
+      minutos: "21-25" },
+
+    { tipo: "pregunta",
+      pregunta: "Con esa tabla, ¿puedes decir que la edad causa la preferencia por bebidas frías?",
+      respuesta: "**No.** Solo muestra una **relación**. Para saber si no es casualidad, haría falta una prueba estadística.",
+      evaluacion: "Participación",
+      minutos: "25-26" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "26-28" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tus datos",
+      tipoAct: "Avance individual",
+      titulo: "Tus frecuencias y tus gráficas",
+      cronometro: 22,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso nueve",
+      pasos: ["Abre tu **matriz** en la hoja de cálculo.", "Saca la **tabla de frecuencias** de tus variables principales.", "Haz **una gráfica** de cada una, con título y ejes.", "Si tienes variables numéricas, calcula **media, mediana y desviación**.", "Guarda todo: el miércoles lo **interpretas**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Pasa con quienes tienen problemas con la hoja de cálculo.",
+      minutos: "28-50" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién muestra su gráfica?",
+      pregunta: "Quien salga muestra una gráfica. El grupo revisa: ¿es la gráfica adecuada?, ¿tiene título y ejes?",
+      minutos: "50-52" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Cierre: ¿Qué gráfica uso?",
+      enlace: "../tareas.html#que-grafica",
+      textoEnlace: "Tareas → ¿Qué gráfica uso?",
+      pasos: ["Vuelve a **Tareas → ¿Qué gráfica uso?**", "Compara con tu resultado del inicio."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Tiempo flexible.",
+      minutos: "52-57" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Gráfica", "Histograma", "Tabla cruzada", "Desviación estándar"],
+      minutos: "57-58" },
+
+    { tipo: "cierre",
+      evidencia: "Tablas de frecuencias y gráficas de tus datos.",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Miércoles 7:** interpretar los resultados, y el análisis cualitativo. Termina tus tablas y gráficas. Tiempo estimado: tres horas.",
+      mascota: {"accion": "celebrar", "texto": ["¡Tus datos ya <b>hablan</b>!", "El miércoles les preguntamos <b>qué significan</b>."]},
+      minutos: "58-60" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>
