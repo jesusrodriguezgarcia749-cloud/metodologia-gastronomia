@@ -259,7 +259,7 @@ async function bajarArchivoDocente(b) {
 // Comentarios del docente en cada entrega del proyecto (solo los ve el alumno
 // con su nombre y PIN).
 function renderRetroalimentacion() {
-  const nombres = { entrega1: 'Entrega 1', entrega2: 'Entrega 2', entregaFinal: 'Entrega final' };
+  const nombres = { entrega1: 'Protocolo · Avance 1', entrega2: 'Protocolo · Avance 2', entregaFinal: 'Protocolo · Entrega final' };
   const items = Object.keys(nombres).map(k => {
     const d = (datosCache.proyecto || {})[k];
     if (!d || !d.comentario) return '';

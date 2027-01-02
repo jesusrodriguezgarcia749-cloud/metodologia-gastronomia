@@ -331,9 +331,9 @@ async function vistaAsistencia(ctx) {
 // PROYECTO — columnas = las tres entregas
 // ---------------------------------------------------------------------------
 const ENTREGAS = [
-  { id: 'entrega1', titulo: 'Tesis y esquema', sub: '15 pts' },
-  { id: 'entrega2', titulo: 'Borrador', sub: '15 pts' },
-  { id: 'entregaFinal', titulo: 'Ensayo final', sub: '10 pts' },
+  { id: 'entrega1', titulo: 'Avance 1', sub: '15 pts' },
+  { id: 'entrega2', titulo: 'Avance 2', sub: '15 pts' },
+  { id: 'entregaFinal', titulo: 'Entrega final', sub: '10 pts' },
 ];
 
 async function vistaProyecto(ctx) {
@@ -360,7 +360,7 @@ async function vistaProyecto(ctx) {
 
   dibujar(cont, {
     titulo,
-    ayuda: 'Calificación de 0 a 10 de cada entrega del proyecto <em>Pienso, luego investigo</em>. Un casillero vacío significa que todavía no entrega.',
+    ayuda: 'Calificación de 0 a 10 de cada entrega del <em>protocolo de investigación</em>. Un casillero vacío significa que todavía no entrega.',
     alumnos,
     columnas: ENTREGAS,
     valores,

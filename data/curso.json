@@ -1423,10 +1423,168 @@
  ],
  "proyecto": {
   "nombre": "Protocolo de investigación",
-  "lema": "Del tema a la pregunta, de la pregunta al método.",
-  "descripcion": "El proyecto del curso se construye paso a paso en la plataforma. Los detalles se publicarán al iniciar el cuatrimestre.",
-  "peso": "Vale 40 de los 100 puntos del Examen Final.",
-  "entregas": []
+  "lema": "Del tema a la pregunta, de la pregunta al método, del método a los resultados.",
+  "descripcion": "Cada alumno construye, paso a paso en «Mi protocolo», su propio estudio sobre un tema de gastronomía, por la ruta completa: de la idea a la aplicación del instrumento, el análisis de los datos y el reporte. Elige su ruta: cuantitativa (la que sugiere la institución), cualitativa o mixta.",
+  "peso": "Vale 40 de los 100 puntos del Examen Final, en tres entregas: avance 1 (15 puntos), avance 2 (15 puntos) y entrega final (10 puntos). El examen final vale otros 40.",
+  "entregas": [
+   {
+    "fecha": "2027-02-18",
+    "titulo": "Avance 1: etapas uno a cuatro · 15 puntos"
+   },
+   {
+    "fecha": "2027-04-01",
+    "titulo": "Avance 2: etapas cinco a ocho, con el instrumento aplicado · 15 puntos"
+   },
+   {
+    "fecha": "2027-04-15",
+    "titulo": "Entrega final: análisis, reporte y presentación · 10 puntos"
+   }
+  ]
  },
- "rubricas": []
+ "rubricas": [
+  {
+   "id": "avance-1",
+   "nombre": "Protocolo · Avance 1: etapas uno a cuatro (jueves 18 de febrero · 15 puntos del Examen Final)",
+   "criterios": [
+    [
+     "Idea y tema delimitado",
+     "Tema con qué, con quiénes, dónde y cuándo; viable en el cuatrimestre y con antecedentes revisados.",
+     "El tema está delimitado, pero le falta una parte o no es del todo viable.",
+     "El tema sigue amplio o no se puede hacer."
+    ],
+    [
+     "Planteamiento",
+     "Objetivo general y específicos con verbo en infinitivo; una pregunta por objetivo; justificación con dos o más criterios; viabilidad y lo que falta por saber.",
+     "Tiene todos los elementos, pero alguno es débil o vago.",
+     "Faltan elementos o los objetivos son metas de acción."
+    ],
+    [
+     "Marco teórico",
+     "Índice de lo general a lo particular, al menos cinco fuentes académicas integradas con palabras propias y cerrando con el hueco.",
+     "Usa fuentes académicas, pero las amontona o le falta el hueco.",
+     "Menos de tres fuentes, fuentes no académicas o texto copiado."
+    ],
+    [
+     "Alcance",
+     "El alcance corresponde al verbo del objetivo y a lo que ya se sabe del tema; es realista.",
+     "El alcance es correcto, pero se justifica poco.",
+     "El alcance no corresponde al objetivo o promete causas que no puede probar."
+    ],
+    [
+     "Formato APA y redacción",
+     "Citas y referencias en APA séptima edición sin errores, tiempo verbal correcto y buena ortografía.",
+     "Pocos errores de APA, de tiempo verbal o de ortografía.",
+     "Muchos errores de formato y redacción, o citas sin referencia."
+    ]
+   ]
+  },
+  {
+   "id": "avance-2",
+   "nombre": "Protocolo · Avance 2: etapas cinco a ocho (jueves 1 de abril · 15 puntos del Examen Final)",
+   "criterios": [
+    [
+     "Hipótesis y variables",
+     "Hipótesis y nula que se pueden poner a prueba, o explica por qué no lleva; variables con definición conceptual citada y operacional.",
+     "Hipótesis correcta, pero alguna definición es vaga o falta la nula.",
+     "Sin hipótesis cuando hace falta, o variables que no se pueden medir."
+    ],
+    [
+     "Diseño",
+     "El diseño cuadra con el alcance y la hipótesis, y se justifica.",
+     "El diseño es adecuado, pero se justifica poco.",
+     "El diseño no corresponde a lo que se quiere probar."
+    ],
+    [
+     "Muestra",
+     "Población, unidad de análisis, tipo y tamaño de muestra adecuados, con el procedimiento para elegir.",
+     "Define la muestra, pero el tamaño o la forma de elegir no quedan claros.",
+     "No define la población o la muestra no corresponde al problema."
+    ],
+    [
+     "Instrumento aplicado",
+     "Cada pregunta sale de un indicador; sin preguntas dobles ni inducidas; incluye los cambios de la prueba piloto y la aplicación a la muestra.",
+     "Instrumento adecuado, con algún error o sin mostrar los cambios del piloto.",
+     "El instrumento no mide las variables o no se aplicó."
+    ],
+    [
+     "Formato APA y redacción",
+     "Citas y referencias en APA séptima edición sin errores, tiempo verbal correcto y buena ortografía.",
+     "Pocos errores de APA, de tiempo verbal o de ortografía.",
+     "Muchos errores de formato y redacción, o citas sin referencia."
+    ]
+   ]
+  },
+  {
+   "id": "protocolo",
+   "nombre": "Protocolo · Entrega final: análisis, reporte y presentación (jueves 15 de abril · 10 puntos del Examen Final)",
+   "criterios": [
+    [
+     "Análisis de los datos",
+     "Libro de códigos, matriz limpia y tablas o gráficas adecuadas con número y título; o, si es cualitativo, códigos, categorías y temas con citas.",
+     "El análisis es correcto, pero falta alguna tabla, gráfica o categoría importante.",
+     "No hay análisis o las tablas no corresponden a las variables."
+    ],
+    [
+     "Interpretación y discusión",
+     "Interpreta cada resultado a la luz de la pregunta y lo compara con el marco teórico, con citas.",
+     "Interpreta, pero compara poco con otros estudios.",
+     "Repite los datos sin interpretarlos."
+    ],
+    [
+     "Conclusiones",
+     "Responde las preguntas, dice si se cumplieron los objetivos, reconoce limitaciones y hace recomendaciones que salen de los datos.",
+     "Responde las preguntas, pero le faltan limitaciones o recomendaciones.",
+     "Las conclusiones no responden a las preguntas."
+    ],
+    [
+     "Presentación oral",
+     "En cinco minutos explica el problema, el método, los resultados principales y la conclusión, con una o dos gráficas claras.",
+     "Explica lo esencial, pero se pasa de tiempo o las gráficas no se entienden.",
+     "No presenta o no se entiende qué hizo."
+    ],
+    [
+     "Formato APA y redacción",
+     "Reporte en pasado, con tablas y figuras en APA, citas y referencias sin errores y buena ortografía.",
+     "Pocos errores de APA, de tiempo verbal o de ortografía.",
+     "Muchos errores de formato y redacción."
+    ]
+   ]
+  },
+  {
+   "id": "cuadros",
+   "nombre": "Tareas en equipo y cuadros individuales de clase",
+   "criterios": [
+    [
+     "Completo",
+     "Todas las filas y columnas llenas, y enviado a tiempo con el botón Enviar.",
+     "Falta una o dos celdas, o se envió tarde.",
+     "Faltan varias celdas o no se envió."
+    ],
+    [
+     "Uso de los conceptos",
+     "Aplica con precisión lo del compendio y las diapositivas del día.",
+     "Usa los conceptos, con algunas imprecisiones.",
+     "No usa los conceptos o los confunde."
+    ],
+    [
+     "Con sus propios temas",
+     "Cada columna trabaja el tema real de un integrante, o su propio estudio si es individual.",
+     "Algunas celdas son genéricas o se parecen demasiado al ejemplo guía.",
+     "Copia el ejemplo guía o escribe sobre un tema que no es suyo."
+    ],
+    [
+     "Fila 🔎 Investiga",
+     "Incluye un dato o una fuente real, citada en APA.",
+     "Incluye una fuente, pero incompleta o poco confiable.",
+     "Vacía o con una fuente inventada."
+    ],
+    [
+     "Redacción",
+     "Frases claras, con buena ortografía y con palabras propias.",
+     "Se entiende, con algunos errores.",
+     "Difícil de entender o texto copiado."
+    ]
+   ]
+  }
+ ]
 }

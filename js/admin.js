@@ -12,10 +12,10 @@ import {
 
 import { firebaseConfig } from "./firebase-config.js";
 import { parcialAsistencia, textoAsistencia, asistenciaHTML, ACTIVIDADES_PARCIAL, calcularParcial, calcularCuatrimestre, calcularCuatrimestreRedondeado, zonaDeDecision, textoCalificacion, NOMBRES_PARCIAL, NOMBRES_REDONDEO, TOPES } from "./calculo.js";
-import { reporteGrupo, reporteAlumno, reporteExamenAlumno, reporteExamenGrupo } from "./reporte.js?v=2026120102";
+import { reporteGrupo, reporteAlumno, reporteExamenAlumno, reporteExamenGrupo } from "./reporte.js?v=2027010212";
 import { resumenGeneral } from "./resumen-tareas.js?v=2027010123";
 import { resumenSemana } from "./resumen-semana.js?v=2026112001";
-import { vistaRapida } from "./matriz.js?v=2026120102";
+import { vistaRapida } from "./matriz.js?v=2027010212";
 import { TEMAS_TAREAS, TAREAS_DIG, califica, catalogoId, nombreCatalogo, CUADROS, sugerirCuadro, MIN_PALABRAS_CELDA, ARENA, COEV, TR_LENTES, TR_VER, TR_MIN_ARG, trPuntos, TR_CASOS_SUGERIDOS, PRUEBA_ID, PRUEBA_NOMBRE, varianteDe, respuestasDe } from "./tareas-datos.js?v=2027010123";
 import { cierreDe, parcialDe, esAuto, enReapertura } from "./cierre-tareas.js?v=2027010123";
 import { zipDocx, DocITES } from "./docx-ites.js?v=2026102708";
@@ -820,7 +820,7 @@ const ENTREGAS_PROYECTO = ['entrega1', 'entrega2', 'entregaFinal'];
 ENTREGAS_PROYECTO.forEach(entrega => { on(`btn-guardar-${entrega}`, 'click', () => guardarEntregaProyecto(entrega)); });
 
 // ---------- CONCENTRADO DE TRABAJOS ----------
-// Alumnos (filas) contra trabajos con Word (columnas). Al inicio, resaltado, el proyecto «Pienso, luego investigo»
+// Alumnos (filas) contra trabajos con Word (columnas). Al inicio, resaltado, el protocolo de investigación
 // por entrega. Cada celda abre una ventana para ver, calificar y pasar al siguiente alumno sin salir de la tabla.
 const TIPOS_WORD = ['cuadro'];
 const CLASE_NOMBRE_ZIP = 'Metodología de la Investigación aplicada a la Gastronomía';
@@ -1947,9 +1947,9 @@ async function mostrarResumenAlumno(alumno) {
       let cuerpo;
       if (esFinal) {
         cuerpo = filaRubro('Examen', r.examen.pts, r.examen.tope) +
-          filaRubro('Ensayo — Entrega 1', r.proyecto.detalle.entrega1.pts, r.proyecto.detalle.entrega1.tope) +
-          filaRubro('Ensayo — Entrega 2', r.proyecto.detalle.entrega2.pts, r.proyecto.detalle.entrega2.tope) +
-          filaRubro('Ensayo — Entrega final', r.proyecto.detalle.entregaFinal.pts, r.proyecto.detalle.entregaFinal.tope) +
+          filaRubro('Protocolo — Avance 1', r.proyecto.detalle.entrega1.pts, r.proyecto.detalle.entrega1.tope) +
+          filaRubro('Protocolo — Avance 2', r.proyecto.detalle.entrega2.pts, r.proyecto.detalle.entrega2.tope) +
+          filaRubro('Protocolo — Entrega final', r.proyecto.detalle.entregaFinal.pts, r.proyecto.detalle.entregaFinal.tope) +
           (r.tareasParticipacion.desglose ? filaRubro('Tareas del bloque final', r.tareasParticipacion.desglose.tareas.pts, 10) + filaRubro('Participación (clase y actividades de aprendizaje)', r.tareasParticipacion.desglose.participacion.pts, 5) : filaRubro('Tareas y Participación', r.tareasParticipacion.pts, r.tareasParticipacion.tope)) +
           filaRubro(`Asistencia (${textoAsistencia(r.asistencia)})`, r.asistencia.pts, r.asistencia.tope) +
           `<details class="prog-detalle-bloque" style="margin-top:8px;"><summary>Ver fechas — Tareas, Participación y Asistencia</summary>${listaDetalleHTML([...r.tareasParticipacion.lista], 'Sin capturas.', true)}<p class="field-hint" style="margin:10px 0 2px;">Asistencia:</p>${asistenciaHTML(r.asistencia)}</details>`;
@@ -1979,7 +1979,7 @@ async function exportarCalificaciones() {
   msg.textContent = 'Preparando archivo…'; msg.hidden = false;
 
   try { await refrescarAlumnos(); } catch { /* se usa la lista que ya está */ }
-  const filas = [['Alumno', 'Parcial', 'Examen', 'P1 capturado', 'Ensayo', 'Tareas', 'Tareas entregadas', 'Participación', 'Asistencia', 'Uniformes', 'TOTAL (100)', 'Calificación sin redondear', 'Calificación redondeada']];
+  const filas = [['Alumno', 'Parcial', 'Examen', 'P1 capturado', 'Protocolo', 'Tareas', 'Tareas entregadas', 'Participación', 'Asistencia', 'Uniformes', 'TOTAL (100)', 'Calificación sin redondear', 'Calificación redondeada']];
   for (const alumno of alumnosCache) {
     const datos = await datosDeAlumno(alumno.id);
     const resultados = {};

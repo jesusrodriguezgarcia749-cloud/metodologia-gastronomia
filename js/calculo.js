@@ -38,8 +38,8 @@ export const TOPES = Object.fromEntries(PARCIALES.map(p => [p,
 // Proyecto del Examen Final (solo escolarizado). Entregas y puntos: se ajustan al definir el proyecto.
 export const TOPES_PROYECTO = ES_EJECUTIVO ? {} : { entrega1: 15, entrega2: 15, entregaFinal: 10 };
 export const NOMBRES_ENTREGA_PROYECTO = {
-  entrega1: 'Protocolo · Entrega 1',
-  entrega2: 'Protocolo · Entrega 2',
+  entrega1: 'Protocolo · Avance 1',
+  entrega2: 'Protocolo · Avance 2',
   entregaFinal: 'Protocolo · Entrega final',
 };
 
