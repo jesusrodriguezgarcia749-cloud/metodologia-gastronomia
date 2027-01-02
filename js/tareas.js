@@ -13,7 +13,7 @@ import { cierreDe, prorrogaDe, estaAbierta } from "./cierre-tareas.js?v=20270102
 import { docCuadro } from "./cuadro-word.js?v=2026110601";
 import { clasificar, ordenar, memorama, armar, mision } from "./juegos-nuevos.js?v=2027010210";
 import { JUEGOS_NUEVOS } from "./juegos-datos.js?v=2027010210";
-import { RUTAS, sugerirRuta, MIN_SALIDA, MIN_BITACORA, bitacoraCompleta, bitacoraAvance } from "./ruta-datos.js?v=2026111002";
+import { RUTAS, sugerirRuta, MIN_SALIDA, MIN_BITACORA, bitacoraCompleta, bitacoraAvance } from "./ruta-datos.js?v=2027010216";
 import { brillar, descubrir, miCielo, estadoAutor, misionPorFecha, autoresEn, recordarAlumno, olvidarAlumno, cieloLocal, encendidas, rango, TOTAL_ESTRELLAS, BRILLA, NOVA, TIPOS_PARA_ENCENDER, NOMBRE_TIPO, CLAVES_AUTOR } from "./cielo.js";
 import { formacionDe, formaciones, formacionDeTarea, abiertas as inscAbiertas, equipoDe, tareasDeFormacion, enEquipo } from "./equipos.js";
 
@@ -265,6 +265,7 @@ function ruta() {
   else if (a.tipo === 'ruta') actRuta($('#cl-cuerpo'), a);
   else if (a.tipo === 'coev') actCoev($('#cl-cuerpo'));
   else if (JUEGOS_NUEVOS[a.id]) juegoNuevo($('#cl-cuerpo'), a.id);
+  else if (a.tipo === 'vivo' && a.vivo) { location.hash = a.vivo; return; }
   else ({ 'que-paradigma': actQueParadigma, 'quien-lo-dijo': actQuienLoDijo, 'quien-avanza': actQuienAvanza, 'que-obstaculo': actQueObstaculo, neuromito: actNeuromito, 'es-investigar': actEsInvestigar, 'que-enfoque': actQueEnfoque, 'en-que-ruta': actEnQueRuta, 'que-etapa': actQueEtapa, 'de-donde-idea': actDeDondeIdea, 'buena-idea': actBuenaIdea, 'amplio-delimitado': actAmplioDelimitado, 'que-falta': actQueFalta, 'que-orienta': actQueOrienta, 'de-donde-nem': actDeDondeNem })[a.id]($('#cl-cuerpo'));
   window.scrollTo({ top: 0 });
 }
