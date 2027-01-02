@@ -1,5 +1,5 @@
 {
- "bloque": 5,
+ "bloque": "Etapa dos: el planteamiento del problema",
  "nombre": "Etapa dos: el planteamiento del problema",
  "reactivos": [
   {
@@ -161,6 +161,142 @@
    ],
    "correcta": 0,
    "explicacion": "Tiene algo concreto que se puede medir."
+  },
+  {
+   "id": "mg5-011",
+   "subtema": "1.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuántos elementos tiene el planteamiento del problema en el compendio?",
+   "opciones": [
+    "Cinco: objetivos, preguntas, justificación, viabilidad y deficiencias en el conocimiento",
+    "Dos: título y portada",
+    "Tres: idea, tema y autor",
+    "Diez: una por cada etapa"
+   ],
+   "correcta": 0,
+   "explicacion": "Son los cinco elementos que propone Hernández Sampieri."
+  },
+  {
+   "id": "mg5-012",
+   "subtema": "1.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué son las «deficiencias en el conocimiento»?",
+   "opciones": [
+    "Los errores de ortografía del protocolo",
+    "Lo que todavía no se sabe del tema y tu estudio puede aportar",
+    "Las fallas del cuestionario",
+    "Las faltas del alumno"
+   ],
+   "correcta": 1,
+   "explicacion": "Señalan el hueco que tu estudio va a llenar."
+  },
+  {
+   "id": "mg5-013",
+   "subtema": "1.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué diferencia hay entre el objetivo general y los específicos?",
+   "opciones": [
+    "El general dice a dónde quieres llegar; los específicos, los pasos para lograrlo",
+    "El general es más corto",
+    "Los específicos se escriben sin verbo",
+    "No hay diferencia"
+   ],
+   "correcta": 0,
+   "explicacion": "Los específicos desglosan el general."
+  },
+  {
+   "id": "mg5-014",
+   "subtema": "1.3.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "«Lograr que las cocinas ya no desperdicien arroz» es un objetivo de investigación bien escrito.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Es una meta de intervención; un objetivo de investigación busca conocer: determinar, describir, identificar."
+  },
+  {
+   "id": "mg5-015",
+   "subtema": "1.3.1",
+   "tipo": "completar",
+   "pregunta": "La justificación responde a la pregunta…",
+   "opciones": [
+    "¿cuánto cuesta el estudio?",
+    "¿quién hará el estudio?",
+    "¿por qué vale la pena hacer el estudio?",
+    "¿cuándo se entrega?"
+   ],
+   "correcta": 2,
+   "explicacion": "Justificar es decir para qué sirve y a quién beneficia."
+  },
+  {
+   "id": "mg5-016",
+   "subtema": "1.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué revisa la viabilidad?",
+   "opciones": [
+    "Si tienes tiempo, dinero, acceso y habilidades para hacer el estudio",
+    "Si el tema es bonito",
+    "Si el maestro está de acuerdo",
+    "Si el título es llamativo"
+   ],
+   "correcta": 0,
+   "explicacion": "Un estudio no viable no se puede terminar."
+  },
+  {
+   "id": "mg5-017",
+   "subtema": "1.3.1",
+   "tipo": "caso",
+   "pregunta": "«¿Cuánto tiempo esperan los clientes en la fila del mercado los domingos?» ¿Qué objetivo le corresponde?",
+   "opciones": [
+    "Determinar el tiempo de espera de los clientes en la fila del mercado los domingos",
+    "Lograr que los clientes esperen menos en la fila",
+    "Opinar sobre la lentitud del mercado",
+    "Conocer todo sobre el mercado"
+   ],
+   "correcta": 0,
+   "explicacion": "La pregunta y su objetivo dicen lo mismo, uno como pregunta y otro con verbo en infinitivo."
+  },
+  {
+   "id": "mg5-018",
+   "subtema": "1.3.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Una buena pregunta de investigación se puede responder con datos y no con la opinión del investigador.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Si solo se responde con opiniones, no es investigable."
+  },
+  {
+   "id": "mg5-019",
+   "subtema": "1.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es el valor teórico de un estudio?",
+   "opciones": [
+    "Que tiene muchas teorías copiadas",
+    "Que aporta conocimiento nuevo o llena un hueco de lo que se sabe",
+    "Que no tiene datos",
+    "Que se hace solo en libros"
+   ],
+   "correcta": 1,
+   "explicacion": "Aporta al conocimiento, no solo a la práctica."
+  },
+  {
+   "id": "mg5-020",
+   "subtema": "1.3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué errores son comunes al redactar el planteamiento?",
+   "opciones": [
+    "Objetivos sin verbo en infinitivo, preguntas de opinión y justificaciones vagas",
+    "Usar verbos en infinitivo",
+    "Delimitar el tema",
+    "Citar fuentes confiables"
+   ],
+   "correcta": 0,
+   "explicacion": "Son los errores que más se corrigen en el taller del planteamiento."
   }
  ]
 }

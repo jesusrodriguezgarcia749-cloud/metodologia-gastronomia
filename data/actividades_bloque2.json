@@ -1,6 +1,6 @@
 {
- "bloque": 2,
- "nombre": "El enfoque mixto",
+ "bloque": "El enfoque mixto: cuando una sola ruta no basta",
+ "nombre": "El enfoque mixto: cuando una sola ruta no basta",
  "reactivos": [
   {
    "id": "mg2-001",
@@ -144,6 +144,142 @@
    ],
    "correcta": 3,
    "explicacion": "Pide un número y también comprender razones."
+  },
+  {
+   "id": "mg2-011",
+   "subtema": "1.1.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué combina el enfoque mixto?",
+   "opciones": [
+    "Dos encuestas diferentes",
+    "Dos marcos teóricos",
+    "Datos cuantitativos y cualitativos en un mismo estudio",
+    "Dos muestras de la misma población"
+   ],
+   "correcta": 2,
+   "explicacion": "El mixto usa números y palabras, y los integra."
+  },
+  {
+   "id": "mg2-012",
+   "subtema": "1.1.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué significa «integrar» en un estudio mixto?",
+   "opciones": [
+    "Relacionar los resultados numéricos con los de palabras para llegar a conclusiones juntas",
+    "Poner todos los datos en la misma tabla",
+    "Pedir a dos personas que escriban el reporte",
+    "Sumar los porcentajes de las entrevistas"
+   ],
+   "correcta": 0,
+   "explicacion": "La integración es el corazón del mixto."
+  },
+  {
+   "id": "mg2-013",
+   "subtema": "1.1.1",
+   "tipo": "caso",
+   "pregunta": "Cuentas cuántos turistas prueban el pan de cazón y luego entrevistas a algunos para saber qué les pareció. ¿Qué enfoque usas?",
+   "opciones": [
+    "El mixto",
+    "El cuantitativo",
+    "El cualitativo",
+    "Ninguno"
+   ],
+   "correcta": 0,
+   "explicacion": "Números (cuántos) y palabras (qué les pareció)."
+  },
+  {
+   "id": "mg2-014",
+   "subtema": "1.1.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuándo conviene un diseño exploratorio secuencial?",
+   "opciones": [
+    "Cuando el tema es poco conocido y primero hay que escuchar a las personas para saber qué medir",
+    "Cuando ya tienes una encuesta probada",
+    "Cuando solo quieres un promedio",
+    "Cuando no puedes hablar con nadie"
+   ],
+   "correcta": 0,
+   "explicacion": "Se explora con palabras para después construir la medición."
+  },
+  {
+   "id": "mg2-015",
+   "subtema": "1.1.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "El enfoque mixto siempre es mejor que el cuantitativo o el cualitativo.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Conviene solo cuando la pregunta necesita las dos rutas."
+  },
+  {
+   "id": "mg2-016",
+   "subtema": "1.1.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál es un reto de hacer un estudio mixto en un cuatrimestre?",
+   "opciones": [
+    "No se pueden usar números",
+    "Se necesita más tiempo para recoger y analizar dos tipos de datos",
+    "No se puede entrevistar a nadie",
+    "No lleva marco teórico"
+   ],
+   "correcta": 1,
+   "explicacion": "Dos rutas significan más trabajo de campo y de análisis."
+  },
+  {
+   "id": "mg2-017",
+   "subtema": "1.1.1",
+   "tipo": "completar",
+   "pregunta": "En el diseño explicativo secuencial, las palabras sirven para…",
+   "opciones": [
+    "explicar los resultados numéricos",
+    "construir el cuestionario",
+    "sustituir a los números",
+    "calcular la muestra"
+   ],
+   "correcta": 0,
+   "explicacion": "Primero números y después palabras que los explican."
+  },
+  {
+   "id": "mg2-018",
+   "subtema": "1.1.1",
+   "tipo": "caso",
+   "pregunta": "Las ventas de una panadería bajaron y quieres saber cuánto y por qué. ¿Qué pregunta combina las dos rutas?",
+   "opciones": [
+    "¿Cuánto bajaron las ventas y qué razones dan los clientes que dejaron de comprar?",
+    "¿Cuánto bajaron las ventas entre enero y marzo?",
+    "¿Qué significa para el panadero su oficio?",
+    "¿Qué pan se vende más los sábados?"
+   ],
+   "correcta": 0,
+   "explicacion": "Cuánto (números) y por qué (palabras)."
+  },
+  {
+   "id": "mg2-019",
+   "subtema": "1.1.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "Si un estudio tiene una encuesta y después unas entrevistas, pero no relaciona los resultados, no es realmente mixto.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Falta la integración."
+  },
+  {
+   "id": "mg2-020",
+   "subtema": "1.1.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Por qué a veces el mixto compensa debilidades?",
+   "opciones": [
+    "Porque usa menos personas",
+    "Porque no necesita análisis",
+    "Porque los números no explican el porqué y las palabras no dicen cuántos",
+    "Porque no lleva objetivos"
+   ],
+   "correcta": 2,
+   "explicacion": "Cada ruta cubre lo que la otra no alcanza."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "bloque": 1,
+ "bloque": "¿Qué es investigar? Los enfoques cuantitativo y cualitativo",
  "nombre": "¿Qué es investigar? Los enfoques cuantitativo y cualitativo",
  "reactivos": [
   {
@@ -151,6 +151,140 @@
    ],
    "correcta": 2,
    "explicacion": "Hernández Sampieri señala que ambos enfoques son igualmente valiosos."
+  },
+  {
+   "id": "mg1-011",
+   "subtema": "1.0",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estas situaciones de un restaurante es un problema que se puede investigar?",
+   "opciones": [
+    "Saber por qué los clientes piden menos el menú del día desde enero",
+    "Elegir el color de los manteles nuevos",
+    "Cambiar la contraseña de la terminal de pago",
+    "Pedir más servilletas al proveedor"
+   ],
+   "correcta": 0,
+   "explicacion": "Es una situación con una pregunta que se responde con datos de los clientes."
+  },
+  {
+   "id": "mg1-012",
+   "subtema": "1.0",
+   "tipo": "verdadero_falso",
+   "pregunta": "Investigar le sirve al gastrónomo para decidir con datos sobre el menú, los precios o el desperdicio.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "La investigación da información confiable para las decisiones del negocio."
+  },
+  {
+   "id": "mg1-013",
+   "subtema": "1.0",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué vas a construir a lo largo del cuatrimestre?",
+   "opciones": [
+    "Un recetario con los platillos típicos de Campeche",
+    "Un plan de negocios para abrir un restaurante",
+    "Un video sobre la historia de la cocina mexicana",
+    "Un protocolo de investigación sobre un tema de gastronomía"
+   ],
+   "correcta": 3,
+   "explicacion": "El protocolo es el plan completo de un estudio, etapa por etapa, y se arma en «Mi protocolo»."
+  },
+  {
+   "id": "mg1-014",
+   "subtema": "1.0",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es una corazonada?",
+   "opciones": [
+    "Una opinión o sospecha que todavía no se ha comprobado con datos",
+    "Un resultado que ya se midió con cuidado",
+    "Una conclusión publicada en una revista",
+    "Una pregunta de investigación bien escrita"
+   ],
+   "correcta": 0,
+   "explicacion": "La corazonada es el punto de partida; la investigación la pone a prueba."
+  },
+  {
+   "id": "mg1-015",
+   "subtema": "1.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál es el orden del enfoque cuantitativo?",
+   "opciones": [
+    "Secuencial: cada etapa va después de la anterior",
+    "Libre: se empieza por la etapa que guste",
+    "Circular: se empieza por las conclusiones",
+    "Aleatorio: cada investigador inventa el suyo"
+   ],
+   "correcta": 0,
+   "explicacion": "El cuantitativo es secuencial y probatorio: no se brincan etapas."
+  },
+  {
+   "id": "mg1-016",
+   "subtema": "1.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "En el enfoque cualitativo, la pregunta puede ajustarse mientras se recogen los datos.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "La ruta cualitativa es flexible: se afina con lo que se descubre en el campo."
+  },
+  {
+   "id": "mg1-017",
+   "subtema": "1.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué busca el enfoque cualitativo?",
+   "opciones": [
+    "Medir cuántas personas opinan algo",
+    "Probar una hipótesis con estadística",
+    "Calcular el promedio de una variable",
+    "Comprender a profundidad cómo viven y qué significan las cosas para las personas"
+   ],
+   "correcta": 3,
+   "explicacion": "El cualitativo busca comprender significados, no medir."
+  },
+  {
+   "id": "mg1-018",
+   "subtema": "1.1",
+   "tipo": "caso",
+   "pregunta": "«¿Qué porcentaje de los comensales del mercado pide refresco con su comida?» ¿Qué enfoque conviene?",
+   "opciones": [
+    "El cuantitativo, porque pide un porcentaje",
+    "El cualitativo, porque habla de comensales",
+    "El cualitativo, porque ocurre en un mercado",
+    "Ninguno, porque no es un tema de gastronomía"
+   ],
+   "correcta": 0,
+   "explicacion": "Un porcentaje se obtiene contando y midiendo."
+  },
+  {
+   "id": "mg1-019",
+   "subtema": "1.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué instrumento es más propio del enfoque cualitativo?",
+   "opciones": [
+    "El cuestionario con respuestas cerradas",
+    "La báscula para pesar el desperdicio",
+    "La entrevista a profundidad",
+    "La tabla de frecuencias"
+   ],
+   "correcta": 2,
+   "explicacion": "En la ruta cualitativa el investigador escucha y observa a profundidad."
+  },
+  {
+   "id": "mg1-020",
+   "subtema": "1.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "El enfoque cuantitativo busca generalizar los resultados de la muestra a la población.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Con una muestra adecuada, lo que encuentra se puede generalizar."
   }
  ]
 }

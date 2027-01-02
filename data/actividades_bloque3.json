@@ -1,5 +1,5 @@
 {
- "bloque": 3,
+ "bloque": "La investigación social cuantitativa y sus diez etapas",
  "nombre": "La investigación social cuantitativa y sus diez etapas",
  "reactivos": [
   {
@@ -148,6 +148,142 @@
    ],
    "correcta": 2,
    "explicacion": "La muestra depende del problema."
+  },
+  {
+   "id": "mg3-011",
+   "subtema": "1.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuántas etapas tiene el proceso cuantitativo, según Hernández Sampieri?",
+   "opciones": [
+    "Diez",
+    "Cuatro",
+    "Siete",
+    "Quince"
+   ],
+   "correcta": 0,
+   "explicacion": "La figura uno punto uno del libro muestra diez etapas."
+  },
+  {
+   "id": "mg3-012",
+   "subtema": "1.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál es la última etapa del proceso cuantitativo?",
+   "opciones": [
+    "El análisis de los datos",
+    "El reporte de resultados",
+    "La recolección de los datos",
+    "La muestra"
+   ],
+   "correcta": 1,
+   "explicacion": "La etapa diez comunica lo que se encontró."
+  },
+  {
+   "id": "mg3-013",
+   "subtema": "1.2",
+   "tipo": "caso",
+   "pregunta": "Buscas artículos en Redalyc sobre desperdicio de alimentos. ¿En qué etapa estás?",
+   "opciones": [
+    "Uno: la idea",
+    "Ocho: la recolección",
+    "Diez: el reporte",
+    "Tres: la revisión de la literatura"
+   ],
+   "correcta": 3,
+   "explicacion": "Consultar lo que ya se sabe es la etapa tres."
+  },
+  {
+   "id": "mg3-014",
+   "subtema": "1.2",
+   "tipo": "caso",
+   "pregunta": "Decides si tu estudio será experimental o no experimental. ¿En qué etapa estás?",
+   "opciones": [
+    "Cuatro: el alcance",
+    "Siete: la muestra",
+    "Seis: el diseño",
+    "Dos: el planteamiento"
+   ],
+   "correcta": 2,
+   "explicacion": "Elegir el diseño es la etapa seis."
+  },
+  {
+   "id": "mg3-015",
+   "subtema": "1.2",
+   "tipo": "verdadero_falso",
+   "pregunta": "En la ruta cuantitativa conviene brincarse etapas si se tiene poco tiempo.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Se puede regresar a afinar, pero no saltarse etapas: cada una depende de la anterior."
+  },
+  {
+   "id": "mg3-016",
+   "subtema": "1.2",
+   "tipo": "completar",
+   "pregunta": "Plantear el problema es la etapa…",
+   "opciones": [
+    "uno",
+    "cinco",
+    "nueve",
+    "dos"
+   ],
+   "correcta": 3,
+   "explicacion": "Idea, uno; planteamiento, dos."
+  },
+  {
+   "id": "mg3-017",
+   "subtema": "1.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué se hace en la etapa cuatro?",
+   "opciones": [
+    "Calcular la muestra",
+    "Definir el alcance del estudio",
+    "Escribir el reporte",
+    "Aplicar el cuestionario"
+   ],
+   "correcta": 1,
+   "explicacion": "El alcance dice hasta dónde llegará el estudio."
+  },
+  {
+   "id": "mg3-018",
+   "subtema": "1.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿En qué etapas se trabaja en la recta final del curso?",
+   "opciones": [
+    "Uno y dos: idea y planteamiento",
+    "Nueve y diez: análisis y reporte",
+    "Tres y cuatro: literatura y alcance",
+    "Cinco y seis: hipótesis y diseño"
+   ],
+   "correcta": 1,
+   "explicacion": "Al final del curso se analizan los datos y se escribe el reporte."
+  },
+  {
+   "id": "mg3-019",
+   "subtema": "1.2",
+   "tipo": "verdadero_falso",
+   "pregunta": "La hipótesis se plantea antes de elegir el diseño.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Etapa cinco, hipótesis; etapa seis, diseño."
+  },
+  {
+   "id": "mg3-020",
+   "subtema": "1.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué tiene de particular la ruta cualitativa frente a las diez etapas?",
+   "opciones": [
+    "Tiene exactamente las mismas diez etapas en el mismo orden",
+    "No tiene planteamiento del problema",
+    "Sus etapas se traslapan y se repiten: no siguen un orden rígido",
+    "Empieza por el reporte"
+   ],
+   "correcta": 2,
+   "explicacion": "La ruta cualitativa es circular y flexible."
   }
  ]
 }

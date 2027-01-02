@@ -1,6 +1,6 @@
 {
- "bloque": 8,
- "nombre": "Y si tu estudio es cualitativo: planteamiento e inmersión",
+ "bloque": "Y si tu estudio es cualitativo: planteamiento e inmersión en el campo",
+ "nombre": "Y si tu estudio es cualitativo: planteamiento e inmersión en el campo",
  "reactivos": [
   {
    "id": "mg8-001",
@@ -148,6 +148,142 @@
    ],
    "correcta": 3,
    "explicacion": "Entrar sin permiso es un error y una falta de ética."
+  },
+  {
+   "id": "mg8-011",
+   "subtema": "1.4",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es el «ambiente» en un estudio cualitativo?",
+   "opciones": [
+    "El lugar y el contexto donde ocurre lo que estudias",
+    "El clima del día",
+    "La temperatura de la cocina",
+    "El salón de clases"
+   ],
+   "correcta": 0,
+   "explicacion": "Se describe desde el planteamiento."
+  },
+  {
+   "id": "mg8-012",
+   "subtema": "1.4",
+   "tipo": "verdadero_falso",
+   "pregunta": "En la ruta cualitativa se pueden recoger y analizar los datos al mismo tiempo.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Recolección y análisis van juntos y en ciclos."
+  },
+  {
+   "id": "mg8-013",
+   "subtema": "1.4",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué verbo es propio de un objetivo cualitativo?",
+   "opciones": [
+    "Comprender",
+    "Medir",
+    "Cuantificar",
+    "Contar"
+   ],
+   "correcta": 0,
+   "explicacion": "Comprender, interpretar, describir a profundidad."
+  },
+  {
+   "id": "mg8-014",
+   "subtema": "1.4",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Para qué se pide permiso antes de entrar al campo?",
+   "opciones": [
+    "Para que paguen el estudio",
+    "Para no tener que explicarles nada",
+    "Para que contesten más rápido",
+    "Por ética y para ganar la confianza de las personas"
+   ],
+   "correcta": 3,
+   "explicacion": "Las personas deben saber para qué es el estudio."
+  },
+  {
+   "id": "mg8-015",
+   "subtema": "1.4",
+   "tipo": "verdadero_falso",
+   "pregunta": "En la ruta cualitativa no hace falta revisar la literatura.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Se revisa al inicio y a lo largo del estudio."
+  },
+  {
+   "id": "mg8-016",
+   "subtema": "1.4",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué son las notas de campo?",
+   "opciones": [
+    "Las calificaciones del curso",
+    "Las recetas del mercado",
+    "Los precios de la semana",
+    "Lo que el investigador registra de lo que ve y escucha en el lugar"
+   ],
+   "correcta": 3,
+   "explicacion": "Son el registro básico de la ruta cualitativa."
+  },
+  {
+   "id": "mg8-017",
+   "subtema": "1.4",
+   "tipo": "caso",
+   "pregunta": "En tu primera visita al mercado descubres que las cocineras solo hablan con calma después de las dos de la tarde. ¿Qué haces?",
+   "opciones": [
+    "Seguir tu horario original",
+    "Cambiar de tema",
+    "Ajustar tu plan para visitarlas a esa hora",
+    "Aplicar un cuestionario cerrado"
+   ],
+   "correcta": 2,
+   "explicacion": "La inmersión sirve para afinar el plan."
+  },
+  {
+   "id": "mg8-018",
+   "subtema": "1.4",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué hace flexible al planteamiento cualitativo?",
+   "opciones": [
+    "Que no tiene objetivos",
+    "Que se puede ajustar con lo que se descubre en el campo",
+    "Que no lleva preguntas",
+    "Que se escribe al final"
+   ],
+   "correcta": 1,
+   "explicacion": "Tiene objetivos y preguntas, pero se afinan."
+  },
+  {
+   "id": "mg8-019",
+   "subtema": "1.4",
+   "tipo": "completar",
+   "pregunta": "El estudio cualitativo no busca generalizar, sino…",
+   "opciones": [
+    "contar a todos",
+    "comprender a profundidad",
+    "probar hipótesis",
+    "calcular promedios"
+   ],
+   "correcta": 1,
+   "explicacion": "Profundidad, no generalización."
+  },
+  {
+   "id": "mg8-020",
+   "subtema": "1.4",
+   "tipo": "caso",
+   "pregunta": "¿Qué pregunta es cualitativa?",
+   "opciones": [
+    "¿Cuántas panaderías cerraron en Campeche?",
+    "¿Cómo vive un panadero de San Francisco de Campeche el cierre de la panadería familiar?",
+    "¿Cuál es el precio promedio del pan?",
+    "¿Qué porcentaje de panaderías es familiar?"
+   ],
+   "correcta": 1,
+   "explicacion": "Pregunta por una vivencia."
   }
  ]
 }

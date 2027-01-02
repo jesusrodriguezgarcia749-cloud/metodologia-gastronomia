@@ -1,5 +1,5 @@
 {
- "bloque": 7,
+ "bloque": "Etapa cuatro: el alcance de la investigación",
  "nombre": "Etapa cuatro: el alcance de la investigación",
  "reactivos": [
   {
@@ -148,6 +148,140 @@
    ],
    "correcta": 3,
    "explicacion": "Hernández Sampieri, página noventa y ocho."
+  },
+  {
+   "id": "mg7-011",
+   "subtema": "1.3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuántos alcances propone Hernández Sampieri?",
+   "opciones": [
+    "Cuatro",
+    "Dos",
+    "Tres",
+    "Diez"
+   ],
+   "correcta": 0,
+   "explicacion": "Exploratorio, descriptivo, correlacional y explicativo."
+  },
+  {
+   "id": "mg7-012",
+   "subtema": "1.3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué busca un estudio explicativo?",
+   "opciones": [
+    "Solo describir",
+    "Solo explorar",
+    "Encontrar las causas de un fenómeno",
+    "Solo contar"
+   ],
+   "correcta": 2,
+   "explicacion": "Responde por qué ocurre algo."
+  },
+  {
+   "id": "mg7-013",
+   "subtema": "1.3.3",
+   "tipo": "verdadero_falso",
+   "pregunta": "El estudio descriptivo especifica características y las mide.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Describe cómo es algo: cuánto, cuántos, qué porcentaje."
+  },
+  {
+   "id": "mg7-014",
+   "subtema": "1.3.3",
+   "tipo": "completar",
+   "pregunta": "El verbo «relacionar» en un objetivo anuncia un estudio…",
+   "opciones": [
+    "descriptivo",
+    "exploratorio",
+    "cualitativo",
+    "correlacional"
+   ],
+   "correcta": 3,
+   "explicacion": "Relacionar variables es correlacional."
+  },
+  {
+   "id": "mg7-015",
+   "subtema": "1.3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué significa que dos variables estén correlacionadas?",
+   "opciones": [
+    "Que una causa la otra",
+    "Que son iguales",
+    "Que no tienen relación",
+    "Que cuando una cambia, la otra tiende a cambiar también"
+   ],
+   "correcta": 3,
+   "explicacion": "Se mueven juntas, pero eso no prueba causa."
+  },
+  {
+   "id": "mg7-016",
+   "subtema": "1.3.3",
+   "tipo": "verdadero_falso",
+   "pregunta": "El alcance que eliges depende de lo que ya se sabe del tema.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Si casi no se sabe, se explora; si hay estudios, se puede describir, relacionar o explicar."
+  },
+  {
+   "id": "mg7-017",
+   "subtema": "1.3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué alcance tiene «¿cuántas cocinas económicas hay en el centro?»?",
+   "opciones": [
+    "Explicativo",
+    "Correlacional",
+    "Exploratorio",
+    "Descriptivo"
+   ],
+   "correcta": 3,
+   "explicacion": "Cuenta y describe."
+  },
+  {
+   "id": "mg7-018",
+   "subtema": "1.3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué alcance conviene si nunca se ha estudiado tu tema?",
+   "opciones": [
+    "Exploratorio",
+    "Explicativo",
+    "Correlacional",
+    "Ninguno"
+   ],
+   "correcta": 0,
+   "explicacion": "Primero se explora lo desconocido."
+  },
+  {
+   "id": "mg7-019",
+   "subtema": "1.3.3",
+   "tipo": "verdadero_falso",
+   "pregunta": "Un estudio explicativo necesita más control y tiempo que uno descriptivo.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Probar causas exige controlar condiciones."
+  },
+  {
+   "id": "mg7-020",
+   "subtema": "1.3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué verbo es propio de un objetivo descriptivo?",
+   "opciones": [
+    "Explicar",
+    "Relacionar",
+    "Demostrar",
+    "Describir"
+   ],
+   "correcta": 3,
+   "explicacion": "Describir, identificar, determinar cuánto."
   }
  ]
 }

@@ -1,9 +1,2410 @@
 {
-  "parcial": "final",
-  "titulo": "Examen Final",
-  "config": {
-    "preguntasPorExamen": 30,
-    "minutos": 60
+ "parcial": "final",
+ "titulo": "Examen Final",
+ "config": {
+  "preguntasPorExamen": 40,
+  "minutos": 60,
+  "seleccion": "por_subtema",
+  "cuotas": {
+   "1": 10,
+   "2": 10,
+   "3": 20
   },
-  "reactivos": []
+  "maxPorTipo": {
+   "verdadero_falso": 6
+  },
+  "reparto": "20 preguntas del Tema 3, lo que todavía no se evaluaba, y 10 de cada uno de los Temas 1 y 2"
+ },
+ "reactivos": [
+  {
+   "id": "fin-001",
+   "tipo": "caso",
+   "pregunta": "La dueña de una fonda cree que las ventas bajaron «por el precio»; su cocinero, que «por el sazón». ¿Qué haría un gastrónomo que investiga?",
+   "opciones": [
+    "Bajar el precio y cambiar la receta a la vez para atender las dos opiniones",
+    "Preguntar a los clientes más antiguos qué platillo prefieren y repetirlo",
+    "Revisar los precios de la competencia y ajustar los propios",
+    "Convertir las dos opiniones en una pregunta y responderla con datos de los clientes"
+   ],
+   "correcta": 3,
+   "explicacion": "Investigar es pasar de la corazonada a una pregunta que se responde con datos; cambiar todo junto impide saber qué funcionó.",
+   "subtema": "1.0",
+   "gemela": "mg1-001"
+  },
+  {
+   "id": "fin-002",
+   "tipo": "opcion_multiple",
+   "pregunta": "Según Hernández Sampieri, ¿qué hace «empírica» a una investigación?",
+   "opciones": [
+    "Que sigue un orden y un procedimiento definido",
+    "Que se evalúa y se mejora de manera constante",
+    "Que se basa en datos recogidos de la realidad",
+    "Que parte de la experiencia personal del investigador"
+   ],
+   "correcta": 2,
+   "explicacion": "Sistemática es el orden; crítica, la evaluación constante; empírica, los datos de la realidad.",
+   "subtema": "1.1",
+   "gemela": "mg1-002"
+  },
+  {
+   "id": "fin-003",
+   "tipo": "caso",
+   "pregunta": "Un chef prueba dos marcas de harina en el mismo pan, con la misma receta y el mismo horno, y registra cuál sube más. ¿Por qué esto sí es investigar?",
+   "opciones": [
+    "Porque usa ingredientes de calidad y una receta ya probada en su cocina",
+    "Porque hay una pregunta, un procedimiento ordenado y datos que él mismo recogió",
+    "Porque el resultado le servirá para vender más pan en su negocio",
+    "Porque lo hace un profesional con experiencia en la panadería"
+   ],
+   "correcta": 1,
+   "explicacion": "Lo que define la investigación es el proceso sistemático, crítico y empírico, no la experiencia ni el uso del resultado.",
+   "subtema": "1.1",
+   "gemela": "mg1-003"
+  },
+  {
+   "id": "fin-004",
+   "tipo": "caso",
+   "pregunta": "Para su tarea, Ana copia tres definiciones de «cocina tradicional» de distintas páginas y las junta. ¿Por qué no está investigando?",
+   "opciones": [
+    "Porque no plantea un problema ni recoge datos propios: solo reúne lo que otros escribieron",
+    "Porque usó páginas de internet y no libros impresos que estén en una biblioteca",
+    "Porque las definiciones tendrían que ser de un solo autor reconocido del tema",
+    "Porque la cocina tradicional es un tema cultural que no se estudia con método"
+   ],
+   "correcta": 0,
+   "explicacion": "Consultar fuentes es parte de la investigación, pero por sí solo no es investigar: falta el problema y los datos.",
+   "subtema": "1.1",
+   "gemela": "mg1-004"
+  },
+  {
+   "id": "fin-005",
+   "tipo": "opcion_multiple",
+   "pregunta": "Una investigación «crítica», en el sentido de Hernández Sampieri, es la que…",
+   "opciones": [
+    "sigue un orden y un procedimiento definido desde el inicio",
+    "se evalúa y se revisa constantemente a lo largo del proceso",
+    "se basa en datos recogidos directamente de la realidad",
+    "cuestiona a los autores anteriores para demostrar que se equivocaron"
+   ],
+   "correcta": 1,
+   "explicacion": "Crítica significa que el proceso se evalúa y se mejora continuamente; no que se busque desmentir a otros.",
+   "subtema": "1.1",
+   "gemela": "mg1-005"
+  },
+  {
+   "id": "fin-006",
+   "tipo": "caso",
+   "pregunta": "Quieres saber cuántos minutos espera en promedio un cliente en cinco marisquerías del malecón. ¿Qué tipo de datos recogerás?",
+   "opciones": [
+    "Datos numéricos que se miden y se analizan con estadística",
+    "Relatos de los clientes sobre su experiencia que se interpretan a profundidad",
+    "Fotografías de las mesas que se describen con detalle",
+    "Opiniones de los meseros sobre la rapidez de la cocina"
+   ],
+   "correcta": 0,
+   "explicacion": "Un promedio de minutos es un dato numérico: es la ruta cuantitativa.",
+   "subtema": "1.1",
+   "gemela": "mg1-006"
+  },
+  {
+   "id": "fin-007",
+   "tipo": "caso",
+   "pregunta": "«¿Cómo viven los pescadores de Champotón el cambio en la forma de vender su producto?» ¿Qué enfoque conviene?",
+   "opciones": [
+    "El cuantitativo, porque se puede contar cuántos pescadores venden",
+    "El cuantitativo, porque el cambio se mide en pesos y en kilos",
+    "El cualitativo, porque busca comprender cómo lo viven",
+    "El mixto, porque toda pregunta sobre personas necesita números"
+   ],
+   "correcta": 2,
+   "explicacion": "La pregunta habla de vivencias y significados: se responde escuchando, no midiendo.",
+   "subtema": "1.1",
+   "gemela": "mg1-007"
+  },
+  {
+   "id": "fin-008",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué rasgo describe al enfoque cualitativo?",
+   "opciones": [
+    "Es secuencial y deductivo: parte de una teoría para probar hipótesis",
+    "Integra números y palabras en una sola conclusión final",
+    "Mide variables y generaliza a toda la población estudiada",
+    "Es flexible e inductivo: parte de lo que observa para construir una explicación"
+   ],
+   "correcta": 3,
+   "explicacion": "El cualitativo va de lo particular a lo general (inductivo) y se ajusta sobre la marcha.",
+   "subtema": "1.1",
+   "gemela": "mg1-008"
+  },
+  {
+   "id": "fin-009",
+   "tipo": "caso",
+   "pregunta": "Entrevistaste a siete cocineras de un mercado sobre cómo aprendieron a cocinar. ¿Qué puedes concluir?",
+   "opciones": [
+    "Qué porcentaje de todas las cocineras de los mercados de Campeche aprendió en casa",
+    "Cómo lo vivieron ellas, a profundidad, sin afirmar que así les pasa a todas las cocineras",
+    "Cómo aprendieron todas las cocineras de los mercados del estado, sin excepción",
+    "Cuál es la forma correcta en que debería aprenderse la cocina tradicional hoy"
+   ],
+   "correcta": 1,
+   "explicacion": "El cualitativo comprende a profundidad casos concretos; no busca generalizar estadísticamente.",
+   "subtema": "1.1",
+   "gemela": "mg1-009"
+  },
+  {
+   "id": "fin-010",
+   "tipo": "caso",
+   "pregunta": "Dos compañeros discuten: uno dice que el cuantitativo es «más científico» y el otro que el cualitativo es «más humano». ¿Qué responderías?",
+   "opciones": [
+    "Que el cuantitativo es más científico porque usa estadística",
+    "Que el cualitativo es más válido porque escucha a las personas",
+    "Que ninguno es mejor: se elige el que responde la pregunta del estudio",
+    "Que siempre hay que usar los dos para que el estudio sea serio"
+   ],
+   "correcta": 2,
+   "explicacion": "El enfoque se elige por la pregunta, no por prestigio.",
+   "subtema": "1.1",
+   "gemela": "mg1-010"
+  },
+  {
+   "id": "fin-011",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿En cuál de estas tareas de un gastrónomo hay investigación?",
+   "opciones": [
+    "Preparar el menú de la semana con las recetas que mejor domina el cocinero",
+    "Cambiar de proveedor de pescado porque otro ofrece un mejor precio",
+    "Organizar la bodega por fechas de caducidad de los productos",
+    "Registrar durante un mes qué platillos regresan a la cocina y por qué, para ajustar el menú"
+   ],
+   "correcta": 3,
+   "explicacion": "Hay una pregunta, un registro ordenado de datos y una decisión basada en ellos.",
+   "subtema": "1.0",
+   "gemela": "mg1-011"
+  },
+  {
+   "id": "fin-012",
+   "tipo": "caso",
+   "pregunta": "Una panadería iba a dejar de hacer pan integral porque «no se vende». Al revisar el registro, vio que se acaba temprano los sábados. ¿Qué muestra el caso?",
+   "opciones": [
+    "Que los datos pueden cambiar una decisión que parecía obvia",
+    "Que la corazonada era correcta, porque entre semana casi no se vende",
+    "Que los registros de venta confunden más de lo que ayudan",
+    "Que conviene hacer pan integral solo los sábados sin revisar nada más"
+   ],
+   "correcta": 0,
+   "explicacion": "El dato reveló algo que la corazonada no veía y evitó una mala decisión.",
+   "subtema": "1.0",
+   "gemela": "mg1-012"
+  },
+  {
+   "id": "fin-013",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es un protocolo de investigación?",
+   "opciones": [
+    "El plan ordenado de un estudio: qué se investiga, por qué, cómo y con quiénes",
+    "El reporte final con los resultados y las conclusiones del estudio",
+    "El cuestionario que se aplica a las personas de la muestra",
+    "La lista de referencias que se consultaron para el marco teórico"
+   ],
+   "correcta": 0,
+   "explicacion": "El protocolo es el plan; el reporte llega al final, cuando ya hay resultados.",
+   "subtema": "1.0",
+   "gemela": "mg1-013"
+  },
+  {
+   "id": "fin-014",
+   "tipo": "caso",
+   "pregunta": "El chef asegura que «a los turistas no les gusta el picante». ¿Qué es esa frase desde la investigación?",
+   "opciones": [
+    "Una conclusión válida, porque la dice alguien con años de experiencia",
+    "Una corazonada que podría convertirse en pregunta y comprobarse con datos",
+    "Una hipótesis ya demostrada, porque muchos chefs piensan lo mismo",
+    "Un dato empírico, porque el chef lo ha visto en su restaurante"
+   ],
+   "correcta": 1,
+   "explicacion": "La experiencia inspira preguntas, pero una afirmación no comprobada sigue siendo una corazonada.",
+   "subtema": "1.0",
+   "gemela": "mg1-014"
+  },
+  {
+   "id": "fin-015",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué significa que el enfoque cuantitativo sea «deductivo»?",
+   "opciones": [
+    "Que parte de los datos observados y después construye una teoría",
+    "Que deduce los resultados antes de recoger los datos",
+    "Que parte de una teoría o idea general y la pone a prueba con datos",
+    "Que se ajusta durante el estudio según lo que va encontrando"
+   ],
+   "correcta": 2,
+   "explicacion": "Deductivo va de lo general a lo particular; inductivo, al revés, es lo propio del cualitativo.",
+   "subtema": "1.1",
+   "gemela": "mg1-015"
+  },
+  {
+   "id": "fin-016",
+   "tipo": "caso",
+   "pregunta": "A mitad de sus entrevistas, una estudiante descubre que las cocineras hablan más de la familia que de las recetas, y ajusta su pregunta. ¿Es correcto?",
+   "opciones": [
+    "No: la pregunta debe quedar fija antes de empezar y no moverse nunca",
+    "No: cambiar la pregunta invalida todas las entrevistas que ya hizo",
+    "Sí, pero solo si vuelve a entrevistar a todas desde el principio",
+    "Sí: en la ruta cualitativa la pregunta se afina con lo que aparece en el campo"
+   ],
+   "correcta": 3,
+   "explicacion": "La flexibilidad es un rasgo del enfoque cualitativo, no un error.",
+   "subtema": "1.1",
+   "gemela": "mg1-016"
+  },
+  {
+   "id": "fin-017",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál es el propósito principal del enfoque cuantitativo?",
+   "opciones": [
+    "Medir variables y probar hipótesis para generalizar los resultados",
+    "Comprender a profundidad la experiencia de unas cuantas personas",
+    "Describir con palabras cómo se vive un fenómeno en su ambiente",
+    "Construir una teoría a partir de lo que se observa en el campo"
+   ],
+   "correcta": 0,
+   "explicacion": "Medir, probar y generalizar es lo propio del cuantitativo.",
+   "subtema": "1.1",
+   "gemela": "mg1-017"
+  },
+  {
+   "id": "fin-018",
+   "tipo": "caso",
+   "pregunta": "«¿Cuál es el gasto promedio por persona en las cocinas económicas del centro?» ¿Qué tipo de análisis necesitas?",
+   "opciones": [
+    "Interpretativo, porque hay que entender por qué gastan así",
+    "Estadístico, porque la pregunta pide un promedio",
+    "Narrativo, porque cada cliente tiene una historia distinta",
+    "Ninguno, porque basta con preguntar al dueño"
+   ],
+   "correcta": 1,
+   "explicacion": "Un promedio se calcula con estadística: es la ruta cuantitativa.",
+   "subtema": "1.1",
+   "gemela": "mg1-018"
+  },
+  {
+   "id": "fin-019",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿En qué enfoque el propio investigador es el principal instrumento de recolección?",
+   "opciones": [
+    "En el cuantitativo, porque aplica personalmente el cuestionario",
+    "En el mixto, porque tiene que usar dos instrumentos al mismo tiempo",
+    "En el cualitativo, porque observa, escucha y registra él mismo",
+    "En ninguno, porque siempre se usan instrumentos ya validados"
+   ],
+   "correcta": 2,
+   "explicacion": "En la ruta cualitativa los datos pasan por la mirada y la escucha del investigador.",
+   "subtema": "1.1",
+   "gemela": "mg1-019"
+  },
+  {
+   "id": "fin-020",
+   "tipo": "verdadero_falso",
+   "pregunta": "El enfoque cualitativo busca que sus resultados se generalicen a toda la población, como el cuantitativo.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "El cualitativo busca profundidad y comprensión, no generalización estadística.",
+   "subtema": "1.1",
+   "gemela": "mg1-020"
+  },
+  {
+   "id": "fin-021",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué distingue a un verdadero estudio mixto?",
+   "opciones": [
+    "Que aplica una encuesta y unas entrevistas y presenta cada parte por separado",
+    "Que divide el grupo en dos equipos que investigan temas distintos",
+    "Que usa dos cuestionarios cerrados con públicos distintos",
+    "Que integra los datos numéricos y los de palabras en conclusiones conjuntas"
+   ],
+   "correcta": 3,
+   "explicacion": "Lo que hace mixto a un estudio es la integración, no solo tener dos tipos de datos.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-001"
+  },
+  {
+   "id": "fin-022",
+   "tipo": "caso",
+   "pregunta": "Un equipo aplica una encuesta y hace cuatro entrevistas, pero escribe los resultados en capítulos separados sin relacionarlos. ¿Su estudio es mixto?",
+   "opciones": [
+    "Sí, porque tiene datos numéricos y datos de palabras",
+    "Sí, porque usó dos instrumentos diferentes en el mismo estudio",
+    "No, porque un estudio mixto no puede usar encuestas",
+    "Todavía no: le falta integrar las dos partes en conclusiones conjuntas"
+   ],
+   "correcta": 3,
+   "explicacion": "Sin integración solo hay dos estudios puestos uno junto al otro.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-002"
+  },
+  {
+   "id": "fin-023",
+   "tipo": "caso",
+   "pregunta": "Una encuesta muestra que el sesenta por ciento de los huéspedes no desayuna en el hotel. Después entrevistas a diez para saber por qué. ¿Qué diseño es?",
+   "opciones": [
+    "Explicativo secuencial",
+    "Exploratorio secuencial",
+    "Triangulación concurrente",
+    "Preexperimental"
+   ],
+   "correcta": 0,
+   "explicacion": "Primero números y después palabras para explicarlos: explicativo secuencial.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-003"
+  },
+  {
+   "id": "fin-024",
+   "tipo": "caso",
+   "pregunta": "Primero conversas con seis cocineras para saber qué valoran de sus utensilios y, con eso, armas una encuesta para doscientas. ¿Qué diseño es?",
+   "opciones": [
+    "Explicativo secuencial",
+    "Triangulación concurrente",
+    "Exploratorio secuencial",
+    "Cuasiexperimental"
+   ],
+   "correcta": 2,
+   "explicacion": "Primero palabras para explorar y después números para medir: exploratorio secuencial.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-004"
+  },
+  {
+   "id": "fin-025",
+   "tipo": "caso",
+   "pregunta": "Durante la misma semana pesas el desperdicio de una cocina y entrevistas al personal; al final comparas los dos resultados. ¿Qué diseño es?",
+   "opciones": [
+    "Explicativo secuencial",
+    "Triangulación concurrente",
+    "Exploratorio secuencial",
+    "Experimental puro"
+   ],
+   "correcta": 1,
+   "explicacion": "Los dos tipos de datos al mismo tiempo y comparados al final: triangulación concurrente.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-005"
+  },
+  {
+   "id": "fin-026",
+   "tipo": "opcion_multiple",
+   "pregunta": "En el diseño explicativo secuencial, ¿en qué orden se recogen los datos?",
+   "opciones": [
+    "Primero los de palabras y después los numéricos, para medir lo explorado",
+    "Los dos al mismo tiempo, para compararlos al final",
+    "Solo datos numéricos, en dos momentos distintos",
+    "Primero los numéricos y después los de palabras, para explicar los números"
+   ],
+   "correcta": 3,
+   "explicacion": "Explicativo: los números van primero y las palabras los explican.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-006"
+  },
+  {
+   "id": "fin-027",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Por qué un estudio mixto puede dar una visión más completa?",
+   "opciones": [
+    "Porque siempre usa una muestra más grande que los otros enfoques",
+    "Porque evita tener que revisar la literatura del tema",
+    "Porque los números muestran cuánto y las palabras ayudan a entender por qué",
+    "Porque sus resultados se obtienen más rápido que en los otros dos"
+   ],
+   "correcta": 2,
+   "explicacion": "Cada enfoque compensa las debilidades del otro.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-007"
+  },
+  {
+   "id": "fin-028",
+   "tipo": "caso",
+   "pregunta": "Un estudiante quiere hacer un estudio mixto, pero solo tiene un cuatrimestre y nunca ha hecho entrevistas ni estadística. ¿Qué reto enfrenta?",
+   "opciones": [
+    "El mixto no permite trabajar con muestras pequeñas",
+    "El mixto exige más tiempo y dominar los dos enfoques",
+    "El mixto prohíbe usar cuestionarios cerrados",
+    "El mixto solo se puede hacer en equipo"
+   ],
+   "correcta": 1,
+   "explicacion": "Integrar dos rutas pide más tiempo, recursos y preparación.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-008"
+  },
+  {
+   "id": "fin-029",
+   "tipo": "caso",
+   "pregunta": "Tu pregunta es «¿cuál es el gasto promedio por mesa en enero?», pero eliges un estudio mixto porque «se ve más completo». ¿Qué error hay?",
+   "opciones": [
+    "Elegir el enfoque por cómo suena y no por lo que pide la pregunta",
+    "Ninguno: el mixto siempre es la opción más completa",
+    "Que un gasto promedio solo se obtiene con entrevistas",
+    "Que la pregunta debería ser cualitativa para ser válida"
+   ],
+   "correcta": 0,
+   "explicacion": "La pregunta pide solo un promedio: con el cuantitativo basta.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-009"
+  },
+  {
+   "id": "fin-030",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estas preguntas necesita realmente un enfoque mixto?",
+   "opciones": [
+    "¿Cuántos huéspedes no usan el restaurante del hotel y qué razones dan para no hacerlo?",
+    "¿Cuántos huéspedes desayunan en el hotel y cuánto gastan en promedio por visita?",
+    "¿Qué significa para el cocinero del hotel preparar el desayuno regional?",
+    "¿Cuál es el platillo más pedido en el restaurante del hotel en febrero?"
+   ],
+   "correcta": 0,
+   "explicacion": "Pide un conteo (cuántos) y una comprensión (qué razones): las dos rutas.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-010"
+  },
+  {
+   "id": "fin-031",
+   "tipo": "verdadero_falso",
+   "pregunta": "Un estudio mixto puede recoger los datos numéricos y los de palabras al mismo tiempo o uno después del otro.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Hay diseños concurrentes (al mismo tiempo) y secuenciales (uno después del otro).",
+   "subtema": "1.1.1",
+   "gemela": "mg2-011"
+  },
+  {
+   "id": "fin-032",
+   "tipo": "caso",
+   "pregunta": "Tu encuesta dice que los clientes califican con siete el servicio, y las entrevistas muestran que se quejan del tiempo de espera. ¿Cómo integras?",
+   "opciones": [
+    "Presentando la encuesta en un capítulo y las entrevistas en otro capítulo distinto",
+    "Quedándote solo con la encuesta, porque tiene más personas y por eso pesa más",
+    "Explicando la calificación con lo que dijeron: el siete se debe sobre todo a la espera",
+    "Quedándote solo con las entrevistas, porque dan más detalle que los números"
+   ],
+   "correcta": 2,
+   "explicacion": "Integrar es usar cada resultado para entender el otro.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-012"
+  },
+  {
+   "id": "fin-033",
+   "tipo": "caso",
+   "pregunta": "Observas durante un mes cómo se organizan en la cocina de un hotel y, al mismo tiempo, mides los minutos de cada pedido. Al final relacionas ambas cosas. ¿Qué diseño es?",
+   "opciones": [
+    "Explicativo secuencial",
+    "Exploratorio secuencial",
+    "Preexperimento",
+    "Triangulación concurrente"
+   ],
+   "correcta": 3,
+   "explicacion": "Los dos tipos de datos se recogen a la vez y se comparan.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-013"
+  },
+  {
+   "id": "fin-034",
+   "tipo": "caso",
+   "pregunta": "Nadie ha estudiado qué valoran los clientes de los food trucks de Campeche. Quieres llegar a medirlo en muchos clientes. ¿Qué diseño conviene?",
+   "opciones": [
+    "Explicativo secuencial: primero un cuestionario y después entrevistas",
+    "Exploratorio secuencial: primero entrevistas y, con eso, un cuestionario",
+    "Triangulación concurrente: entrevistas y cuestionario a la vez",
+    "Cuantitativo puro: un cuestionario tomado de otro estudio"
+   ],
+   "correcta": 1,
+   "explicacion": "Si no sabes qué medir, primero exploras con palabras.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-014"
+  },
+  {
+   "id": "fin-035",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuándo NO conviene elegir el enfoque mixto?",
+   "opciones": [
+    "Cuando la pregunta pide medir y también comprender",
+    "Cuando la pregunta se responde completa con una sola ruta",
+    "Cuando hay números que necesitan explicarse con palabras",
+    "Cuando el tema es nuevo y hay que explorar antes de medir"
+   ],
+   "correcta": 1,
+   "explicacion": "Si una sola ruta responde la pregunta, el mixto solo agrega trabajo.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-015"
+  },
+  {
+   "id": "fin-036",
+   "tipo": "caso",
+   "pregunta": "Tu equipo quiere un estudio mixto con trescientas encuestas y veinte entrevistas en tres semanas. ¿Qué le recomendarías?",
+   "opciones": [
+    "Reducir el alcance o elegir una sola ruta, porque el tiempo no alcanza para ambas",
+    "Mantenerlo tal cual, porque entre más datos se recojan, mejor será el estudio",
+    "Quitar la integración de los resultados para ahorrar tiempo al final del estudio",
+    "Hacer todas las entrevistas por mensaje de texto para terminar más rápido"
+   ],
+   "correcta": 0,
+   "explicacion": "La viabilidad también cuenta al elegir el enfoque.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-016"
+  },
+  {
+   "id": "fin-037",
+   "tipo": "completar",
+   "pregunta": "En el diseño exploratorio secuencial, los datos de palabras sirven para…",
+   "opciones": [
+    "explicar por qué salieron así los porcentajes",
+    "comprobar que la encuesta estaba bien aplicada",
+    "reemplazar el análisis estadístico del estudio",
+    "saber qué medir y construir el instrumento cuantitativo"
+   ],
+   "correcta": 3,
+   "explicacion": "Explorar primero permite medir después lo que de verdad importa.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-017"
+  },
+  {
+   "id": "fin-038",
+   "tipo": "caso",
+   "pregunta": "¿Cuál de estos objetivos corresponde a un estudio mixto?",
+   "opciones": [
+    "Medir la satisfacción de los comensales de tres restaurantes con una escala del uno al diez",
+    "Comprender cómo viven los meseros la atención de los turistas extranjeros",
+    "Medir la satisfacción de los comensales y comprender, con entrevistas, qué la explica",
+    "Comparar el gasto promedio de los comensales entre semana y en fin de semana"
+   ],
+   "correcta": 2,
+   "explicacion": "El objetivo mixto une una medición y una comprensión.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-018"
+  },
+  {
+   "id": "fin-039",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué parte del estudio mixto se descuida más a menudo?",
+   "opciones": [
+    "La aplicación de la encuesta a la muestra",
+    "La transcripción completa de las entrevistas",
+    "La integración de los resultados de ambas partes",
+    "La elección del tema y del lugar del estudio"
+   ],
+   "correcta": 2,
+   "explicacion": "Muchos estudios presentan las dos partes por separado y nunca las integran.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-019"
+  },
+  {
+   "id": "fin-040",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué debilidad del cuantitativo ayuda a cubrir la parte cualitativa de un estudio mixto?",
+   "opciones": [
+    "Que los números no permiten comparar grupos distintos",
+    "Que los números dicen cuánto pasa algo, pero no por qué pasa",
+    "Que la estadística no sirve con muestras grandes",
+    "Que los cuestionarios no se pueden aplicar a muchas personas"
+   ],
+   "correcta": 1,
+   "explicacion": "Las palabras aportan el porqué que la estadística no da.",
+   "subtema": "1.1.1",
+   "gemela": "mg2-020"
+  },
+  {
+   "id": "fin-041",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Por qué un estudio sobre el gasto de los turistas en comida es una investigación «social»?",
+   "opciones": [
+    "Porque estudia lo que hacen y piensan las personas",
+    "Porque se aplica en lugares públicos como el malecón",
+    "Porque sus resultados se comparten con toda la sociedad",
+    "Porque se hace en equipo con otros estudiantes"
+   ],
+   "correcta": 0,
+   "explicacion": "Es social porque su objeto son personas y grupos.",
+   "subtema": "1.2",
+   "gemela": "mg3-001"
+  },
+  {
+   "id": "fin-042",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál es el orden correcto de estas etapas del proceso cuantitativo?",
+   "opciones": [
+    "Idea, literatura, planteamiento, alcance",
+    "Planteamiento, idea, alcance, literatura",
+    "Idea, alcance, planteamiento, literatura",
+    "Idea, planteamiento, literatura, alcance"
+   ],
+   "correcta": 3,
+   "explicacion": "Son las etapas uno a cuatro, en ese orden.",
+   "subtema": "1.2",
+   "gemela": "mg3-002"
+  },
+  {
+   "id": "fin-043",
+   "tipo": "caso",
+   "pregunta": "Decides que vas a encuestar a ciento veinte clientes de tres cafeterías, elegidos al azar. ¿En qué etapa estás?",
+   "opciones": [
+    "Seis: el diseño",
+    "Siete: la muestra",
+    "Ocho: la recolección de los datos",
+    "Cinco: la hipótesis"
+   ],
+   "correcta": 1,
+   "explicacion": "Decidir a quiénes y a cuántos es la etapa de la muestra.",
+   "subtema": "1.2",
+   "gemela": "mg3-003"
+  },
+  {
+   "id": "fin-044",
+   "tipo": "caso",
+   "pregunta": "Ya tienes los cuestionarios contestados y los capturas en una hoja de cálculo para sacar porcentajes. ¿En qué etapa estás?",
+   "opciones": [
+    "Nueve: el análisis de los datos",
+    "Ocho: la recolección de los datos",
+    "Diez: el reporte de resultados",
+    "Siete: la muestra"
+   ],
+   "correcta": 0,
+   "explicacion": "Capturar y obtener porcentajes ya es análisis.",
+   "subtema": "1.2",
+   "gemela": "mg3-004"
+  },
+  {
+   "id": "fin-045",
+   "tipo": "caso",
+   "pregunta": "Al revisar la literatura, te das cuenta de que tu objetivo era demasiado amplio y lo corriges. ¿Es válido en la ruta cuantitativa?",
+   "opciones": [
+    "No: cada etapa queda cerrada al terminarla y ya no se puede volver a tocar",
+    "No: hay que empezar el protocolo otra vez desde la idea, para no mezclar etapas",
+    "Sí: se puede regresar a afinar una etapa anterior, aunque no brincarse etapas",
+    "Sí, y también puedes saltarte las etapas que tu estudio no necesite"
+   ],
+   "correcta": 2,
+   "explicacion": "La ruta es secuencial, pero permite regresar a afinar.",
+   "subtema": "1.2",
+   "gemela": "mg3-005"
+  },
+  {
+   "id": "fin-046",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué etapas corresponden al segundo parcial?",
+   "opciones": [
+    "De la uno a la cuatro: idea, planteamiento, literatura y alcance",
+    "La nueve y la diez: análisis y reporte",
+    "De la tres a la seis: literatura, alcance, hipótesis y diseño",
+    "De la cinco a la ocho: hipótesis, diseño, muestra y recolección"
+   ],
+   "correcta": 3,
+   "explicacion": "El primer parcial cubre de la uno a la cuatro; el segundo, de la cinco a la ocho.",
+   "subtema": "1.2",
+   "gemela": "mg3-006"
+  },
+  {
+   "id": "fin-047",
+   "tipo": "caso",
+   "pregunta": "Escribes: «Los clientes que esperan más de veinte minutos califican peor el servicio». ¿Qué estás formulando?",
+   "opciones": [
+    "Un objetivo, etapa dos",
+    "Un alcance, etapa cuatro",
+    "Una conclusión, etapa diez",
+    "Una hipótesis, etapa cinco"
+   ],
+   "correcta": 3,
+   "explicacion": "Es una afirmación tentativa sobre la relación entre dos variables.",
+   "subtema": "1.2",
+   "gemela": "mg3-007"
+  },
+  {
+   "id": "fin-048",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué etapa va inmediatamente antes de la hipótesis?",
+   "opciones": [
+    "La revisión de la literatura",
+    "El diseño",
+    "El alcance",
+    "La muestra"
+   ],
+   "correcta": 2,
+   "explicacion": "Etapa cuatro, alcance; etapa cinco, hipótesis.",
+   "subtema": "1.2",
+   "gemela": "mg3-008"
+  },
+  {
+   "id": "fin-049",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cómo está organizado «Mi protocolo» en la plataforma?",
+   "opciones": [
+    "Paso por paso, siguiendo las etapas del proceso de investigación",
+    "Por temas del compendio, en el orden que elija cada alumno",
+    "Por semanas del calendario, sin relación con las etapas",
+    "En un solo cuadro donde se escribe todo al final"
+   ],
+   "correcta": 0,
+   "explicacion": "Cada paso de «Mi protocolo» corresponde a una etapa.",
+   "subtema": "1.2",
+   "gemela": "mg3-009"
+  },
+  {
+   "id": "fin-050",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Por qué el diseño del estudio va después del planteamiento y de la hipótesis?",
+   "opciones": [
+    "Porque el diseño es la parte más sencilla del protocolo y por eso se deja al final",
+    "Porque hasta saber qué preguntas y qué relación vas a probar no puedes elegir cómo estudiarla",
+    "Porque primero hay que aplicar el cuestionario y, con los datos, elegir el diseño",
+    "Porque así lo marca el reglamento de titulación de la escuela para todas las carreras"
+   ],
+   "correcta": 1,
+   "explicacion": "Cada etapa depende de las decisiones anteriores.",
+   "subtema": "1.2",
+   "gemela": "mg3-010"
+  },
+  {
+   "id": "fin-051",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál es la primera etapa del proceso cuantitativo?",
+   "opciones": [
+    "El planteamiento del problema",
+    "La revisión de la literatura",
+    "La elección del diseño",
+    "La idea"
+   ],
+   "correcta": 3,
+   "explicacion": "Todo empieza con una idea, que después se convierte en planteamiento.",
+   "subtema": "1.2",
+   "gemela": "mg3-011"
+  },
+  {
+   "id": "fin-052",
+   "tipo": "caso",
+   "pregunta": "Escribes el documento final con tus tablas, tus gráficas y tus conclusiones para entregarlo. ¿En qué etapa estás?",
+   "opciones": [
+    "Nueve: el análisis de los datos",
+    "Diez: el reporte de resultados",
+    "Ocho: la recolección de los datos",
+    "Dos: el planteamiento del problema"
+   ],
+   "correcta": 1,
+   "explicacion": "Comunicar los resultados es la etapa diez.",
+   "subtema": "1.2",
+   "gemela": "mg3-012"
+  },
+  {
+   "id": "fin-053",
+   "tipo": "caso",
+   "pregunta": "Lees tres tesis sobre cafeterías para saber qué se ha estudiado y qué falta. ¿En qué etapa estás?",
+   "opciones": [
+    "Uno: la idea",
+    "Dos: el planteamiento del problema",
+    "Tres: la revisión de la literatura",
+    "Cuatro: el alcance"
+   ],
+   "correcta": 2,
+   "explicacion": "Revisar lo que ya se investigó es la etapa tres.",
+   "subtema": "1.2",
+   "gemela": "mg3-013"
+  },
+  {
+   "id": "fin-054",
+   "tipo": "caso",
+   "pregunta": "Decides que medirás una sola vez, sin cambiar nada, la satisfacción de los clientes. ¿Qué etapa estás resolviendo?",
+   "opciones": [
+    "Seis: el diseño, no experimental y transversal",
+    "Siete: la muestra, porque defines a los clientes",
+    "Cuatro: el alcance, porque defines que será descriptivo",
+    "Ocho: la recolección, porque defines cuándo aplicar"
+   ],
+   "correcta": 0,
+   "explicacion": "Decidir si manipulas o no y cuántas veces mides es el diseño.",
+   "subtema": "1.2",
+   "gemela": "mg3-014"
+  },
+  {
+   "id": "fin-055",
+   "tipo": "verdadero_falso",
+   "pregunta": "En la ruta cuantitativa, cada etapa depende de lo que se decidió en la anterior.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Por eso es secuencial.",
+   "subtema": "1.2",
+   "gemela": "mg3-015"
+  },
+  {
+   "id": "fin-056",
+   "tipo": "completar",
+   "pregunta": "La recolección de los datos es la etapa…",
+   "opciones": [
+    "seis",
+    "siete",
+    "ocho",
+    "nueve"
+   ],
+   "correcta": 2,
+   "explicacion": "Muestra, siete; recolección, ocho; análisis, nueve.",
+   "subtema": "1.2",
+   "gemela": "mg3-016"
+  },
+  {
+   "id": "fin-057",
+   "tipo": "caso",
+   "pregunta": "Decides que tu estudio solo va a describir cuánto gastan los turistas, sin buscar causas. ¿Qué etapa estás resolviendo?",
+   "opciones": [
+    "Cinco: la hipótesis",
+    "Seis: el diseño",
+    "Dos: el planteamiento",
+    "Cuatro: el alcance"
+   ],
+   "correcta": 3,
+   "explicacion": "Decidir hasta dónde llega el estudio es definir el alcance.",
+   "subtema": "1.2",
+   "gemela": "mg3-017"
+  },
+  {
+   "id": "fin-058",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuándo aplican los alumnos su instrumento, según el calendario del curso?",
+   "opciones": [
+    "En la primera semana, antes de plantear el problema",
+    "En las vacaciones de marzo, después de la etapa ocho",
+    "Después de escribir el reporte final",
+    "Durante el examen del primer parcial"
+   ],
+   "correcta": 1,
+   "explicacion": "Primero se diseña y se prueba el instrumento; después se aplica.",
+   "subtema": "1.2",
+   "gemela": "mg3-018"
+  },
+  {
+   "id": "fin-059",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué etapa viene justo después de la muestra?",
+   "opciones": [
+    "La recolección de los datos",
+    "El diseño de la investigación",
+    "El análisis de los datos",
+    "La formulación de la hipótesis"
+   ],
+   "correcta": 0,
+   "explicacion": "Muestra, siete; recolección, ocho.",
+   "subtema": "1.2",
+   "gemela": "mg3-019"
+  },
+  {
+   "id": "fin-060",
+   "tipo": "caso",
+   "pregunta": "En un estudio cualitativo, la investigadora recoge datos, los analiza y vuelve al campo varias veces. ¿Qué muestra esto?",
+   "opciones": [
+    "Que cometió un error y debió terminar la recolección primero",
+    "Que su estudio en realidad es cuantitativo",
+    "Que le falta definir la muestra antes de empezar",
+    "Que en la ruta cualitativa las etapas se traslapan y se repiten"
+   ],
+   "correcta": 3,
+   "explicacion": "La recolección y el análisis cualitativos van juntos y en ciclos.",
+   "subtema": "1.2",
+   "gemela": "mg3-020"
+  },
+  {
+   "id": "fin-061",
+   "tipo": "caso",
+   "pregunta": "Lees en el periódico que cerraron varias loncherías del centro y te preguntas por qué. ¿De qué fuente salió tu idea?",
+   "opciones": [
+    "De materiales escritos",
+    "De tu experiencia propia",
+    "De una conversación",
+    "De una observación directa"
+   ],
+   "correcta": 0,
+   "explicacion": "La nota del periódico es un material escrito.",
+   "subtema": "1.3",
+   "gemela": "mg4-001"
+  },
+  {
+   "id": "fin-062",
+   "tipo": "caso",
+   "pregunta": "Al inicio, tu idea es «algo sobre el pan dulce». ¿Qué debes hacer?",
+   "opciones": [
+    "Cambiarla por otra, porque una idea vaga no sirve para investigar",
+    "Escribir el título definitivo del protocolo con esa idea",
+    "Afinarla poco a poco hasta convertirla en un tema delimitado",
+    "Esperar a tener una idea precisa antes de empezar a trabajar"
+   ],
+   "correcta": 2,
+   "explicacion": "Las ideas casi siempre nacen vagas; el trabajo es afinarlas.",
+   "subtema": "1.3",
+   "gemela": "mg4-002"
+  },
+  {
+   "id": "fin-063",
+   "tipo": "caso",
+   "pregunta": "Antes de decidir su tema, un estudiante busca si alguien ya estudió el consumo de café en Campeche. ¿Para qué le sirve?",
+   "opciones": [
+    "Para copiar el cuestionario que usaron y ahorrar el diseño",
+    "Para no repetir lo que ya se hizo y encontrar qué falta por estudiar",
+    "Para no tener que escribir el marco teórico",
+    "Para comprobar que su tema es el más importante"
+   ],
+   "correcta": 1,
+   "explicacion": "Conocer antecedentes evita repetir y ayuda a encontrar un enfoque novedoso.",
+   "subtema": "1.3",
+   "gemela": "mg4-003"
+  },
+  {
+   "id": "fin-064",
+   "tipo": "caso",
+   "pregunta": "Ya existe un estudio sobre el desperdicio en hoteles de Cancún. ¿Cómo puede ser novedosa tu idea?",
+   "opciones": [
+    "Estudiando el mismo problema en hoteles de Campeche o en otro tipo de negocio",
+    "Repitiendo el estudio con el mismo cuestionario y en el mismo lugar",
+    "Cambiando el título del estudio por uno más atractivo",
+    "Haciendo un trabajo más largo con más páginas"
+   ],
+   "correcta": 0,
+   "explicacion": "Otro lugar, otro negocio, otra época u otra población hacen novedosa la idea.",
+   "subtema": "1.3",
+   "gemela": "mg4-004"
+  },
+  {
+   "id": "fin-065",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estos criterios pertenece a una buena idea de investigación?",
+   "opciones": [
+    "Que el tema suene importante ante los profesores",
+    "Que abra nuevas preguntas o sirva para resolver un problema",
+    "Que tenga muchas páginas escritas en internet",
+    "Que sea igual a la de un compañero para trabajar juntos"
+   ],
+   "correcta": 1,
+   "explicacion": "Una buena idea intriga, es novedosa, sirve y abre preguntas.",
+   "subtema": "1.3",
+   "gemela": "mg4-005"
+  },
+  {
+   "id": "fin-066",
+   "tipo": "caso",
+   "pregunta": "Tu tema es «las bebidas en las fiestas». ¿Qué pregunta del embudo te ayuda primero a cerrarlo?",
+   "opciones": [
+    "¿Cuánto dinero te costará hacer todo el estudio?",
+    "¿Qué profesor va a revisar tu protocolo al final?",
+    "¿Qué exactamente de las bebidas vas a estudiar?",
+    "¿Qué título llamativo le pondrás a tu trabajo?"
+   ],
+   "correcta": 2,
+   "explicacion": "El embudo empieza por el qué, y sigue con quiénes, dónde y cuándo.",
+   "subtema": "1.3",
+   "gemela": "mg4-006"
+  },
+  {
+   "id": "fin-067",
+   "tipo": "caso",
+   "pregunta": "«El consumo de café en estudiantes de gastronomía durante febrero de 2027». ¿Qué le falta a este tema?",
+   "opciones": [
+    "El cuándo",
+    "El qué",
+    "Con quiénes",
+    "El dónde"
+   ],
+   "correcta": 3,
+   "explicacion": "Dice qué, con quiénes y cuándo, pero no en qué lugar.",
+   "subtema": "1.3",
+   "gemela": "mg4-007"
+  },
+  {
+   "id": "fin-068",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estos temas está bien delimitado?",
+   "opciones": [
+    "El tiempo de espera de los comensales en los restaurantes de mariscos de toda la península",
+    "La calidad del servicio en las marisquerías del malecón de Campeche",
+    "El tiempo de espera de los comensales de dos marisquerías del malecón",
+    "El tiempo de espera de los comensales de dos marisquerías del malecón los sábados de marzo de 2027"
+   ],
+   "correcta": 3,
+   "explicacion": "Solo el primero dice qué, con quiénes, dónde y cuándo, a una escala posible.",
+   "subtema": "1.3",
+   "gemela": "mg4-008"
+  },
+  {
+   "id": "fin-069",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuándo conviene escribir el título definitivo del protocolo?",
+   "opciones": [
+    "Al final, cuando ya sabes qué hiciste",
+    "Al principio, antes de delimitar el tema",
+    "Justo después de tener la idea",
+    "Antes de revisar la literatura"
+   ],
+   "correcta": 0,
+   "explicacion": "Primero se delimita el tema; el título se escribe al final.",
+   "subtema": "1.3",
+   "gemela": "mg4-009"
+  },
+  {
+   "id": "fin-070",
+   "tipo": "caso",
+   "pregunta": "«Las ventas del puesto de tamales de mi vecino el martes pasado.» ¿Qué problema tiene este tema?",
+   "opciones": [
+    "Es demasiado amplio para hacerse en un solo cuatrimestre",
+    "Es demasiado estrecho: un solo caso, un solo día, no le sirve a nadie más",
+    "Le faltan el dónde y el cuándo para quedar delimitado",
+    "Es un tema cualitativo y por eso no se puede investigar"
+   ],
+   "correcta": 1,
+   "explicacion": "Hay que abrir un poco el qué o el con quiénes para que aporte algo.",
+   "subtema": "1.3",
+   "gemela": "mg4-010"
+  },
+  {
+   "id": "fin-071",
+   "tipo": "caso",
+   "pregunta": "En tus prácticas notas que muchos clientes dejan la tortilla sin comer. ¿De qué fuente salió tu idea?",
+   "opciones": [
+    "De una conversación con el chef de la cocina",
+    "De un artículo científico sobre el desperdicio",
+    "De la observación en tu experiencia de prácticas",
+    "De una nota que leíste en el periódico local"
+   ],
+   "correcta": 2,
+   "explicacion": "Lo que ves directamente en tu trabajo es observación y experiencia propia.",
+   "subtema": "1.3",
+   "gemela": "mg4-011"
+  },
+  {
+   "id": "fin-072",
+   "tipo": "verdadero_falso",
+   "pregunta": "Solo los artículos científicos pueden dar una buena idea de investigación.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Las ideas salen de muchas fuentes: experiencias, conversaciones, observaciones y lecturas.",
+   "subtema": "1.3",
+   "gemela": "mg4-012"
+  },
+  {
+   "id": "fin-073",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué hay que hacer con una idea vaga?",
+   "opciones": [
+    "Descartarla y esperar a que llegue una idea más precisa y clara",
+    "Escribir de una vez el título definitivo del trabajo con esa idea",
+    "Afinarla, consultando antecedentes y cerrándola con el embudo",
+    "Aplicar un cuestionario a los compañeros para ver si la idea sirve"
+   ],
+   "correcta": 2,
+   "explicacion": "Se afina con lecturas y con las preguntas del embudo.",
+   "subtema": "1.3",
+   "gemela": "mg4-013"
+  },
+  {
+   "id": "fin-074",
+   "tipo": "caso",
+   "pregunta": "Un tema dice qué, con quiénes y dónde, pero no el periodo. ¿Qué problema causa?",
+   "opciones": [
+    "No sabes a quiénes vas a estudiar ni cuántos serán en total",
+    "No sabes cuánto durará el trabajo de campo ni cuándo recoger los datos",
+    "No sabes en qué lugar harás el estudio ni cómo llegar a él",
+    "No sabes qué aspecto del tema vas a estudiar ni cómo medirlo"
+   ],
+   "correcta": 1,
+   "explicacion": "Sin cuándo, no hay periodo definido para el estudio.",
+   "subtema": "1.3",
+   "gemela": "mg4-014"
+  },
+  {
+   "id": "fin-075",
+   "tipo": "caso",
+   "pregunta": "«La repostería mexicana.» ¿Qué tendrías que hacer con este tema?",
+   "opciones": [
+    "Delimitarlo con qué, con quiénes, dónde y cuándo",
+    "Nada: es un tema claro y se puede estudiar",
+    "Hacerlo más general para abarcar más",
+    "Cambiarlo por uno de cocina internacional"
+   ],
+   "correcta": 0,
+   "explicacion": "Es demasiado amplio para un cuatrimestre.",
+   "subtema": "1.3",
+   "gemela": "mg4-015"
+  },
+  {
+   "id": "fin-076",
+   "tipo": "caso",
+   "pregunta": "Lees «el pan que no se vende al cierre en tres panaderías de San Román durante febrero de 2027». ¿Qué te dice ya del estudio?",
+   "opciones": [
+    "Qué resultados va a encontrar el investigador al final del estudio",
+    "Qué alcance y qué diseño tendrá el estudio, y cuántas etapas le faltan",
+    "Cuántas personas habrá que encuestar y con qué tipo de muestreo",
+    "Qué medir, en cuáles negocios, en qué lugar y durante cuánto tiempo"
+   ],
+   "correcta": 3,
+   "explicacion": "Un tema delimitado anuncia qué, con quiénes, dónde y cuándo.",
+   "subtema": "1.3",
+   "gemela": "mg4-016"
+  },
+  {
+   "id": "fin-077",
+   "tipo": "caso",
+   "pregunta": "Tu tema está bien delimitado, pero es en los restaurantes de Mérida y no puedes viajar. ¿Qué debes hacer?",
+   "opciones": [
+    "Mantenerlo: lo importante es que esté delimitado",
+    "Hacer el estudio por internet sin contactar a nadie",
+    "Cambiar el qué para que sea más interesante",
+    "Cambiar el dónde por un lugar al que sí tengas acceso"
+   ],
+   "correcta": 3,
+   "explicacion": "El tema debe ser viable para ti.",
+   "subtema": "1.3",
+   "gemela": "mg4-017"
+  },
+  {
+   "id": "fin-078",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Dónde conviene buscar los antecedentes de tu idea?",
+   "opciones": [
+    "En blogs de recetas y en las páginas oficiales de los restaurantes",
+    "En fuentes confiables como Redalyc, SciELO, Dialnet o repositorios de tesis",
+    "En las reseñas que dejan los clientes en las plataformas de internet",
+    "En los comentarios y publicaciones de grupos de cocina en redes sociales"
+   ],
+   "correcta": 1,
+   "explicacion": "Los antecedentes deben venir de fuentes académicas confiables.",
+   "subtema": "1.3",
+   "gemela": "mg4-018"
+  },
+  {
+   "id": "fin-079",
+   "tipo": "caso",
+   "pregunta": "¿Cuál de estos temas es cualitativo, aunque esté bien delimitado?",
+   "opciones": [
+    "El gasto promedio de los clientes del mercado principal de Campeche entre enero y marzo de 2027",
+    "El número de platillos vendidos por cocina en el mercado principal entre enero y marzo de 2027",
+    "Cómo aprendieron el oficio las cocineras del mercado principal de Campeche entre enero y marzo de 2027",
+    "El tiempo de espera de los clientes del mercado principal de Campeche entre enero y marzo de 2027"
+   ],
+   "correcta": 2,
+   "explicacion": "Busca comprender cómo aprendieron, no medir.",
+   "subtema": "1.3",
+   "gemela": "mg4-019"
+  },
+  {
+   "id": "fin-080",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿En qué se diferencia la delimitación de un tema cualitativo?",
+   "opciones": [
+    "Se delimita el fenómeno, las personas y el lugar, pero no se decide de antemano qué medir",
+    "No se delimita: se entra al campo sin ningún tema y se ve qué aparece",
+    "Se delimita igual que el cuantitativo, con variables y un periodo exacto",
+    "Solo se define el título del trabajo y el resto se decide en el campo"
+   ],
+   "correcta": 0,
+   "explicacion": "Queda más abierto y se afina al entrar al campo.",
+   "subtema": "1.3",
+   "gemela": "mg4-020"
+  },
+  {
+   "id": "fin-081",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿En qué consiste la etapa del planteamiento del problema?",
+   "opciones": [
+    "En elegir el título definitivo y el formato del trabajo escrito",
+    "En aplicar una prueba piloto del cuestionario a unas cuantas personas",
+    "En afinar la idea y estructurarla en objetivos, preguntas y justificación",
+    "En buscar y leer todos los estudios que existen sobre el tema"
+   ],
+   "correcta": 2,
+   "explicacion": "Plantear es estructurar formalmente la idea.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-001"
+  },
+  {
+   "id": "fin-082",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué elemento del planteamiento responde «¿se puede hacer?»?",
+   "opciones": [
+    "La justificación",
+    "Las deficiencias en el conocimiento",
+    "Los objetivos específicos",
+    "La viabilidad"
+   ],
+   "correcta": 3,
+   "explicacion": "La viabilidad revisa tiempo, dinero, acceso y habilidades.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-002"
+  },
+  {
+   "id": "fin-083",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estos inicios es correcto para un objetivo de investigación?",
+   "opciones": [
+    "¿Cuántos…?",
+    "Describir…",
+    "Lo importante que es…",
+    "Lograr que los clientes…"
+   ],
+   "correcta": 1,
+   "explicacion": "El objetivo se escribe con un verbo en infinitivo que indica lo que se va a conocer.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-003"
+  },
+  {
+   "id": "fin-084",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estos objetivos está mejor escrito?",
+   "opciones": [
+    "Describir la satisfacción de los huéspedes con el desayuno de dos hoteles del centro en febrero de 2027",
+    "Conocer todo sobre la satisfacción de los huéspedes con los desayunos en los hoteles de México",
+    "Lograr que los huéspedes de dos hoteles del centro queden satisfechos con el desayuno",
+    "¿Qué tan satisfechos están los huéspedes de dos hoteles del centro con el desayuno?"
+   ],
+   "correcta": 0,
+   "explicacion": "Tiene verbo en infinitivo, es medible y está delimitado; los otros son muy amplios, una meta de acción o una pregunta.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-004"
+  },
+  {
+   "id": "fin-085",
+   "tipo": "caso",
+   "pregunta": "Tienes tres objetivos específicos y solo una pregunta de investigación. ¿Qué conviene hacer?",
+   "opciones": [
+    "Dejarlo así: basta con una pregunta general",
+    "Quitar dos objetivos para que coincidan",
+    "Escribir una pregunta para cada objetivo específico",
+    "Convertir los objetivos en hipótesis"
+   ],
+   "correcta": 2,
+   "explicacion": "Objetivos y preguntas van en pareja.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-005"
+  },
+  {
+   "id": "fin-086",
+   "tipo": "caso",
+   "pregunta": "«Este estudio dejará un formato para registrar la merma que otros negocios podrán usar.» ¿Qué criterio de justificación es?",
+   "opciones": [
+    "Implicaciones prácticas",
+    "Utilidad metodológica",
+    "Valor teórico",
+    "Relevancia social"
+   ],
+   "correcta": 1,
+   "explicacion": "Aporta un instrumento o una forma de medir: utilidad metodológica.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-006"
+  },
+  {
+   "id": "fin-087",
+   "tipo": "caso",
+   "pregunta": "¿Cuál de estas justificaciones es la más débil?",
+   "opciones": [
+    "Los resultados ayudarán a los dueños a ajustar cuánto preparar cada día",
+    "No existen datos sobre este problema en negocios de la región",
+    "El estudio dejará un formato de registro que otros podrán usar",
+    "Este tema es interesante y a mí siempre me ha gustado"
+   ],
+   "correcta": 3,
+   "explicacion": "El gusto personal no justifica un estudio ante otros: hay que decir para qué sirve.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-007"
+  },
+  {
+   "id": "fin-088",
+   "tipo": "caso",
+   "pregunta": "Quieres entrevistar a los chefs de los diez mejores restaurantes del país, pero no conoces a ninguno ni puedes viajar. ¿Qué falla?",
+   "opciones": [
+    "La viabilidad del estudio",
+    "La justificación del estudio",
+    "El valor teórico del tema",
+    "Las deficiencias en el conocimiento"
+   ],
+   "correcta": 0,
+   "explicacion": "Sin acceso ni recursos, el estudio no se puede hacer.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-008"
+  },
+  {
+   "id": "fin-089",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cómo es el planteamiento del problema en la ruta cualitativa?",
+   "opciones": [
+    "Cerrado, con hipótesis estadísticas y variables definidas desde el inicio",
+    "Abierto y flexible, con una descripción inicial del ambiente donde se estudiará",
+    "Igual que el cuantitativo, pero sin objetivos ni preguntas",
+    "Se escribe hasta el final, cuando ya se terminaron las entrevistas"
+   ],
+   "correcta": 1,
+   "explicacion": "En la ruta cualitativa el planteamiento se afina en el campo.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-009"
+  },
+  {
+   "id": "fin-090",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estas preguntas de investigación se puede responder con datos?",
+   "opciones": [
+    "¿Cuántos minutos esperan en promedio los clientes de tres marisquerías del malecón?",
+    "¿Es mejor la comida de mar que la comida de carne para los campechanos?",
+    "¿Por qué los clientes deberían preferir las marisquerías del malecón?",
+    "¿Qué pienso yo del servicio en las marisquerías de la ciudad?"
+   ],
+   "correcta": 0,
+   "explicacion": "Las otras piden juicios de valor u opiniones del investigador, no datos.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-010"
+  },
+  {
+   "id": "fin-091",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estos NO es un elemento del planteamiento del problema?",
+   "opciones": [
+    "La justificación",
+    "La viabilidad",
+    "Las deficiencias en el conocimiento",
+    "El tamaño de la muestra"
+   ],
+   "correcta": 3,
+   "explicacion": "La muestra se decide en la etapa siete.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-011"
+  },
+  {
+   "id": "fin-092",
+   "tipo": "caso",
+   "pregunta": "«No encontramos estudios sobre el desperdicio en cocinas económicas de Campeche.» ¿Qué elemento del planteamiento es esta frase?",
+   "opciones": [
+    "La viabilidad del estudio",
+    "El objetivo general del estudio",
+    "Las deficiencias en el conocimiento",
+    "Las implicaciones prácticas"
+   ],
+   "correcta": 2,
+   "explicacion": "Señala lo que falta por saber.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-012"
+  },
+  {
+   "id": "fin-093",
+   "tipo": "caso",
+   "pregunta": "Objetivo general: «Describir el desperdicio de pan en tres panaderías». ¿Cuál sería un buen objetivo específico?",
+   "opciones": [
+    "Reducir a la mitad el desperdicio de pan en las tres panaderías",
+    "Describir la historia de la panadería en Campeche",
+    "Identificar qué tipo de pan se desperdicia más en cada panadería",
+    "¿Cuánto pan se desperdicia en cada panadería al día?"
+   ],
+   "correcta": 2,
+   "explicacion": "Es un paso concreto hacia el objetivo general, con verbo en infinitivo.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-013"
+  },
+  {
+   "id": "fin-094",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Por qué «Reducir el desperdicio en la cocina del hotel» no es un objetivo de investigación?",
+   "opciones": [
+    "Porque le falta un verbo en infinitivo",
+    "Porque el tema del desperdicio ya se estudió",
+    "Porque un hotel no puede ser parte de un estudio",
+    "Porque es una meta de acción, no algo que se quiere conocer"
+   ],
+   "correcta": 3,
+   "explicacion": "Investigar busca conocer; reducir es intervenir.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-014"
+  },
+  {
+   "id": "fin-095",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué criterio de justificación se cumple si el estudio beneficia a negocios familiares pequeños?",
+   "opciones": [
+    "Valor teórico",
+    "Relevancia social",
+    "Utilidad metodológica",
+    "Viabilidad"
+   ],
+   "correcta": 1,
+   "explicacion": "Beneficiar a un grupo de la sociedad es relevancia social.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-015"
+  },
+  {
+   "id": "fin-096",
+   "tipo": "caso",
+   "pregunta": "Tu estudio necesita pesar el desperdicio todos los días durante un mes, pero solo puedes ir a la cocina los sábados. ¿Qué conviene?",
+   "opciones": [
+    "Ajustar el periodo o el registro para que el estudio sea viable",
+    "Inventar los datos de los días que no puedas ir",
+    "Mantener el plan y pedir al personal que pese sin explicarles",
+    "Cambiar de tema a uno que no necesite datos"
+   ],
+   "correcta": 0,
+   "explicacion": "Si algo no es viable, se ajusta el planteamiento.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-016"
+  },
+  {
+   "id": "fin-097",
+   "tipo": "caso",
+   "pregunta": "Objetivo: «Identificar los platillos que más regresan a la cocina en dos restaurantes del centro». ¿Qué pregunta le corresponde?",
+   "opciones": [
+    "¿Por qué los cocineros no revisan bien los platillos antes de servirlos?",
+    "¿Qué platillos regresan más a la cocina en dos restaurantes del centro?",
+    "¿Cuánto dinero pierden los restaurantes de México por los platillos devueltos?",
+    "¿Cómo lograr que ningún platillo regrese a la cocina?"
+   ],
+   "correcta": 1,
+   "explicacion": "La pregunta debe pedir lo mismo que el objetivo.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-017"
+  },
+  {
+   "id": "fin-098",
+   "tipo": "caso",
+   "pregunta": "«¿Es la cochinita pibil el mejor platillo de la península?» ¿Qué problema tiene como pregunta de investigación?",
+   "opciones": [
+    "Es demasiado estrecha para un cuatrimestre",
+    "Le falta un verbo en infinitivo",
+    "No incluye el periodo del estudio",
+    "Pide un juicio de valor que no se responde con datos"
+   ],
+   "correcta": 3,
+   "explicacion": "«El mejor» es una opinión; habría que preguntar, por ejemplo, cuál prefieren los comensales de cierto lugar.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-018"
+  },
+  {
+   "id": "fin-099",
+   "tipo": "caso",
+   "pregunta": "«Los dueños podrán decidir cuánto arroz preparar cada día.» ¿Qué criterio de justificación es?",
+   "opciones": [
+    "Implicaciones prácticas",
+    "Valor teórico",
+    "Utilidad metodológica",
+    "Relevancia social"
+   ],
+   "correcta": 0,
+   "explicacion": "Ayuda a resolver un problema concreto: implicaciones prácticas.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-019"
+  },
+  {
+   "id": "fin-100",
+   "tipo": "caso",
+   "pregunta": "Un planteamiento tiene objetivo, preguntas y justificación, pero no dice si el estudio se puede hacer. ¿Qué le falta revisar?",
+   "opciones": [
+    "Las hipótesis estadísticas que va a probar",
+    "El tamaño de la muestra probabilística",
+    "La viabilidad: tiempo, dinero, acceso y habilidades",
+    "Las conclusiones y recomendaciones finales"
+   ],
+   "correcta": 2,
+   "explicacion": "Sin viabilidad revisada, el plan puede no terminarse.",
+   "subtema": "1.3.1",
+   "gemela": "mg5-020"
+  },
+  {
+   "id": "fin-101",
+   "tipo": "caso",
+   "pregunta": "Un alumno pega en su protocolo diez resúmenes de artículos, uno tras otro, tal como los fue leyendo. ¿Qué le falta para que sea un marco teórico?",
+   "opciones": [
+    "Integrar y ordenar la información alrededor de su problema",
+    "Agregar más resúmenes de otros artículos sobre el mismo tema",
+    "Poner la lista de referencias al principio de todos los resúmenes",
+    "Cambiar los resúmenes por citas textuales de cada uno de los autores"
+   ],
+   "correcta": 0,
+   "explicacion": "El marco teórico integra y organiza, no amontona.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-001"
+  },
+  {
+   "id": "fin-102",
+   "tipo": "caso",
+   "pregunta": "Encuentras una reseña que resume veinte estudios sobre el consumo de café. ¿Qué tipo de fuente es?",
+   "opciones": [
+    "Primaria",
+    "Terciaria",
+    "Empírica",
+    "Secundaria"
+   ],
+   "correcta": 3,
+   "explicacion": "Resume y comenta otros estudios: es secundaria.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-002"
+  },
+  {
+   "id": "fin-103",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estas fuentes es la más confiable para tu marco teórico?",
+   "opciones": [
+    "Un video de un chef famoso en redes sociales",
+    "La página de un restaurante que habla de su historia",
+    "Una tesis de maestría de un repositorio universitario",
+    "Un foro de cocineros que comparten sus experiencias"
+   ],
+   "correcta": 2,
+   "explicacion": "Los repositorios universitarios tienen trabajos revisados académicamente.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-003"
+  },
+  {
+   "id": "fin-104",
+   "tipo": "caso",
+   "pregunta": "Copias tres párrafos de un artículo, sin comillas, pero pones el apellido del autor al final. ¿Cometes plagio?",
+   "opciones": [
+    "No: basta con poner el apellido del autor al final del párrafo copiado",
+    "Sí: si copias el texto tal cual, va entre comillas; si no, tienes que decirlo con tus palabras",
+    "No: los artículos que están en internet se pueden usar libremente sin citar",
+    "Solo si el artículo tiene más de cinco páginas o es de una revista impresa"
+   ],
+   "correcta": 1,
+   "explicacion": "Poner la fuente no basta si copias las palabras sin comillas.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-004"
+  },
+  {
+   "id": "fin-105",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Para qué te sirve el marco teórico al final del estudio?",
+   "opciones": [
+    "Para agregar páginas al trabajo y que se vea más completo ante el jurado",
+    "Para no tener que escribir las conclusiones con tus propias palabras",
+    "Para reemplazar con teoría los datos que no alcanzaste a recoger",
+    "Para comparar tus resultados con lo que encontraron otros y explicarlos"
+   ],
+   "correcta": 3,
+   "explicacion": "Orienta el estudio y ayuda a interpretar los resultados.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-005"
+  },
+  {
+   "id": "fin-106",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál cita dentro del texto está en formato APA?",
+   "opciones": [
+    "(María López Pérez, México)",
+    "(López, 2021)",
+    "(López, Cocina campechana, Editorial Sur)",
+    "(www.cocinacampechana.com)"
+   ],
+   "correcta": 1,
+   "explicacion": "APA pide el apellido y el año.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-006"
+  },
+  {
+   "id": "fin-107",
+   "tipo": "caso",
+   "pregunta": "Tienes veinte fuentes y no sabes por dónde empezar a escribir tu marco teórico. ¿Qué conviene hacer primero?",
+   "opciones": [
+    "Escribir primero las conclusiones para saber qué citar",
+    "Copiar la introducción de una tesis parecida",
+    "Armar un índice de temas, del más general al más particular",
+    "Escribir todo en un solo párrafo y ordenarlo después"
+   ],
+   "correcta": 2,
+   "explicacion": "El método de índices organiza el marco teórico.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-007"
+  },
+  {
+   "id": "fin-108",
+   "tipo": "caso",
+   "pregunta": "Tu lista de referencias tiene un libro que no citas en ninguna parte del texto. ¿Qué error es?",
+   "opciones": [
+    "Toda referencia debe corresponder a una cita en el texto, y al revés",
+    "Ninguno: entre más referencias tenga la lista, mejor se ve el trabajo",
+    "Que ese libro debería ir citado en la portada y no en la lista final",
+    "Que la lista de referencias tiene que ir al principio del trabajo"
+   ],
+   "correcta": 0,
+   "explicacion": "Citas y referencias deben coincidir una a una.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-008"
+  },
+  {
+   "id": "fin-109",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cómo se usa la literatura en la ruta cualitativa?",
+   "opciones": [
+    "Solo se consulta al final, para escribir las conclusiones del estudio",
+    "Se consulta al inicio y durante todo el estudio, para contrastar lo que se encuentra",
+    "No se consulta, porque la teoría se construye solo con lo del campo",
+    "Se consulta únicamente antes de empezar y después ya no se regresa a ella"
+   ],
+   "correcta": 1,
+   "explicacion": "En lo cualitativo la literatura acompaña todo el proceso.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-009"
+  },
+  {
+   "id": "fin-110",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué tienen en común Redalyc, SciELO y Dialnet?",
+   "opciones": [
+    "Son redes sociales donde los chefs comparten sus recetas",
+    "Son editoriales que venden libros de cocina",
+    "Reúnen artículos académicos, muchos en español y de acceso gratuito",
+    "Son buscadores generales como cualquier otro"
+   ],
+   "correcta": 2,
+   "explicacion": "Son bases de datos académicas confiables.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-010"
+  },
+  {
+   "id": "fin-111",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿En qué orden se hace la revisión de la literatura?",
+   "opciones": [
+    "Detectar las fuentes, consultarlas y extraer la información útil",
+    "Extraer la información, detectar las fuentes y consultarlas",
+    "Consultar las fuentes, escribir el reporte y detectar otras",
+    "Escribir el marco teórico y después buscar las fuentes"
+   ],
+   "correcta": 0,
+   "explicacion": "Primero se encuentran, luego se leen y al final se extrae lo útil.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-011"
+  },
+  {
+   "id": "fin-112",
+   "tipo": "caso",
+   "pregunta": "Un artículo presenta los resultados de una encuesta que los autores aplicaron a doscientos comensales. ¿Qué tipo de fuente es?",
+   "opciones": [
+    "Secundaria",
+    "Terciaria",
+    "De opinión",
+    "Primaria"
+   ],
+   "correcta": 3,
+   "explicacion": "Reporta resultados originales de los autores.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-012"
+  },
+  {
+   "id": "fin-113",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué pregunta te ayuda a saber si una fuente es confiable?",
+   "opciones": [
+    "¿Tiene muchas fotografías bonitas?",
+    "¿Aparece en el primer resultado del buscador?",
+    "¿Quién la escribió, dónde se publicó y en qué se basa?",
+    "¿La compartieron muchas personas en redes?"
+   ],
+   "correcta": 2,
+   "explicacion": "Autor, lugar de publicación y evidencia dicen si una fuente es confiable.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-013"
+  },
+  {
+   "id": "fin-114",
+   "tipo": "caso",
+   "pregunta": "Leíste un artículo muy útil, pero no anotaste sus datos y ahora no lo encuentras. ¿Qué te habría evitado el problema?",
+   "opciones": [
+    "Leer más rápido el artículo para que no se te olvide lo importante",
+    "Hacer su ficha de lectura con la idea útil y los datos para citarlo",
+    "Imprimir la primera página del artículo y guardarla en una carpeta",
+    "Buscar otro artículo parecido y citar ese en lugar del que perdiste"
+   ],
+   "correcta": 1,
+   "explicacion": "La ficha guarda la idea y la referencia completa.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-014"
+  },
+  {
+   "id": "fin-115",
+   "tipo": "caso",
+   "pregunta": "Escribes con tus propias palabras lo que explica un autor sobre el desperdicio. ¿Necesitas citarlo?",
+   "opciones": [
+    "Sí: aunque lo digas con tus palabras, la idea es suya",
+    "No: si cambias las palabras, la idea pasa a ser tuya",
+    "Solo si copias más de dos renglones",
+    "Solo si el autor es muy conocido"
+   ],
+   "correcta": 0,
+   "explicacion": "Parafrasear sin citar también es plagio.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-015"
+  },
+  {
+   "id": "fin-116",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cómo se ordenan las referencias en formato APA?",
+   "opciones": [
+    "Por el año de publicación, de la más nueva a la más antigua",
+    "En el orden en que aparecen en el texto",
+    "Por tipo de fuente: primero libros y después artículos",
+    "Alfabéticamente por el apellido del primer autor"
+   ],
+   "correcta": 3,
+   "explicacion": "APA ordena la lista alfabéticamente.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-016"
+  },
+  {
+   "id": "fin-117",
+   "tipo": "caso",
+   "pregunta": "Tu tema es el desperdicio de pan en panaderías de Campeche. ¿Qué apartado iría primero en tu índice del marco teórico?",
+   "opciones": [
+    "El desperdicio de pan en panaderías de Campeche",
+    "El desperdicio de alimentos en general",
+    "Las panaderías del barrio de San Román",
+    "El pan dulce que se tira los lunes"
+   ],
+   "correcta": 1,
+   "explicacion": "Se va de lo general a lo particular.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-017"
+  },
+  {
+   "id": "fin-118",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estas NO es una función del marco teórico?",
+   "opciones": [
+    "Orientar cómo hacer el estudio",
+    "Ayudar a interpretar los resultados",
+    "Sustituir la recolección de los datos del estudio",
+    "Dar ideas de hipótesis y de instrumentos"
+   ],
+   "correcta": 2,
+   "explicacion": "El marco teórico orienta, pero no reemplaza los datos propios.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-018"
+  },
+  {
+   "id": "fin-119",
+   "tipo": "caso",
+   "pregunta": "Tu referencia dice solo «www.redalyc.org». ¿Qué le falta?",
+   "opciones": [
+    "Autor, año, título del artículo, revista y demás datos completos",
+    "Nada: la liga del sitio basta para que cualquiera encuentre el artículo",
+    "Solo la fecha en que consultaste la página por última vez",
+    "Solo el nombre de la revista donde apareció el artículo"
+   ],
+   "correcta": 0,
+   "explicacion": "Una liga general no identifica la fuente.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-019"
+  },
+  {
+   "id": "fin-120",
+   "tipo": "caso",
+   "pregunta": "Copias una oración exacta de un libro. ¿Cómo debe ir en tu texto, según APA?",
+   "opciones": [
+    "Sin comillas, con el apellido del autor al final del párrafo",
+    "En cursivas, sin autor ni año",
+    "Entre paréntesis, con la liga de internet",
+    "Entre comillas, con el apellido del autor, el año y la página"
+   ],
+   "correcta": 3,
+   "explicacion": "La cita textual lleva comillas, autor, año y página.",
+   "subtema": "1.3.2",
+   "gemela": "mg6-020"
+  },
+  {
+   "id": "fin-121",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué alcance tiene un estudio que busca conocer si dos variables se relacionan?",
+   "opciones": [
+    "Descriptivo",
+    "Explicativo",
+    "Exploratorio",
+    "Correlacional"
+   ],
+   "correcta": 3,
+   "explicacion": "Relacionar variables es el alcance correlacional.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-001"
+  },
+  {
+   "id": "fin-122",
+   "tipo": "caso",
+   "pregunta": "«¿Qué porcentaje de los clientes de tres cafeterías pide bebidas frías en marzo?» ¿Qué alcance tiene?",
+   "opciones": [
+    "Correlacional",
+    "Explicativo",
+    "Descriptivo",
+    "Exploratorio"
+   ],
+   "correcta": 2,
+   "explicacion": "Especifica una característica y la mide.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-002"
+  },
+  {
+   "id": "fin-123",
+   "tipo": "caso",
+   "pregunta": "«¿Los comensales que conocen la historia de un platillo lo califican mejor?» ¿Qué alcance tiene?",
+   "opciones": [
+    "Correlacional",
+    "Descriptivo",
+    "Explicativo",
+    "Exploratorio"
+   ],
+   "correcta": 0,
+   "explicacion": "Pregunta si dos variables van juntas: conocer la historia y la calificación.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-003"
+  },
+  {
+   "id": "fin-124",
+   "tipo": "caso",
+   "pregunta": "Encuentras que las mesas con más personas dejan más propina. ¿Qué puedes afirmar?",
+   "opciones": [
+    "Que tener más personas en la mesa causa que se deje más propina",
+    "Que las dos variables se relacionan, no que una cause la otra",
+    "Que la propina determina cuántas personas se sientan",
+    "Que no existe ninguna relación entre las dos variables"
+   ],
+   "correcta": 1,
+   "explicacion": "Correlación no es causalidad.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-004"
+  },
+  {
+   "id": "fin-125",
+   "tipo": "caso",
+   "pregunta": "Nadie ha estudiado la comida que venden los food trucks de Campeche. ¿Qué alcance conviene para empezar?",
+   "opciones": [
+    "Explicativo",
+    "Exploratorio",
+    "Correlacional",
+    "Descriptivo"
+   ],
+   "correcta": 1,
+   "explicacion": "Para temas poco estudiados, primero se explora.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-005"
+  },
+  {
+   "id": "fin-126",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué alcance anuncia el verbo «relacionar» en un objetivo?",
+   "opciones": [
+    "Descriptivo",
+    "Explicativo",
+    "Exploratorio",
+    "Correlacional"
+   ],
+   "correcta": 3,
+   "explicacion": "Relacionar variables es propio del correlacional.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-006"
+  },
+  {
+   "id": "fin-127",
+   "tipo": "caso",
+   "pregunta": "Tienes un cuatrimestre y vas a aplicar un cuestionario una sola vez. ¿Qué alcance es más realista?",
+   "opciones": [
+    "Explicativo, para encontrar las causas",
+    "Exploratorio, sin recoger datos",
+    "Descriptivo o correlacional",
+    "Experimental, con grupo de control"
+   ],
+   "correcta": 2,
+   "explicacion": "Con un cuestionario y poco tiempo se describe o se relaciona.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-007"
+  },
+  {
+   "id": "fin-128",
+   "tipo": "caso",
+   "pregunta": "Un estudio describe cuánto gastan los turistas y después revisa si el gasto se relaciona con su edad. ¿Qué alcances tiene?",
+   "opciones": [
+    "Descriptivo y correlacional",
+    "Solo descriptivo",
+    "Solo correlacional",
+    "Exploratorio y explicativo"
+   ],
+   "correcta": 0,
+   "explicacion": "Un mismo estudio puede tener más de un alcance.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-008"
+  },
+  {
+   "id": "fin-129",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué necesita, por lo general, un estudio de alcance explicativo?",
+   "opciones": [
+    "Un solo cuestionario aplicado una vez a un grupo grande de clientes",
+    "Una revisión amplia de la literatura, sin necesidad de recoger datos propios",
+    "Unas cuantas entrevistas informales a los cocineros sobre lo que opinan",
+    "Controlar condiciones para probar qué causa qué, a menudo con un experimento"
+   ],
+   "correcta": 3,
+   "explicacion": "Para probar causas se necesita más que describir una sola vez.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-009"
+  },
+  {
+   "id": "fin-130",
+   "tipo": "caso",
+   "pregunta": "Sobre tu tema ya hay varios estudios descriptivos en la región. ¿Qué alcance podría aportar algo nuevo?",
+   "opciones": [
+    "Otro descriptivo igual, para confirmar los datos",
+    "Uno exploratorio, como si nadie lo hubiera estudiado",
+    "Uno correlacional, que relacione variables que ya se describieron",
+    "Ninguno: el tema ya está agotado"
+   ],
+   "correcta": 2,
+   "explicacion": "El alcance depende de lo que ya se sabe del tema.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-010"
+  },
+  {
+   "id": "fin-131",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estos NO es un alcance de la investigación, según Hernández Sampieri?",
+   "opciones": [
+    "Exploratorio",
+    "Experimental",
+    "Correlacional",
+    "Explicativo"
+   ],
+   "correcta": 1,
+   "explicacion": "Experimental es un tipo de diseño, no un alcance.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-011"
+  },
+  {
+   "id": "fin-132",
+   "tipo": "caso",
+   "pregunta": "«¿Qué hace que el pan se endurezca antes en una panadería que en otra?» ¿Qué alcance busca?",
+   "opciones": [
+    "Explicativo",
+    "Descriptivo",
+    "Correlacional",
+    "Exploratorio"
+   ],
+   "correcta": 0,
+   "explicacion": "Pregunta por las causas.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-012"
+  },
+  {
+   "id": "fin-133",
+   "tipo": "caso",
+   "pregunta": "«Describir el perfil de los clientes de un café de especialidad: edad, frecuencia de visita y gasto.» ¿Qué alcance tiene?",
+   "opciones": [
+    "Descriptivo",
+    "Correlacional",
+    "Explicativo",
+    "Exploratorio"
+   ],
+   "correcta": 0,
+   "explicacion": "Especifica características de un grupo.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-013"
+  },
+  {
+   "id": "fin-134",
+   "tipo": "caso",
+   "pregunta": "Objetivo: «Explorar cómo perciben los turistas la comida de los mercados». ¿Qué alcance anuncia el verbo?",
+   "opciones": [
+    "Descriptivo",
+    "Correlacional",
+    "Exploratorio",
+    "Explicativo"
+   ],
+   "correcta": 2,
+   "explicacion": "Explorar anuncia el alcance exploratorio.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-014"
+  },
+  {
+   "id": "fin-135",
+   "tipo": "caso",
+   "pregunta": "Entre más calor hace, más helado se vende y más personas van a la playa. ¿Por qué no puedes decir que el helado causa que se vaya a la playa?",
+   "opciones": [
+    "Porque el helado y la playa no tienen ninguna relación medible",
+    "Porque solo se pueden relacionar variables de la cocina",
+    "Porque la relación entre ellas es negativa",
+    "Porque las dos se relacionan con una tercera variable, el calor"
+   ],
+   "correcta": 3,
+   "explicacion": "Una correlación puede deberse a una tercera variable.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-015"
+  },
+  {
+   "id": "fin-136",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿De qué dos cosas depende, sobre todo, el alcance de un estudio?",
+   "opciones": [
+    "Del número de páginas que debe tener el trabajo y del tipo de portada",
+    "De lo que ya se sabe del tema y de lo que el investigador quiere lograr",
+    "De la edad del investigador y del semestre en el que va en su carrera",
+    "Del enfoque que prefiera el maestro y de lo que pida la escuela"
+   ],
+   "correcta": 1,
+   "explicacion": "Son los dos criterios del compendio.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-016"
+  },
+  {
+   "id": "fin-137",
+   "tipo": "caso",
+   "pregunta": "«¿Existe relación entre el precio del menú y la satisfacción de los clientes?» ¿Qué alcance tiene?",
+   "opciones": [
+    "Descriptivo",
+    "Correlacional",
+    "Explicativo",
+    "Exploratorio"
+   ],
+   "correcta": 1,
+   "explicacion": "Busca la relación entre dos variables.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-017"
+  },
+  {
+   "id": "fin-138",
+   "tipo": "caso",
+   "pregunta": "Quieres estudiar un tema del que no encontraste ni un solo antecedente. ¿Qué te conviene hacer?",
+   "opciones": [
+    "Un estudio exploratorio, para conocer el tema antes de medirlo",
+    "Un estudio explicativo, para probar de una vez las causas",
+    "Un estudio correlacional con variables inventadas",
+    "Cambiar de tema, porque sin antecedentes no se puede"
+   ],
+   "correcta": 0,
+   "explicacion": "Lo nuevo se explora primero.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-018"
+  },
+  {
+   "id": "fin-139",
+   "tipo": "caso",
+   "pregunta": "Prometes «demostrar que la música lenta hace que los clientes coman más despacio», pero solo harás una encuesta. ¿Qué error cometes?",
+   "opciones": [
+    "Elegir un tema que ya fue estudiado antes por otros investigadores",
+    "Usar un verbo en infinitivo para escribir el objetivo del estudio",
+    "Prometer un alcance explicativo que una sola encuesta no puede lograr",
+    "Elegir un tema demasiado estrecho para el tiempo del cuatrimestre"
+   ],
+   "correcta": 2,
+   "explicacion": "Para probar causas harías falta un experimento.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-019"
+  },
+  {
+   "id": "fin-140",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué verbo es propio de un objetivo explicativo?",
+   "opciones": [
+    "Describir las características de…",
+    "Identificar cuántos…",
+    "Explorar cómo perciben…",
+    "Determinar las causas de…"
+   ],
+   "correcta": 3,
+   "explicacion": "Lo explicativo busca causas.",
+   "subtema": "1.3.3",
+   "gemela": "mg7-020"
+  },
+  {
+   "id": "fin-141",
+   "tipo": "caso",
+   "pregunta": "A las dos semanas de entrevistas, un investigador cualitativo cambia su pregunta porque descubrió algo más importante. ¿Es válido?",
+   "opciones": [
+    "Sí: el planteamiento cualitativo es abierto y puede ajustarse durante el estudio",
+    "No: el planteamiento debe quedar fijo desde el principio y no moverse",
+    "No: debe empezar de nuevo con otras personas y con la pregunta nueva",
+    "Sí, pero solo si el maestro se lo autoriza por escrito antes de cambiarla"
+   ],
+   "correcta": 0,
+   "explicacion": "La flexibilidad es propia de la ruta cualitativa.",
+   "subtema": "1.4",
+   "gemela": "mg8-001"
+  },
+  {
+   "id": "fin-142",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estos objetivos pertenece a la ruta cualitativa?",
+   "opciones": [
+    "Determinar cuántos kilos venden al día los pescadores de Champotón en temporada",
+    "Comparar el precio del pescado en dos mercados de Campeche",
+    "Medir la satisfacción de los compradores de pescado en Champotón",
+    "Comprender cómo viven los pescadores de Champotón los cambios en la venta de su producto"
+   ],
+   "correcta": 3,
+   "explicacion": "Comprender vivencias es cualitativo; los otros miden o comparan.",
+   "subtema": "1.4",
+   "gemela": "mg8-002"
+  },
+  {
+   "id": "fin-143",
+   "tipo": "opcion_multiple",
+   "pregunta": "En la ruta cualitativa, ¿qué significa que «el investigador es el instrumento»?",
+   "opciones": [
+    "Que el investigador contesta él mismo el cuestionario antes que los demás",
+    "Que los datos se recogen con su propia observación, escucha y notas",
+    "Que no necesita hablar con nadie, porque los datos salen de su experiencia",
+    "Que usa un instrumento de medición que él mismo fabricó y calibró"
+   ],
+   "correcta": 1,
+   "explicacion": "En lo cualitativo los datos pasan por la mirada del investigador.",
+   "subtema": "1.4",
+   "gemela": "mg8-003"
+  },
+  {
+   "id": "fin-144",
+   "tipo": "caso",
+   "pregunta": "Antes de empezar a entrevistar, una estudiante visita varias veces la cocina de una fonda, platica con las cocineras y confirma que le permitirán observar. ¿Qué está haciendo?",
+   "opciones": [
+    "La recolección final de los datos",
+    "El análisis de los datos",
+    "La inmersión inicial en el campo",
+    "La prueba piloto de un cuestionario"
+   ],
+   "correcta": 2,
+   "explicacion": "La inmersión inicial confirma el lugar, gana confianza y afina el planteamiento.",
+   "subtema": "1.4",
+   "gemela": "mg8-004"
+  },
+  {
+   "id": "fin-145",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué se hace al «tomar notas de campo»?",
+   "opciones": [
+    "Contar cuántas personas hay en el lugar",
+    "Pedir permiso a los responsables del negocio",
+    "Elegir el lugar donde ocurre el fenómeno",
+    "Registrar lo que ves y escuchas en el lugar del estudio"
+   ],
+   "correcta": 3,
+   "explicacion": "Las notas de campo son el registro de lo observado.",
+   "subtema": "1.4",
+   "gemela": "mg8-005"
+  },
+  {
+   "id": "fin-146",
+   "tipo": "caso",
+   "pregunta": "En tus notas escribes: «la cocinera parecía molesta». ¿Qué debes cuidar?",
+   "opciones": [
+    "Separar lo que observaste, como su gesto o sus palabras, de tu impresión",
+    "Borrarlo de tus notas, porque las impresiones no sirven en una investigación",
+    "Escribirlo como un hecho comprobado, porque tú lo viste con tus propios ojos",
+    "Pedirle a la cocinera que firme la nota para que tenga validez"
+   ],
+   "correcta": 0,
+   "explicacion": "Hechos e impresiones se registran por separado.",
+   "subtema": "1.4",
+   "gemela": "mg8-006"
+  },
+  {
+   "id": "fin-147",
+   "tipo": "caso",
+   "pregunta": "Un equipo dice que su estudio es cualitativo porque aplicará un cuestionario de opción múltiple en el mercado. ¿Tiene razón?",
+   "opciones": [
+    "Sí: estudiar un mercado siempre es cualitativo",
+    "No: un cuestionario cerrado es propio de la ruta cuantitativa",
+    "Sí: cualquier estudio con personas es cualitativo",
+    "No: lo cualitativo no permite hablar con personas"
+   ],
+   "correcta": 1,
+   "explicacion": "El enfoque lo define cómo recoges y analizas los datos.",
+   "subtema": "1.4",
+   "gemela": "mg8-007"
+  },
+  {
+   "id": "fin-148",
+   "tipo": "caso",
+   "pregunta": "«¿Qué significa para las familias preparar mucbipollo en Hanal Pixán?» ¿Qué tipo de pregunta es?",
+   "opciones": [
+    "Cuantitativa, porque se pueden contar las familias",
+    "Cuantitativa, porque se puede medir cuántos mucbipollos hacen",
+    "Cualitativa, porque busca comprender un significado",
+    "Mixta, porque habla de familias y de comida"
+   ],
+   "correcta": 2,
+   "explicacion": "Preguntar por significados es propio de la ruta cualitativa.",
+   "subtema": "1.4",
+   "gemela": "mg8-008"
+  },
+  {
+   "id": "fin-149",
+   "tipo": "caso",
+   "pregunta": "Tu estudio es mixto: una encuesta y luego entrevistas. ¿Qué debe incluir además tu planteamiento?",
+   "opciones": [
+    "Por qué no necesitas revisar la literatura en la parte cualitativa",
+    "Por qué las entrevistas no llevan preguntas preparadas de antemano",
+    "Cómo se van a integrar los resultados de las dos partes",
+    "Por qué no usarás ninguna tabla de datos en los resultados finales"
+   ],
+   "correcta": 2,
+   "explicacion": "El planteamiento mixto explica la integración.",
+   "subtema": "1.4",
+   "gemela": "mg8-009"
+  },
+  {
+   "id": "fin-150",
+   "tipo": "caso",
+   "pregunta": "Quieres observar cómo trabajan en la cocina de un restaurante familiar. ¿Qué es lo primero que debes hacer?",
+   "opciones": [
+    "Pedir permiso y explicar para qué es el estudio",
+    "Grabar a escondidas para que actúen de forma natural",
+    "Aplicar un cuestionario a todos los cocineros",
+    "Escribir tus conclusiones antes de ir"
+   ],
+   "correcta": 0,
+   "explicacion": "La ética exige permiso y explicar el propósito.",
+   "subtema": "1.4",
+   "gemela": "mg8-010"
+  },
+  {
+   "id": "fin-151",
+   "tipo": "caso",
+   "pregunta": "Una estudiante describe el mercado donde trabajan las cocineras: horarios, puestos y quiénes llegan. ¿Qué está describiendo?",
+   "opciones": [
+    "La muestra probabilística del estudio",
+    "El ambiente o contexto del estudio cualitativo",
+    "Las variables que va a medir",
+    "La hipótesis que va a probar"
+   ],
+   "correcta": 1,
+   "explicacion": "En lo cualitativo se describe el ambiente desde el inicio.",
+   "subtema": "1.4",
+   "gemela": "mg8-011"
+  },
+  {
+   "id": "fin-152",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cómo se relacionan la recolección y el análisis en la ruta cualitativa?",
+   "opciones": [
+    "Primero se recoge todo y después se analiza, como en el cuantitativo",
+    "Se analiza antes de recoger cualquier dato",
+    "Solo se recoge: el análisis no es necesario",
+    "Ocurren casi al mismo tiempo y se repiten en ciclos"
+   ],
+   "correcta": 3,
+   "explicacion": "El investigador analiza mientras recoge y regresa al campo.",
+   "subtema": "1.4",
+   "gemela": "mg8-012"
+  },
+  {
+   "id": "fin-153",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estos verbos NO es propio de un objetivo cualitativo?",
+   "opciones": [
+    "Comprender",
+    "Interpretar",
+    "Explorar",
+    "Cuantificar"
+   ],
+   "correcta": 3,
+   "explicacion": "Cuantificar es medir: es cuantitativo.",
+   "subtema": "1.4",
+   "gemela": "mg8-013"
+  },
+  {
+   "id": "fin-154",
+   "tipo": "caso",
+   "pregunta": "Un estudiante quiere observar a los meseros sin que sepan que es un estudio. ¿Qué problema tiene?",
+   "opciones": [
+    "Es un problema ético: las personas deben saber y aceptar que las estudian",
+    "Ninguno: si no saben que los observan, los datos son más naturales",
+    "Que tardará mucho más en recoger los datos que si les avisa",
+    "Que tendrá que usar un cuestionario cerrado en lugar de observar"
+   ],
+   "correcta": 0,
+   "explicacion": "La ética exige consentimiento.",
+   "subtema": "1.4",
+   "gemela": "mg8-014"
+  },
+  {
+   "id": "fin-155",
+   "tipo": "caso",
+   "pregunta": "Tu estudio es cualitativo. ¿Cuándo consultas la literatura?",
+   "opciones": [
+    "Nunca, porque en la ruta cualitativa la teoría sale solo del campo",
+    "Solo al final, para escribir las conclusiones y la discusión",
+    "Al inicio y a lo largo del estudio, para contrastar lo que encuentras",
+    "Solo antes de empezar y después ya no, para no influir en lo que veas"
+   ],
+   "correcta": 2,
+   "explicacion": "La literatura acompaña todo el proceso cualitativo.",
+   "subtema": "1.4",
+   "gemela": "mg8-015"
+  },
+  {
+   "id": "fin-156",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué conviene anotar en las notas de campo?",
+   "opciones": [
+    "Solo lo que confirma las ideas que tenías al empezar el estudio",
+    "Lo que observas y escuchas, separado de lo que tú interpretas",
+    "Solo los números que puedas contar, como personas o platillos",
+    "Solo lo que las personas te digan por escrito o firmen al final"
+   ],
+   "correcta": 1,
+   "explicacion": "Hechos e interpretaciones van separados.",
+   "subtema": "1.4",
+   "gemela": "mg8-016"
+  },
+  {
+   "id": "fin-157",
+   "tipo": "caso",
+   "pregunta": "En la inmersión notas que el tema que más preocupa a las cocineras no es el que pensabas. ¿Qué puedes hacer?",
+   "opciones": [
+    "Ignorarlo y seguir con tu pregunta original",
+    "Abandonar el estudio y buscar otro lugar",
+    "Afinar tu planteamiento con lo que descubriste",
+    "Convertir tu estudio en cuantitativo"
+   ],
+   "correcta": 2,
+   "explicacion": "En la ruta cualitativa el planteamiento se ajusta con el campo.",
+   "subtema": "1.4",
+   "gemela": "mg8-017"
+  },
+  {
+   "id": "fin-158",
+   "tipo": "verdadero_falso",
+   "pregunta": "El planteamiento cualitativo también tiene objetivos y preguntas, aunque se pueden afinar.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Es abierto, no vacío.",
+   "subtema": "1.4",
+   "gemela": "mg8-018"
+  },
+  {
+   "id": "fin-159",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué busca un estudio cualitativo con pocas personas?",
+   "opciones": [
+    "Obtener porcentajes que representen a toda la ciudad",
+    "Probar una hipótesis con estadística",
+    "Medir una variable con mucha precisión",
+    "Comprender a profundidad sus experiencias y significados"
+   ],
+   "correcta": 3,
+   "explicacion": "Pocas personas, mucha profundidad.",
+   "subtema": "1.4",
+   "gemela": "mg8-019"
+  },
+  {
+   "id": "fin-160",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál de estas preguntas es cualitativa?",
+   "opciones": [
+    "¿Cuántos turistas extranjeros atiende cada mesero al día?",
+    "¿Qué significa para los meseros atender a turistas extranjeros?",
+    "¿Cuánta propina dejan en promedio los turistas extranjeros?",
+    "¿Qué porcentaje de los meseros habla inglés?"
+   ],
+   "correcta": 1,
+   "explicacion": "Pregunta por un significado.",
+   "subtema": "1.4",
+   "gemela": "mg8-020"
+  }
+ ]
 }
