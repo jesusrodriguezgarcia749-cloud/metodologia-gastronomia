@@ -15,7 +15,7 @@
    "tipo": "caso",
    "pregunta": "La dueña de una fonda cree que las ventas bajaron «por el precio»; su cocinero, que «por el sazón». ¿Qué haría un gastrónomo que investiga?",
    "opciones": [
-    "Bajar el precio y cambiar la receta a la vez para atender las dos opiniones",
+    "Bajar el precio y cambiar la receta al mismo tiempo, para atender las dos opiniones de una vez",
     "Preguntar a los clientes más antiguos qué platillo prefieren y repetirlo",
     "Revisar los precios de la competencia y ajustar los propios",
     "Convertir las dos opiniones en una pregunta y responderla con datos de los clientes"
@@ -45,7 +45,7 @@
    "tipo": "caso",
    "pregunta": "Un chef prueba dos marcas de harina en el mismo pan, con la misma receta y el mismo horno, y registra cuál sube más. ¿Por qué esto sí es investigar?",
    "opciones": [
-    "Porque usa ingredientes de calidad y una receta ya probada en su cocina",
+    "Porque usa ingredientes de buena calidad y una receta que ya probó antes en su propia cocina",
     "Porque hay una pregunta, un procedimiento ordenado y datos que él mismo recogió",
     "Porque el resultado le servirá para vender más pan en su negocio",
     "Porque lo hace un profesional con experiencia en la panadería"
@@ -61,7 +61,7 @@
    "pregunta": "Para su tarea, Ana copia tres definiciones de «cocina tradicional» de distintas páginas y las junta. ¿Por qué no está investigando?",
    "opciones": [
     "Porque no plantea un problema ni recoge datos propios: solo reúne lo que otros escribieron",
-    "Porque usó páginas de internet y no libros impresos que estén en una biblioteca",
+    "Porque usó páginas de internet y no libros impresos que estén en la biblioteca de la escuela",
     "Porque las definiciones tendrían que ser de un solo autor reconocido del tema",
     "Porque la cocina tradicional es un tema cultural que no se estudia con método"
    ],
@@ -120,7 +120,7 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué rasgo describe al enfoque cualitativo?",
    "opciones": [
-    "Es secuencial y deductivo: parte de una teoría para probar hipótesis",
+    "Es secuencial y deductivo: parte de una teoría general para probar sus hipótesis con datos",
     "Integra números y palabras en una sola conclusión final",
     "Mide variables y generaliza a toda la población estudiada",
     "Es flexible e inductivo: parte de lo que observa para construir una explicación"
@@ -135,7 +135,7 @@
    "tipo": "caso",
    "pregunta": "Entrevistaste a siete cocineras de un mercado sobre cómo aprendieron a cocinar. ¿Qué puedes concluir?",
    "opciones": [
-    "Qué porcentaje de todas las cocineras de los mercados de Campeche aprendió en casa",
+    "Qué porcentaje de todas las cocineras de los mercados de Campeche aprendió a cocinar en su casa",
     "Cómo lo vivieron ellas, a profundidad, sin afirmar que así les pasa a todas las cocineras",
     "Cómo aprendieron todas las cocineras de los mercados del estado, sin excepción",
     "Cuál es la forma correcta en que debería aprenderse la cocina tradicional hoy"
@@ -151,7 +151,7 @@
    "pregunta": "Dos compañeros discuten: uno dice que el cuantitativo es «más científico» y el otro que el cualitativo es «más humano». ¿Qué responderías?",
    "opciones": [
     "Que el cuantitativo es más científico porque usa estadística",
-    "Que el cualitativo es más válido porque escucha a las personas",
+    "Que el cualitativo es más válido, porque escucha a las personas en lugar de solo contarlas",
     "Que ninguno es mejor: se elige el que responde la pregunta del estudio",
     "Que siempre hay que usar los dos para que el estudio sea serio"
    ],
@@ -165,7 +165,7 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿En cuál de estas tareas de un gastrónomo hay investigación?",
    "opciones": [
-    "Preparar el menú de la semana con las recetas que mejor domina el cocinero",
+    "Preparar el menú de la semana con las recetas que mejor domina el cocinero y que más se venden",
     "Cambiar de proveedor de pescado porque otro ofrece un mejor precio",
     "Organizar la bodega por fechas de caducidad de los productos",
     "Registrar durante un mes qué platillos regresan a la cocina y por qué, para ajustar el menú"
@@ -196,7 +196,7 @@
    "pregunta": "¿Qué es un protocolo de investigación?",
    "opciones": [
     "El plan ordenado de un estudio: qué se investiga, por qué, cómo y con quiénes",
-    "El reporte final con los resultados y las conclusiones del estudio",
+    "El reporte final con los resultados, las tablas, las gráficas y las conclusiones del estudio",
     "El cuestionario que se aplica a las personas de la muestra",
     "La lista de referencias que se consultaron para el marco teórico"
    ],
@@ -240,7 +240,7 @@
    "tipo": "caso",
    "pregunta": "A mitad de sus entrevistas, una estudiante descubre que las cocineras hablan más de la familia que de las recetas, y ajusta su pregunta. ¿Es correcto?",
    "opciones": [
-    "No: la pregunta debe quedar fija antes de empezar y no moverse nunca",
+    "No: la pregunta debe quedar fija antes de empezar y no moverse nunca durante el estudio",
     "No: cambiar la pregunta invalida todas las entrevistas que ya hizo",
     "Sí, pero solo si vuelve a entrevistar a todas desde el principio",
     "Sí: en la ruta cualitativa la pregunta se afina con lo que aparece en el campo"
@@ -329,7 +329,7 @@
    "pregunta": "Un equipo aplica una encuesta y hace cuatro entrevistas, pero escribe los resultados en capítulos separados sin relacionarlos. ¿Su estudio es mixto?",
    "opciones": [
     "Sí, porque tiene datos numéricos y datos de palabras",
-    "Sí, porque usó dos instrumentos diferentes en el mismo estudio",
+    "Sí, porque usó dos instrumentos diferentes, uno numérico y otro de palabras, en el mismo estudio",
     "No, porque un estudio mixto no puede usar encuestas",
     "Todavía no: le falta integrar las dos partes en conclusiones conjuntas"
    ],
@@ -406,7 +406,7 @@
     "Porque siempre usa una muestra más grande que los otros enfoques",
     "Porque evita tener que revisar la literatura del tema",
     "Porque los números muestran cuánto y las palabras ayudan a entender por qué",
-    "Porque sus resultados se obtienen más rápido que en los otros dos"
+    "Porque sus resultados se obtienen más rápido que en los otros dos enfoques, al dividir el trabajo"
    ],
    "correcta": 2,
    "explicacion": "Cada enfoque compensa las debilidades del otro.",
@@ -436,7 +436,7 @@
     "Elegir el enfoque por cómo suena y no por lo que pide la pregunta",
     "Ninguno: el mixto siempre es la opción más completa",
     "Que un gasto promedio solo se obtiene con entrevistas",
-    "Que la pregunta debería ser cualitativa para ser válida"
+    "Que una pregunta sobre un gasto promedio debería ser cualitativa para ser válida"
    ],
    "correcta": 0,
    "explicacion": "La pregunta pide solo un promedio: con el cuantitativo basta.",
@@ -552,7 +552,7 @@
    "pregunta": "En el diseño exploratorio secuencial, los datos de palabras sirven para…",
    "opciones": [
     "explicar por qué salieron así los porcentajes",
-    "comprobar que la encuesta estaba bien aplicada",
+    "comprobar que la encuesta estaba bien aplicada a toda la muestra",
     "reemplazar el análisis estadístico del estudio",
     "saber qué medir y construir el instrumento cuantitativo"
    ],
@@ -582,7 +582,7 @@
    "pregunta": "¿Qué parte del estudio mixto se descuida más a menudo?",
    "opciones": [
     "La aplicación de la encuesta a la muestra",
-    "La transcripción completa de las entrevistas",
+    "La transcripción completa y fiel de todas las entrevistas",
     "La integración de los resultados de ambas partes",
     "La elección del tema y del lugar del estudio"
    ],
@@ -732,7 +732,7 @@
    "pregunta": "¿Cómo está organizado «Mi protocolo» en la plataforma?",
    "opciones": [
     "Paso por paso, siguiendo las etapas del proceso de investigación",
-    "Por temas del compendio, en el orden que elija cada alumno",
+    "Por temas del compendio, en el orden que elija cada alumno según su avance",
     "Por semanas del calendario, sin relación con las etapas",
     "En un solo cuadro donde se escribe todo al final"
    ],
@@ -749,7 +749,7 @@
     "Porque el diseño es la parte más sencilla del protocolo y por eso se deja al final",
     "Porque hasta saber qué preguntas y qué relación vas a probar no puedes elegir cómo estudiarla",
     "Porque primero hay que aplicar el cuestionario y, con los datos, elegir el diseño",
-    "Porque así lo marca el reglamento de titulación de la escuela para todas las carreras"
+    "Porque así lo marca el reglamento de titulación de la escuela para todas las carreras del plantel"
    ],
    "correcta": 1,
    "explicacion": "Cada etapa depende de las decisiones anteriores.",
@@ -939,7 +939,7 @@
    "tipo": "caso",
    "pregunta": "Antes de decidir su tema, un estudiante busca si alguien ya estudió el consumo de café en Campeche. ¿Para qué le sirve?",
    "opciones": [
-    "Para copiar el cuestionario que usaron y ahorrar el diseño",
+    "Para copiar el cuestionario que usaron otros y ahorrarse el diseño del suyo",
     "Para no repetir lo que ya se hizo y encontrar qué falta por estudiar",
     "Para no tener que escribir el marco teórico",
     "Para comprobar que su tema es el más importante"
@@ -955,7 +955,7 @@
    "pregunta": "Ya existe un estudio sobre el desperdicio en hoteles de Cancún. ¿Cómo puede ser novedosa tu idea?",
    "opciones": [
     "Estudiando el mismo problema en hoteles de Campeche o en otro tipo de negocio",
-    "Repitiendo el estudio con el mismo cuestionario y en el mismo lugar",
+    "Repitiendo el estudio con el mismo cuestionario, en el mismo lugar y con más personas",
     "Cambiando el título del estudio por uno más atractivo",
     "Haciendo un trabajo más largo con más páginas"
    ],
@@ -1014,7 +1014,7 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Cuál de estos temas está bien delimitado?",
    "opciones": [
-    "El tiempo de espera de los comensales en los restaurantes de mariscos de toda la península",
+    "El tiempo de espera de los comensales en los restaurantes de mariscos de toda la península de Yucatán",
     "La calidad del servicio en las marisquerías del malecón de Campeche",
     "El tiempo de espera de los comensales de dos marisquerías del malecón",
     "El tiempo de espera de los comensales de dos marisquerías del malecón los sábados de marzo de 2027"
@@ -1044,7 +1044,7 @@
    "tipo": "caso",
    "pregunta": "«Las ventas del puesto de tamales de mi vecino el martes pasado.» ¿Qué problema tiene este tema?",
    "opciones": [
-    "Es demasiado amplio para hacerse en un solo cuatrimestre",
+    "Es demasiado amplio para hacerse en un solo cuatrimestre, con tan poco tiempo de campo",
     "Es demasiado estrecho: un solo caso, un solo día, no le sirve a nadie más",
     "Le faltan el dónde y el cuándo para quedar delimitado",
     "Es un tema cualitativo y por eso no se puede investigar"
@@ -1105,7 +1105,7 @@
     "No sabes a quiénes vas a estudiar ni cuántos serán en total",
     "No sabes cuánto durará el trabajo de campo ni cuándo recoger los datos",
     "No sabes en qué lugar harás el estudio ni cómo llegar a él",
-    "No sabes qué aspecto del tema vas a estudiar ni cómo medirlo"
+    "No sabes qué aspecto del tema vas a estudiar ni con qué instrumento medirlo"
    ],
    "correcta": 1,
    "explicacion": "Sin cuándo, no hay periodo definido para el estudio.",
@@ -1118,7 +1118,7 @@
    "pregunta": "«La repostería mexicana.» ¿Qué tendrías que hacer con este tema?",
    "opciones": [
     "Delimitarlo con qué, con quiénes, dónde y cuándo",
-    "Nada: es un tema claro y se puede estudiar",
+    "Nada: es un tema claro y se puede estudiar tal como está",
     "Hacerlo más general para abarcar más",
     "Cambiarlo por uno de cocina internacional"
    ],
@@ -1194,7 +1194,7 @@
    "opciones": [
     "Se delimita el fenómeno, las personas y el lugar, pero no se decide de antemano qué medir",
     "No se delimita: se entra al campo sin ningún tema y se ve qué aparece",
-    "Se delimita igual que el cuantitativo, con variables y un periodo exacto",
+    "Se delimita igual que el cuantitativo, con variables medibles y un periodo exacto desde el inicio",
     "Solo se define el título del trabajo y el resto se decide en el campo"
    ],
    "correcta": 0,
@@ -1253,7 +1253,7 @@
    "pregunta": "¿Cuál de estos objetivos está mejor escrito?",
    "opciones": [
     "Describir la satisfacción de los huéspedes con el desayuno de dos hoteles del centro en febrero de 2027",
-    "Conocer todo sobre la satisfacción de los huéspedes con los desayunos en los hoteles de México",
+    "Conocer todo sobre la satisfacción de los huéspedes con los desayunos en los hoteles de todo México",
     "Lograr que los huéspedes de dos hoteles del centro queden satisfechos con el desayuno",
     "¿Qué tan satisfechos están los huéspedes de dos hoteles del centro con el desayuno?"
    ],
@@ -1267,7 +1267,7 @@
    "tipo": "caso",
    "pregunta": "Tienes tres objetivos específicos y solo una pregunta de investigación. ¿Qué conviene hacer?",
    "opciones": [
-    "Dejarlo así: basta con una pregunta general",
+    "Dejarlo así: basta con una pregunta general para los tres",
     "Quitar dos objetivos para que coincidan",
     "Escribir una pregunta para cada objetivo específico",
     "Convertir los objetivos en hipótesis"
@@ -1327,7 +1327,7 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Cómo es el planteamiento del problema en la ruta cualitativa?",
    "opciones": [
-    "Cerrado, con hipótesis estadísticas y variables definidas desde el inicio",
+    "Cerrado, con hipótesis estadísticas y variables definidas desde el inicio, como en el cuantitativo",
     "Abierto y flexible, con una descripción inicial del ambiente donde se estudiará",
     "Igual que el cuantitativo, pero sin objetivos ni preguntas",
     "Se escribe hasta el final, cuando ya se terminaron las entrevistas"
@@ -1343,7 +1343,7 @@
    "pregunta": "¿Cuál de estas preguntas de investigación se puede responder con datos?",
    "opciones": [
     "¿Cuántos minutos esperan en promedio los clientes de tres marisquerías del malecón?",
-    "¿Es mejor la comida de mar que la comida de carne para los campechanos?",
+    "¿Es mejor la comida de mar que la comida de carne para las familias campechanas?",
     "¿Por qué los clientes deberían preferir las marisquerías del malecón?",
     "¿Qué pienso yo del servicio en las marisquerías de la ciudad?"
    ],
@@ -1373,7 +1373,7 @@
    "pregunta": "«No encontramos estudios sobre el desperdicio en cocinas económicas de Campeche.» ¿Qué elemento del planteamiento es esta frase?",
    "opciones": [
     "La viabilidad del estudio",
-    "El objetivo general del estudio",
+    "El objetivo general del estudio planteado",
     "Las deficiencias en el conocimiento",
     "Las implicaciones prácticas"
    ],
@@ -1404,7 +1404,7 @@
    "opciones": [
     "Porque le falta un verbo en infinitivo",
     "Porque el tema del desperdicio ya se estudió",
-    "Porque un hotel no puede ser parte de un estudio",
+    "Porque un hotel no puede ser parte de un estudio académico",
     "Porque es una meta de acción, no algo que se quiere conocer"
    ],
    "correcta": 3,
@@ -1462,7 +1462,7 @@
    "tipo": "caso",
    "pregunta": "«¿Es la cochinita pibil el mejor platillo de la península?» ¿Qué problema tiene como pregunta de investigación?",
    "opciones": [
-    "Es demasiado estrecha para un cuatrimestre",
+    "Es demasiado estrecha para un estudio de un cuatrimestre",
     "Le falta un verbo en infinitivo",
     "No incluye el periodo del estudio",
     "Pide un juicio de valor que no se responde con datos"
@@ -1492,7 +1492,7 @@
    "tipo": "caso",
    "pregunta": "Un planteamiento tiene objetivo, preguntas y justificación, pero no dice si el estudio se puede hacer. ¿Qué le falta revisar?",
    "opciones": [
-    "Las hipótesis estadísticas que va a probar",
+    "Las hipótesis estadísticas que va a probar con sus datos",
     "El tamaño de la muestra probabilística",
     "La viabilidad: tiempo, dinero, acceso y habilidades",
     "Las conclusiones y recomendaciones finales"
@@ -1554,7 +1554,7 @@
    "opciones": [
     "No: basta con poner el apellido del autor al final del párrafo copiado",
     "Sí: si copias el texto tal cual, va entre comillas; si no, tienes que decirlo con tus palabras",
-    "No: los artículos que están en internet se pueden usar libremente sin citar",
+    "No: los artículos que están en internet se pueden usar libremente, sin comillas y sin tener que citar",
     "Solo si el artículo tiene más de cinco páginas o es de una revista impresa"
    ],
    "correcta": 1,
@@ -1597,7 +1597,7 @@
    "tipo": "caso",
    "pregunta": "Tienes veinte fuentes y no sabes por dónde empezar a escribir tu marco teórico. ¿Qué conviene hacer primero?",
    "opciones": [
-    "Escribir primero las conclusiones para saber qué citar",
+    "Escribir primero las conclusiones, para saber qué autores citar en cada parte",
     "Copiar la introducción de una tesis parecida",
     "Armar un índice de temas, del más general al más particular",
     "Escribir todo en un solo párrafo y ordenarlo después"
@@ -1630,7 +1630,7 @@
     "Solo se consulta al final, para escribir las conclusiones del estudio",
     "Se consulta al inicio y durante todo el estudio, para contrastar lo que se encuentra",
     "No se consulta, porque la teoría se construye solo con lo del campo",
-    "Se consulta únicamente antes de empezar y después ya no se regresa a ella"
+    "Se consulta únicamente antes de empezar y después ya no se regresa a ella, para no influir en los datos"
    ],
    "correcta": 1,
    "explicacion": "En lo cualitativo la literatura acompaña todo el proceso.",
@@ -1642,7 +1642,7 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué tienen en común Redalyc, SciELO y Dialnet?",
    "opciones": [
-    "Son redes sociales donde los chefs comparten sus recetas",
+    "Son redes sociales donde los chefs y cocineros comparten sus recetas",
     "Son editoriales que venden libros de cocina",
     "Reúnen artículos académicos, muchos en español y de acceso gratuito",
     "Son buscadores generales como cualquier otro"
@@ -1658,7 +1658,7 @@
    "pregunta": "¿En qué orden se hace la revisión de la literatura?",
    "opciones": [
     "Detectar las fuentes, consultarlas y extraer la información útil",
-    "Extraer la información, detectar las fuentes y consultarlas",
+    "Extraer la información útil, detectar las fuentes y después consultarlas",
     "Consultar las fuentes, escribir el reporte y detectar otras",
     "Escribir el marco teórico y después buscar las fuentes"
    ],
@@ -1688,7 +1688,7 @@
    "pregunta": "¿Qué pregunta te ayuda a saber si una fuente es confiable?",
    "opciones": [
     "¿Tiene muchas fotografías bonitas?",
-    "¿Aparece en el primer resultado del buscador?",
+    "¿Aparece en el primer resultado del buscador de internet?",
     "¿Quién la escribió, dónde se publicó y en qué se basa?",
     "¿La compartieron muchas personas en redes?"
    ],
@@ -1765,7 +1765,7 @@
     "Orientar cómo hacer el estudio",
     "Ayudar a interpretar los resultados",
     "Sustituir la recolección de los datos del estudio",
-    "Dar ideas de hipótesis y de instrumentos"
+    "Dar ideas de hipótesis y de instrumentos para medir"
    ],
    "correcta": 2,
    "explicacion": "El marco teórico orienta, pero no reemplaza los datos propios.",
@@ -1943,7 +1943,7 @@
    "pregunta": "Sobre tu tema ya hay varios estudios descriptivos en la región. ¿Qué alcance podría aportar algo nuevo?",
    "opciones": [
     "Otro descriptivo igual, para confirmar los datos",
-    "Uno exploratorio, como si nadie lo hubiera estudiado",
+    "Uno exploratorio, como si nadie lo hubiera estudiado antes en la región",
     "Uno correlacional, que relacione variables que ya se describieron",
     "Ninguno: el tema ya está agotado"
    ],
@@ -2063,7 +2063,7 @@
    "pregunta": "Quieres estudiar un tema del que no encontraste ni un solo antecedente. ¿Qué te conviene hacer?",
    "opciones": [
     "Un estudio exploratorio, para conocer el tema antes de medirlo",
-    "Un estudio explicativo, para probar de una vez las causas",
+    "Un estudio explicativo, para probar de una vez las causas del fenómeno",
     "Un estudio correlacional con variables inventadas",
     "Cambiar de tema, porque sin antecedentes no se puede"
    ],
@@ -2110,7 +2110,7 @@
     "Sí: el planteamiento cualitativo es abierto y puede ajustarse durante el estudio",
     "No: el planteamiento debe quedar fijo desde el principio y no moverse",
     "No: debe empezar de nuevo con otras personas y con la pregunta nueva",
-    "Sí, pero solo si el maestro se lo autoriza por escrito antes de cambiarla"
+    "Sí, pero solo si el maestro se lo autoriza por escrito antes de cambiar la pregunta"
    ],
    "correcta": 0,
    "explicacion": "La flexibilidad es propia de la ruta cualitativa.",
@@ -2122,7 +2122,7 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Cuál de estos objetivos pertenece a la ruta cualitativa?",
    "opciones": [
-    "Determinar cuántos kilos venden al día los pescadores de Champotón en temporada",
+    "Determinar cuántos kilos de pescado venden al día los pescadores de Champotón en temporada",
     "Comparar el precio del pescado en dos mercados de Campeche",
     "Medir la satisfacción de los compradores de pescado en Champotón",
     "Comprender cómo viven los pescadores de Champotón los cambios en la venta de su producto"
@@ -2168,7 +2168,7 @@
    "pregunta": "¿Qué se hace al «tomar notas de campo»?",
    "opciones": [
     "Contar cuántas personas hay en el lugar",
-    "Pedir permiso a los responsables del negocio",
+    "Pedir permiso a los responsables del negocio antes de entrar",
     "Elegir el lugar donde ocurre el fenómeno",
     "Registrar lo que ves y escuchas en el lugar del estudio"
    ],
@@ -2199,7 +2199,7 @@
    "opciones": [
     "Sí: estudiar un mercado siempre es cualitativo",
     "No: un cuestionario cerrado es propio de la ruta cuantitativa",
-    "Sí: cualquier estudio con personas es cualitativo",
+    "Sí: cualquier estudio que se hace con personas es cualitativo",
     "No: lo cualitativo no permite hablar con personas"
    ],
    "correcta": 1,
@@ -2257,7 +2257,7 @@
    "tipo": "caso",
    "pregunta": "Una estudiante describe el mercado donde trabajan las cocineras: horarios, puestos y quiénes llegan. ¿Qué está describiendo?",
    "opciones": [
-    "La muestra probabilística del estudio",
+    "La muestra probabilística del estudio cualitativo",
     "El ambiente o contexto del estudio cualitativo",
     "Las variables que va a medir",
     "La hipótesis que va a probar"
@@ -2303,7 +2303,7 @@
    "pregunta": "Un estudiante quiere observar a los meseros sin que sepan que es un estudio. ¿Qué problema tiene?",
    "opciones": [
     "Es un problema ético: las personas deben saber y aceptar que las estudian",
-    "Ninguno: si no saben que los observan, los datos son más naturales",
+    "Ninguno: si no saben que los observan, los datos que recoja serán más naturales",
     "Que tardará mucho más en recoger los datos que si les avisa",
     "Que tendrá que usar un cuestionario cerrado en lugar de observar"
    ],
