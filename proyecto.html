@@ -27,7 +27,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css?v=2026102602">
 <link rel="stylesheet" href="css/index.css?v=2026102602">
-<link rel="stylesheet" href="css/extra.css?v=2027010103">
+<link rel="stylesheet" href="css/extra.css?v=2027010213">
 <link rel="stylesheet" href="css/laboratorio.css?v=2026102606">
 </head>
 <body>
@@ -70,21 +70,43 @@
   </div>
 </section>
 
-<main class="wrap" style="padding:48px 0 64px">
-  <p>Aquí vas a construir tu protocolo paso a paso: primero eliges tu tema, luego defines el alcance, armas tu objetivo general pieza por pieza y cada etapa alimenta a la siguiente.</p>
-  <p>En este curso recorres la <b>ruta completa</b>: de la idea a la aplicación de tu instrumento en las vacaciones de marzo, el análisis de tus datos y el reporte. Eliges tu ruta: cuantitativa (la que sugiere la institución), cualitativa o mixta.</p>
+<main class="wrap page-main proy">
+  <style>
+    .proy{padding-top:36px; padding-bottom:64px;}
+    .proy-intro{background:var(--cream); border-radius:var(--radius); box-shadow:var(--shadow-card); padding:22px 24px; margin-bottom:28px;}
+    .proy-intro p{margin:0 0 .7em; line-height:1.6;} .proy-intro p:last-child{margin:0;}
+    .proy h2{margin:0 0 6px;} .proy-sub{color:var(--ink-soft); margin:0 0 18px; line-height:1.55;}
+    .proy-valor{display:flex; flex-wrap:wrap; gap:10px; margin:0 0 20px;}
+    .proy-pill{display:inline-flex; align-items:center; gap:8px; padding:8px 14px; border-radius:999px; border:1.5px solid var(--line); background:var(--cream); font-weight:700; font-size:.92rem;}
+    .proy-pill b{color:var(--paprika); font-size:1.05rem;}
+    .proy-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:16px; margin-bottom:26px;}
+    .proy-ent{position:relative; background:var(--cream); border-radius:var(--radius); box-shadow:var(--shadow-card); padding:20px 20px 18px; border-top:5px solid var(--c);}
+    .proy-ent .num{display:inline-flex; width:34px; height:34px; border-radius:50%; align-items:center; justify-content:center; background:var(--c); color:#fff; font-weight:800; margin-bottom:10px;}
+    .proy-ent h3{margin:0 0 4px; font-size:1.15rem;}
+    .proy-ent .fecha{color:var(--ink-soft); font-size:.9rem; margin:0 0 10px;}
+    .proy-ent ul{margin:0 0 12px; padding-left:1.1em; line-height:1.55;}
+    .proy-ent .pts{display:inline-block; padding:4px 12px; border-radius:999px; background:var(--c); color:#fff; font-weight:800; font-size:.9rem;}
+    .proy-acciones{display:flex; flex-wrap:wrap; gap:12px;}
+  </style>
+  <div class="proy-intro">
+    <p>Aquí vas a construir tu protocolo paso a paso: eliges tu tema, lo planteas, revisas lo que ya se sabe, defines el alcance y cada etapa alimenta a la siguiente.</p>
+    <p>En este curso recorres la <b>ruta completa</b>: de la idea a la aplicación de tu instrumento en las vacaciones de marzo, el análisis de tus datos y el reporte. Eliges tu ruta: cuantitativa (la que sugiere la institución), cualitativa o mixta.</p>
+  </div>
   <h2 class="section-title">Cómo se califica</h2>
-  <p>El protocolo vale <b>40 de los 100 puntos del Examen Final</b>; el examen final vale otros 40. Se entrega en tres partes:</p>
-  <table class="tabla-simple" style="width:100%;border-collapse:collapse;margin:12px 0 20px">
-    <thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid currentColor">Entrega</th><th style="text-align:left;padding:8px;border-bottom:2px solid currentColor">Fecha</th><th style="text-align:left;padding:8px;border-bottom:2px solid currentColor">Qué lleva</th><th style="text-align:right;padding:8px;border-bottom:2px solid currentColor">Puntos</th></tr></thead>
-    <tbody>
-      <tr><td style="padding:8px">Avance 1</td><td style="padding:8px">Jueves 18 de febrero</td><td style="padding:8px">Etapas uno a cuatro: tema, planteamiento, marco teórico y alcance</td><td style="padding:8px;text-align:right">15</td></tr>
-      <tr><td style="padding:8px">Avance 2</td><td style="padding:8px">Jueves 1 de abril</td><td style="padding:8px">Etapas cinco a ocho: hipótesis, diseño, muestra e instrumento aplicado</td><td style="padding:8px;text-align:right">15</td></tr>
-      <tr><td style="padding:8px">Entrega final</td><td style="padding:8px">Jueves 15 de abril</td><td style="padding:8px">Etapas nueve y diez: análisis, reporte y presentación de cinco minutos</td><td style="padding:8px;text-align:right">10</td></tr>
-    </tbody>
-  </table>
-  <p>Cada entrega se califica con su rúbrica. Consúltalas en <a href="rubricas.html">Rúbricas</a> antes de entregar.</p>
-  <p><a class="btn btn-primary" href="protocolo.html">Entrar a mi protocolo</a></p>
+  <p class="proy-sub">El protocolo se entrega en tres partes y cada una se califica con su rúbrica.</p>
+  <div class="proy-valor"><span class="proy-pill">Protocolo <b>40</b> puntos del Examen Final</span><span class="proy-pill">Examen final <b>40</b> puntos</span></div>
+  <div class="proy-grid">
+    <article class="proy-ent" style="--c:#2E6FA8"><span class="num">1</span><h3>Avance 1</h3><p class="fecha">Jueves 18 de febrero</p>
+      <ul><li>Tema delimitado</li><li>Planteamiento del problema</li><li>Marco teórico</li><li>Alcance</li></ul><span class="pts">15 puntos</span></article>
+    <article class="proy-ent" style="--c:#3F7A4F"><span class="num">2</span><h3>Avance 2</h3><p class="fecha">Jueves 1 de abril</p>
+      <ul><li>Hipótesis y variables</li><li>Diseño</li><li>Muestra</li><li>Instrumento aplicado</li></ul><span class="pts">15 puntos</span></article>
+    <article class="proy-ent" style="--c:#C0503F"><span class="num">3</span><h3>Entrega final</h3><p class="fecha">Jueves 15 de abril</p>
+      <ul><li>Análisis de tus datos</li><li>Reporte de resultados</li><li>Presentación de cinco minutos</li></ul><span class="pts">10 puntos</span></article>
+  </div>
+  <div class="proy-acciones">
+    <a class="btn btn-primary" href="protocolo.html">Entrar a mi protocolo</a>
+    <a class="btn" href="rubricas.html" style="border:1.5px solid var(--line);background:var(--cream)">Ver las rúbricas</a>
+  </div>
 </main>
 
 <footer class="site-footer">
@@ -94,7 +116,7 @@
 </footer>
 
 <script src="js/app.js?v=2026120102"></script>
-<script src="js/curso.js"></script>
+<script src="js/curso.js?v=2027010214"></script>
 <script type="module" src="js/actividad.js?v=2026123102"></script>
 </body>
 </html>

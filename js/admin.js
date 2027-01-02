@@ -12,12 +12,12 @@ import {
 
 import { firebaseConfig } from "./firebase-config.js";
 import { parcialAsistencia, textoAsistencia, asistenciaHTML, ACTIVIDADES_PARCIAL, calcularParcial, calcularCuatrimestre, calcularCuatrimestreRedondeado, zonaDeDecision, textoCalificacion, NOMBRES_PARCIAL, NOMBRES_REDONDEO, TOPES } from "./calculo.js";
-import { reporteGrupo, reporteAlumno, reporteExamenAlumno, reporteExamenGrupo } from "./reporte.js?v=2027010212";
-import { resumenGeneral } from "./resumen-tareas.js?v=2027010123";
+import { reporteGrupo, reporteAlumno, reporteExamenAlumno, reporteExamenGrupo } from "./reporte.js?v=2027010214";
+import { resumenGeneral } from "./resumen-tareas.js?v=2027010200";
 import { resumenSemana } from "./resumen-semana.js?v=2026112001";
-import { vistaRapida } from "./matriz.js?v=2027010212";
-import { TEMAS_TAREAS, TAREAS_DIG, califica, catalogoId, nombreCatalogo, CUADROS, sugerirCuadro, MIN_PALABRAS_CELDA, ARENA, COEV, TR_LENTES, TR_VER, TR_MIN_ARG, trPuntos, TR_CASOS_SUGERIDOS, PRUEBA_ID, PRUEBA_NOMBRE, varianteDe, respuestasDe } from "./tareas-datos.js?v=2027010123";
-import { cierreDe, parcialDe, esAuto, enReapertura } from "./cierre-tareas.js?v=2027010123";
+import { vistaRapida } from "./matriz.js?v=2027010214";
+import { TEMAS_TAREAS, TAREAS_DIG, califica, catalogoId, nombreCatalogo, CUADROS, sugerirCuadro, MIN_PALABRAS_CELDA, ARENA, COEV, TR_LENTES, TR_VER, TR_MIN_ARG, trPuntos, TR_CASOS_SUGERIDOS, PRUEBA_ID, PRUEBA_NOMBRE, varianteDe, respuestasDe } from "./tareas-datos.js?v=2027010200";
+import { cierreDe, parcialDe, esAuto, enReapertura } from "./cierre-tareas.js?v=2027010200";
 import { zipDocx, DocITES } from "./docx-ites.js?v=2026102708";
 import { wordTaller, numsDe, estadoEntrega, slugArchivo, revisarCitas, textosDe, refsElegidas, hastaDe } from "./taller-word.js?v=2026120701";
 import { docCuadro } from "./cuadro-word.js?v=2026110601";
@@ -172,7 +172,7 @@ on('grupo-select', 'change', async (e) => {
 });
 
 async function crearGrupo() {
-  const nombre = prompt('Nombre del nuevo grupo (ej. "Metodología de la Investigación aplicada a la Gastronomía — 7.º Pedagogía"):');
+  const nombre = prompt('Nombre del nuevo grupo (ej. "Metodología de la Investigación aplicada a la Gastronomía — 8.º Artes Culinarias"):');
   if (!nombre || !nombre.trim()) return;
   const ref = await addDoc(collection(db, 'grupos'), { nombre: nombre.trim(), creado: serverTimestamp() });
   await cargarGrupos();
@@ -711,9 +711,9 @@ async function cargarListasAsistencia() {
   }));
   cont.querySelectorAll('[data-as-mover]').forEach(b => b.addEventListener('click', async () => {
     const f = b.dataset.asMover, L = listasAs[f];
-    const nueva = prompt(`Nueva fecha para la lista del ${fechaAs(f)}.\nEscríbela así: año-mes-día, por ejemplo 2026-11-17`, f);
+    const nueva = prompt(`Nueva fecha para la lista del ${fechaAs(f)}.\nEscríbela así: año-mes-día, por ejemplo 2027-02-17`, f);
     if (nueva === null) return;
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(nueva) || isNaN(Date.parse(nueva))) { alert('Escribe la fecha como año-mes-día, por ejemplo 2026-11-17.'); return; }
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(nueva) || isNaN(Date.parse(nueva))) { alert('Escribe la fecha como año-mes-día, por ejemplo 2027-02-17.'); return; }
     if (nueva === f) return;
     if (listasAs[nueva] && !confirm(`Ya hay una lista el ${fechaAs(nueva)}. ¿Reemplazarla con esta?`)) return;
     b.disabled = true;
@@ -2946,8 +2946,9 @@ on('co-proy-cerrar', 'click', () => { document.getElementById('co-proy').hidden 
 const JV = { on: false, modo: 'juegos', juego: null, proy: false, datos: {}, subs: [], reloj: null, t: null };
 const jvJuegos = () => [...TEMAS_TAREAS.flatMap(t => t.acts.filter(a => a.tipo === 'practica').map(a => ({ ...a, tema: t.tema, fecha: t.fecha }))),
   // Simulacros de Actividades (se ven igual que un juego: avance, resultado y ranking).
-  { id: 'simulacro-p2', tema: '4 a 7', icono: '🎯', nombre: 'Simulacro del Parcial 2', fecha: '2026-11-18' },
-  { id: 'simulacro-final', tema: '1 a 10', icono: '🎯', nombre: 'Simulacro del Examen Final', fecha: '2026-11-24' }]
+  { id: 'simulacro-p1', tema: '1 a 8', icono: '🎯', nombre: 'Simulacro del Parcial 1', fecha: '2027-02-11' },
+  { id: 'simulacro-p2', tema: '9 a 13', icono: '🎯', nombre: 'Simulacro del Parcial 2', fecha: '2027-03-29' },
+  { id: 'simulacro-final', tema: '1 a 17', icono: '🎯', nombre: 'Simulacro del Examen Final', fecha: '2027-04-12' }]
   .sort((x, y) => (x.fecha || '').localeCompare(y.fecha || ''));
 function jvDeHoy() { const L = jvJuegos(), hoy = new Date().toLocaleDateString('en-CA'); return ([...L].reverse().find(a => a.fecha && a.fecha <= hoy) || L[0]).id; }
 const jvEsHoy = ms => ms && new Date(ms).toDateString() === new Date().toDateString();

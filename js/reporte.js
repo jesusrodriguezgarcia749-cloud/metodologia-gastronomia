@@ -1,13 +1,13 @@
 import { MATERIA, PARCIALES_M, NOMBRE_P, parcialDeFecha, finalEspecial } from './materia.js';
 // reporte.js — reporte de calificaciones en PDF (grupo o por alumno) y examen
-// resuelto, para Metodología de la Investigación aplicada a la Gastronomía.
+// resuelto, para Métodos de la investigación aplicado a la gastronomía.
 
 import { calcularParcial, calcularCuatrimestreRedondeado, NOMBRES_PARCIAL, NOMBRES_ENTREGA_PROYECTO, parcialAsistencia } from "./calculo.js";
 
 export const ESCUELA = {
   nombre: 'Instituto Tecnológico y de Estudios Superiores René Descartes',
-  carrera: 'Artes Culinarias',
-  asignatura: 'Metodología de la Investigación aplicada a la Gastronomía · Clave 0740 · Séptimo cuatrimestre',
+  carrera: 'Licenciatura en Artes Culinarias y Negocios Gastronómicos',
+  asignatura: 'Métodos de la investigación aplicado a la gastronomía · Clave 0837 · Octavo cuatrimestre',
   docente: 'Jesús Rodríguez García',
   logo: 'https://jesusrodriguezgarcia749-cloud.github.io/assets/escudo.png',
 };
@@ -235,7 +235,6 @@ export async function reporteGrupo({ nombreGrupo, grupoId, alumnos, parciales })
       <h2>Desglose por rubro</h2>
       <table><thead><tr>${columnasParcial(p).map((c, ci) => `<th class="${ci > 0 ? 'num' : ''}">${c}</th>`).join('')}</tr></thead><tbody>${filas}</tbody></table>
       ${finalEspecial(p) ? `<p style="font-size:.68rem;color:#5C544A;margin-top:10px;">Protocolo de investigación = Avance 1: etapas uno a cuatro (15) + Avance 2: etapas cinco a ocho (15) + Entrega final: análisis y reporte (10).</p>` : ''}
-      ${p === 'p1' ? `<p style="font-size:.68rem;color:#5C544A;margin-top:10px;">Los renglones con guiones corresponden a la calificación del Parcial 1 entregada por el docente del primer bloque.</p>` : ''}
       <div class="leyenda" style="margin-top:14px;"><span><i class="lg" style="background:#4A5D3C"></i> 8.0 o más</span><span><i class="lg" style="background:#C9A22C"></i> Entre 6.0 y 7.9 — en riesgo</span><span><i class="lg" style="background:#A63D2F"></i> Menor a 6.0 — reprobado</span></div>
       <p style="font-size:.64rem;color:#5C544A;margin:4px 0 0;">Calif. = calificación redondeada: reprobatoria baja; .50 o menos baja; .60 o más sube; entre .51 y .59 lo decide el docente.</p>
       ${FIRMAS}${pie()}</div>`;
