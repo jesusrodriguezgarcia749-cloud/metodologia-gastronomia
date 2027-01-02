@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 16 · Repaso del primer parcial · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 16: Jueves 11 de febrero · 7:00 a 9:00 · 2 horas
+     Repaso del primer parcial: enfoques y etapas uno a cuatro
+     Fuente: compendio, temas uno punto cero a uno punto cuatro
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Repaso del primer parcial",
+      dia: "Jueves 11 de febrero · Sesión 16 de 40",
+      titulo: "Listos para el examen",
+      subtitulo: "Repaso del primer parcial y revisión de avances",
+      duracion: "2 horas",
+      imagen: "img/metodo/01-portada.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hoy <b>repasamos</b> todo el primer parcial!", "El miércoles diecisiete es el <b>examen</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "objetivos",
+      intro: "El miércoles es el examen. Hoy repasamos todo y revisamos tu protocolo.",
+      puntos: ["Repasar **los tres enfoques**.", "Repasar **las etapas uno a cuatro**.", "Jugar la **Arena** de repaso.", "Revisar tu **protocolo** de la etapa uno a la cuatro."],
+      pasoAPaso: true,
+      minutos: "1-2" },
+
+    { tipo: "tabla",
+      titulo: "Cómo es el examen del primer parcial",
+      columnas: ["Dato", "Detalle"],
+      filas: [["**Cuándo**", "Miércoles diecisiete de febrero, en clase"], ["**Dónde**", "Aula Virtual → Examen, con tu nombre y tu PIN"], ["**Cuántas preguntas**", "Treinta, al azar, de todos los temas del parcial"], ["**Tiempo**", "Sesenta minutos"], ["**Cuánto vale**", "Cuarenta puntos del Parcial 1"]],
+      pasoAPaso: true,
+      notas: "El examen sale del mismo banco que las Actividades de aprendizaje, pero con otra redacción y con distractores más fuertes.",
+      minutos: "2-5" },
+
+    { tipo: "tema",
+      titulo: "Cómo repasar",
+      puntos: ["Termina todas las **Actividades de aprendizaje** del parcial: cierran el **martes dieciséis** a las once cincuenta y nueve de la noche.", "Haz el **simulacro** en Actividades: treinta preguntas como las del examen.", "Lee el **compendio**, temas uno punto cero a uno punto cuatro.", "Repasa el **glosario**."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": ["Las <b>Actividades</b> valen quince puntos…", "…y además son tu mejor <b>repaso</b>."]},
+      minutos: "5-7" },
+
+    { tipo: "repaso",
+      titulo: "Los enfoques",
+      preguntas: [{"pregunta": "¿Qué tres características tiene la investigación?", "respuesta": "**Sistemática, crítica y empírica.**"}, {"pregunta": "¿Qué busca el cuantitativo y qué el cualitativo?", "respuesta": "El cuantitativo **mide y generaliza**; el cualitativo **comprende a profundidad**."}, {"pregunta": "¿Qué hace mixto a un estudio?", "respuesta": "Que **integra** los datos numéricos y los de palabras."}, {"pregunta": "¿En qué se distingue el explicativo secuencial?", "respuesta": "**Primero números**, después **palabras** para explicarlos."}],
+      minutos: "7-13" },
+
+    { tipo: "repaso",
+      titulo: "Etapas uno y dos",
+      preguntas: [{"pregunta": "¿Cuáles son las cuatro preguntas del embudo?", "respuesta": "**Qué, con quiénes, dónde y cuándo.**"}, {"pregunta": "¿Cuáles son los cinco elementos del planteamiento?", "respuesta": "**Objetivos, preguntas, justificación, viabilidad y deficiencias en el conocimiento.**"}, {"pregunta": "¿Con qué se escribe un objetivo?", "respuesta": "Con un **verbo en infinitivo**."}, {"pregunta": "¿Qué criterio dice a quién beneficia el estudio?", "respuesta": "**Relevancia social.**"}],
+      minutos: "13-19" },
+
+    { tipo: "repaso",
+      titulo: "Etapas tres y cuatro",
+      preguntas: [{"pregunta": "¿Qué es una fuente primaria?", "respuesta": "Un estudio con **resultados originales**."}, {"pregunta": "¿Cómo se cita a tres autores o más?", "respuesta": "Primer apellido y **et al.**, con el año."}, {"pregunta": "¿De qué a qué va el índice del marco teórico?", "respuesta": "Del **más general** al **más particular**."}, {"pregunta": "¿Correlación es causa?", "respuesta": "**No.** Solo muestra que dos variables van juntas."}],
+      minutos: "19-25" },
+
+    { tipo: "pregunta",
+      pregunta: "«¿Cuántos turistas prueban el pan de cazón y qué les parece?» ¿Qué enfoque y qué alcance tiene?",
+      respuesta: "Enfoque **mixto** (cuántos y qué les parece) con alcance **descriptivo**, y una parte **exploratoria** si nadie lo ha estudiado.",
+      evaluacion: "Participación",
+      minutos: "25-27" },
+
+    { tipo: "pregunta",
+      pregunta: "Tu objetivo dice «Lograr que el restaurante venda más postres». ¿Qué le dirías a quien lo escribió?",
+      respuesta: "Que es una **meta de acción**, no un objetivo de investigación. Por ejemplo: **Describir las ventas de postres en el restaurante durante febrero de 2027.**",
+      evaluacion: "Participación",
+      minutos: "27-29" },
+
+    { tipo: "plataforma",
+      etiqueta: "En vivo con todo el grupo",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Arena en vivo: repaso del primer parcial",
+      enlace: "../tareas.html#arena-repaso-p1",
+      textoEnlace: "Tareas → Arena en vivo: repaso del primer parcial",
+      pasos: ["Entra a **Tareas → Arena en vivo: repaso del primer parcial**.", "**Quince preguntas** de todo el parcial.", "Puntos por **responder bien y rápido**. Al final, el **podio**."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Abre la Arena desde el Panel docente. Después de cada pregunta difícil, detente a explicarla.",
+      minutos: "29-49" },
+
+    { tipo: "pregunta",
+      pregunta: "¿Qué pregunta de la Arena les costó más? ¿Por qué?",
+      respuesta: "Repasa con el grupo la que más fallaron y relaciónala con el tema del compendio.",
+      evaluacion: "Participación",
+      notas: "El Panel muestra qué pregunta tuvo menos aciertos.",
+      minutos: "49-53" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "53-55" },
+
+    { tipo: "tablaPasos",
+      titulo: "Revisa tu protocolo antes del examen",
+      revelar: "fila",
+      columnas: ["Paso", "¿Lo tienes?"],
+      filas: [["**Uno:** idea y tema delimitado", "Qué, con quiénes, dónde y cuándo"], ["**Dos:** planteamiento", "Objetivos, preguntas, justificación y viabilidad"], ["**Tres:** literatura", "Índice, primer apartado y referencias en APA"], ["**Cuatro:** alcance", "Cuál y por qué"]],
+      minutos: "55-59" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Revisión individual",
+      titulo: "Revisión individual del protocolo",
+      cronometro: 46,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo",
+      pasos: ["Entra a **Mi protocolo** y revisa los **pasos uno a cuatro**.", "Completa lo que falte.", "Mientras tanto, el maestro pasa a **revisar tu avance** contigo.", "Si terminas, haz el **simulacro** en Actividades."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Revisa con cada alumno sus pasos uno a cuatro. Anota en el Panel quién necesita asesoría el lunes quince.",
+      minutos: "59-105" },
+
+    { tipo: "encuesta",
+      id: "s16-examen",
+      pregunta: "¿Cómo te sientes para el examen?",
+      opciones: ["Listo", "Casi listo: me falta repasar un tema", "Con varias dudas", "Nada listo"],
+      notas: "A quienes contesten las dos últimas, invítalos a la asesoría del lunes.",
+      minutos: "105-107" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿Cuándo cierran las Actividades del primer parcial?", "respuesta": "El **martes dieciséis**, a las **once cincuenta y nueve** de la noche."}, {"pregunta": "¿Cuántas preguntas tiene el examen?", "respuesta": "**Treinta**, en **sesenta minutos**."}, {"pregunta": "¿Qué te sirve más para repasar?", "respuesta": "Las **Actividades**, el **simulacro** y el **compendio**."}],
+      minutos: "107-112" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Enfoque mixto", "Planteamiento del problema", "Marco teórico", "Alcance"],
+      minutos: "112-114" },
+
+    { tipo: "cierre",
+      evidencia: "Pasos uno a cuatro del protocolo revisados.",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Lunes 15:** asesoría del protocolo y dudas del examen. **Miércoles 17:** examen del primer parcial. Termina tus Actividades y haz el simulacro. Tiempo estimado: una hora y media.",
+      mascota: {"accion": "celebrar", "texto": ["¡Ya repasamos <b>todo</b>!", "Termina tus <b>Actividades</b> y haz el <b>simulacro</b>."]},
+      minutos: "114-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

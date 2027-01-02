@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 13 · El alcance: exploratorio y descriptivo · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 13: Miércoles 3 de febrero · 10:30 a 12:30 · 2 horas
+     Programa ITES 1.2 · Etapa 4
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 5, páginas 88 a 92
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 1.2 · Etapa 4",
+      dia: "Miércoles 3 de febrero · Sesión 13 de 40",
+      titulo: "¿Hasta dónde llegas?",
+      subtitulo: "El alcance: exploratorio y descriptivo",
+      duracion: "2 horas",
+      imagen: "img/metodo/02-cuantitativo.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hola! Hoy empieza la <b>etapa cuatro</b>.", "Vamos a decidir <b>hasta dónde</b> llega tu estudio."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Qué alcance es?",
+      enlace: "../tareas.html#que-alcance",
+      textoEnlace: "Tareas → ¿Qué alcance es?",
+      pasos: ["Entra a **Tareas → ¿Qué alcance es?**", "Todavía no lo vemos: **adivina por el verbo**.", "Al final, fíjate en **cuáles fallaste**."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Es un diagnóstico: que no se preocupen si fallan. Antes de clase revisa cuántos tienen el índice del marco teórico en «Mi protocolo».",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ya sabes qué quieres saber y qué se sabe del tema. Ahora, ¿hasta dónde llegará tu estudio?",
+      puntos: ["Entender qué es el **alcance**.", "Conocer los **cuatro alcances**.", "Distinguir los estudios **exploratorios**.", "Distinguir los estudios **descriptivos**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas de la etapa tres?",
+      preguntas: [{"pregunta": "¿Cómo se arma el índice del marco teórico?", "respuesta": "Del tema **más general** al **más particular**."}, {"pregunta": "¿Qué es integrar las fuentes?", "respuesta": "**Conectarlas y compararlas** en una idea, no ponerlas una tras otra."}, {"pregunta": "¿Con qué termina el marco teórico?", "respuesta": "Con **el hueco** que tu estudio va a llenar."}],
+      minutos: "7-10" },
+
+    { tipo: "viajeMapa",
+      titulo: "Hoy: etapa cuatro",
+      etapa: 4,
+      texto: "Con el planteamiento y la literatura, decides el **alcance**: hasta dónde llegará tu estudio.",
+      minutos: "10-11" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 1.2 · Etapa cuatro",
+      titulo: "¿Qué es el alcance?",
+      puntos: ["Es **hasta dónde** quieres llegar con tu estudio.", "Depende de **dos cosas**: lo que **ya se sabe** del tema y lo que **quieres lograr**.", "Por eso va **después** de la revisión de la literatura.", "El alcance decide tu **diseño**, tu **muestra** y tu **análisis**."],
+      pasoAPaso: true,
+      notas: "Capítulo 5, página 90. Compendio, apartado uno punto tres punto tres.",
+      minutos: "11-13" },
+
+    { tipo: "tablaPasos",
+      titulo: "Los cuatro alcances",
+      revelar: "fila",
+      columnas: ["Alcance", "Busca…", "Pregunta típica"],
+      filas: [["**Exploratorio**", "Examinar un tema poco estudiado", "¿Qué pasa con…?"], ["**Descriptivo**", "Especificar características y medirlas", "¿Cuánto? ¿Cómo es?"], ["**Correlacional**", "Conocer si dos variables se relacionan", "¿Van juntas…?"], ["**Explicativo**", "Encontrar las causas", "¿Por qué ocurre…?"]],
+      minutos: "13-17" },
+
+    { tipo: "pregunta",
+      pregunta: "¿Los alcances son niveles, como si uno fuera mejor que otro?",
+      respuesta: "**No.** Cada uno responde a un tipo de pregunta. Un buen estudio descriptivo vale tanto como uno explicativo.",
+      evaluacion: "Participación",
+      minutos: "17-18" },
+
+    { tipo: "observa",
+      titulo: "El alcance exploratorio",
+      etiqueta: "Cuando casi no se sabe nada",
+      imagen: "img/metodo/05-idea.jpg",
+      puntos: ["Se usa cuando el tema **casi no se ha estudiado** o es **novedoso**.", "Sirve para **familiarizarse** con el fenómeno y **preparar** estudios más profundos.", "Es **flexible**: muchas veces usa entrevistas u observación.", "Ejemplo: **qué comida venden los food trucks de Campeche**, si nadie lo ha estudiado."],
+      pasoAPaso: true,
+      notas: "Capítulo 5, páginas 91 y 92.",
+      minutos: "18-21" },
+
+    { tipo: "pregunta",
+      pregunta: "¿Qué tema de gastronomía de Campeche crees que casi nadie ha estudiado?",
+      respuesta: "Hay muchos: la cocina de los pueblos del Camino Real, los food trucks, los restaurantes veganos, las cocinas de los mercados de la periferia. Todos podrían empezar con un estudio **exploratorio**.",
+      evaluacion: "Participación",
+      minutos: "21-23" },
+
+    { tipo: "observa",
+      titulo: "El alcance descriptivo",
+      etiqueta: "Cómo es y cuánto",
+      imagen: "img/metodo/02-cuantitativo.jpg",
+      puntos: ["Busca **especificar características** de personas, grupos o negocios.", "**Mide** o recoge información de cada variable **por separado**.", "No busca relaciones ni causas: **describe**.", "Ejemplo: **el gasto promedio y la edad de los clientes de tres cafeterías del centro**."],
+      pasoAPaso: true,
+      notas: "Capítulo 5, páginas 92 y 93.",
+      minutos: "23-26" },
+
+    { tipo: "tablaPasos",
+      titulo: "Exploratorio o descriptivo",
+      revelar: "fila",
+      columnas: ["Objetivo", "Alcance"],
+      filas: [["Conocer cómo se usa hoy el cacao en los pueblos del Camino Real", "Exploratorio: casi no hay estudios"], ["Determinar el porcentaje de huéspedes que desayuna en el hotel", "Descriptivo: mide un porcentaje"], ["Indagar qué opinan los jóvenes de los restaurantes veganos de Campeche", "Exploratorio: fenómeno nuevo en la región"], ["Describir los platillos más pedidos en tres marisquerías del malecón", "Descriptivo: especifica y cuenta"]],
+      pie: "Antes de cada clic: **¿exploratorio o descriptivo?**",
+      minutos: "26-30" },
+
+    { tipo: "tema",
+      titulo: "El verbo te da la pista",
+      puntos: ["**Explorar, indagar, conocer cómo**: suelen anunciar un exploratorio.", "**Describir, determinar, identificar, cuantificar**: un descriptivo.", "**Relacionar, comparar, asociar**: un correlacional.", "**Explicar, determinar las causas**: un explicativo."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": ["Mira el <b>verbo</b> de tu objetivo…", "…ahí se asoma el <b>alcance</b>."]},
+      minutos: "30-32" },
+
+    { tipo: "pregunta",
+      pregunta: "«Determinar cuántos kilos de arroz se desperdician al día.» ¿Qué alcance tiene?",
+      respuesta: "**Descriptivo:** mide una cantidad.",
+      evaluacion: "Participación",
+      minutos: "32-33" },
+
+    { tipo: "pregunta",
+      pregunta: "Un estudio descriptivo puede usar entrevistas, no solo cuestionarios. ¿Verdadero o falso?",
+      respuesta: "**Verdadero.** Describir no es solo contar: también se puede describir a profundidad. Pero en la ruta cuantitativa, casi siempre **mide**.",
+      evaluacion: "Participación",
+      minutos: "33-35" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "35-37" },
+
+    { tipo: "tarea",
+      titulo: "Un tema, dos alcances",
+      cronometro: 25,
+      etiqueta: "En parejas · 25 minutos",
+      puntos: ["Elijan el tema delimitado de **uno de los dos**.", "Escriban un **objetivo exploratorio** sobre ese tema.", "Escriban un **objetivo descriptivo** sobre el mismo tema.", "Para cada uno, anoten **qué datos** recogerían y **con quiénes**.", "Al final, digan **cuál les sirve más** según lo que ya se sabe del tema."],
+      pasoAPaso: true,
+      minutos: "37-62" },
+
+    { tipo: "ruleta",
+      titulo: "¿Qué pareja lee sus objetivos?",
+      pregunta: "La pareja que salga lee sus dos objetivos. El grupo revisa: ¿el verbo corresponde al alcance?",
+      minutos: "62-64" },
+
+    { tipo: "pregunta",
+      pregunta: "De lo que escuchamos, ¿qué cambió entre el objetivo exploratorio y el descriptivo?",
+      respuesta: "El **verbo**, el **tipo de datos** y a veces **a quiénes** se estudia. Lo exploratorio es más abierto; lo descriptivo, más preciso y medible.",
+      evaluacion: "Participación",
+      minutos: "64-68" },
+
+    { tipo: "tema",
+      etiqueta: "Y si tu estudio es cualitativo",
+      titulo: "Y si tu estudio es cualitativo",
+      puntos: ["Casi siempre es **exploratorio o descriptivo**.", "No busca medir, sino **comprender a profundidad**.", "Su alcance se afina **en el campo**."],
+      pasoAPaso: true,
+      minutos: "68-70" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Juego: ¿Qué alcance es?",
+      enlace: "../tareas.html#que-alcance",
+      textoEnlace: "Tareas → ¿Qué alcance es?",
+      pasos: ["Vuelve a **Tareas → ¿Qué alcance es?**", "Ahora ya sabes: compara con tu resultado del inicio."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Ocho minutos. Los correlacionales y explicativos los vemos mañana: que no se preocupen si todavía los confunden.",
+      minutos: "70-78" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Revisa tu objetivo antes de elegir tu alcance",
+      cronometro: 20,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso dos",
+      pasos: ["Entra a **Mi protocolo** y lee tu **objetivo general**.", "¿Qué **verbo** usaste? ¿Qué alcance anuncia?", "¿Qué **ya se sabe** de tu tema, según tu marco teórico?", "Anota en tu libreta **qué alcance** crees que tiene tu estudio. Mañana lo decides."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Pasa con quienes no tienen el paso tres guardado.",
+      minutos: "78-98" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿De qué depende el alcance?", "respuesta": "De **lo que ya se sabe** del tema y de **lo que quieres lograr**."}, {"pregunta": "¿Cuándo conviene un estudio exploratorio?", "respuesta": "Cuando el tema **casi no se ha estudiado**."}, {"pregunta": "¿Qué hace un estudio descriptivo?", "respuesta": "**Especifica características** y las **mide**."}],
+      minutos: "98-102" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Cierre: Memorama de los alcances",
+      enlace: "../tareas.html#memorama-alcances",
+      textoEnlace: "Tareas → Memorama de los alcances",
+      pasos: ["Entra a **Tareas → Memorama de los alcances**.", "Encuentra las parejas."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Tiempo flexible: si vas atrasado, queda de práctica en casa.",
+      minutos: "102-110" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Alcance", "Estudio exploratorio", "Estudio descriptivo", "Variable"],
+      minutos: "110-112" },
+
+    { tipo: "cierre",
+      evidencia: "Dos objetivos del mismo tema con distinto alcance, en parejas.",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Jueves 4:** el alcance correlacional y explicativo, y cuál elegir. Lee en el compendio lo que falta del apartado uno punto tres punto tres. Tiempo estimado: una hora.",
+      mascota: {"accion": "celebrar", "texto": ["¡Dos alcances <b>listos</b>!", "Mañana los otros dos y <b>eliges el tuyo</b>."]},
+      minutos: "112-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

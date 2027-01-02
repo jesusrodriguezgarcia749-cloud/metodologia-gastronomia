@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 12 · Construir y redactar el marco teórico · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 12: Jueves 28 de enero · 7:00 a 9:00 · 2 horas
+     Programa ITES 1.3 · Etapa 3
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 4, páginas 76 a 83
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 1.3 · Etapa 3",
+      dia: "Jueves 28 de enero · Sesión 12 de 40",
+      titulo: "El marco teórico",
+      subtitulo: "Del índice al primer apartado",
+      duracion: "2 horas",
+      imagen: "img/metodo/07-literatura.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hola! Hoy <b>acomodamos</b> todo lo que leíste.", "Como una alacena: cada cosa en <b>su lugar</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Bien citada?",
+      enlace: "../tareas.html#cita-apa",
+      textoEnlace: "Tareas → ¿Bien citada?",
+      pasos: ["Vuelve a **Tareas → ¿Bien citada?**", "Nivel **Experto**: intenta no fallar ninguna."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Antes de clase, revisa en el Panel → Tareas el cuadro «Mis fuentes en APA»: qué error de APA se repite más.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ya tienes tus fuentes en APA. Hoy las conviertes en un marco teórico.",
+      puntos: ["Distinguir un marco teórico de **un montón de resúmenes**.", "Armar el **índice** con el método de índices.", "Acomodar las **fichas** en cada apartado.", "Redactar el **primer apartado** con tus palabras y tus citas."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas de ayer?",
+      preguntas: [{"pregunta": "¿Cómo se cita a dos autores?", "respuesta": "**(Cruz y Pech, 2021)**"}, {"pregunta": "¿Qué lleva una cita textual?", "respuesta": "Comillas, apellido, año y **página**."}, {"pregunta": "¿Qué anotas en una ficha de lectura?", "respuesta": "La **referencia**, la **idea útil**, la **cita textual** y **para qué te sirve**."}],
+      minutos: "7-10" },
+
+    { tipo: "pregunta",
+      pregunta: "En los cuadros de ayer, ¿qué error de APA fue el más común?",
+      respuesta: "Comenta el que viste más en el Panel y cómo se corrige.",
+      evaluacion: "Participación",
+      notas: "Usa lo que revisaste en el Panel → Tareas, sin decir de quién son los errores.",
+      minutos: "10-12" },
+
+    { tipo: "viajeMapa",
+      titulo: "Cerramos la etapa tres",
+      etapa: 3,
+      texto: "Hoy terminamos la **revisión de la literatura** con el **índice del marco teórico**.",
+      minutos: "12-13" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 1.3 · Etapa tres",
+      titulo: "Lo que NO es un marco teórico",
+      puntos: ["**Un montón de resúmenes** pegados uno tras otro.", "Todo lo que encontraste en internet, **en el orden en que lo leíste**.", "La **lista de referencias** al final del trabajo.", "Un texto **copiado** de otra tesis."],
+      pasoAPaso: true,
+      minutos: "13-16" },
+
+    { tipo: "tema",
+      titulo: "Lo que SÍ es",
+      puntos: ["La **integración ordenada** de teorías y estudios que sirven para **tu problema**.", "Va del tema **más general** al **más particular**.", "Cada apartado **conecta** varias fuentes y las **discute**.", "Termina mostrando **el hueco** que tu estudio va a llenar."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": ["No se trata de <b>amontonar</b> ingredientes…", "…sino de <b>integrarlos</b> en un platillo."]},
+      minutos: "16-18" },
+
+    { tipo: "tablaPasos",
+      titulo: "El método de índices",
+      revelar: "fila",
+      columnas: ["Paso", "Qué haces"],
+      filas: [["1", "Haz una lista de los **temas** que tocan tus fuentes"], ["2", "Ordénalos del **más general** al **más particular**"], ["3", "Conviértelos en **apartados** y subapartados: ese es tu índice"], ["4", "Acomoda cada **ficha** en su apartado"], ["5", "**Redacta** cada apartado con tus palabras y tus citas"]],
+      notas: "Capítulo 4, páginas 76 a 80.",
+      minutos: "18-22" },
+
+    { tipo: "tablaPasos",
+      titulo: "Un índice de ejemplo: la merma de pan",
+      revelar: "fila",
+      columnas: ["Apartado", "Qué va"],
+      filas: [["**1. El desperdicio de alimentos**", "Cifras mundiales y nacionales, con su fuente"], ["**2. La merma en los negocios de alimentos**", "Qué es, cómo se mide, qué la causa"], ["**3. El caso de las panaderías**", "Estudios sobre pan que no se vende"], ["**4. Lo que no sabemos**", "No hay datos de panaderías de barrio en Campeche"]],
+      minutos: "22-26" },
+
+    { tipo: "pregunta",
+      pregunta: "En ese índice, ¿por qué el apartado del desperdicio mundial va primero?",
+      respuesta: "Porque va de **lo más general** a **lo más particular**: del problema en el mundo al caso de tu estudio.",
+      evaluacion: "Participación",
+      minutos: "26-27" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Juego: Ordena el índice",
+      enlace: "../tareas.html#ordena-indice",
+      textoEnlace: "Tareas → Ordena el índice",
+      pasos: ["Entra a **Tareas → Ordena el índice**.", "Acomoda los apartados **del más general al más particular**."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Seis minutos.",
+      minutos: "27-33" },
+
+    { tipo: "tema",
+      titulo: "Cómo se redacta un apartado",
+      puntos: ["Empieza con **una idea tuya** que abra el apartado.", "Sostenla con **dos o tres fuentes** que digan algo parecido o distinto.", "**Compara**: «Ramírez (2022) encontró…, mientras que Cruz y Pech (2021)…».", "Cierra con **lo que eso significa** para tu estudio."],
+      pasoAPaso: true,
+      minutos: "33-36" },
+
+    { tipo: "tabla",
+      titulo: "Amontonar o integrar",
+      columnas: ["Amontonar", "Integrar"],
+      filas: [["Ramírez dice que se tira pan. Cruz dice que la merma baja con registro. Uc dice que el pan se pierde mucho.", "El pan es de lo que más se pierde en tiendas pequeñas (Uc et al., 2023); en panaderías de barrio llega a una quinta parte (Ramírez, 2022). Registrar la merma ayuda a bajarla (Cruz y Pech, 2021)."]],
+      pasoAPaso: true,
+      notas: "Lee los dos en voz alta. Pregunta: ¿cuál se entiende mejor? ¿Por qué?",
+      minutos: "36-40" },
+
+    { tipo: "pregunta",
+      pregunta: "¿Qué hace que el segundo texto se entienda mejor?",
+      respuesta: "**Conecta** las fuentes en una sola idea, **compara** los datos y **avanza** hacia el problema. El primero solo las pone una tras otra.",
+      evaluacion: "Participación",
+      minutos: "40-42" },
+
+    { tipo: "tema",
+      etiqueta: "Y si tu estudio es cualitativo",
+      titulo: "Y si tu estudio es cualitativo",
+      puntos: ["El marco teórico es **más breve** al inicio.", "Sirve para **sensibilizarte** con el tema, no para decidir qué medir.", "Se **completa** mientras avanzas y comparas con lo que encuentras."],
+      pasoAPaso: true,
+      minutos: "42-44" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "44-46" },
+
+    { tipo: "tema",
+      titulo: "Antes de empezar el cuadro",
+      puntos: ["En equipo. Cada **columna** es el tema de **un integrante**.", "Armen su **índice**: tres apartados, del general al particular.", "Anoten **qué fuente** va en cada apartado.", "Los **ejemplos guía** usan las bebidas en las fiestas: **no los copien**."],
+      pasoAPaso: true,
+      minutos: "46-48" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tarea en equipo en la plataforma",
+      tipoAct: "Tarea · con calificación",
+      titulo: "El índice del marco teórico",
+      cronometro: 37,
+      enlace: "../tareas.html#indice-marco",
+      textoEnlace: "Tareas → El índice del marco teórico",
+      pasos: ["En sus equipos, entren a **Tareas → El índice del marco teórico**.", "Cada columna es el tema de **un integrante**.", "Del **más general** al **más particular**, con su fuente.", "Al terminar, **Enviar al maestro**. Se cierra hoy a las **once cincuenta y nueve de la noche**."],
+      pasoAPaso: true,
+      evaluacion: "Tareas (cuadro en equipo)",
+      notas: "Mira el Monitor en vivo. Revisa que el índice vaya de lo general a lo particular y que cada apartado tenga al menos una fuente.",
+      minutos: "48-85" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién lee su índice?",
+      pregunta: "Quien salga lee los tres apartados de su índice. El grupo revisa: ¿va del general al particular?",
+      minutos: "85-87" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "El índice y el primer apartado en «Mi protocolo»",
+      cronometro: 20,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso tres",
+      pasos: ["Entra a **Mi protocolo**, paso tres.", "Copia tu **índice** y tus **referencias**.", "Redacta el **primer apartado**: una idea tuya y dos fuentes que la sostengan.", "Dale **Guardar**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Tiempo flexible: lo que no terminen queda de tarea para el lunes.",
+      minutos: "87-108" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿De qué a qué va el índice del marco teórico?", "respuesta": "Del tema **más general** al **más particular**."}, {"pregunta": "¿Cuál es la diferencia entre amontonar e integrar?", "respuesta": "Integrar **conecta y compara** las fuentes en una idea."}, {"pregunta": "¿Con qué termina el marco teórico?", "respuesta": "Con **el hueco** que tu estudio va a llenar."}],
+      minutos: "108-112" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Marco teórico", "Revisión de la literatura", "Antecedentes", "Deficiencias en el conocimiento"],
+      minutos: "112-114" },
+
+    { tipo: "cierre",
+      evidencia: "Índice del marco teórico, en equipo; índice y primer apartado en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Miércoles 3 de febrero:** etapa cuatro, el alcance. Lee el compendio, apartado uno punto tres punto tres. Tiempo estimado: tres cuartos de hora.",
+      mascota: {"accion": "celebrar", "texto": ["¡Tu alacena ya está <b>ordenada</b>!", "La próxima semana, la <b>etapa cuatro</b>."]},
+      minutos: "114-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

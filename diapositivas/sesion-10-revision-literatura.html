@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 10 · La revisión de la literatura · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 10: Lunes 25 de enero · 10:30 a 11:30 · 1 hora
+     Programa ITES 1.3 · Etapa 3
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 4, páginas 58 a 68
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 1.3 · Etapa 3",
+      dia: "Lunes 25 de enero · Sesión 10 de 40",
+      titulo: "Lo que ya se sabe",
+      subtitulo: "La revisión de la literatura",
+      duracion: "1 hora",
+      imagen: "img/metodo/07-literatura.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hola! Hoy empieza la <b>etapa tres</b>.", "Antes de cocinar algo nuevo, hay que probar lo que <b>ya existe</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Fuente confiable?",
+      enlace: "../tareas.html#fuente-confiable",
+      textoEnlace: "Tareas → ¿Fuente confiable?",
+      pasos: ["Entra a **Tareas → ¿Fuente confiable?**", "¿Es una **fuente académica**, **solo una pista** o **no sirve**?"],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Antes de clase, revisa en «Mi protocolo» quiénes ya tienen el planteamiento completo del jueves.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Tu planteamiento ya dice qué quieres saber. Hoy vemos qué se sabe ya.",
+      puntos: ["Entender qué es **revisar la literatura**.", "Conocer las **funciones del marco teórico**.", "Distinguir **fuentes primarias, secundarias y terciarias**.", "Reconocer una **fuente confiable**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas del jueves?",
+      preguntas: [{"pregunta": "¿En qué orden se lee un planteamiento?", "respuesta": "**Problema, objetivos, preguntas, justificación, viabilidad y lo que falta por saber.**"}, {"pregunta": "¿Qué son las deficiencias en el conocimiento?", "respuesta": "Lo que **todavía no se sabe** y tu estudio aporta."}, {"pregunta": "¿Cómo sabes qué falta por saber?", "respuesta": "**Revisando lo que ya se estudió.** Eso es lo de hoy."}],
+      minutos: "7-9" },
+
+    { tipo: "viajeMapa",
+      titulo: "Hoy: etapa tres",
+      etapa: 3,
+      texto: "Del **planteamiento** pasamos a la **revisión de la literatura**: qué han encontrado otros sobre tu problema.",
+      minutos: "9-10" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 1.3 · Etapa tres",
+      titulo: "¿Qué es revisar la literatura?",
+      puntos: ["Es **detectar, consultar y extraer** lo que ya se sabe de tu problema.", "«Literatura» no son novelas: son **estudios, artículos, tesis y libros** académicos.", "Con eso construyes tu **marco teórico**.", "Te evita **repetir** lo que ya se hizo y **repetir errores**."],
+      pasoAPaso: true,
+      notas: "Capítulo 4, páginas 58 a 61. Compendio, apartado uno punto tres punto dos.",
+      minutos: "10-12" },
+
+    { tipo: "pregunta",
+      pregunta: "¿Por qué crees que un chef revisa recetas de otros antes de crear un platillo nuevo?",
+      respuesta: "Para **no reinventar** lo que ya existe, **aprender** de lo que funcionó y **encontrar** lo que todavía nadie ha hecho. Igual pasa al investigar.",
+      evaluacion: "Participación",
+      minutos: "12-13" },
+
+    { tipo: "tablaPasos",
+      titulo: "Las funciones del marco teórico",
+      revelar: "fila",
+      columnas: ["Función", "En tu protocolo"],
+      filas: [["Evitar **repetir errores**", "Aprendes de estudios que fallaron"], ["**Orientar** cómo hacer el estudio", "Te da ideas de instrumentos y de muestra"], ["Ampliar el **horizonte**", "Ves tu problema desde otras miradas"], ["Dar ideas de **hipótesis**", "Lo que otros encontraron lo puedes probar aquí"], ["**Interpretar** los resultados", "Al final comparas lo tuyo con lo de otros"]],
+      notas: "Capítulo 4, página 60.",
+      minutos: "13-17" },
+
+    { tipo: "tablaPasos",
+      titulo: "Tres tipos de fuentes",
+      revelar: "fila",
+      columnas: ["Tipo", "Qué es", "Ejemplo"],
+      filas: [["**Primaria**", "Un estudio con resultados originales", "Un artículo con una encuesta a doscientos comensales"], ["**Secundaria**", "Resume o comenta otros estudios", "Una reseña de veinte estudios sobre desperdicio"], ["**Terciaria**", "Te lleva a otras fuentes", "Un buscador, un catálogo o una base de datos"]],
+      minutos: "17-21" },
+
+    { tipo: "pregunta",
+      pregunta: "¿Qué tipo de fuente vale más para tu marco teórico?",
+      respuesta: "Las **primarias**: traen datos de primera mano. Las secundarias y terciarias te ayudan a **encontrarlas**.",
+      evaluacion: "Participación",
+      minutos: "21-22" },
+
+    { tipo: "tema",
+      titulo: "Cómo saber si una fuente es confiable",
+      puntos: ["**¿Quién la escribió?** Un autor con nombre y formación.", "**¿Dónde se publicó?** Una revista académica, una universidad, un organismo oficial.", "**¿En qué se basa?** Datos, método y referencias.", "**¿De cuándo es?** De preferencia, de los últimos diez años."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": ["Si no sabes <b>quién</b> lo escribió…", "…no lo sirvas en tu marco teórico."]},
+      minutos: "22-25" },
+
+    { tipo: "tabla",
+      titulo: "Dónde buscar",
+      columnas: ["Base", "Qué tiene"],
+      filas: [["**Redalyc**", "Revistas académicas de América Latina, gratis"], ["**SciELO**", "Revistas revisadas de Iberoamérica, gratis"], ["**Dialnet**", "Artículos y tesis en español"], ["**Google Académico**", "Buscador de artículos, tesis y libros"], ["**Repositorios universitarios**", "Tesis de licenciatura, maestría y doctorado"]],
+      pasoAPaso: true,
+      notas: "Están en la Biblioteca de la plataforma con su enlace. El miércoles buscamos en vivo.",
+      minutos: "25-28" },
+
+    { tipo: "pregunta",
+      pregunta: "Una nota de periódico dice que «un estudio de la UNAM» encontró algo sobre desperdicio. ¿La citas?",
+      respuesta: "**No directamente.** Es una **pista**: busca el estudio original de la UNAM y cita ese.",
+      evaluacion: "Participación",
+      minutos: "28-29" },
+
+    { tipo: "tema",
+      etiqueta: "Y si tu estudio es cualitativo",
+      titulo: "Y si tu estudio es cualitativo",
+      puntos: ["La literatura se consulta **al inicio** y **durante todo** el estudio.", "No es para decidir de antemano qué medir, sino para **contrastar** lo que vas encontrando.", "Se lee **con cuidado**: que no te ponga lentes que no te dejen ver lo nuevo."],
+      pasoAPaso: true,
+      minutos: "29-31" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "31-33" },
+
+    { tipo: "tarea",
+      titulo: "Tu primera búsqueda",
+      cronometro: 15,
+      etiqueta: "Individual · 15 minutos",
+      puntos: ["Entra a la **Biblioteca** de la plataforma y abre **Redalyc** o **SciELO**.", "Escribe **dos o tres palabras clave** de tu tema delimitado.", "Encuentra **dos artículos** que se parezcan a tu problema.", "Anota su **título, autor y año** en tu libreta: el miércoles los citamos en APA."],
+      pasoAPaso: true,
+      minutos: "33-48" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién encontró algo?",
+      pregunta: "Quien salga dice qué palabras usó y qué artículo encontró. El grupo revisa: ¿es una fuente académica?",
+      minutos: "48-50" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Cierre: Memorama de las fuentes",
+      enlace: "../tareas.html#memorama-fuentes",
+      textoEnlace: "Tareas → Memorama de las fuentes",
+      pasos: ["Entra a **Tareas → Memorama de las fuentes**.", "Encuentra las parejas: cada **fuente** con lo que es."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Tiempo flexible: si no alcanza, queda de práctica en casa.",
+      minutos: "50-56" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Revisión de la literatura", "Marco teórico", "Fuente primaria", "Fuente confiable"],
+      minutos: "56-58" },
+
+    { tipo: "cierre",
+      evidencia: "Dos artículos encontrados para tu tema, anotados en tu libreta.",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Miércoles 27:** buscar, consultar y citar en APA. Busca tres fuentes confiables sobre tu tema. Tiempo estimado: una hora y cuarto.",
+      mascota: {"accion": "celebrar", "texto": ["¡Ya sabes <b>dónde buscar</b>!", "El miércoles aprendemos a <b>citar</b>."]},
+      minutos: "58-60" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

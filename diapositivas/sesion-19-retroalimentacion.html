@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 19 · Retroalimentación del primer parcial · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 19: Jueves 18 de febrero · 7:00 a 9:00 · 2 horas
+     Retroalimentación del examen y del avance del protocolo
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Cierre del primer parcial",
+      dia: "Jueves 18 de febrero · Sesión 19 de 40",
+      titulo: "Aprender del error",
+      subtitulo: "Retroalimentación del examen y del protocolo",
+      duracion: "2 horas",
+      imagen: "img/metodo/01-portada.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hola! Hoy aprendemos de lo que <b>fallamos</b>.", "Un error revisado vale más que un <b>acierto</b> de suerte."]},
+      minutos: "0-1" },
+
+    { tipo: "objetivos",
+      intro: "Ayer fue el examen. Hoy revisamos qué se entendió y qué no.",
+      puntos: ["Revisar las **preguntas que más se fallaron**.", "Entender **por qué** la respuesta correcta es la correcta.", "Corregir los **pasos uno a cuatro** del protocolo.", "Prepararnos para el **segundo parcial**."],
+      pasoAPaso: true,
+      minutos: "1-2" },
+
+    { tipo: "tema",
+      titulo: "Cómo vamos a revisar",
+      puntos: ["El maestro muestra las preguntas con **menos aciertos**, sin decir quién falló.", "Primero, **ustedes** dicen cuál creen que es la correcta y por qué.", "Después, la **explicación**.", "Cada quien anota **qué tema** necesita repasar."],
+      pasoAPaso: true,
+      notas: "En el Panel docente → Examen en línea ves los aciertos por pregunta. Elige las cinco o seis con menos aciertos y proyéctalas.",
+      minutos: "2-5" },
+
+    { tipo: "pregunta",
+      pregunta: "Pregunta con menos aciertos: ¿cuál es la respuesta correcta y por qué?",
+      respuesta: "Discútela con el grupo y explica con el compendio. Repite con las cinco o seis preguntas que más se fallaron.",
+      evaluacion: "Participación",
+      notas: "Proyecta cada pregunta desde el Panel. Pide que primero voten con la mano y después explica.",
+      minutos: "5-30" },
+
+    { tipo: "tabla",
+      titulo: "Tus errores, tu plan",
+      columnas: ["Si fallaste en…", "Repasa…"],
+      filas: [["Enfoques y rutas", "Compendio uno punto uno y uno punto uno punto uno"], ["Las diez etapas", "Compendio uno punto dos"], ["Idea y planteamiento", "Compendio uno punto tres y uno punto tres punto uno"], ["Literatura y APA", "Compendio uno punto tres punto dos y el Curso APA"], ["Alcance", "Compendio uno punto tres punto tres"]],
+      pasoAPaso: true,
+      minutos: "30-34" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "34-36" },
+
+    { tipo: "tema",
+      titulo: "Lo que vi en sus protocolos",
+      puntos: ["Lo que está **bien** en la mayoría.", "Los **tres errores** que más se repiten.", "Cómo **corregirlos** antes de seguir."],
+      pasoAPaso: true,
+      notas: "Llena este espacio en voz alta con lo que revisaste en «Mi protocolo». No menciones nombres.",
+      minutos: "36-39" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Corrige tus pasos uno a cuatro",
+      cronometro: 51,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo",
+      pasos: ["Abre **Mi protocolo** y lee la **retroalimentación** de cada paso.", "Corrige **objetivos, preguntas, justificación, marco teórico y alcance**.", "Dale **Guardar** en cada paso."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Pasa con quienes tuvieron más observaciones. El protocolo completo vale cuarenta puntos del Final: conviene que lleguen al segundo parcial con la etapa cuatro bien.",
+      minutos: "39-90" },
+
+    { tipo: "viajeMapa",
+      titulo: "Lo que viene: segundo parcial",
+      etapa: 5,
+      texto: "Del **lunes veintidós** empezamos el segundo parcial: **hipótesis, diseño, muestra y recolección de los datos**.",
+      minutos: "90-93" },
+
+    { tipo: "encuesta",
+      id: "s19-parcial",
+      pregunta: "¿Qué tal te fue en el primer parcial?",
+      opciones: ["Muy bien", "Bien", "Regular: tengo que mejorar", "Mal: necesito ayuda"],
+      notas: "A quienes elijan la última, búscalos en privado esta semana.",
+      minutos: "93-95" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿Qué etapas vienen en el segundo parcial?", "respuesta": "**De la cinco a la ocho:** hipótesis, diseño, muestra y recolección."}, {"pregunta": "¿Cuánto vale el protocolo completo?", "respuesta": "**Cuarenta puntos** del Examen Final."}, {"pregunta": "¿Qué te sirve más para no repetir un error?", "respuesta": "**Entender por qué** te equivocaste."}],
+      minutos: "95-100" },
+
+    { tipo: "cierre",
+      evidencia: "Pasos uno a cuatro del protocolo corregidos.",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Lunes 22:** para qué sirve el método cuantitativo y cómo es una propuesta de investigación. Revisa tu protocolo con la lista de partes de una propuesta. Tiempo estimado: tres cuartos de hora.",
+      mascota: {"accion": "celebrar", "texto": ["¡Primer parcial <b>cerrado</b>!", "Nos vemos el lunes en el <b>segundo</b>."]},
+      minutos: "100-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

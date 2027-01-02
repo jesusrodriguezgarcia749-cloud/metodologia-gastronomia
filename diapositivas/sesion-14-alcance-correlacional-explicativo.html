@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 14 · El alcance: correlacional y explicativo · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 14: Jueves 4 de febrero · 7:00 a 9:00 · 2 horas
+     Programa ITES 1.2 · Etapa 4
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 5, páginas 93 a 99
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 1.2 · Etapa 4",
+      dia: "Jueves 4 de febrero · Sesión 14 de 40",
+      titulo: "Relación o causa",
+      subtitulo: "El alcance correlacional y explicativo, y cuál elegir",
+      duracion: "2 horas",
+      imagen: "img/metodo/02-cuantitativo.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Buenos días! Hoy <b>eliges</b> tu alcance.", "Y aprendemos a no confundir una <b>relación</b> con una <b>causa</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Relación o causa?",
+      enlace: "../tareas.html#correlacion-causa",
+      textoEnlace: "Tareas → ¿Relación o causa?",
+      pasos: ["Entra a **Tareas → ¿Relación o causa?**", "¿La conclusión muestra **solo una relación**, **prueba una causa** o **no se puede concluir**?"],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Es diagnóstico: hoy lo explicamos.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ayer vimos el exploratorio y el descriptivo. Hoy, los otros dos.",
+      puntos: ["Distinguir un estudio **correlacional**.", "Distinguir un estudio **explicativo**.", "Entender por qué **correlación no es causa**.", "**Elegir** el alcance de tu protocolo."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas de ayer?",
+      preguntas: [{"pregunta": "¿Qué busca un estudio exploratorio?", "respuesta": "Examinar un tema **poco estudiado**."}, {"pregunta": "¿Y uno descriptivo?", "respuesta": "**Especificar características** y medirlas."}, {"pregunta": "¿Qué verbo anuncia un descriptivo?", "respuesta": "**Describir, determinar, identificar.**"}],
+      minutos: "7-9" },
+
+    { tipo: "viajeMapa",
+      titulo: "Seguimos en la etapa cuatro",
+      etapa: 4,
+      texto: "Hoy cerramos el **alcance**: correlacional, explicativo y **cuál te conviene**.",
+      minutos: "9-10" },
+
+    { tipo: "observa",
+      titulo: "El alcance correlacional",
+      etiqueta: "¿Van juntas?",
+      imagen: "img/metodo/11-analisis.jpg",
+      puntos: ["Busca conocer si **dos o más variables se relacionan**.", "Primero mide cada variable; después ve **si cambian juntas**.", "Ejemplo: **¿los clientes que esperan más califican peor el servicio?**", "Sirve para **predecir**: si sabes una, tienes idea de la otra."],
+      pasoAPaso: true,
+      notas: "Capítulo 5, páginas 93 a 95.",
+      minutos: "10-13" },
+
+    { tipo: "tablaPasos",
+      titulo: "Relaciones positivas y negativas",
+      revelar: "fila",
+      columnas: ["Tipo", "Qué pasa", "Ejemplo"],
+      filas: [["**Positiva**", "Cuando una sube, la otra también", "Más calor, más helado vendido"], ["**Negativa**", "Cuando una sube, la otra baja", "Más espera, peor calificación"], ["**Sin relación**", "No cambian juntas", "El color del mantel y la propina"]],
+      minutos: "13-16" },
+
+    { tipo: "pregunta",
+      pregunta: "Entre más sube el precio del menú, menos clientes llegan. ¿Qué relación es?",
+      respuesta: "Una relación **negativa**: una sube y la otra baja.",
+      evaluacion: "Participación",
+      minutos: "16-17" },
+
+    { tipo: "observa",
+      titulo: "El alcance explicativo",
+      etiqueta: "¿Por qué pasa?",
+      imagen: "img/metodo/08-hipotesis.jpg",
+      puntos: ["Busca las **causas** de un fenómeno.", "Va más allá de la relación: **qué provoca qué**.", "Casi siempre necesita **controlar condiciones**: un experimento.", "Ejemplo: **¿la temperatura del horno cambia la textura del pan?**, probándolo con dos grupos iguales."],
+      pasoAPaso: true,
+      notas: "Capítulo 5, páginas 95 a 98.",
+      minutos: "17-20" },
+
+    { tipo: "tema",
+      titulo: "Correlación no es causa",
+      puntos: ["Que dos cosas **vayan juntas** no significa que una **cause** la otra.", "En los días de calor se vende más helado **y** más gente va a la playa.", "¿El helado hace ir a la playa? **No:** las dos dependen del **calor**.", "Para probar una causa hay que **controlar** las demás variables."],
+      pasoAPaso: true,
+      mascota: {"accion": "cruzar", "texto": ["Que dos cosas vayan <b>juntas</b>…", "…no quiere decir que una <b>cause</b> la otra."]},
+      minutos: "20-23" },
+
+    { tipo: "pregunta",
+      pregunta: "Las mesas con más personas dejan más propina. ¿El número de personas causa la propina?",
+      respuesta: "**No lo sabemos.** Es una **correlación**. Puede haber otras variables: el total de la cuenta, la ocasión, el mesero.",
+      evaluacion: "Participación",
+      minutos: "23-25" },
+
+    { tipo: "pregunta",
+      pregunta: "Un restaurante cambia la música un día sí y otro no, y mide cuánto tardan los clientes en comer. ¿Qué alcance tiene?",
+      respuesta: "**Explicativo:** manipula una variable, la música, y observa su efecto. Es un experimento sencillo.",
+      evaluacion: "Participación",
+      minutos: "25-27" },
+
+    { tipo: "tablaPasos",
+      titulo: "¿Cuál alcance te conviene?",
+      revelar: "fila",
+      columnas: ["Si…", "Conviene…"],
+      filas: [["Casi no hay estudios de tu tema", "**Exploratorio**"], ["Hay estudios, pero no sabes cómo es tu caso", "**Descriptivo**"], ["Quieres saber si dos cosas van juntas", "**Correlacional**"], ["Puedes controlar condiciones y probar una causa", "**Explicativo**"]],
+      minutos: "27-31" },
+
+    { tipo: "tema",
+      titulo: "Lo realista en un cuatrimestre",
+      puntos: ["Casi siempre: **descriptivo** o **correlacional**, con un cuestionario.", "O **exploratorio**, con entrevistas, si el tema es nuevo.", "El **explicativo** necesita un experimento: solo si puedes **controlar** las condiciones.", "Un estudio puede tener **más de un alcance**: describir y después relacionar."],
+      pasoAPaso: true,
+      minutos: "31-34" },
+
+    { tipo: "pregunta",
+      pregunta: "Prometes «demostrar que la música lenta hace comer más despacio», pero solo harás una encuesta. ¿Qué error hay?",
+      respuesta: "Prometer un alcance **explicativo** que una encuesta no puede lograr. Con la encuesta solo podrías ver una **relación**.",
+      evaluacion: "Participación",
+      minutos: "34-36" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Juego: ¿Relación o causa?",
+      enlace: "../tareas.html#correlacion-causa",
+      textoEnlace: "Tareas → ¿Relación o causa?",
+      pasos: ["Vuelve a **Tareas → ¿Relación o causa?**", "Compara con tu resultado del inicio."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Siete minutos.",
+      minutos: "36-43" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "43-45" },
+
+    { tipo: "tema",
+      titulo: "Antes de empezar el cuadro",
+      puntos: ["En equipo. Cada **columna** es el objetivo general de **un integrante**.", "Decidan el **alcance**, justifíquenlo con **lo que ya se sabe** y revisen si es **realista**.", "Los **ejemplos guía** usan las heladerías: **no los copien**."],
+      pasoAPaso: true,
+      minutos: "45-47" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tarea en equipo en la plataforma",
+      tipoAct: "Tarea · con calificación",
+      titulo: "Elige tu alcance",
+      cronometro: 35,
+      enlace: "../tareas.html#elige-alcance",
+      textoEnlace: "Tareas → Elige tu alcance",
+      pasos: ["En sus equipos, entren a **Tareas → Elige tu alcance**.", "Cada columna es el objetivo de **un integrante**.", "Justifiquen con **lo que ya se sabe** del tema.", "Al terminar, **Enviar al maestro**. Se cierra hoy a las **once cincuenta y nueve de la noche**."],
+      pasoAPaso: true,
+      evaluacion: "Tareas (cuadro en equipo)",
+      notas: "Mira el Monitor en vivo. Revisa que nadie prometa un alcance explicativo con una sola encuesta.",
+      minutos: "47-82" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién dice su alcance?",
+      pregunta: "Quien salga dice su objetivo y su alcance. El grupo revisa: ¿el verbo corresponde?, ¿es realista?",
+      minutos: "82-84" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Tu alcance en «Mi protocolo»",
+      cronometro: 16,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso cuatro",
+      pasos: ["Entra a **Mi protocolo**, paso cuatro.", "Escribe **tu alcance** y **por qué** lo elegiste.", "Si tu objetivo no corresponde al alcance, **ajusta el verbo**.", "Dale **Guardar**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Con este paso quedan listas las etapas uno a cuatro: el jueves 11 las revisamos.",
+      minutos: "84-100" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿Qué busca un estudio correlacional?", "respuesta": "Saber si **dos variables se relacionan**."}, {"pregunta": "¿Qué necesita un estudio explicativo?", "respuesta": "**Controlar condiciones**: un experimento."}, {"pregunta": "¿Correlación es causa?", "respuesta": "**No.** Que vayan juntas no prueba que una cause la otra."}],
+      minutos: "100-104" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Cierre: ¿Qué alcance es?",
+      enlace: "../tareas.html#que-alcance",
+      textoEnlace: "Tareas → ¿Qué alcance es?",
+      pasos: ["Vuelve a **Tareas → ¿Qué alcance es?**", "Ahora con los **cuatro** alcances."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Tiempo flexible.",
+      minutos: "104-110" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Estudio correlacional", "Estudio explicativo", "Correlación", "Experimento"],
+      minutos: "110-112" },
+
+    { tipo: "cierre",
+      evidencia: "Cuadro «Elige tu alcance», en equipo; tu alcance en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Miércoles 10:** y si tu estudio es cualitativo, el planteamiento y la inmersión en el campo. Justifica el alcance que elegiste. Tiempo estimado: una hora.",
+      mascota: {"accion": "celebrar", "texto": ["¡Etapa cuatro <b>terminada</b>!", "Ya tienes las etapas <b>uno a cuatro</b>."]},
+      minutos: "112-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>
