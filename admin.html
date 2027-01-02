@@ -45,6 +45,7 @@
       <a href="actividades.html">Actividades de aprendizaje</a>
       <a href="tareas.html">Juegos y tareas</a>
       <a href="biblioteca.html">Biblioteca</a>
+      <a href="rubricas.html">Rúbricas</a>
       <a href="examen.html">Examen</a>
       <a href="mi-progreso.html">Mi progreso</a>
       <a href="admin.html" class="nav-admin" aria-current="page">Panel docente</a>
@@ -350,6 +351,17 @@
       <button id="btn-guardar-examenes-abiertos" class="btn btn-primary btn-block">Guardar</button>
       <p id="abiertos-msg" class="save-msg" hidden></p>
     </div>
+    <div class="bloques-activos-card">
+      <h3 class="section-title" style="margin-top:0;">Banco de preguntas</h3>
+      <p class="field-hint">Descarga en Word todas las preguntas, con la respuesta correcta marcada y su explicación. Cada pregunta de Actividades aparece junto a su gemela del examen.</p>
+      <div class="banco-botones" style="display:flex;flex-wrap:wrap;gap:.5rem;">
+        <button type="button" class="btn btn-primary" data-banco="todo">⬇ Descargar banco completo (Word)</button>
+        <button type="button" class="btn" data-banco="p1">Solo Parcial 1</button>
+        <button type="button" class="btn" data-banco="p2">Solo Parcial 2</button>
+        <button type="button" class="btn" data-banco="final">Solo Examen Final</button>
+      </div>
+      <p id="banco-msg" class="save-msg" hidden></p>
+    </div>
     <label for="enlinea-parcial" class="field-label">Ver intentos de</label>
     <select id="enlinea-parcial">
       <option value="diag">Examen Diagnóstico</option>
@@ -465,6 +477,6 @@
 <script src="js/vendor/qrcode.js"></script>
 <script src="js/app.js?v=2026120102"></script>
 <div id="jv-proy" class="qr-proyeccion jv-proy" hidden role="dialog" aria-label="Ranking del juego"></div>
-<script type="module" src="js/admin.js?v=2027010201"></script>
+<script type="module" src="js/admin.js?v=2027010211"></script>
 </body>
 </html>
