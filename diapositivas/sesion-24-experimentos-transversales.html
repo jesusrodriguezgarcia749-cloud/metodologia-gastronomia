@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 24 · Experimentos, cuasiexperimentos y estudios transversales · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 24: Miércoles 3 de marzo · 10:30 a 12:30 · 2 horas
+     Complemento del docente · Etapa 6
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 7, páginas 129 a 162
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Complemento del docente · Etapa 6",
+      dia: "Miércoles 3 de marzo · Sesión 24 de 40",
+      titulo: "Elige tu diseño",
+      subtitulo: "Experimentos, cuasiexperimentos y estudios transversales",
+      duracion: "2 horas",
+      imagen: "img/metodo/08-hipotesis.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Buenos días! Hoy <b>eliges</b> tu diseño.", "Vamos a conocer la <b>familia</b> completa de los experimentos."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Qué diseño es?",
+      enlace: "../tareas.html#que-diseno",
+      textoEnlace: "Tareas → ¿Qué diseño es?",
+      pasos: ["Entra a **Tareas → ¿Qué diseño es?**", "Nivel **Experto**."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "El lunes viste si intervenir u observar. Hoy, los tipos de experimento y cuál te conviene.",
+      puntos: ["Distinguir el **experimento puro**, el **cuasiexperimento** y el **preexperimento**.", "Entender para qué sirve el **grupo de control** y el **azar**.", "Elegir el **diseño** de tu protocolo en equipo."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas del lunes?",
+      preguntas: [{"pregunta": "¿Qué hace un diseño experimental?", "respuesta": "**Manipula** una variable a propósito."}, {"pregunta": "¿Y uno no experimental?", "respuesta": "**Observa** lo que pasa, sin cambiar nada."}, {"pregunta": "¿Qué es un diseño transversal?", "respuesta": "El que mide **una sola vez**."}],
+      minutos: "7-9" },
+
+    { tipo: "tablaPasos",
+      titulo: "La familia de los experimentos",
+      revelar: "fila",
+      columnas: ["Diseño", "Manipula", "Grupo de control", "Azar"],
+      filas: [["**Experimento puro**", "Sí", "Sí", "Sí"], ["**Cuasiexperimento**", "Sí", "Sí, pero ya formado", "No"], ["**Preexperimento**", "Sí", "No", "No"]],
+      notas: "Capítulo 7, páginas 129 a 150. Compendio, apartado dos punto tres punto dos.",
+      minutos: "9-13" },
+
+    { tipo: "tema",
+      titulo: "Para qué sirve el grupo de control",
+      puntos: ["Es el grupo que **no recibe** el cambio.", "Sirve para **comparar**: si los dos grupos terminan igual, el cambio no tuvo efecto.", "Sin grupo de control, no sabes si el resultado se debe al cambio **o a otra cosa**."],
+      pasoAPaso: true,
+      minutos: "13-15" },
+
+    { tipo: "tema",
+      titulo: "Para qué sirve el azar",
+      puntos: ["Si sorteas a quién va en cada grupo, los grupos quedan **parecidos**.", "Así, la única diferencia es **el cambio** que hiciste.", "Sin azar, los grupos pueden ser distintos desde el principio: por ejemplo, **dos sucursales** con clientes diferentes."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": ["El <b>azar</b> hace que los grupos sean <b>parejos</b>…", "…y así comparas <b>justo</b>."]},
+      minutos: "15-17" },
+
+    { tipo: "pregunta",
+      pregunta: "Una sucursal cambia el menú y la otra no, y se comparan las ventas. ¿Qué diseño es?",
+      respuesta: "**Cuasiexperimento:** hay cambio y grupo de comparación, pero las sucursales **ya existían**, no se sortearon.",
+      evaluacion: "Participación",
+      minutos: "17-19" },
+
+    { tipo: "pregunta",
+      pregunta: "Mides la satisfacción, cambias el menú y vuelves a medir, con el mismo grupo y sin comparación. ¿Qué diseño es?",
+      respuesta: "**Preexperimento:** hay cambio, pero sin grupo de control. No sabes si la mejora se debe al menú o a otra cosa.",
+      evaluacion: "Participación",
+      minutos: "19-21" },
+
+    { tipo: "tablaPasos",
+      titulo: "Los diseños no experimentales",
+      revelar: "fila",
+      columnas: ["Diseño", "Para qué"],
+      filas: [["**Transversal descriptivo**", "Describir cómo están las variables en un momento"], ["**Transversal correlacional**", "Ver si dos variables se relacionan en un momento"], ["**Longitudinal**", "Ver cómo cambian las variables con el tiempo"]],
+      notas: "Capítulo 7, páginas 155 a 162.",
+      minutos: "21-25" },
+
+    { tipo: "tablaPasos",
+      titulo: "¿Qué diseño corresponde a tu alcance?",
+      revelar: "fila",
+      columnas: ["Si tu alcance es…", "Tu diseño suele ser…"],
+      filas: [["Descriptivo", "No experimental transversal descriptivo"], ["Correlacional", "No experimental transversal correlacional"], ["Explicativo", "Experimental o cuasiexperimental"], ["Exploratorio", "Flexible; a menudo cualitativo"]],
+      minutos: "25-28" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Juego: Ordena el experimento",
+      enlace: "../tareas.html#ordena-experimento",
+      textoEnlace: "Tareas → Ordena el experimento",
+      pasos: ["Entra a **Tareas → Ordena el experimento**.", "Acomoda los pasos en su orden."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Seis minutos.",
+      minutos: "28-34" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "34-36" },
+
+    { tipo: "tema",
+      titulo: "Antes de empezar el cuadro",
+      puntos: ["En equipo. Cada **columna** es el estudio de **un integrante**.", "¿Manipula o no? ¿Cuántas veces mide? ¿Qué diseño es y por qué?", "Los **ejemplos guía** usan las paleterías: **no los copien**."],
+      pasoAPaso: true,
+      minutos: "36-38" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tarea en equipo en la plataforma",
+      tipoAct: "Tarea · con calificación",
+      titulo: "Elige tu diseño",
+      cronometro: 38,
+      enlace: "../tareas.html#elige-diseno",
+      textoEnlace: "Tareas → Elige tu diseño",
+      pasos: ["En sus equipos, entren a **Tareas → Elige tu diseño**.", "Cada columna es el estudio de **un integrante**.", "Justifiquen el diseño con su **alcance** y su **hipótesis**.", "Al terminar, **Enviar al maestro**. Se cierra hoy a las **once cincuenta y nueve de la noche**."],
+      pasoAPaso: true,
+      evaluacion: "Tareas (cuadro en equipo)",
+      notas: "Mira el Monitor en vivo. Revisa que quien tenga hipótesis causal no elija un diseño transversal sin explicarlo.",
+      minutos: "38-74" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién dice su diseño?",
+      pregunta: "Quien salga dice su diseño. El grupo revisa: ¿corresponde a su alcance?, ¿se puede hacer?",
+      minutos: "74-76" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Tu diseño en «Mi protocolo»",
+      cronometro: 24,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso seis",
+      pasos: ["Entra a **Mi protocolo**, paso seis.", "Escribe **tu diseño** y **por qué** lo elegiste.", "Explica si **manipulas** algo y **cuántas veces** mides.", "Dale **Guardar**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Pasa con quienes tienen alcance explicativo: que revisen si su experimento es viable.",
+      minutos: "76-100" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿Qué distingue a un cuasiexperimento?", "respuesta": "Los grupos **ya estaban formados**: no hubo azar."}, {"pregunta": "¿Para qué sirve el grupo de control?", "respuesta": "Para **comparar** y saber si el cambio tuvo efecto."}, {"pregunta": "¿Qué diseño corresponde a un alcance correlacional?", "respuesta": "**No experimental transversal correlacional.**"}],
+      minutos: "100-104" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Cuasiexperimento", "Preexperimento", "Grupo de control", "Diseño longitudinal"],
+      minutos: "104-106" },
+
+    { tipo: "cierre",
+      evidencia: "Cuadro «Elige tu diseño», en equipo; tu diseño en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Jueves 4:** los diseños cualitativos y mixtos. Repasa los diseños en el compendio. Tiempo estimado: tres cuartos de hora.",
+      mascota: {"accion": "celebrar", "texto": ["¡Tu <b>diseño</b> está listo!", "Mañana vemos los diseños de las <b>otras rutas</b>."]},
+      minutos: "106-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

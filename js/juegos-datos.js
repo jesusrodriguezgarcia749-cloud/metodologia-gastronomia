@@ -723,4 +723,1105 @@ export const JUEGOS_NUEVOS = {
     }
    ]
   },
+  'partes-propuesta': {
+   "clave": "partes-propuesta",
+   "motor": "clasificar",
+   "n": 8,
+   "intro": "Cada frase salió de una propuesta de investigación. ¿En qué <b>parte</b> va? Toca o arrastra.",
+   "cubetas": [
+    [
+     "plan",
+     "Planteamiento",
+     "#8E5BA8",
+     "🎯"
+    ],
+    [
+     "marco",
+     "Marco teórico",
+     "#2E6FA8",
+     "📚"
+    ],
+    [
+     "metodo",
+     "Método",
+     "#3F7A4F",
+     "🧪"
+    ],
+    [
+     "crono",
+     "Cronograma",
+     "#E07B39",
+     "🗓️"
+    ],
+    [
+     "presu",
+     "Presupuesto",
+     "#C0503F",
+     "💰"
+    ]
+   ],
+   "items": [
+    {
+     "e": "🎯",
+     "q": "Determinar el gasto promedio de los clientes de tres cafeterías del centro en febrero de 2027.",
+     "c": "plan",
+     "x": "Es el objetivo: va en el planteamiento."
+    },
+    {
+     "e": "📚",
+     "q": "Ramírez (2022) encontró que una quinta parte del pan dulce no se vende al cierre.",
+     "c": "marco",
+     "x": "Un antecedente citado va en el marco teórico."
+    },
+    {
+     "e": "🧪",
+     "q": "Se aplicará un cuestionario de quince reactivos a ciento cincuenta clientes elegidos al azar.",
+     "c": "metodo",
+     "x": "Muestra e instrumento son parte del método."
+    },
+    {
+     "e": "🗓️",
+     "q": "Semana nueve: prueba piloto. Semanas diez y once: aplicación del cuestionario.",
+     "c": "crono",
+     "x": "Qué se hace y cuándo."
+    },
+    {
+     "e": "💰",
+     "q": "Impresión de ciento cincuenta cuestionarios: trescientos pesos.",
+     "c": "presu",
+     "x": "Cuánto cuesta."
+    },
+    {
+     "e": "🎯",
+     "q": "El estudio permitirá a los dueños ajustar cuánto preparar cada día.",
+     "c": "plan",
+     "x": "Es la justificación, parte del planteamiento."
+    },
+    {
+     "e": "🧪",
+     "q": "El diseño será no experimental y transversal.",
+     "c": "metodo",
+     "x": "El diseño va en el método."
+    },
+    {
+     "e": "📚",
+     "q": "La merma se define como la pérdida de alimentos durante su preparación y venta (Cruz y Pech, 2021).",
+     "c": "marco",
+     "x": "Una definición citada va en el marco teórico."
+    },
+    {
+     "e": "💰",
+     "q": "Pasajes para visitar las tres cocinas durante un mes: cuatrocientos pesos.",
+     "c": "presu",
+     "x": "Un costo del estudio."
+    },
+    {
+     "e": "🗓️",
+     "q": "Semana catorce: análisis de los datos y redacción del reporte.",
+     "c": "crono",
+     "x": "Actividad con su fecha."
+    },
+    {
+     "e": "🎯",
+     "q": "¿Cuánto gasta en promedio cada cliente en tres cafeterías del centro?",
+     "c": "plan",
+     "x": "La pregunta de investigación va en el planteamiento."
+    },
+    {
+     "e": "🧪",
+     "q": "La población son todos los clientes de las tres cafeterías durante febrero de 2027.",
+     "c": "metodo",
+     "x": "Población y muestra van en el método."
+    }
+   ]
+  },
+  'que-variable': {
+   "clave": "que-variable",
+   "motor": "clasificar",
+   "n": 8,
+   "intro": "Lee la hipótesis y fíjate en lo que está <b>entre comillas</b>. ¿Es la variable <b>independiente</b> (la que influye), la <b>dependiente</b> (la que recibe el efecto) o <b>no es una variable</b>?",
+   "cubetas": [
+    [
+     "ind",
+     "Independiente",
+     "#2E6FA8",
+     "➡️",
+     "La que influye"
+    ],
+    [
+     "dep",
+     "Dependiente",
+     "#3F7A4F",
+     "🎯",
+     "La que recibe el efecto"
+    ],
+    [
+     "no",
+     "No es variable",
+     "#C0503F",
+     "🚫",
+     "No cambia o no se mide"
+    ]
+   ],
+   "items": [
+    {
+     "e": "🍞",
+     "q": "La «temperatura del horno» afecta la textura del pan.",
+     "c": "ind",
+     "x": "Es la que se supone que influye."
+    },
+    {
+     "e": "🍞",
+     "q": "La temperatura del horno afecta la «textura del pan».",
+     "c": "dep",
+     "x": "Es la que recibe el efecto."
+    },
+    {
+     "e": "⏱️",
+     "q": "A mayor «tiempo de espera», menor satisfacción del cliente.",
+     "c": "ind",
+     "x": "Influye en la satisfacción."
+    },
+    {
+     "e": "⏱️",
+     "q": "A mayor tiempo de espera, menor «satisfacción del cliente».",
+     "c": "dep",
+     "x": "Recibe el efecto de la espera."
+    },
+    {
+     "e": "🏙️",
+     "q": "En «la ciudad de Campeche», la espera baja la satisfacción.",
+     "c": "no",
+     "x": "Es el lugar del estudio: no cambia entre los casos."
+    },
+    {
+     "e": "🎵",
+     "q": "La «música lenta» hace que los clientes se queden más tiempo.",
+     "c": "ind",
+     "x": "Es lo que se manipula."
+    },
+    {
+     "e": "🎵",
+     "q": "La música lenta hace que los clientes se queden «más tiempo en la mesa».",
+     "c": "dep",
+     "x": "Es el efecto que se mide."
+    },
+    {
+     "e": "📷",
+     "q": "Un «menú con fotografías» aumenta la venta de postres.",
+     "c": "ind",
+     "x": "Es lo que se cambia."
+    },
+    {
+     "e": "📷",
+     "q": "Un menú con fotografías aumenta «la venta de postres».",
+     "c": "dep",
+     "x": "Es lo que se mide."
+    },
+    {
+     "e": "📅",
+     "q": "Durante «febrero de 2027», el precio se relaciona con los pedidos.",
+     "c": "no",
+     "x": "Es el periodo del estudio, no una variable."
+    },
+    {
+     "e": "💰",
+     "q": "El «precio del platillo» se relaciona con el número de pedidos.",
+     "c": "ind",
+     "x": "Se propone que influye en los pedidos."
+    },
+    {
+     "e": "🍹",
+     "q": "La edad del cliente influye en «la bebida que elige».",
+     "c": "dep",
+     "x": "Es lo que depende de la edad."
+    }
+   ]
+  },
+  'memorama-hipotesis': {
+   "clave": "memorama-hipotesis",
+   "motor": "memorama",
+   "n": 6,
+   "intro": "Voltea dos cartas a la vez y encuentra las parejas: cada <b>concepto</b> de la etapa cinco con lo que significa.",
+   "pares": [
+    {
+     "a": "Hipótesis",
+     "b": "Explicación tentativa que se pone a prueba con datos"
+    },
+    {
+     "a": "Hipótesis nula",
+     "b": "Niega la relación que se propone"
+    },
+    {
+     "a": "Variable",
+     "b": "Propiedad que cambia y se puede medir"
+    },
+    {
+     "a": "Variable independiente",
+     "b": "La que se supone que influye"
+    },
+    {
+     "a": "Variable dependiente",
+     "b": "La que recibe el efecto"
+    },
+    {
+     "a": "Definición conceptual",
+     "b": "Qué significa la variable"
+    },
+    {
+     "a": "Definición operacional",
+     "b": "Cómo se va a medir la variable"
+    },
+    {
+     "a": "Indicador",
+     "b": "Lo observable que permite medir"
+    }
+   ]
+  },
+  'tipo-hipotesis': {
+   "clave": "tipo-hipotesis",
+   "motor": "clasificar",
+   "n": 8,
+   "intro": "¿Qué tipo de <b>hipótesis</b> es cada una? Toca o arrastra.",
+   "cubetas": [
+    [
+     "des",
+     "Descriptiva",
+     "#2E6FA8",
+     "📋",
+     "Pronostica un valor"
+    ],
+    [
+     "cor",
+     "Correlacional",
+     "#3F7A4F",
+     "🔗",
+     "Dos variables juntas"
+    ],
+    [
+     "cau",
+     "Causal",
+     "#8E5BA8",
+     "⚙️",
+     "Una provoca la otra"
+    ],
+    [
+     "nul",
+     "Nula",
+     "#C0503F",
+     "∅",
+     "Niega la relación"
+    ]
+   ],
+   "items": [
+    {
+     "e": "☕",
+     "q": "El gasto promedio por cliente en las cafeterías del centro será mayor a cien pesos.",
+     "c": "des",
+     "x": "Pronostica el valor de una variable."
+    },
+    {
+     "e": "⏱️",
+     "q": "A mayor tiempo de espera, menor satisfacción.",
+     "c": "cor",
+     "x": "Dos variables que van juntas."
+    },
+    {
+     "e": "🍞",
+     "q": "Hornear a mayor temperatura provoca que el pan se endurezca antes.",
+     "c": "cau",
+     "x": "Afirma que una provoca la otra."
+    },
+    {
+     "e": "⏱️",
+     "q": "No hay relación entre el tiempo de espera y la satisfacción.",
+     "c": "nul",
+     "x": "Niega la relación."
+    },
+    {
+     "e": "🏨",
+     "q": "Más del sesenta por ciento de los huéspedes desayunará en el hotel.",
+     "c": "des",
+     "x": "Pronostica un porcentaje."
+    },
+    {
+     "e": "💰",
+     "q": "Las mesas con más personas dejan más propina.",
+     "c": "cor",
+     "x": "Relación entre dos variables."
+    },
+    {
+     "e": "📷",
+     "q": "Poner fotografías en el menú aumenta la venta de postres.",
+     "c": "cau",
+     "x": "Propone un efecto de una variable sobre otra."
+    },
+    {
+     "e": "🍹",
+     "q": "No hay diferencia entre jóvenes y adultos en la bebida que eligen.",
+     "c": "nul",
+     "x": "Niega la diferencia."
+    },
+    {
+     "e": "🍦",
+     "q": "Entre más calor hace, más helado se vende.",
+     "c": "cor",
+     "x": "Van juntas, sin decir que una cause la otra."
+    },
+    {
+     "e": "🎵",
+     "q": "La música lenta hace que los clientes se queden más tiempo en la mesa.",
+     "c": "cau",
+     "x": "Afirma un efecto."
+    }
+   ]
+  },
+  'que-diseno': {
+   "clave": "que-diseno",
+   "motor": "clasificar",
+   "n": 8,
+   "intro": "Lee cómo se hizo cada estudio. ¿Qué <b>diseño</b> tiene? Fíjate en si se cambió algo a propósito, si hubo azar y cuántas veces se midió.",
+   "cubetas": [
+    [
+     "exp",
+     "Experimental",
+     "#8E5BA8",
+     "🧪",
+     "Manipula y usa azar"
+    ],
+    [
+     "cuasi",
+     "Cuasiexperimental",
+     "#E07B39",
+     "⚗️",
+     "Manipula, sin azar"
+    ],
+    [
+     "trans",
+     "No experimental transversal",
+     "#2E6FA8",
+     "📸",
+     "Observa una vez"
+    ],
+    [
+     "long",
+     "No experimental longitudinal",
+     "#3F7A4F",
+     "🎞️",
+     "Observa varias veces"
+    ]
+   ],
+   "items": [
+    {
+     "e": "🍞",
+     "q": "Se sortean cuarenta clientes en dos grupos: uno prueba pan con receta nueva y el otro con la de siempre.",
+     "c": "exp",
+     "x": "Hay manipulación y grupos al azar."
+    },
+    {
+     "e": "☕",
+     "q": "Se aplica una encuesta de satisfacción una sola vez, en la última semana de febrero.",
+     "c": "trans",
+     "x": "No se cambia nada y se mide una vez."
+    },
+    {
+     "e": "📉",
+     "q": "Cada mes, durante un año, se registra cuánto pan se desperdicia.",
+     "c": "long",
+     "x": "Se observa varias veces sin intervenir."
+    },
+    {
+     "e": "🏪",
+     "q": "Una sucursal cambia su menú y la otra no; se comparan las ventas.",
+     "c": "cuasi",
+     "x": "Hay cambio, pero las sucursales ya existían."
+    },
+    {
+     "e": "🎵",
+     "q": "Se asigna al azar qué días habrá música lenta y se mide cuánto tardan en comer.",
+     "c": "exp",
+     "x": "Manipulación con azar."
+    },
+    {
+     "e": "🐟",
+     "q": "Se mide una vez el tiempo de espera y la calificación en cuatro marisquerías.",
+     "c": "trans",
+     "x": "Observación en un solo momento."
+    },
+    {
+     "e": "🎓",
+     "q": "Dos grupos de la escuela: uno prueba una técnica nueva de emplatado y el otro no.",
+     "c": "cuasi",
+     "x": "Grupos que ya estaban formados."
+    },
+    {
+     "e": "🏨",
+     "q": "Se encuesta a los huéspedes de un hotel en enero, abril, julio y octubre.",
+     "c": "long",
+     "x": "Varias mediciones en el tiempo."
+    },
+    {
+     "e": "🌶️",
+     "q": "Cien clientes, sorteados en dos grupos, prueban una salsa con y sin chile habanero.",
+     "c": "exp",
+     "x": "Manipulación y azar."
+    },
+    {
+     "e": "💰",
+     "q": "Se revisan los tickets de un mes para ver si el precio se relaciona con los pedidos.",
+     "c": "trans",
+     "x": "Se observa lo que ya pasó, sin intervenir."
+    }
+   ]
+  },
+  'ordena-experimento': {
+   "clave": "ordena-experimento",
+   "motor": "ordenar",
+   "intro": "Ordena los pasos. Toca una pieza y luego otra para cambiarlas de lugar.",
+   "rondas": [
+    {
+     "titulo": "Un experimento con el pan",
+     "pasos": [
+      "Plantear la hipótesis: la temperatura cambia la textura",
+      "Sortear a los catadores en dos grupos",
+      "Hornear el pan a dos temperaturas distintas",
+      "Medir la textura que perciben ambos grupos",
+      "Comparar los resultados de los dos grupos"
+     ],
+     "x": "Hipótesis, grupos al azar, manipulación, medición y comparación."
+    },
+    {
+     "titulo": "Un estudio no experimental transversal",
+     "pasos": [
+      "Definir la población: clientes de tres cafeterías",
+      "Elegir la muestra",
+      "Aplicar el cuestionario una sola vez",
+      "Capturar los datos",
+      "Describir y relacionar las variables"
+     ],
+     "x": "No se cambia nada: se mide lo que pasa, una vez."
+    }
+   ]
+  },
+  'diseno-cualitativo': {
+   "clave": "diseno-cualitativo",
+   "motor": "clasificar",
+   "n": 8,
+   "intro": "¿Qué <b>diseño cualitativo</b> tiene cada estudio? Toca o arrastra.",
+   "cubetas": [
+    [
+     "etno",
+     "Etnográfico",
+     "#8E5BA8",
+     "🏘️",
+     "La cultura de un grupo"
+    ],
+    [
+     "narr",
+     "Narrativo",
+     "#2E6FA8",
+     "📖",
+     "Historias de vida"
+    ],
+    [
+     "feno",
+     "Fenomenológico",
+     "#3F7A4F",
+     "💭",
+     "Una experiencia compartida"
+    ],
+    [
+     "teo",
+     "Teoría fundamentada",
+     "#E07B39",
+     "🧱",
+     "Construye una teoría"
+    ],
+    [
+     "ia",
+     "Investigación-acción",
+     "#C0503F",
+     "🛠️",
+     "Estudia para cambiar"
+    ]
+   ],
+   "items": [
+    {
+     "e": "🏘️",
+     "q": "Convivir semanas con las cocineras de un mercado para entender sus costumbres.",
+     "c": "etno",
+     "x": "La cultura de un grupo."
+    },
+    {
+     "e": "📖",
+     "q": "Reconstruir la historia de vida de un panadero con cuarenta años en el oficio.",
+     "c": "narr",
+     "x": "Una historia de vida."
+    },
+    {
+     "e": "💭",
+     "q": "Comprender qué significó para varios cocineros perder su restaurante en la pandemia.",
+     "c": "feno",
+     "x": "Una experiencia que varios vivieron."
+    },
+    {
+     "e": "🧱",
+     "q": "Entrevistar a dueños de fondas para construir una explicación de por qué algunas sobreviven.",
+     "c": "teo",
+     "x": "La teoría surge de los datos."
+    },
+    {
+     "e": "🛠️",
+     "q": "Con las cocineras de una fonda, estudiar por qué se tira comida y probar juntas soluciones.",
+     "c": "ia",
+     "x": "Se investiga para cambiar."
+    },
+    {
+     "e": "📖",
+     "q": "Contar cómo una familia campechana ha preparado el pan de muerto por tres generaciones.",
+     "c": "narr",
+     "x": "Una historia a lo largo del tiempo."
+    },
+    {
+     "e": "🏘️",
+     "q": "Describir la vida diaria de los pescadores de Champotón y su forma de vender.",
+     "c": "etno",
+     "x": "Costumbres de un grupo."
+    },
+    {
+     "e": "💭",
+     "q": "Comprender qué significa para los meseros atender a turistas extranjeros.",
+     "c": "feno",
+     "x": "La esencia de una experiencia."
+    },
+    {
+     "e": "🛠️",
+     "q": "Con el personal de un comedor escolar, mejorar el menú y evaluar los cambios.",
+     "c": "ia",
+     "x": "Investigar y transformar con los participantes."
+    },
+    {
+     "e": "🧱",
+     "q": "A partir de entrevistas, proponer un modelo de cómo eligen los turistas dónde comer.",
+     "c": "teo",
+     "x": "Se construye un modelo desde los datos."
+    }
+   ]
+  },
+  'memorama-mixtos': {
+   "clave": "memorama-mixtos",
+   "motor": "memorama",
+   "n": 6,
+   "intro": "Voltea dos cartas a la vez y encuentra las parejas: cada <b>diseño</b> con lo que hace.",
+   "pares": [
+    {
+     "a": "Etnográfico",
+     "b": "Estudia la cultura y las costumbres de un grupo"
+    },
+    {
+     "a": "Narrativo",
+     "b": "Reconstruye historias de vida"
+    },
+    {
+     "a": "Fenomenológico",
+     "b": "Busca la esencia de una experiencia compartida"
+    },
+    {
+     "a": "Teoría fundamentada",
+     "b": "Construye una teoría desde los datos"
+    },
+    {
+     "a": "Investigación-acción",
+     "b": "Estudia un problema para cambiarlo"
+    },
+    {
+     "a": "Explicativo secuencial",
+     "b": "Primero números, después palabras"
+    },
+    {
+     "a": "Exploratorio secuencial",
+     "b": "Primero palabras, después números"
+    },
+    {
+     "a": "Triangulación concurrente",
+     "b": "Números y palabras al mismo tiempo"
+    }
+   ]
+  },
+  'que-muestra': {
+   "clave": "que-muestra",
+   "motor": "clasificar",
+   "n": 8,
+   "intro": "Lee cómo se eligió a los participantes. ¿Qué <b>tipo de muestra</b> es? Pregúntate: ¿todos tenían la misma posibilidad?",
+   "cubetas": [
+    [
+     "simple",
+     "Aleatoria simple",
+     "#2E6FA8",
+     "🎲",
+     "Sorteo entre todos"
+    ],
+    [
+     "estr",
+     "Estratificada",
+     "#3F7A4F",
+     "🧱",
+     "Grupos y sorteo en cada uno"
+    ],
+    [
+     "rac",
+     "Por racimos",
+     "#8E5BA8",
+     "🍇",
+     "Se sortean grupos completos"
+    ],
+    [
+     "conv",
+     "Por conveniencia",
+     "#C0503F",
+     "🙋",
+     "Los que estaban a la mano"
+    ]
+   ],
+   "items": [
+    {
+     "e": "🎟️",
+     "q": "Se numeran los tickets de febrero y se sortean ciento cincuenta.",
+     "c": "simple",
+     "x": "Todos tenían la misma posibilidad."
+    },
+    {
+     "e": "🌎",
+     "q": "Se divide a los huéspedes en nacionales y extranjeros y se sortea en cada grupo según su proporción.",
+     "c": "estr",
+     "x": "Estratos y azar en cada uno."
+    },
+    {
+     "e": "🏪",
+     "q": "Se sortean cinco fondas de las veinte del mercado y se encuesta a todos sus clientes de un día.",
+     "c": "rac",
+     "x": "Se eligieron grupos completos."
+    },
+    {
+     "e": "☕",
+     "q": "Se encuesta a los clientes que llegan el martes en la mañana, porque es cuando puedes ir.",
+     "c": "conv",
+     "x": "Los que estaban a tu alcance."
+    },
+    {
+     "e": "🎓",
+     "q": "Se sortean tres grupos de la escuela y se encuesta a todos sus alumnos.",
+     "c": "rac",
+     "x": "Grupos completos al azar."
+    },
+    {
+     "e": "👥",
+     "q": "Se encuesta a tus compañeros de clase porque te queda fácil.",
+     "c": "conv",
+     "x": "No hubo azar."
+    },
+    {
+     "e": "📋",
+     "q": "De la lista de los doscientos socios de una cooperativa, se sortean cuarenta.",
+     "c": "simple",
+     "x": "Sorteo entre todos."
+    },
+    {
+     "e": "🧓",
+     "q": "Se separa a los clientes por edad en tres grupos y se sortea en cada uno.",
+     "c": "estr",
+     "x": "Estratos por edad."
+    },
+    {
+     "e": "📱",
+     "q": "Se publica el cuestionario en una red social y contesta quien quiere.",
+     "c": "conv",
+     "x": "Contesta quien quiere: no hay azar."
+    },
+    {
+     "e": "🏨",
+     "q": "Se sortean cuatro hoteles del centro y se encuesta a todos sus huéspedes de una semana.",
+     "c": "rac",
+     "x": "Los hoteles son racimos."
+    }
+   ]
+  },
+  'mision-medidas': {
+   "clave": "mision-medidas",
+   "motor": "mision",
+   "vidas": 3,
+   "historia": "<b>🚨 Misión: las cinco medidas.</b><br>La dueña de una cafetería anotó los minutos que esperaron sus siete primeros clientes del sábado: <b>4, 6, 5, 7, 6, 8 y 34</b>. Abre cinco candados antes de que llegue la hora pico.",
+   "final": "La dueña ya sabe cómo describir la espera de sus clientes",
+   "retos": [
+    {
+     "titulo": "Candado uno · La media",
+     "q": "Suma los minutos y divide entre siete. ¿Cuál es la media?",
+     "ops": [
+      "Diez minutos",
+      "Seis minutos",
+      "Siete minutos",
+      "Treinta y cuatro minutos"
+     ],
+     "x": "La suma es setenta; entre siete, diez.",
+     "pista": "Cuatro más seis más cinco más siete más seis más ocho más treinta y cuatro."
+    },
+    {
+     "titulo": "Candado dos · La mediana",
+     "q": "Ordena los datos de menor a mayor. ¿Qué valor queda en el centro?",
+     "ops": [
+      "Seis minutos",
+      "Siete minutos",
+      "Diez minutos",
+      "Cinco minutos"
+     ],
+     "x": "Ordenados: 4, 5, 6, 6, 7, 8, 34. El del centro es seis.",
+     "pista": "Con siete datos, el del centro es el cuarto."
+    },
+    {
+     "titulo": "Candado tres · La moda",
+     "q": "¿Qué valor se repite más?",
+     "ops": [
+      "Seis minutos",
+      "Cuatro minutos",
+      "Treinta y cuatro minutos",
+      "No hay moda"
+     ],
+     "x": "El seis aparece dos veces.",
+     "pista": "Busca el número que aparece más de una vez."
+    },
+    {
+     "titulo": "Candado cuatro · El rango",
+     "q": "¿Cuál es la diferencia entre el valor más alto y el más bajo?",
+     "ops": [
+      "Treinta minutos",
+      "Treinta y cuatro minutos",
+      "Cuatro minutos",
+      "Diez minutos"
+     ],
+     "x": "Treinta y cuatro menos cuatro es treinta.",
+     "pista": "Resta el menor al mayor."
+    },
+    {
+     "titulo": "Candado cinco · La mejor medida",
+     "q": "¿Qué medida describe mejor cuánto espera un cliente típico?",
+     "ops": [
+      "La mediana, porque no la mueve el treinta y cuatro",
+      "La media, porque usa todos los valores",
+      "El rango, porque dice la diferencia",
+      "La moda, porque siempre es la mejor"
+     ],
+     "x": "El valor extremo infla la media a diez; la mediana, seis, describe a casi todos.",
+     "pista": "¿Cuál medida no se deja llevar por un valor extremo?"
+    }
+   ]
+  },
+  'muestra-ruta': {
+   "clave": "muestra-ruta",
+   "motor": "clasificar",
+   "n": 8,
+   "intro": "Lee cómo se decidió la muestra. ¿Es propia de la ruta <b>cuantitativa</b>, de la <b>cualitativa</b> o de un estudio <b>mixto</b>?",
+   "cubetas": [
+    [
+     "cuan",
+     "Cuantitativa",
+     "#2E6FA8",
+     "🔢",
+     "Representativa y al azar"
+    ],
+    [
+     "cual",
+     "Cualitativa",
+     "#8E5BA8",
+     "💬",
+     "A propósito, hasta saturar"
+    ],
+    [
+     "mix",
+     "Mixta",
+     "#3F7A4F",
+     "🔀",
+     "Una muestra para cada parte"
+    ]
+   ],
+   "items": [
+    {
+     "e": "🎟️",
+     "q": "Se sortean ciento cincuenta clientes para poder generalizar a toda la población.",
+     "c": "cuan",
+     "x": "Azar para generalizar."
+    },
+    {
+     "e": "👵",
+     "q": "Se elige a cocineras con más de veinte años en el mercado, porque saben más del oficio.",
+     "c": "cual",
+     "x": "Se elige a propósito, por lo que aportan."
+    },
+    {
+     "e": "🔁",
+     "q": "Se siguen haciendo entrevistas hasta que ya no aparece nada nuevo.",
+     "c": "cual",
+     "x": "Es la saturación."
+    },
+    {
+     "e": "🔀",
+     "q": "Se sortean doscientos clientes para la encuesta y, de ellos, se eligen diez para entrevistar.",
+     "c": "mix",
+     "x": "Una muestra para cada parte del estudio."
+    },
+    {
+     "e": "🧮",
+     "q": "Se usa la calculadora con noventa y cinco por ciento de confianza y cinco de error.",
+     "c": "cuan",
+     "x": "Es un cálculo estadístico."
+    },
+    {
+     "e": "❄️",
+     "q": "Cada entrevistada recomienda a otra cocinera que también podría participar.",
+     "c": "cual",
+     "x": "Es la muestra en cadena o bola de nieve."
+    },
+    {
+     "e": "🔀",
+     "q": "Primero ocho entrevistas para explorar y después una encuesta a trescientos elegidos al azar.",
+     "c": "mix",
+     "x": "Exploratorio secuencial con dos muestras."
+    },
+    {
+     "e": "🧱",
+     "q": "Se divide a los clientes por edad y se sortea en cada grupo.",
+     "c": "cuan",
+     "x": "Muestra estratificada."
+    },
+    {
+     "e": "🌟",
+     "q": "Se elige a los tres chefs más reconocidos de la ciudad por su experiencia.",
+     "c": "cual",
+     "x": "Casos elegidos por su riqueza de información."
+    },
+    {
+     "e": "🔀",
+     "q": "La misma semana se encuesta a cien clientes y se entrevista a cinco meseros.",
+     "c": "mix",
+     "x": "Triangulación con dos muestras."
+    }
+   ]
+  },
+  'confiable-valido': {
+   "clave": "confiable-valido",
+   "motor": "clasificar",
+   "n": 8,
+   "intro": "Lee cómo funciona cada instrumento. ¿Es <b>confiable y válido</b>, <b>confiable pero no válido</b> o <b>no es confiable</b>?",
+   "cubetas": [
+    [
+     "ok",
+     "Confiable y válido",
+     "#3F7A4F",
+     "🎯",
+     "Consistente y mide lo que debe"
+    ],
+    [
+     "cnv",
+     "Confiable, no válido",
+     "#E07B39",
+     "🔁",
+     "Consistente, pero mide otra cosa"
+    ],
+    [
+     "nc",
+     "No es confiable",
+     "#C0503F",
+     "🎲",
+     "Da resultados distintos"
+    ]
+   ],
+   "items": [
+    {
+     "e": "⚖️",
+     "q": "Una báscula que marca 350 gramos y luego 410 con el mismo plato.",
+     "c": "nc",
+     "x": "No da resultados consistentes."
+    },
+    {
+     "e": "⚖️",
+     "q": "Una báscula que siempre marca el mismo peso y coincide con otra báscula calibrada.",
+     "c": "ok",
+     "x": "Consistente y correcta."
+    },
+    {
+     "e": "⚖️",
+     "q": "Una báscula que siempre marca cincuenta gramos de más.",
+     "c": "cnv",
+     "x": "Es consistente, pero no mide el peso real."
+    },
+    {
+     "e": "📝",
+     "q": "Un cuestionario de satisfacción con la comida que solo pregunta por el estacionamiento.",
+     "c": "cnv",
+     "x": "Aunque dé siempre lo mismo, mide otra cosa."
+    },
+    {
+     "e": "📝",
+     "q": "Un cuestionario con preguntas tan confusas que cada cliente las entiende distinto.",
+     "c": "nc",
+     "x": "Las respuestas cambian por la confusión, no por la opinión."
+    },
+    {
+     "e": "📝",
+     "q": "Un cuestionario de satisfacción probado en un piloto, con preguntas claras sobre sabor, servicio y precio.",
+     "c": "ok",
+     "x": "Mide lo que debe y de forma consistente."
+    },
+    {
+     "e": "🌡️",
+     "q": "Un termómetro de horno que marca distinto cada vez que lo metes a la misma temperatura.",
+     "c": "nc",
+     "x": "No es consistente."
+    },
+    {
+     "e": "⏱️",
+     "q": "Un cronómetro que siempre empieza a contar cinco segundos tarde.",
+     "c": "cnv",
+     "x": "Es consistente, pero no mide bien el tiempo real."
+    },
+    {
+     "e": "🗒️",
+     "q": "Una hoja de registro de platos devueltos con instrucciones claras, que dos observadores llenan igual.",
+     "c": "ok",
+     "x": "Los dos observadores coinciden y mide lo que debe."
+    },
+    {
+     "e": "🗒️",
+     "q": "Una hoja de registro que cada mesero llena como entiende.",
+     "c": "nc",
+     "x": "Sin criterios claros, los registros no coinciden."
+    }
+   ]
+  },
+  'buena-pregunta': {
+   "clave": "buena-pregunta",
+   "motor": "clasificar",
+   "n": 8,
+   "intro": "Cada una es una pregunta de un cuestionario. ¿Está <b>bien</b>, <b>pregunta dos cosas</b>, <b>induce la respuesta</b> o <b>confunde</b>?",
+   "cubetas": [
+    [
+     "ok",
+     "Está bien",
+     "#3F7A4F",
+     "✅",
+     "Una idea, clara y neutra"
+    ],
+    [
+     "dos",
+     "Pregunta dos cosas",
+     "#E07B39",
+     "✌️",
+     "Dos ideas en una"
+    ],
+    [
+     "ind",
+     "Induce la respuesta",
+     "#8E5BA8",
+     "👉",
+     "Empuja a contestar algo"
+    ],
+    [
+     "conf",
+     "Confunde",
+     "#C0503F",
+     "🌀",
+     "Doble negación o muy técnica"
+    ]
+   ],
+   "items": [
+    {
+     "e": "🍽️",
+     "q": "¿Le gustaron la comida y el servicio?",
+     "c": "dos",
+     "x": "Son dos cosas: quizá le gustó una y la otra no."
+    },
+    {
+     "e": "🍽️",
+     "q": "El tiempo de espera fue adecuado.",
+     "c": "ok",
+     "x": "Una sola idea, neutra."
+    },
+    {
+     "e": "😋",
+     "q": "¿Qué tan deliciosa le pareció nuestra famosa cochinita?",
+     "c": "ind",
+     "x": "«Deliciosa» y «famosa» empujan la respuesta."
+    },
+    {
+     "e": "🌀",
+     "q": "¿No le pareció que el servicio no fue lento?",
+     "c": "conf",
+     "x": "La doble negación confunde."
+    },
+    {
+     "e": "🍹",
+     "q": "¿Cuántas bebidas pidió en su visita de hoy?",
+     "c": "ok",
+     "x": "Clara y se responde con un dato."
+    },
+    {
+     "e": "🧂",
+     "q": "¿Considera que el índice de sodio del caldo es organolépticamente adecuado?",
+     "c": "conf",
+     "x": "Palabras demasiado técnicas para un cliente."
+    },
+    {
+     "e": "💰",
+     "q": "¿El precio y la cantidad de la porción le parecen justos?",
+     "c": "dos",
+     "x": "Precio y porción son dos cosas distintas."
+    },
+    {
+     "e": "👍",
+     "q": "Como a casi todos, ¿a usted también le gusta nuestra nueva terraza?",
+     "c": "ind",
+     "x": "Presiona a estar de acuerdo con «casi todos»."
+    },
+    {
+     "e": "🧼",
+     "q": "El baño estaba limpio.",
+     "c": "ok",
+     "x": "Una idea, neutra."
+    },
+    {
+     "e": "🌀",
+     "q": "¿No es verdad que nunca ha dejado de venir por falta de tiempo?",
+     "c": "conf",
+     "x": "Negaciones encadenadas."
+    }
+   ]
+  },
+  'ordena-instrumento': {
+   "clave": "ordena-instrumento",
+   "motor": "ordenar",
+   "intro": "Ordena los pasos. Toca una pieza y luego otra para cambiarlas de lugar.",
+   "rondas": [
+    {
+     "titulo": "De la variable a la pregunta",
+     "pasos": [
+      "Elegir la variable",
+      "Escribir su definición operacional",
+      "Dividirla en dimensiones",
+      "Elegir indicadores para cada dimensión",
+      "Escribir las preguntas de cada indicador"
+     ],
+     "x": "Es la operacionalización: de lo abstracto a lo que se pregunta."
+    },
+    {
+     "titulo": "La prueba piloto",
+     "pasos": [
+      "Escribir el borrador del instrumento",
+      "Aplicarlo a cuatro o cinco personas",
+      "Anotar tiempos y preguntas confusas",
+      "Corregir el instrumento",
+      "Aplicarlo a la muestra"
+     ],
+     "x": "Se prueba y se corrige antes de aplicar."
+    }
+   ]
+  },
 };

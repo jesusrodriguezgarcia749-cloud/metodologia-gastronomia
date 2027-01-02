@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 20 · Para qué sirve el método cuantitativo y cómo es una propuesta · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 20: Lunes 22 de febrero · 10:30 a 11:30 · 1 hora
+     Programa ITES 2.1, 2.2 y 2.3
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 1, páginas 5 a 17; capítulo 11, página 349
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 2.1, 2.2 y 2.3",
+      dia: "Lunes 22 de febrero · Sesión 20 de 40",
+      titulo: "Del qué al cómo",
+      subtitulo: "Para qué sirve el método cuantitativo y cómo es una propuesta",
+      duracion: "1 hora",
+      imagen: "img/metodo/02-cuantitativo.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Bienvenidos al <b>segundo parcial</b>!", "Ya sabes <b>qué</b> investigar; ahora viene el <b>cómo</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿En qué parte de la propuesta va?",
+      enlace: "../tareas.html#partes-propuesta",
+      textoEnlace: "Tareas → ¿En qué parte de la propuesta va?",
+      pasos: ["Entra a **Tareas → ¿En qué parte de la propuesta va?**", "Manda cada frase a su parte: **planteamiento, marco teórico, método, cronograma o presupuesto**."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Es diagnóstico: el método, el cronograma y el presupuesto todavía no los hemos visto.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "En el primer parcial construiste el qué y el por qué. Ahora empieza el cómo.",
+      puntos: ["Ver **para qué le sirve** a un gastrónomo el método cuantitativo.", "Ubicar **dónde vamos** en las diez etapas.", "Conocer las **partes de una propuesta**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas del primer parcial?",
+      preguntas: [{"pregunta": "¿Qué etapas ya tienes en tu protocolo?", "respuesta": "**De la uno a la cuatro:** idea, planteamiento, literatura y alcance."}, {"pregunta": "¿Qué alcance es el más realista para un cuatrimestre?", "respuesta": "**Descriptivo o correlacional.**"}, {"pregunta": "¿Correlación es causa?", "respuesta": "**No.**"}],
+      minutos: "7-9" },
+
+    { tipo: "tablaPasos",
+      titulo: "Para qué sirve en un negocio de comida",
+      revelar: "fila",
+      columnas: ["Decisión", "Qué puede medir un estudio"],
+      filas: [["Qué platillos conservar", "Ventas y preferencias por platillo"], ["Cuánto preparar cada día", "La demanda promedio y el desperdicio"], ["Si conviene abrir en la noche", "Cuántos clientes habría y cuánto gastarían"], ["Si un cambio funcionó", "La satisfacción o las ventas antes y después"]],
+      notas: "Compendio, apartado dos punto uno. Capítulo 1, páginas 5 y 6.",
+      minutos: "9-13" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 2.1",
+      titulo: "Sus fortalezas y sus límites",
+      puntos: ["Da **datos precisos** para **decidir, comparar y predecir**.", "Con una buena muestra, se puede **generalizar**.", "Su proceso ordenado permite que otros lo **repitan**.", "Pero dice **cuánto**, no siempre **por qué**: para eso está lo cualitativo."],
+      pasoAPaso: true,
+      minutos: "13-15" },
+
+    { tipo: "viajeMapa",
+      titulo: "Dónde vamos",
+      etapa: 5,
+      texto: "Entramos a las etapas **cinco a ocho**: hipótesis, diseño, muestra y recolección. Son el **cómo** de tu estudio.",
+      minutos: "15-16" },
+
+    { tipo: "tablaPasos",
+      titulo: "La cadena del segundo parcial",
+      revelar: "fila",
+      columnas: ["Etapa", "Decisión"],
+      filas: [["**Cinco:** hipótesis y variables", "Qué vas a poner a prueba y qué vas a medir"], ["**Seis:** diseño", "Si vas a intervenir o solo a observar"], ["**Siete:** muestra", "A quiénes y a cuántos"], ["**Ocho:** recolección", "Con qué instrumento y cuándo lo aplicas"]],
+      notas: "Compendio, apartado dos punto dos. Insiste: no cambien de tema ahora, porque tendrían que rehacer todo.",
+      minutos: "16-19" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 2.3",
+      titulo: "¿Qué es una propuesta de investigación?",
+      puntos: ["Es el documento que dice **lo que vas a hacer antes de hacerlo**.", "También se llama **protocolo**: es lo que construyes en «Mi protocolo».", "Sirve para que otros **evalúen** si vale la pena y si está bien planeado.", "Se escribe en **futuro**: «se aplicará», «se medirá»."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": ["La propuesta es la <b>receta</b>…", "…el reporte es el <b>platillo servido</b>."]},
+      minutos: "19-21" },
+
+    { tipo: "tablaPasos",
+      titulo: "Las partes de una propuesta",
+      revelar: "fila",
+      columnas: ["Parte", "Qué lleva", "Etapa"],
+      filas: [["**Planteamiento**", "Objetivos, preguntas, justificación y viabilidad", "Dos"], ["**Marco teórico**", "Antecedentes y teorías, en APA", "Tres"], ["**Alcance e hipótesis**", "Hasta dónde llega y qué se pone a prueba", "Cuatro y cinco"], ["**Método**", "Diseño, muestra, instrumento y procedimiento", "Seis a ocho"], ["**Plan de análisis**", "Cómo se procesarán los datos", "Nueve"], ["**Cronograma y presupuesto**", "Cuándo y cuánto cuesta", "—"]],
+      notas: "Capítulo 11, página 349. Compendio, apartado dos punto tres.",
+      minutos: "21-26" },
+
+    { tipo: "pregunta",
+      pregunta: "«Se aplicó el cuestionario a ciento veinte clientes.» ¿Qué error tiene en una propuesta?",
+      respuesta: "Está en **pasado**. La propuesta describe lo que **se hará**: «**se aplicará** el cuestionario».",
+      evaluacion: "Participación",
+      minutos: "26-27" },
+
+    { tipo: "tema",
+      titulo: "El cronograma y el presupuesto",
+      puntos: ["El **cronograma**: una tabla con actividades en filas y semanas en columnas.", "El **presupuesto**: impresiones, pasajes, ingredientes para una cata.", "Los dos muestran que tu estudio es **viable**.", "Recuerda: aplicas tu instrumento en las **vacaciones de marzo**."],
+      pasoAPaso: true,
+      minutos: "27-29" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "29-31" },
+
+    { tipo: "tarea",
+      titulo: "Tu cronograma en borrador",
+      cronometro: 17,
+      etiqueta: "Individual · 17 minutos",
+      puntos: ["En tu libreta, haz una tabla con **las semanas** de hoy al quince de abril.", "Anota **cuándo** harás cada etapa que falta: hipótesis, diseño, muestra, instrumento, **prueba piloto**, aplicación, análisis y reporte.", "Ubica la **aplicación** en las vacaciones de marzo.", "Anota **qué necesitas comprar o pagar**: es tu presupuesto."],
+      pasoAPaso: true,
+      minutos: "31-48" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién comparte su cronograma?",
+      pregunta: "Quien salga dice qué hará cada semana. El grupo revisa: ¿la prueba piloto va antes de aplicar?",
+      minutos: "48-50" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Cierre: ¿En qué parte de la propuesta va?",
+      enlace: "../tareas.html#partes-propuesta",
+      textoEnlace: "Tareas → ¿En qué parte de la propuesta va?",
+      pasos: ["Vuelve a **Tareas → ¿En qué parte de la propuesta va?**", "Compara con tu resultado del inicio."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Tiempo flexible.",
+      minutos: "50-55" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Propuesta de investigación", "Protocolo de investigación", "Cronograma", "Presupuesto"],
+      minutos: "55-57" },
+
+    { tipo: "cierre",
+      evidencia: "Borrador del cronograma y del presupuesto en tu libreta.",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Miércoles 24:** etapa cinco, hipótesis y variables. Lee sobre hipótesis en el compendio, apartado dos punto tres punto uno. Tiempo estimado: una hora.",
+      mascota: {"accion": "celebrar", "texto": ["¡Ya tienes tu <b>plan de trabajo</b>!", "El miércoles, la <b>hipótesis</b>."]},
+      minutos: "57-60" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

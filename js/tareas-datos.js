@@ -67,6 +67,52 @@ export const TEMAS_TAREAS = [
   { tema: "1.3", titulo: "Repaso del primer parcial y revisión de avances", fecha: "2027-02-11", fechaTexto: "Jue 11 de febrero", acts: [
     { id: "arena-repaso-p1", tipo: "vivo", icono: "⚡", nombre: "Arena en vivo: repaso del primer parcial", modo: "En vivo · en clase", desc: "Todo el grupo al mismo tiempo: quince preguntas de las etapas uno a cuatro, puntos por rapidez y podio al final.", vivo: "arena", set: "repaso-p1" },
   ] },
+  { tema: "2.3", titulo: "Para qué sirve el método cuantitativo y cómo es una propuesta", fecha: "2027-02-22", fechaTexto: "Lun 22 de febrero", acts: [
+    { id: "partes-propuesta", tipo: "practica", icono: "📑", nombre: "¿En qué parte de la propuesta va?", modo: "Juego de clasificar", desc: "Cada frase de un protocolo: ¿va en el planteamiento, el marco teórico, el método, el cronograma o el presupuesto?" },
+  ] },
+  { tema: "2.3.1", titulo: "Etapa cinco · Hipótesis y variables", fecha: "2027-02-24", fechaTexto: "Mié 24 de febrero", acts: [
+    { id: "que-variable", tipo: "practica", icono: "🔀", nombre: "¿Qué variable es?", modo: "Juego de clasificar", desc: "En cada hipótesis, ¿la variable marcada es la independiente, la dependiente o no es una variable?" },
+    { id: "memorama-hipotesis", tipo: "practica", icono: "🧠", nombre: "Memorama de la hipótesis", modo: "Memorama", desc: "Encuentra las parejas: cada tipo de hipótesis y cada concepto con lo que significa." },
+  ] },
+  { tema: "2.3.1", titulo: "Etapa cinco · Hipótesis nula y alternativa; definir las variables", fecha: "2027-02-25", fechaTexto: "Jue 25 de febrero", acts: [
+    { id: "tabla-variables", tipo: "cuadro", icono: "📐", nombre: "La tabla de variables", modo: "En equipo · en vivo", desc: "La hipótesis de cada integrante con sus variables, su definición conceptual, su definición operacional y sus indicadores." },
+    { id: "tipo-hipotesis", tipo: "practica", icono: "🧩", nombre: "¿Qué hipótesis es?", modo: "Juego de clasificar", desc: "¿Es una hipótesis descriptiva, correlacional, causal o nula?" },
+  ] },
+  { tema: "2.3.2", titulo: "Etapa seis · El diseño: experimental y no experimental", fecha: "2027-03-01", fechaTexto: "Lun 1 de marzo", acts: [
+    { id: "que-diseno", tipo: "practica", icono: "🧪", nombre: "¿Qué diseño es?", modo: "Juego de clasificar", desc: "Un estudio de gastronomía: ¿es experimental, cuasiexperimental, no experimental transversal o no experimental longitudinal?" },
+  ] },
+  { tema: "2.3.2", titulo: "Etapa seis · Experimentos, cuasiexperimentos y estudios transversales", fecha: "2027-03-03", fechaTexto: "Mié 3 de marzo", acts: [
+    { id: "elige-diseno", tipo: "cuadro", icono: "🧭", nombre: "Elige tu diseño", modo: "En equipo · en vivo", desc: "Con la hipótesis de cada integrante: qué diseño le corresponde, si manipula o no, cuántas veces mide y por qué." },
+    { id: "ordena-experimento", tipo: "practica", icono: "🧩", nombre: "Ordena el experimento", modo: "Juego de ordenar", desc: "Acomoda los pasos de un experimento y de un estudio transversal en su orden." },
+  ] },
+  { tema: "2.3.2", titulo: "Etapa seis · Diseños cualitativos y mixtos", fecha: "2027-03-04", fechaTexto: "Jue 4 de marzo", acts: [
+    { id: "diseno-cualitativo", tipo: "practica", icono: "🎭", nombre: "¿Qué diseño cualitativo es?", modo: "Juego de clasificar", desc: "¿Es etnográfico, narrativo, fenomenológico, de teoría fundamentada o de investigación-acción?" },
+    { id: "memorama-mixtos", tipo: "practica", icono: "🧠", nombre: "Memorama de los diseños", modo: "Memorama", desc: "Encuentra las parejas: cada diseño cualitativo y mixto con lo que hace." },
+  ] },
+  { tema: "2.4", titulo: "Etapa siete · Población y muestra", fecha: "2027-03-08", fechaTexto: "Lun 8 de marzo", acts: [
+    { id: "que-muestra", tipo: "practica", icono: "🎲", nombre: "¿Qué muestra es?", modo: "Juego de clasificar", desc: "¿Es una muestra aleatoria simple, estratificada, por racimos o por conveniencia?" },
+  ] },
+  { tema: "2.4", titulo: "Etapa siete · Tamaño de la muestra y conceptos básicos de estadística", fecha: "2027-03-10", fechaTexto: "Mié 10 de marzo", acts: [
+    { id: "mi-muestra", tipo: "cuadro", individual: true, icono: "🎯", nombre: "Mi población y mi muestra", modo: "Individual · en vivo", desc: "Tu población, tu unidad de análisis, el tipo de muestra, cuántos casos y cómo los vas a elegir." },
+    { id: "mision-medidas", tipo: "practica", icono: "🗝️", nombre: "Misión: las cinco medidas", modo: "Cuarto de escape", desc: "Abre cinco candados calculando la media, la mediana, la moda, el rango y eligiendo la medida correcta." },
+  ] },
+  { tema: "2.4", titulo: "Etapa siete · La muestra en el enfoque cualitativo y en el mixto", fecha: "2027-03-11", fechaTexto: "Jue 11 de marzo", acts: [
+    { id: "muestra-ruta", tipo: "practica", icono: "🧭", nombre: "¿Muestra de qué ruta?", modo: "Juego de clasificar", desc: "Cada decisión de muestreo: ¿es propia de la ruta cuantitativa, de la cualitativa o de un estudio mixto?" },
+  ] },
+  { tema: "2.5", titulo: "Etapa ocho · Medir: confiabilidad, validez y de la variable a la pregunta", fecha: "2027-03-15", fechaTexto: "Lun 15 de marzo", acts: [
+    { id: "confiable-valido", tipo: "practica", icono: "🎯", nombre: "¿Confiable, válido o ninguno?", modo: "Juego de clasificar", desc: "Cada instrumento: ¿es confiable y válido, confiable pero no válido, o no es confiable?" },
+  ] },
+  { tema: "2.5", titulo: "Etapa ocho · El cuestionario y la escala de Likert", fecha: "2027-03-17", fechaTexto: "Mié 17 de marzo", acts: [
+    { id: "cuestionario", tipo: "cuadro", icono: "📝", nombre: "El borrador del cuestionario", modo: "En equipo · en vivo", desc: "De la variable a la pregunta: variable, dimensión, indicador y dos preguntas, una cerrada y una de Likert, para el estudio de cada integrante." },
+    { id: "buena-pregunta", tipo: "practica", icono: "❓", nombre: "¿Buena pregunta?", modo: "Juego de clasificar", desc: "Cada pregunta de un cuestionario: ¿está bien, pregunta dos cosas, induce la respuesta o confunde?" },
+  ] },
+  { tema: "2.5", titulo: "Etapa ocho · La entrevista, la observación y la prueba piloto", fecha: "2027-03-18", fechaTexto: "Jue 18 de marzo", acts: [
+    { id: "prueba-piloto", tipo: "cuadro", individual: true, icono: "🧪", nombre: "Mi prueba piloto", modo: "Individual · en vivo", desc: "Aplica tu instrumento a cuatro o cinco personas y anota qué no se entendió, cuánto tardaron y qué vas a corregir." },
+    { id: "ordena-instrumento", tipo: "practica", icono: "🧩", nombre: "Ordena el instrumento", modo: "Juego de ordenar", desc: "Acomoda los pasos para pasar de la variable a la pregunta y para hacer una prueba piloto." },
+  ] },
+  { tema: "2.3.1", titulo: "Semana de exámenes: repaso del segundo parcial", fecha: "2027-03-29", fechaTexto: "Lun 29 de marzo", acts: [
+    { id: "arena-repaso-p2", tipo: "vivo", icono: "⚡", nombre: "Arena en vivo: repaso del segundo parcial", modo: "En vivo · en clase", desc: "Todo el grupo al mismo tiempo: quince preguntas de las etapas cinco a ocho, puntos por rapidez y podio al final.", vivo: "arena", set: "repaso-p2" },
+  ] },
 ];
 
 export const TAREAS_DIG = Object.fromEntries(TEMAS_TAREAS.flatMap(t => t.acts.map(a => [a.id, { ...a, tema: t.tema, titulo: t.titulo, fecha: t.fecha, fechaTexto: t.fechaTexto, ...(t.cierre && a.tipo === 'cuadro' ? { cierre: t.cierre } : {}) }])));
@@ -294,6 +340,111 @@ export const QUE_PARADIGMA = [
 
 // ---------- ⚡ Arena en vivo: conjuntos de preguntas (o[0] es la correcta; se barajan)
 export const ARENA = {
+ "repaso-p2": {
+  "titulo": "Repaso del segundo parcial · etapas cinco a ocho",
+  "preguntas": [
+   {
+    "q": "¿Qué es un grupo de control?",
+    "o": [
+     "El grupo que no recibe el cambio, para comparar",
+     "El grupo que dirige el estudio",
+     "El grupo más grande",
+     "El grupo que contesta primero"
+    ],
+    "x": "Sirve para saber si el cambio tuvo efecto."
+   },
+   {
+    "q": "¿Cuántas opciones suele tener una escala de Likert?",
+    "o": [
+     "Cinco, de totalmente de acuerdo a totalmente en desacuerdo",
+     "Dos: sí o no",
+     "Diez, siempre numeradas",
+     "Ninguna: es abierta"
+    ],
+    "x": "A veces se usan siete, pero cinco es lo más común."
+   },
+   {
+    "q": "¿Qué es una hipótesis descriptiva?",
+    "o": [
+     "La que pronostica un valor o una característica",
+     "La que busca causas",
+     "La que relaciona variables",
+     "La que no usa datos"
+    ],
+    "x": "Por ejemplo: el gasto promedio será mayor a cien pesos."
+   },
+   {
+    "q": "¿Qué caracteriza a una muestra no probabilística?",
+    "o": [
+     "Se elige según criterios del investigador, no al azar",
+     "Se elige al azar",
+     "Incluye a toda la población",
+     "Siempre es más grande"
+    ],
+    "x": "Sus resultados no se generalizan."
+   },
+   {
+    "q": "¿Qué parte de la propuesta corresponde a la etapa nueve?",
+    "o": [
+     "El plan de análisis",
+     "El marco teórico",
+     "El título",
+     "El cronograma"
+    ],
+    "x": "Dice cómo se procesarán los datos."
+   },
+   {
+    "q": "¿Qué diseño cualitativo estudia la cultura de un grupo?",
+    "o": [
+     "El etnográfico",
+     "El narrativo",
+     "El experimental",
+     "El transversal"
+    ],
+    "x": "Describe y analiza las costumbres de un grupo."
+   },
+   {
+    "q": "¿Para qué sirve la prueba piloto?",
+    "o": [
+     "Para probar el instrumento con unas cuantas personas antes de aplicarlo",
+     "Para aplicar el instrumento final",
+     "Para escribir el reporte",
+     "Para elegir el tema"
+    ],
+    "x": "Detecta preguntas confusas y tiempos."
+   },
+   {
+    "q": "¿Qué caracteriza a una muestra probabilística?",
+    "o": [
+     "Todos tienen la misma posibilidad de ser elegidos",
+     "Se elige a los conocidos",
+     "Se elige a quien quiera",
+     "Se elige a los más cercanos"
+    ],
+    "x": "El azar la hace representativa."
+   },
+   {
+    "q": "¿Qué forma práctica tiene un cronograma?",
+    "o": [
+     "Una tabla con las actividades en filas y las semanas en columnas",
+     "Un párrafo largo",
+     "Una gráfica de pastel",
+     "Una lista de referencias"
+    ],
+    "x": "Así se ve qué se hace y cuándo."
+   },
+   {
+    "q": "La hipótesis alternativa es…",
+    "o": [
+     "una explicación distinta a la de investigación y a la nula",
+     "igual a la nula",
+     "la conclusión del estudio",
+     "la pregunta de investigación"
+    ],
+    "x": "Ofrece otra posible respuesta."
+   }
+  ]
+ },
  "repaso-p1": {
   "titulo": "Repaso del primer parcial · etapas uno a cuatro",
   "preguntas": [
@@ -2117,6 +2268,553 @@ CUADROS['plan-inmersion'] = {
    "real_uno": "(Aquí va su referencia real.)",
    "real_dos": "(Aquí va su referencia real.)",
    "real_tres": "(Aquí va su referencia real.)"
+  }
+ }
+};
+
+CUADROS['tabla-variables'] = {
+ "id": "act-tabla-variables",
+ "ind": "tarea-tabla-variables",
+ "clave": "tablaVariables",
+ "titulo": "La tabla de variables",
+ "kicker": "Complemento del docente · Etapa cinco: hipótesis y variables",
+ "archivo": "Tabla_variables",
+ "ayuda": "Cada columna es el estudio de un integrante. Escriban su hipótesis, la hipótesis nula, y definan sus dos variables principales: qué significan y cómo se van a medir (compendio, subtema 2.3.1). La fila marcada <b>🔎 Investiga</b> pide una definición conceptual real, citada en APA.",
+ "columnas": [
+  [
+   "uno",
+   "Integrante uno",
+   "#2E6FA8"
+  ],
+  [
+   "dos",
+   "Integrante dos",
+   "#3F7A4F"
+  ],
+  [
+   "tres",
+   "Integrante tres",
+   "#8E5BA8"
+  ]
+ ],
+ "filas": [
+  [
+   "hipotesis",
+   "Hipótesis de investigación",
+   "Una afirmación que se pueda poner a prueba con datos."
+  ],
+  [
+   "nula",
+   "Hipótesis nula",
+   "La que niega la relación o la diferencia."
+  ],
+  [
+   "var1",
+   "Variable uno y cómo se mide",
+   "Su nombre y su definición operacional: qué se cuenta o se pregunta."
+  ],
+  [
+   "var2",
+   "Variable dos y cómo se mide",
+   "Su nombre y su definición operacional."
+  ],
+  [
+   "indicadores",
+   "Indicadores",
+   "Dos o tres cosas observables que miden las variables."
+  ],
+  [
+   "real",
+   "Definición conceptual citada",
+   "Qué significa una de sus variables, según un autor real, en APA.",
+   true
+  ]
+ ],
+ "respuestas": {
+  "hipotesis": [
+   "Una hipótesis que se puede probar.",
+   "Una hipótesis que se puede probar.",
+   "Una hipótesis que se puede probar."
+  ],
+  "nula": [
+   "Niega la relación propuesta.",
+   "Niega la relación propuesta.",
+   "Niega la relación propuesta."
+  ],
+  "var1": [
+   "La variable con su definición operacional.",
+   "La variable con su definición operacional.",
+   "La variable con su definición operacional."
+  ],
+  "var2": [
+   "La variable con su definición operacional.",
+   "La variable con su definición operacional.",
+   "La variable con su definición operacional."
+  ],
+  "indicadores": [
+   "Indicadores observables.",
+   "Indicadores observables.",
+   "Indicadores observables."
+  ],
+  "real": [
+   "Respuesta abierta: una definición con cita real.",
+   "Respuesta abierta: una definición con cita real.",
+   "Respuesta abierta: una definición con cita real."
+  ]
+ },
+ "ejemplo": {
+  "caso": "🌮 Las taquerías (ustedes escriban sobre sus propios temas)",
+  "celdas": {
+   "hipotesis_uno": "A mayor precio del taco, menor número de pedidos por mesa.",
+   "hipotesis_dos": "Los clientes jóvenes piden más refresco que los adultos.",
+   "hipotesis_tres": "La salsa más picante recibe mejor calificación entre los clientes habituales.",
+   "nula_uno": "No hay relación entre el precio del taco y el número de pedidos.",
+   "nula_dos": "No hay diferencia en el consumo de refresco entre jóvenes y adultos.",
+   "nula_tres": "No hay diferencia en la calificación de las salsas entre habituales y nuevos.",
+   "var1_uno": "Precio: pesos que cuesta cada taco, según el menú.",
+   "var1_dos": "Edad: años cumplidos que dice el cliente.",
+   "var1_tres": "Picante: tipo de salsa que probó, suave, media o fuerte.",
+   "var2_uno": "Pedidos: tacos por mesa, según el ticket.",
+   "var2_dos": "Consumo de refresco: número de refrescos en el ticket.",
+   "var2_tres": "Calificación: del uno al cinco, al terminar de comer.",
+   "indicadores_uno": "Precio en el menú; número de tacos en el ticket.",
+   "indicadores_dos": "Edad declarada; refrescos por ticket.",
+   "indicadores_tres": "Salsa elegida; calificación del uno al cinco.",
+   "real_uno": "(Aquí va su definición con cita real.)",
+   "real_dos": "(Aquí va su definición con cita real.)",
+   "real_tres": "(Aquí va su definición con cita real.)"
+  }
+ }
+};
+
+CUADROS['elige-diseno'] = {
+ "id": "act-elige-diseno",
+ "ind": "tarea-elige-diseno",
+ "clave": "eligeDiseno",
+ "titulo": "Elige tu diseño",
+ "kicker": "Complemento del docente · Etapa seis: el diseño",
+ "archivo": "Elige_diseno",
+ "ayuda": "Cada columna es el estudio de un integrante. Con su hipótesis y su alcance, decidan el diseño: si van a manipular algo o solo observar, cuántas veces medirán y por qué conviene (compendio, subtema 2.3.2). La fila marcada <b>🔎 Investiga</b> pide un estudio real con el mismo diseño.",
+ "columnas": [
+  [
+   "uno",
+   "Integrante uno",
+   "#2E6FA8"
+  ],
+  [
+   "dos",
+   "Integrante dos",
+   "#3F7A4F"
+  ],
+  [
+   "tres",
+   "Integrante tres",
+   "#8E5BA8"
+  ]
+ ],
+ "filas": [
+  [
+   "hipotesis",
+   "Hipótesis o pregunta",
+   "La del integrante."
+  ],
+  [
+   "manipula",
+   "¿Manipula algo?",
+   "¿Van a cambiar algo a propósito o solo a observar lo que pasa?"
+  ],
+  [
+   "mide",
+   "¿Cuántas veces mide?",
+   "¿Una sola vez o varias a lo largo del tiempo?"
+  ],
+  [
+   "diseno",
+   "Diseño elegido",
+   "Experimental, cuasiexperimental, no experimental transversal o longitudinal."
+  ],
+  [
+   "porque",
+   "Por qué conviene",
+   "Relaciónenlo con su alcance y con lo que pueden hacer en el cuatrimestre."
+  ],
+  [
+   "real",
+   "Un estudio con ese diseño",
+   "Título, autor y año de un estudio real.",
+   true
+  ]
+ ],
+ "respuestas": {
+  "hipotesis": [
+   "La hipótesis del estudio.",
+   "La hipótesis del estudio.",
+   "La hipótesis del estudio."
+  ],
+  "manipula": [
+   "Si hay manipulación o solo observación.",
+   "Si hay manipulación o solo observación.",
+   "Si hay manipulación o solo observación."
+  ],
+  "mide": [
+   "Una o varias mediciones.",
+   "Una o varias mediciones.",
+   "Una o varias mediciones."
+  ],
+  "diseno": [
+   "El nombre del diseño.",
+   "El nombre del diseño.",
+   "El nombre del diseño."
+  ],
+  "porque": [
+   "Justificación del diseño.",
+   "Justificación del diseño.",
+   "Justificación del diseño."
+  ],
+  "real": [
+   "Respuesta abierta: una referencia real.",
+   "Respuesta abierta: una referencia real.",
+   "Respuesta abierta: una referencia real."
+  ]
+ },
+ "ejemplo": {
+  "caso": "🍨 Las paleterías (ustedes escriban sobre sus propios temas)",
+  "celdas": {
+   "hipotesis_uno": "Los sabores de fruta de temporada se venden más que los de siempre.",
+   "hipotesis_dos": "Poner las paletas a la vista aumenta las ventas.",
+   "hipotesis_tres": "¿Cómo cambian las ventas de paletas a lo largo del año?",
+   "manipula_uno": "No: solo se registran las ventas.",
+   "manipula_dos": "Sí: una semana a la vista y otra no.",
+   "manipula_tres": "No: solo se registra.",
+   "mide_uno": "Una vez: las ventas de marzo.",
+   "mide_dos": "Dos periodos comparados.",
+   "mide_tres": "Cada mes durante el año.",
+   "diseno_uno": "No experimental transversal.",
+   "diseno_dos": "Cuasiexperimental.",
+   "diseno_tres": "No experimental longitudinal.",
+   "porque_uno": "Es descriptivo y cabe en un mes.",
+   "porque_dos": "Quiere ver el efecto, pero no puede sortear a los clientes.",
+   "porque_tres": "Le interesa el cambio en el tiempo.",
+   "real_uno": "(Aquí va su referencia real.)",
+   "real_dos": "(Aquí va su referencia real.)",
+   "real_tres": "(Aquí va su referencia real.)"
+  }
+ }
+};
+
+CUADROS['mi-muestra'] = {
+ "id": "act-mi-muestra",
+ "ind": "tarea-mi-muestra",
+ "clave": "miMuestra",
+ "titulo": "Mi población y mi muestra",
+ "kicker": "Programa ITES 2.4 · Etapa siete: la muestra",
+ "archivo": "Mi_muestra",
+ "ayuda": "Individual. Con tu protocolo, define tu población, la unidad de análisis, el tipo de muestra, cuántos casos estudiarás y cómo los vas a elegir (compendio, subtema 2.4). Usa la calculadora de muestra de «Mi protocolo». En la tercera columna escribe qué harías si no pudieras elegir al azar.",
+ "columnas": [
+  [
+   "uno",
+   "Mi estudio",
+   "#2E6FA8"
+  ],
+  [
+   "dos",
+   "Cómo lo haré",
+   "#3F7A4F"
+  ],
+  [
+   "tres",
+   "Si no puedo al azar",
+   "#8E5BA8"
+  ]
+ ],
+ "filas": [
+  [
+   "poblacion",
+   "Población",
+   "¿Todos los casos que cumplen las características?"
+  ],
+  [
+   "unidad",
+   "Unidad de análisis",
+   "¿A quiénes o qué vas a medir?"
+  ],
+  [
+   "tipo",
+   "Tipo de muestra",
+   "Probabilística o no probabilística, y de qué tipo."
+  ],
+  [
+   "tamano",
+   "Cuántos casos",
+   "El número y de dónde sale: calculadora, toda la población o saturación."
+  ],
+  [
+   "seleccion",
+   "Cómo los elegirás",
+   "Paso a paso: la lista, el sorteo o el criterio."
+  ]
+ ],
+ "respuestas": {
+  "poblacion": [
+   "La población completa y delimitada.",
+   "La población completa y delimitada.",
+   "La población completa y delimitada."
+  ],
+  "unidad": [
+   "La unidad de análisis.",
+   "La unidad de análisis.",
+   "La unidad de análisis."
+  ],
+  "tipo": [
+   "El tipo de muestra.",
+   "El tipo de muestra.",
+   "El tipo de muestra."
+  ],
+  "tamano": [
+   "El tamaño con su justificación.",
+   "El tamaño con su justificación.",
+   "El tamaño con su justificación."
+  ],
+  "seleccion": [
+   "El procedimiento de selección.",
+   "El procedimiento de selección.",
+   "El procedimiento de selección."
+  ]
+ },
+ "ejemplo": {
+  "caso": "🥐 Los clientes de una panadería (tú escribe sobre tu propio estudio)",
+  "celdas": {
+   "poblacion_uno": "Los clientes que compran en la panadería durante marzo de 2027.",
+   "poblacion_dos": "Unos seiscientos, según los tickets del mes anterior.",
+   "poblacion_tres": "Los clientes que lleguen los días que pueda ir.",
+   "unidad_uno": "Cada cliente que compra.",
+   "unidad_dos": "Un cliente por ticket.",
+   "unidad_tres": "Cada cliente que acepte contestar.",
+   "tipo_uno": "Probabilística aleatoria simple.",
+   "tipo_dos": "Sorteo con los números de ticket.",
+   "tipo_tres": "No probabilística por conveniencia.",
+   "tamano_uno": "Doscientos treinta y cuatro clientes.",
+   "tamano_dos": "Calculadora: noventa y cinco por ciento de confianza y cinco de error.",
+   "tamano_tres": "Los que pueda en dos semanas; no podré generalizar.",
+   "seleccion_uno": "Numerar los tickets y sortear.",
+   "seleccion_dos": "Generar números al azar y encuestar a esos clientes.",
+   "seleccion_tres": "Encuestar a quien salga de la panadería de ocho a diez."
+  }
+ }
+};
+
+CUADROS['cuestionario'] = {
+ "id": "act-cuestionario",
+ "ind": "tarea-cuestionario",
+ "clave": "cuestionario",
+ "titulo": "El borrador del cuestionario",
+ "kicker": "Programa ITES 2.5 · Etapa ocho: la recolección",
+ "archivo": "Borrador_cuestionario",
+ "ayuda": "Cada columna es el estudio de un integrante. Pasen de la variable a la pregunta: elijan una variable, una de sus dimensiones, un indicador y escriban una pregunta cerrada y una afirmación tipo Likert (compendio, subtema 2.5). La fila marcada <b>🔎 Investiga</b> pide un cuestionario real publicado sobre un tema parecido.",
+ "columnas": [
+  [
+   "uno",
+   "Integrante uno",
+   "#2E6FA8"
+  ],
+  [
+   "dos",
+   "Integrante dos",
+   "#3F7A4F"
+  ],
+  [
+   "tres",
+   "Integrante tres",
+   "#8E5BA8"
+  ]
+ ],
+ "filas": [
+  [
+   "variable",
+   "Variable",
+   "La que van a medir, con su definición operacional."
+  ],
+  [
+   "dimension",
+   "Dimensión",
+   "Una de las partes de la variable."
+  ],
+  [
+   "indicador",
+   "Indicador",
+   "Lo observable que mide esa dimensión."
+  ],
+  [
+   "cerrada",
+   "Pregunta cerrada",
+   "Con sus opciones de respuesta."
+  ],
+  [
+   "likert",
+   "Afirmación tipo Likert",
+   "Una sola idea, neutra, sin doble negación."
+  ],
+  [
+   "real",
+   "Un cuestionario publicado",
+   "Autor, año y qué mide un cuestionario real parecido.",
+   true
+  ]
+ ],
+ "respuestas": {
+  "variable": [
+   "La variable y cómo se mide.",
+   "La variable y cómo se mide.",
+   "La variable y cómo se mide."
+  ],
+  "dimension": [
+   "Una dimensión de la variable.",
+   "Una dimensión de la variable.",
+   "Una dimensión de la variable."
+  ],
+  "indicador": [
+   "Un indicador observable.",
+   "Un indicador observable.",
+   "Un indicador observable."
+  ],
+  "cerrada": [
+   "Una pregunta cerrada con opciones.",
+   "Una pregunta cerrada con opciones.",
+   "Una pregunta cerrada con opciones."
+  ],
+  "likert": [
+   "Una afirmación neutra con escala de acuerdo.",
+   "Una afirmación neutra con escala de acuerdo.",
+   "Una afirmación neutra con escala de acuerdo."
+  ],
+  "real": [
+   "Respuesta abierta: una referencia real.",
+   "Respuesta abierta: una referencia real.",
+   "Respuesta abierta: una referencia real."
+  ]
+ },
+ "ejemplo": {
+  "caso": "🍕 Las pizzerías (ustedes escriban sobre sus propios temas)",
+  "celdas": {
+   "variable_uno": "Satisfacción: calificación del uno al cinco al terminar.",
+   "variable_dos": "Frecuencia de consumo: veces al mes que pide pizza.",
+   "variable_tres": "Tiempo de entrega: minutos desde el pedido.",
+   "dimension_uno": "El sabor.",
+   "dimension_dos": "Pedidos a domicilio.",
+   "dimension_tres": "Entrega a domicilio.",
+   "indicador_uno": "Qué tan de acuerdo está con que la pizza estaba sabrosa.",
+   "indicador_dos": "Número de pedidos a domicilio en el último mes.",
+   "indicador_tres": "Minutos que recuerda haber esperado.",
+   "cerrada_uno": "¿Volvería a pedir aquí? Sí / No / No sé.",
+   "cerrada_dos": "¿Cuántas veces pidió pizza a domicilio en el último mes? Ninguna / Una / Dos o tres / Cuatro o más.",
+   "cerrada_tres": "¿Cuánto esperó? Menos de treinta minutos / De treinta a cuarenta y cinco / Más de cuarenta y cinco.",
+   "likert_uno": "La pizza llegó caliente a mi mesa.",
+   "likert_dos": "Pedir a domicilio me resulta cómodo.",
+   "likert_tres": "El tiempo de entrega fue adecuado.",
+   "real_uno": "(Aquí va su referencia real.)",
+   "real_dos": "(Aquí va su referencia real.)",
+   "real_tres": "(Aquí va su referencia real.)"
+  }
+ }
+};
+
+CUADROS['prueba-piloto'] = {
+ "id": "act-prueba-piloto",
+ "ind": "tarea-prueba-piloto",
+ "clave": "pruebaPiloto",
+ "titulo": "Mi prueba piloto",
+ "kicker": "Programa ITES 2.5 · Etapa ocho: la recolección",
+ "archivo": "Prueba_piloto",
+ "ayuda": "Individual. Aplica tu cuestionario o tu guía de entrevista a cuatro o cinco personas parecidas a tu muestra. Anota qué pasó y qué vas a corregir antes de aplicarlo en las vacaciones (compendio, subtema 2.5).",
+ "columnas": [
+  [
+   "uno",
+   "Lo que pasó",
+   "#2E6FA8"
+  ],
+  [
+   "dos",
+   "Lo que voy a corregir",
+   "#3F7A4F"
+  ],
+  [
+   "tres",
+   "Cómo quedó",
+   "#8E5BA8"
+  ]
+ ],
+ "filas": [
+  [
+   "quienes",
+   "A quiénes lo apliqué",
+   "Cuántas personas y por qué se parecen a tu muestra."
+  ],
+  [
+   "tiempo",
+   "Cuánto tardaron",
+   "En minutos. ¿Es demasiado?"
+  ],
+  [
+   "confusa",
+   "Pregunta que no se entendió",
+   "Cuál fue y qué contestaron."
+  ],
+  [
+   "opciones",
+   "Opciones que faltaron",
+   "¿Alguien no encontró su respuesta?"
+  ],
+  [
+   "final",
+   "Versión corregida",
+   "Cómo queda la pregunta después de corregirla."
+  ]
+ ],
+ "respuestas": {
+  "quienes": [
+   "Personas parecidas a la muestra.",
+   "Personas parecidas a la muestra.",
+   "Personas parecidas a la muestra."
+  ],
+  "tiempo": [
+   "El tiempo de aplicación.",
+   "El tiempo de aplicación.",
+   "El tiempo de aplicación."
+  ],
+  "confusa": [
+   "Una pregunta confusa identificada.",
+   "Una pregunta confusa identificada.",
+   "Una pregunta confusa identificada."
+  ],
+  "opciones": [
+   "Opciones que faltaron o sobraron.",
+   "Opciones que faltaron o sobraron.",
+   "Opciones que faltaron o sobraron."
+  ],
+  "final": [
+   "La pregunta corregida.",
+   "La pregunta corregida.",
+   "La pregunta corregida."
+  ]
+ },
+ "ejemplo": {
+  "caso": "🍔 Las hamburgueserías (tú escribe sobre tu propio instrumento)",
+  "celdas": {
+   "quienes_uno": "Cinco compañeros que comen hamburguesas al menos una vez al mes.",
+   "quienes_dos": "Agregar a una persona mayor, porque mi muestra incluye adultos.",
+   "quienes_tres": "Cinco personas, de dieciocho a sesenta años.",
+   "tiempo_uno": "Tardaron de seis a nueve minutos.",
+   "tiempo_dos": "Quitar dos preguntas repetidas.",
+   "tiempo_tres": "Ahora tardan cinco minutos.",
+   "confusa_uno": "«¿Con qué frecuencia consume comida rápida?»: no sabían si contaba el pollo frito.",
+   "confusa_dos": "Decir qué cuenta como comida rápida.",
+   "confusa_tres": "«¿Cuántas veces comió hamburguesa o pollo frito el último mes?»",
+   "opciones_uno": "Dos no encontraron su respuesta en el precio.",
+   "opciones_dos": "Agregar «más de doscientos pesos».",
+   "opciones_tres": "Cinco rangos de precio.",
+   "final_uno": "La escala tenía tres opciones y todos elegían la de en medio.",
+   "final_dos": "Pasarla a cinco opciones.",
+   "final_tres": "Escala de Likert de cinco puntos."
   }
  }
 };

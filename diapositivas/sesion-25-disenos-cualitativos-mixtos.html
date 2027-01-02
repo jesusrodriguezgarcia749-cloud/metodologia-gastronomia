@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 25 · Diseños cualitativos y mixtos · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 25: Jueves 4 de marzo · 7:00 a 9:00 · 2 horas
+     Complemento del docente · Diseños cualitativos y mixtos
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 15, páginas 468 a 503; capítulo 17, páginas 545 a 567
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Complemento del docente · Etapa 6",
+      dia: "Jueves 4 de marzo · Sesión 25 de 40",
+      titulo: "Otros caminos",
+      subtitulo: "Diseños cualitativos y mixtos",
+      duracion: "2 horas",
+      imagen: "img/metodo/03-cualitativo.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hola! Hoy conocemos los diseños de las <b>otras rutas</b>.", "Cada uno mira la cocina de un modo <b>distinto</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Qué diseño cualitativo es?",
+      enlace: "../tareas.html#diseno-cualitativo",
+      textoEnlace: "Tareas → ¿Qué diseño cualitativo es?",
+      pasos: ["Entra a **Tareas → ¿Qué diseño cualitativo es?**", "Todavía no los vemos: **adivina por lo que busca** cada estudio."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Es diagnóstico.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ayer elegiste tu diseño cuantitativo. Hoy vemos cómo se diseña un estudio cualitativo o mixto.",
+      puntos: ["Conocer cinco **diseños cualitativos**.", "Repasar los tres **diseños mixtos**.", "Decidir si alguno sirve para **tu protocolo**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas de ayer?",
+      preguntas: [{"pregunta": "¿Qué tres diseños experimentales hay?", "respuesta": "**Experimento puro, cuasiexperimento y preexperimento.**"}, {"pregunta": "¿Qué diseño es el más común en los protocolos?", "respuesta": "**No experimental transversal.**"}],
+      minutos: "7-9" },
+
+    { tipo: "tema",
+      etiqueta: "Complemento del docente",
+      titulo: "Los diseños cualitativos",
+      puntos: ["No se trata de manipular ni de medir, sino de **comprender**.", "Cada diseño responde a **una pregunta distinta**.", "Son **flexibles**: se ajustan en el campo."],
+      pasoAPaso: true,
+      notas: "Capítulo 15, páginas 470 y 471.",
+      minutos: "9-11" },
+
+    { tipo: "tablaPasos",
+      titulo: "Cinco diseños cualitativos",
+      revelar: "fila",
+      columnas: ["Diseño", "Pregunta que responde", "En la cocina"],
+      filas: [["**Etnográfico**", "¿Cómo es la cultura de este grupo?", "Las costumbres de las cocineras del mercado"], ["**Narrativo**", "¿Cuál es su historia?", "La vida de un panadero con cuarenta años en el oficio"], ["**Fenomenológico**", "¿Qué significa vivir esto?", "Qué sintieron los cocineros al cerrar en la pandemia"], ["**Teoría fundamentada**", "¿Qué explicación sale de los datos?", "Por qué sobreviven algunas fondas"], ["**Investigación-acción**", "¿Cómo lo cambiamos juntos?", "Reducir el desperdicio con las cocineras de una fonda"]],
+      notas: "Capítulo 15, páginas 470 a 503. Después de cada fila pide otro ejemplo de gastronomía.",
+      minutos: "11-18" },
+
+    { tipo: "pregunta",
+      pregunta: "Quieres contar cómo una familia ha preparado el pan de muerto por tres generaciones. ¿Qué diseño es?",
+      respuesta: "**Narrativo:** reconstruye una historia a lo largo del tiempo.",
+      evaluacion: "Participación",
+      minutos: "18-20" },
+
+    { tipo: "pregunta",
+      pregunta: "Quieres comprender qué significa para los meseros atender a turistas extranjeros. ¿Qué diseño conviene?",
+      respuesta: "**Fenomenológico:** busca la esencia de una experiencia que varios comparten.",
+      evaluacion: "Participación",
+      minutos: "20-22" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Juego: ¿Qué diseño cualitativo es?",
+      enlace: "../tareas.html#diseno-cualitativo",
+      textoEnlace: "Tareas → ¿Qué diseño cualitativo es?",
+      pasos: ["Vuelve a **Tareas → ¿Qué diseño cualitativo es?**", "Compara con tu resultado del inicio."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Siete minutos.",
+      minutos: "22-29" },
+
+    { tipo: "tablaPasos",
+      titulo: "Los tres diseños mixtos",
+      revelar: "fila",
+      columnas: ["Diseño", "Orden", "Ejemplo"],
+      filas: [["**Explicativo secuencial**", "Primero números, después palabras", "Encuesta a doscientos y entrevistas a diez para explicar"], ["**Exploratorio secuencial**", "Primero palabras, después números", "Entrevistas a ocho y, con eso, encuesta a trescientos"], ["**Triangulación concurrente**", "Los dos a la vez", "Encuesta y observación en la misma semana"]],
+      notas: "Capítulo 17, páginas 545 a 567. Lo vieron en la semana uno: ahora con su propio protocolo en mente.",
+      minutos: "29-34" },
+
+    { tipo: "tema",
+      titulo: "Lo más importante del mixto",
+      puntos: ["No basta con tener **encuesta y entrevistas**.", "Hay que **integrar**: usar cada resultado para entender el otro.", "Exige **más tiempo**: piénsalo bien para un cuatrimestre."],
+      pasoAPaso: true,
+      mascota: {"accion": "cruzar", "texto": ["Un mixto sin <b>integración</b>…", "…son dos platillos en <b>mesas distintas</b>."]},
+      minutos: "34-36" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "36-38" },
+
+    { tipo: "tarea",
+      titulo: "Tu estudio visto desde otra ruta",
+      cronometro: 30,
+      etiqueta: "En equipo · 30 minutos",
+      puntos: ["Elijan el tema de **un integrante**.", "Imaginen ese estudio como **cualitativo**: ¿qué diseño usarían y qué preguntarían?", "Imagínenlo como **mixto**: ¿qué orden seguirían y cómo integrarían?", "Comparen: ¿qué ruta responde **mejor** la pregunta del protocolo?"],
+      pasoAPaso: true,
+      minutos: "38-68" },
+
+    { tipo: "ruleta",
+      titulo: "¿Qué equipo comparte?",
+      pregunta: "El equipo que salga cuenta su estudio en las tres rutas. El grupo opina: ¿cuál responde mejor?",
+      minutos: "68-70" },
+
+    { tipo: "pregunta",
+      pregunta: "Después de escuchar, ¿qué ruta les parece mejor para su protocolo?",
+      respuesta: "No hay una sola respuesta: la mejor es la que **responde la pregunta** con el tiempo y los recursos que tienen.",
+      evaluacion: "Participación",
+      minutos: "70-74" },
+
+    { tipo: "encuesta",
+      id: "s25-ruta",
+      pregunta: "¿Qué ruta sigue tu protocolo?",
+      opciones: ["Cuantitativa", "Cualitativa", "Mixta", "Voy a cambiarla"],
+      notas: "A quienes elijan la última opción, revísales con cuidado: cambiar de ruta a estas alturas implica ajustar varias etapas.",
+      minutos: "74-76" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Si tu estudio es cualitativo o mixto",
+      cronometro: 24,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso seis",
+      pasos: ["Si tu protocolo es **cualitativo**, escribe tu **diseño** y por qué.", "Si es **mixto**, escribe el **orden** y **cómo integrarás**.", "Si es **cuantitativo**, revisa tu diseño con lo que viste hoy.", "Dale **Guardar**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Tiempo flexible.",
+      minutos: "76-100" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿Qué diseño estudia la cultura de un grupo?", "respuesta": "El **etnográfico**."}, {"pregunta": "¿Qué diseño construye una teoría desde los datos?", "respuesta": "La **teoría fundamentada**."}, {"pregunta": "¿Qué hace indispensable a un estudio mixto?", "respuesta": "La **integración**."}],
+      minutos: "100-104" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Cierre: Memorama de los diseños",
+      enlace: "../tareas.html#memorama-mixtos",
+      textoEnlace: "Tareas → Memorama de los diseños",
+      pasos: ["Entra a **Tareas → Memorama de los diseños**.", "Encuentra las parejas."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Tiempo flexible.",
+      minutos: "104-110" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Diseño etnográfico", "Diseño narrativo", "Diseño fenomenológico", "Teoría fundamentada"],
+      minutos: "110-112" },
+
+    { tipo: "cierre",
+      evidencia: "Tu estudio en las tres rutas, en equipo; tu diseño revisado en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Lunes 8:** etapa siete, población y muestra. Piensa a quiénes vas a estudiar. Tiempo estimado: una hora.",
+      mascota: {"accion": "celebrar", "texto": ["¡Etapa seis <b>terminada</b>!", "El lunes decidimos <b>a quiénes</b> estudiar."]},
+      minutos: "112-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 23 · El diseño: experimental y no experimental · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 23: Lunes 1 de marzo · 10:30 a 11:30 · 1 hora
+     Complemento del docente · Etapa 6
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 7, páginas 126 a 130 y 152 a 165
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Complemento del docente · Etapa 6",
+      dia: "Lunes 1 de marzo · Sesión 23 de 40",
+      titulo: "Intervenir u observar",
+      subtitulo: "El diseño: experimental y no experimental",
+      duracion: "1 hora",
+      imagen: "img/metodo/02-cuantitativo.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hola! Hoy empieza la <b>etapa seis</b>.", "¿Vas a <b>cambiar</b> algo o solo a <b>observar</b>?"]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Qué diseño es?",
+      enlace: "../tareas.html#que-diseno",
+      textoEnlace: "Tareas → ¿Qué diseño es?",
+      pasos: ["Entra a **Tareas → ¿Qué diseño es?**", "Fíjate: ¿se cambió algo a propósito?, ¿hubo azar?, ¿cuántas veces se midió?"],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Es diagnóstico.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ya sabes qué vas a poner a prueba. Hoy decides cómo vas a obtener los datos.",
+      puntos: ["Entender qué es el **diseño**.", "Distinguir el diseño **experimental** del **no experimental**.", "Distinguir lo **transversal** de lo **longitudinal**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas de la etapa cinco?",
+      preguntas: [{"pregunta": "¿Qué hace la hipótesis nula?", "respuesta": "**Niega** la relación."}, {"pregunta": "¿Qué es la definición operacional?", "respuesta": "**Cómo se mide** la variable."}],
+      minutos: "7-9" },
+
+    { tipo: "viajeMapa",
+      titulo: "Hoy: etapa seis",
+      etapa: 6,
+      texto: "Con la hipótesis lista, eliges el **diseño**: el plan para obtener los datos.",
+      minutos: "9-10" },
+
+    { tipo: "tema",
+      etiqueta: "Complemento del docente · Etapa seis",
+      titulo: "¿Qué es el diseño?",
+      puntos: ["Es el **plan** para obtener la información que responde tu pregunta.", "Decide dos cosas: si vas a **intervenir** o solo a **observar**, y **cuántas veces** vas a medir.", "Depende de tu **alcance** y de tu **hipótesis**."],
+      pasoAPaso: true,
+      notas: "Capítulo 7, página 128.",
+      minutos: "10-12" },
+
+    { tipo: "observa",
+      titulo: "El diseño experimental",
+      etiqueta: "Cambias algo a propósito",
+      imagen: "img/metodo/08-hipotesis.jpg",
+      puntos: ["Se **manipula** a propósito la variable independiente.", "Se mide qué le pasa a la **dependiente**.", "Se compara con un **grupo de control** que no recibe el cambio.", "Ejemplo: hornear el mismo pan a **dos temperaturas** y medir la textura."],
+      pasoAPaso: true,
+      minutos: "12-15" },
+
+    { tipo: "observa",
+      titulo: "El diseño no experimental",
+      etiqueta: "Observas lo que ya pasa",
+      imagen: "img/metodo/02-cuantitativo.jpg",
+      puntos: ["**No** se cambia nada: se observa lo que ocurre.", "Se miden las variables **tal como están**.", "Es el más común en los protocolos de un cuatrimestre.", "Ejemplo: medir la espera y la satisfacción **sin cambiar nada** del restaurante."],
+      pasoAPaso: true,
+      notas: "Capítulo 7, páginas 152 y 153.",
+      minutos: "15-18" },
+
+    { tipo: "pregunta",
+      pregunta: "Revisas los tickets de un mes para ver si el precio se relaciona con los pedidos. ¿Experimental o no experimental?",
+      respuesta: "**No experimental:** no cambiaste nada, solo observaste lo que ya pasó.",
+      evaluacion: "Participación",
+      minutos: "18-19" },
+
+    { tipo: "tablaPasos",
+      titulo: "Transversal o longitudinal",
+      revelar: "fila",
+      columnas: ["Diseño", "Cuántas veces mide", "Ejemplo"],
+      filas: [["**Transversal**", "Una sola vez, como una fotografía", "Una encuesta en la última semana de febrero"], ["**Longitudinal**", "Varias veces, como una película", "El desperdicio de pan cada mes durante un año"]],
+      notas: "Capítulo 7, páginas 154 a 160.",
+      minutos: "19-22" },
+
+    { tipo: "pregunta",
+      pregunta: "Encuestas a los huéspedes en enero, abril, julio y octubre. ¿Qué diseño es?",
+      respuesta: "**No experimental longitudinal:** no cambias nada y mides varias veces.",
+      evaluacion: "Participación",
+      minutos: "22-23" },
+
+    { tipo: "tema",
+      titulo: "Lo más común en tu protocolo",
+      puntos: ["**No experimental transversal:** aplicas tu cuestionario una vez, sin cambiar nada.", "Cabe en las **vacaciones de marzo**.", "Si tu hipótesis es **causal**, necesitarías un experimento: ¿puedes controlar las condiciones?"],
+      pasoAPaso: true,
+      mascota: {"accion": "cruzar", "texto": ["Casi todos los protocolos son <b>no experimentales</b>…", "…y <b>transversales</b>."]},
+      minutos: "23-25" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "25-27" },
+
+    { tipo: "tarea",
+      titulo: "Tu diseño",
+      cronometro: 18,
+      etiqueta: "En parejas · 18 minutos",
+      puntos: ["Lee tu **hipótesis** y tu **alcance** en «Mi protocolo».", "¿Vas a **cambiar algo** a propósito o solo a **observar**?", "¿Vas a medir **una vez** o **varias**?", "Escribe el **nombre de tu diseño** y explícaselo a tu pareja."],
+      pasoAPaso: true,
+      minutos: "27-45" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién dice su diseño?",
+      pregunta: "Quien salga dice su diseño y por qué. El grupo revisa: ¿corresponde a su alcance?",
+      minutos: "45-47" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Cierre: ¿Qué diseño es?",
+      enlace: "../tareas.html#que-diseno",
+      textoEnlace: "Tareas → ¿Qué diseño es?",
+      pasos: ["Vuelve a **Tareas → ¿Qué diseño es?**", "Compara con tu resultado del inicio."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Tiempo flexible.",
+      minutos: "47-55" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Diseño de investigación", "Experimento", "Diseño no experimental", "Diseño transversal"],
+      minutos: "55-57" },
+
+    { tipo: "cierre",
+      evidencia: "Tu diseño en borrador, revisado en parejas.",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Miércoles 3:** experimentos, cuasiexperimentos y estudios transversales. Justifica tu diseño. Tiempo estimado: una hora y cuarto.",
+      mascota: {"accion": "celebrar", "texto": ["¡Ya sabes si vas a <b>intervenir</b> u <b>observar</b>!", "El miércoles elegimos tu <b>diseño</b>."]},
+      minutos: "57-60" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

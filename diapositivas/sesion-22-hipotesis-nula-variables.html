@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 22 · Hipótesis nula y definición de variables · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 22: Jueves 25 de febrero · 7:00 a 9:00 · 2 horas
+     Complemento del docente · Etapa 5
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 6, páginas 114 a 122; capítulo 12, página 365
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Complemento del docente · Etapa 5",
+      dia: "Jueves 25 de febrero · Sesión 22 de 40",
+      titulo: "Definir para medir",
+      subtitulo: "Hipótesis nula y definición de variables",
+      duracion: "2 horas",
+      imagen: "img/metodo/08-hipotesis.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Buenos días! Hoy aprendemos a <b>definir</b> las variables.", "Lo que no se define, <b>no se puede medir</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Qué hipótesis es?",
+      enlace: "../tareas.html#tipo-hipotesis",
+      textoEnlace: "Tareas → ¿Qué hipótesis es?",
+      pasos: ["Entra a **Tareas → ¿Qué hipótesis es?**", "¿Es **descriptiva**, **correlacional**, **causal** o **nula**?"],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. La nula la explicamos hoy.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ayer escribiste tu hipótesis. Hoy la completas y defines cómo medir cada variable.",
+      puntos: ["Plantear la **hipótesis nula** y la **alternativa**.", "Escribir la **definición conceptual** de una variable.", "Escribir su **definición operacional**.", "Pasar de la variable a sus **dimensiones** e **indicadores**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas de ayer?",
+      preguntas: [{"pregunta": "¿Qué es una variable?", "respuesta": "Una **propiedad que cambia** y se puede medir."}, {"pregunta": "¿Cuál es la independiente?", "respuesta": "La que **influye**."}, {"pregunta": "¿Qué hipótesis necesita un experimento?", "respuesta": "La **causal**."}],
+      minutos: "7-9" },
+
+    { tipo: "tema",
+      etiqueta: "Complemento del docente · Etapa cinco",
+      titulo: "La hipótesis nula",
+      puntos: ["Es la que **niega** la relación o la diferencia que propones.", "Si tu hipótesis dice «a mayor espera, menor satisfacción», la nula dice: **«no hay relación entre la espera y la satisfacción»**.", "Los datos deciden si se **rechaza** la nula.", "Si se rechaza, tu hipótesis gana apoyo."],
+      pasoAPaso: true,
+      notas: "Capítulo 6, páginas 114 y 115.",
+      minutos: "9-12" },
+
+    { tipo: "pregunta",
+      pregunta: "Hipótesis: «Los jóvenes piden más refresco que los adultos». ¿Cuál es la nula?",
+      respuesta: "**No hay diferencia** en el consumo de refresco entre jóvenes y adultos.",
+      evaluacion: "Participación",
+      minutos: "12-13" },
+
+    { tipo: "tema",
+      titulo: "La hipótesis alternativa",
+      puntos: ["Ofrece **otra explicación** posible, distinta a la tuya y a la nula.", "Ejemplo: «los **adultos** piden más refresco que los jóvenes».", "No siempre se escribe: solo cuando hay **otra posibilidad clara**."],
+      pasoAPaso: true,
+      minutos: "13-15" },
+
+    { tipo: "tema",
+      titulo: "Sin definir, no se mide",
+      puntos: ["«Satisfacción» puede significar muchas cosas.", "Para medirla, primero dices **qué significa** y después **cómo la vas a medir**.", "Son dos definiciones: **conceptual** y **operacional**."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": ["Primero di <b>qué es</b>…", "…y después <b>cómo lo mides</b>."]},
+      minutos: "15-17" },
+
+    { tipo: "tablaPasos",
+      titulo: "Dos definiciones de la misma variable",
+      revelar: "fila",
+      columnas: ["Variable", "Conceptual: qué es", "Operacional: cómo se mide"],
+      filas: [["**Satisfacción**", "Qué tanto cumple el servicio lo que esperaba el cliente", "Calificación del uno al cinco al terminar de comer"], ["**Tiempo de espera**", "El tiempo entre que se pide y se recibe", "Minutos desde que se toma la orden hasta que llega el plato"], ["**Desperdicio**", "Alimento preparado que no se consume", "Gramos de comida que se tiran al cierre, pesados en báscula"]],
+      notas: "Capítulo 6, páginas 119 a 122.",
+      minutos: "17-21" },
+
+    { tipo: "pregunta",
+      pregunta: "«Gasto: pesos que dice el ticket por persona.» ¿Qué definición es?",
+      respuesta: "**Operacional:** dice exactamente qué contar y de dónde sacarlo.",
+      evaluacion: "Participación",
+      minutos: "21-23" },
+
+    { tipo: "tablaPasos",
+      titulo: "De la variable al indicador",
+      revelar: "fila",
+      columnas: ["Nivel", "Ejemplo"],
+      filas: [["**Variable**", "Satisfacción del cliente"], ["**Dimensiones**", "Sabor, servicio, limpieza y precio"], ["**Indicador del sabor**", "Qué tan de acuerdo está con «la comida estaba sabrosa»"], ["**Indicador del servicio**", "Minutos que tardó el mesero en atender"]],
+      notas: "Este paso prepara el cuestionario de la etapa ocho.",
+      minutos: "23-27" },
+
+    { tipo: "pregunta",
+      pregunta: "Si tu variable es «experiencia en el restaurante», ¿qué dimensiones propondrías?",
+      respuesta: "Por ejemplo: **la comida, el servicio, el lugar y el precio.** Cada una tendrá sus indicadores.",
+      evaluacion: "Participación",
+      minutos: "27-29" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Juego: ¿Qué hipótesis es?",
+      enlace: "../tareas.html#tipo-hipotesis",
+      textoEnlace: "Tareas → ¿Qué hipótesis es?",
+      pasos: ["Vuelve a **Tareas → ¿Qué hipótesis es?**", "Nivel **Experto**."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Siete minutos.",
+      minutos: "29-36" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "36-38" },
+
+    { tipo: "tema",
+      titulo: "Antes de empezar el cuadro",
+      puntos: ["En equipo. Cada **columna** es el estudio de **un integrante**.", "Escriban la **hipótesis**, la **nula** y definan **dos variables**: cómo se miden y sus indicadores.", "Los **ejemplos guía** usan las taquerías: **no los copien**."],
+      pasoAPaso: true,
+      minutos: "38-40" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tarea en equipo en la plataforma",
+      tipoAct: "Tarea · con calificación",
+      titulo: "La tabla de variables",
+      cronometro: 38,
+      enlace: "../tareas.html#tabla-variables",
+      textoEnlace: "Tareas → La tabla de variables",
+      pasos: ["En sus equipos, entren a **Tareas → La tabla de variables**.", "Cada columna es el estudio de **un integrante**.", "Definan cada variable **para poder medirla**.", "Al terminar, **Enviar al maestro**. Se cierra hoy a las **once cincuenta y nueve de la noche**."],
+      pasoAPaso: true,
+      evaluacion: "Tareas (cuadro en equipo)",
+      notas: "Mira el Monitor en vivo. Revisa que la definición operacional diga qué se cuenta o se pregunta exactamente.",
+      minutos: "40-78" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién lee su definición operacional?",
+      pregunta: "Quien salga lee cómo va a medir una variable. El grupo revisa: ¿se sabe exactamente qué contar o preguntar?",
+      minutos: "78-80" },
+
+    { tipo: "tema",
+      etiqueta: "Y si tu estudio es cualitativo",
+      titulo: "Y si tu estudio es cualitativo",
+      puntos: ["No defines variables **de antemano**.", "Trabajas con **conceptos sensibilizadores**: ideas que orientan lo que observas.", "Las **categorías** salen del campo."],
+      pasoAPaso: true,
+      minutos: "80-82" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Tus variables en «Mi protocolo»",
+      cronometro: 20,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso cinco",
+      pasos: ["Entra a **Mi protocolo**, paso cinco.", "Agrega tu **hipótesis nula**.", "Escribe la **definición conceptual** y la **operacional** de cada variable.", "Dale **Guardar**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Con esto queda la etapa cinco. El lunes empieza el diseño.",
+      minutos: "82-102" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿Qué hace la hipótesis nula?", "respuesta": "**Niega** la relación o la diferencia."}, {"pregunta": "¿Qué dice la definición operacional?", "respuesta": "**Cómo se va a medir** la variable."}, {"pregunta": "¿Qué son los indicadores?", "respuesta": "Lo **observable** que mide cada dimensión."}],
+      minutos: "102-106" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Hipótesis nula", "Definición conceptual", "Definición operacional", "Indicador"],
+      minutos: "106-108" },
+
+    { tipo: "cierre",
+      evidencia: "La tabla de variables, en equipo; hipótesis y variables definidas en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Lunes 1 de marzo:** etapa seis, el diseño. Lee sobre diseños en el compendio, apartado dos punto tres punto dos. Tiempo estimado: tres cuartos de hora.",
+      mascota: {"accion": "celebrar", "texto": ["¡Etapa cinco <b>terminada</b>!", "El lunes decides <b>cómo</b> estudiarlo."]},
+      minutos: "108-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>
