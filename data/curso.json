@@ -88,6 +88,7 @@
    ],
    "proyecto": [],
    "evaluacion": [
+    "Tarea con calificación en equipo: Cuadro de las tres rutas.",
     "Cuadro comparativo en equipo."
    ],
    "etapa": null,
@@ -158,6 +159,7 @@
     "Paso uno del protocolo: tu idea."
    ],
    "evaluacion": [
+    "Tarea con calificación en equipo: Lluvia de ideas con criterio.",
     "Actividad de aprendizaje de la sesión."
    ],
    "etapa": "Etapa 1 · La idea",
@@ -193,6 +195,7 @@
     "Paso uno del protocolo: tema delimitado."
    ],
    "evaluacion": [
+    "Tarea con calificación en equipo: El embudo: delimita tu tema.",
     "Tema delimitado en la plataforma."
    ],
    "etapa": "Etapa 1 · La idea",
@@ -263,6 +266,7 @@
     "Paso dos del protocolo: preguntas y justificación."
    ],
    "evaluacion": [
+    "Tarea con calificación en equipo: El cuadro del planteamiento.",
     "Actividad de aprendizaje de la sesión."
    ],
    "etapa": "Etapa 2 · Planteamiento del problema",
@@ -368,6 +372,7 @@
     "Paso tres del protocolo: fichas y referencias."
    ],
    "evaluacion": [
+    "Tarea con calificación individual: Mis fuentes en APA.",
     "Fichas en la plataforma."
    ],
    "etapa": "Etapa 3 · Revisión de la literatura y marco teórico",
@@ -403,6 +408,7 @@
     "Paso tres del protocolo: índice y primer apartado."
    ],
    "evaluacion": [
+    "Tarea con calificación en equipo: El índice del marco teórico.",
     "Índice del marco teórico."
    ],
    "etapa": "Etapa 3 · Revisión de la literatura y marco teórico",
@@ -471,6 +477,7 @@
     "Paso cuatro del protocolo: alcance."
    ],
    "evaluacion": [
+    "Tarea con calificación en equipo: Elige tu alcance.",
     "Alcance en la plataforma."
    ],
    "etapa": "Etapa 4 · Alcance de la investigación",
@@ -504,6 +511,7 @@
    ],
    "proyecto": [],
    "evaluacion": [
+    "Tarea con calificación en equipo: Plan de inmersión en el campo.",
     "Actividad de aprendizaje de la sesión."
    ],
    "etapa": null,
@@ -616,7 +624,9 @@
    "proyecto": [
     "Protocolo: correcciones de los pasos uno a cuatro."
    ],
-   "evaluacion": [],
+   "evaluacion": [
+    "Avance 1 del protocolo: etapas uno a cuatro (quince puntos del Examen Final)."
+   ],
    "etapa": null,
    "ites": [],
    "complemento": [],
@@ -718,6 +728,7 @@
     "Paso cinco del protocolo: hipótesis y variables."
    ],
    "evaluacion": [
+    "Tarea con calificación en equipo: La tabla de variables.",
     "Hipótesis en la plataforma."
    ],
    "etapa": "Etapa 5 · Hipótesis y variables",
@@ -786,6 +797,7 @@
     "Paso seis del protocolo: diseño."
    ],
    "evaluacion": [
+    "Tarea con calificación en equipo: Elige tu diseño.",
     "Diseño en la plataforma."
    ],
    "etapa": "Etapa 6 · Diseño",
@@ -888,6 +900,7 @@
     "Paso siete del protocolo: muestra."
    ],
    "evaluacion": [
+    "Tarea con calificación individual: Mi población y mi muestra.",
     "Cálculo de la muestra en la plataforma."
    ],
    "etapa": "Etapa 7 · Muestra",
@@ -990,6 +1003,7 @@
     "Paso ocho del protocolo: instrumento."
    ],
    "evaluacion": [
+    "Tarea con calificación en equipo: El borrador del cuestionario.",
     "Cuestionario en la plataforma."
    ],
    "etapa": "Etapa 8 · Recolección de datos",
@@ -1025,6 +1039,7 @@
     "Paso ocho del protocolo: instrumento probado y aplicado."
    ],
    "evaluacion": [
+    "Tarea con calificación individual: Mi prueba piloto.",
     "Instrumento corregido en la plataforma."
    ],
    "etapa": "Etapa 8 · Recolección de datos",
@@ -1118,6 +1133,8 @@
     "Paso nueve del protocolo: base de datos."
    ],
    "evaluacion": [
+    "Tarea con calificación individual: Mi libro de códigos.",
+    "Avance 2 del protocolo: etapas cinco a ocho (quince puntos del Examen Final).",
     "Base de datos capturada."
    ],
    "etapa": "Etapa 9 · Análisis de los datos",
@@ -1189,6 +1206,7 @@
     "Paso nueve del protocolo: interpretación."
    ],
    "evaluacion": [
+    "Tarea con calificación individual: Interpreta tus resultados.",
     "Actividad de aprendizaje de la sesión."
    ],
    "etapa": "Etapa 9 · Análisis de los datos",
@@ -1226,6 +1244,7 @@
     "Paso diez del protocolo: reporte."
    ],
    "evaluacion": [
+    "Tarea con calificación individual: El resumen de mi reporte.",
     "Actividad de aprendizaje de la sesión."
    ],
    "etapa": "Etapa 10 · Reporte de resultados",
@@ -1312,7 +1331,7 @@
     "Entrega final del protocolo."
    ],
    "evaluacion": [
-    "Protocolo de investigación (cuarenta puntos del final)."
+    "Entrega final del protocolo y presentación (diez puntos del Examen Final)."
    ],
    "etapa": null,
    "ites": [],
