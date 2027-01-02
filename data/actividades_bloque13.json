@@ -9,11 +9,11 @@
    "pregunta": "¿Qué es medir?",
    "opciones": [
     "Opinar sobre un tema",
-    "Adivinar un resultado",
     "Asignar números o categorías a las variables según reglas",
+    "Adivinar un resultado",
     "Copiar un cuestionario"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "Se mide con un instrumento."
   },
   {
@@ -37,11 +37,11 @@
    "pregunta": "¿Qué es la validez de un instrumento?",
    "opciones": [
     "Que da siempre el mismo resultado",
+    "Que mide realmente lo que pretende medir",
     "Que es corto",
-    "Que tiene muchas preguntas",
-    "Que mide realmente lo que pretende medir"
+    "Que tiene muchas preguntas"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "Es la puntería."
   },
   {
@@ -63,11 +63,11 @@
    "pregunta": "¿Qué es una pregunta cerrada?",
    "opciones": [
     "La que no tiene respuesta",
-    "La que tiene opciones de respuesta ya definidas",
     "La que se contesta libremente",
+    "La que tiene opciones de respuesta ya definidas",
     "La que no se puede contar"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "Facilita contar y comparar."
   },
   {
@@ -76,12 +76,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué es una pregunta abierta?",
    "opciones": [
-    "La que se contesta libremente, con tus palabras",
     "La que tiene cuatro opciones",
     "La que solo admite sí o no",
-    "La que es una escala del uno al cinco"
+    "La que es una escala del uno al cinco",
+    "La que se contesta libremente, con tus palabras"
    ],
-   "correcta": 0,
+   "correcta": 3,
    "explicacion": "Da información más rica, pero cuesta más analizarla."
   },
   {
@@ -90,12 +90,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué es la escala de Likert?",
    "opciones": [
-    "Afirmaciones con opciones de acuerdo o desacuerdo",
     "Una báscula de cocina",
     "Un tipo de muestra",
-    "Un diseño experimental"
+    "Un diseño experimental",
+    "Afirmaciones con opciones de acuerdo o desacuerdo"
    ],
-   "correcta": 0,
+   "correcta": 3,
    "explicacion": "Por ejemplo: totalmente de acuerdo hasta totalmente en desacuerdo."
   },
   {
@@ -144,12 +144,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué es una entrevista semiestructurada?",
    "opciones": [
-    "Una guía de preguntas con libertad para agregar otras",
     "Un cuestionario cerrado",
     "Una plática sin ninguna guía",
+    "Una guía de preguntas con libertad para agregar otras",
     "Una escala de Likert"
    ],
-   "correcta": 0,
+   "correcta": 2,
    "explicacion": "Tiene guía, pero es flexible."
   },
   {
@@ -158,12 +158,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Cómo se pasa de una variable a una pregunta?",
    "opciones": [
-    "Copiando un cuestionario de internet",
     "Definiendo la variable, sus dimensiones e indicadores, y escribiendo preguntas para cada indicador",
+    "Copiando un cuestionario de internet",
     "Escribiendo las preguntas que se te ocurran",
     "Preguntando al final qué opinan del estudio"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "explicacion": "Es la operacionalización."
   },
   {
@@ -185,11 +185,11 @@
    "pregunta": "¿Qué es la observación como técnica de recolección?",
    "opciones": [
     "Ver sin anotar nada",
-    "Adivinar lo que pasó",
     "Registrar de manera sistemática lo que ocurre",
+    "Adivinar lo que pasó",
     "Preguntar por teléfono"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "Puede ser cuantitativa, con una hoja de registro."
   },
   {
@@ -245,6 +245,32 @@
    ],
    "correcta": 3,
    "explicacion": "A veces se usan siete, pero cinco es lo más común."
+  },
+  {
+   "id": "mg13-019",
+   "subtema": "2.5",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cuál es el orden recomendado dentro de un cuestionario?",
+   "opciones": [
+    "De lo personal a lo fácil",
+    "Los datos de edad al inicio",
+    "Sin ningún orden",
+    "De lo fácil a lo más personal"
+   ],
+   "correcta": 3,
+   "explicacion": "Así la persona entra en confianza."
+  },
+  {
+   "id": "mg13-020",
+   "subtema": "2.5",
+   "tipo": "verdadero_falso",
+   "pregunta": "En la observación con hoja de registro se anota solo lo que se ve, sin interpretarlo.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Las opiniones se obtienen preguntando, no observando."
   }
  ]
 }

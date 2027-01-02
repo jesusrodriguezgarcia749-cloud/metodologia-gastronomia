@@ -9,11 +9,11 @@
    "pregunta": "¿Qué es codificar las respuestas?",
    "opciones": [
     "Escribir las respuestas en clave secreta",
-    "Asignar un número a cada respuesta para poder contarla",
     "Borrar las respuestas raras",
-    "Copiar las respuestas en el reporte"
+    "Copiar las respuestas en el reporte",
+    "Asignar un número a cada respuesta para poder contarla"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "Por ejemplo: sí = 1, no = 2."
   },
   {
@@ -36,12 +36,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué es la matriz de datos?",
    "opciones": [
-    "Una tabla con un caso por fila y una variable por columna",
     "Un dibujo del restaurante",
     "La portada del reporte",
-    "El índice del marco teórico"
+    "El índice del marco teórico",
+    "Una tabla con un caso por fila y una variable por columna"
    ],
-   "correcta": 0,
+   "correcta": 3,
    "explicacion": "Es la base de todo el análisis."
   },
   {
@@ -62,12 +62,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué es limpiar los datos?",
    "opciones": [
-    "Borrar los datos que no gustan",
     "Revisar y corregir errores de captura antes de analizar",
+    "Borrar los datos que no gustan",
     "Lavar los cuestionarios",
     "Inventar los datos que faltan"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "explicacion": "Por ejemplo, un 7 en una escala del uno al cinco."
   },
   {
@@ -92,10 +92,10 @@
    "opciones": [
     "El total entre la frecuencia",
     "La frecuencia por el total",
-    "El total menos la frecuencia",
-    "La frecuencia entre el total, por cien"
+    "La frecuencia entre el total, por cien",
+    "El total menos la frecuencia"
    ],
-   "correcta": 3,
+   "correcta": 2,
    "explicacion": "Por ejemplo: 30 de 120 es 25 %."
   },
   {
@@ -146,10 +146,10 @@
    "opciones": [
     "Se completan inventando",
     "Se esconden",
-    "Se copian de otro",
-    "Se decide con un criterio claro si se usan o se descartan, y se informa"
+    "Se decide con un criterio claro si se usan o se descartan, y se informa",
+    "Se copian de otro"
    ],
-   "correcta": 3,
+   "correcta": 2,
    "explicacion": "Nunca se inventan respuestas."
   },
   {
@@ -160,10 +160,10 @@
    "opciones": [
     "La que tiene una sola variable",
     "La que no tiene números",
-    "El índice",
-    "La que combina dos variables para compararlas"
+    "La que combina dos variables para compararlas",
+    "El índice"
    ],
-   "correcta": 3,
+   "correcta": 2,
    "explicacion": "Por ejemplo, bebida preferida por edad."
   },
   {
@@ -186,10 +186,10 @@
    "opciones": [
     "El mismo que la respuesta más común",
     "Un cero que se cuenta como respuesta",
-    "Un código especial, como noventa y nueve",
-    "Ninguno: se deja la fila vacía sin avisar"
+    "Ninguno: se deja la fila vacía sin avisar",
+    "Un código especial, como noventa y nueve"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Así se distingue de las respuestas reales."
   },
   {
@@ -199,11 +199,11 @@
    "pregunta": "¿Qué es una frecuencia acumulada?",
    "opciones": [
     "La frecuencia de la última categoría",
+    "La suma de las frecuencias hasta cierta categoría",
     "El total de la muestra",
-    "El promedio",
-    "La suma de las frecuencias hasta cierta categoría"
+    "El promedio"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "Sirve para ver cuántos quedan por debajo de un valor."
   },
   {
@@ -245,6 +245,32 @@
    ],
    "correcta": 1,
    "explicacion": "Nombre de la variable, pregunta y códigos."
+  },
+  {
+   "id": "mg14-019",
+   "subtema": "3.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué código se usa cuando alguien no contestó una pregunta?",
+   "opciones": [
+    "Un cero",
+    "Un código de respuesta perdida, como 99",
+    "La respuesta más común",
+    "Se deja sin nada"
+   ],
+   "correcta": 1,
+   "explicacion": "Se usa siempre el mismo código y se explica en el libro de códigos."
+  },
+  {
+   "id": "mg14-020",
+   "subtema": "3.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "En la matriz de datos, cada fila es un cuestionario y cada columna es una pregunta.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Así se organiza la captura."
   }
  ]
 }

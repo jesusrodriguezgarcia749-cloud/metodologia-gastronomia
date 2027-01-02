@@ -9,11 +9,11 @@
    "pregunta": "¿Qué es transcribir una entrevista?",
    "opciones": [
     "Resumir en una línea",
+    "Pasar a texto, palabra por palabra, lo que se grabó",
     "Traducir al inglés",
-    "Contar las palabras",
-    "Pasar a texto, palabra por palabra, lo que se grabó"
+    "Contar las palabras"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "Es el primer paso del análisis cualitativo."
   },
   {
@@ -104,10 +104,10 @@
    "opciones": [
     "Solo con porcentajes",
     "Solo con una gráfica de pastel",
-    "Con las categorías, descritas y con citas textuales de los participantes",
-    "Sin ninguna cita"
+    "Sin ninguna cita",
+    "Con las categorías, descritas y con citas textuales de los participantes"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Las voces de los participantes sostienen el análisis."
   },
   {
@@ -116,12 +116,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué se debe cuidar al citar a un participante?",
    "opciones": [
+    "Su anonimato: no usar su nombre real sin permiso",
     "Poner su dirección",
     "Corregirle las palabras",
-    "Su anonimato: no usar su nombre real sin permiso",
     "Inventar lo que dijo"
    ],
-   "correcta": 2,
+   "correcta": 0,
    "explicacion": "Se usan seudónimos o claves."
   },
   {
@@ -142,12 +142,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué es la codificación abierta?",
    "opciones": [
-    "La primera lectura, en la que se ponen códigos a los fragmentos",
     "El cálculo de porcentajes",
     "La elección de la muestra",
-    "El título"
+    "El título",
+    "La primera lectura, en la que se ponen códigos a los fragmentos"
    ],
-   "correcta": 0,
+   "correcta": 3,
    "explicacion": "Es el primer nivel de codificación."
   },
   {
@@ -168,12 +168,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué son los memos analíticos?",
    "opciones": [
-    "Notas del investigador sobre ideas que surgen al analizar",
     "Mensajes a los participantes",
     "Facturas del estudio",
+    "Notas del investigador sobre ideas que surgen al analizar",
     "Las preguntas de la entrevista"
    ],
-   "correcta": 0,
+   "correcta": 2,
    "explicacion": "Registran el razonamiento del análisis."
   },
   {
@@ -183,11 +183,11 @@
    "pregunta": "¿Qué programa puede ayudar a codificar entrevistas?",
    "opciones": [
     "Un programa de contabilidad",
-    "Un programa de análisis cualitativo, o incluso una hoja de cálculo",
     "Un juego",
-    "Un editor de video"
+    "Un editor de video",
+    "Un programa de análisis cualitativo, o incluso una hoja de cálculo"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "Ayuda, pero quien interpreta es el investigador."
   },
   {
@@ -198,10 +198,10 @@
    "opciones": [
     "El título del estudio",
     "Un porcentaje",
-    "Una idea central que une varias categorías",
-    "Una pregunta cerrada"
+    "Una pregunta cerrada",
+    "Una idea central que une varias categorías"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Es el nivel más amplio del análisis."
   },
   {
@@ -215,6 +215,60 @@
    ],
    "correcta": 0,
    "explicacion": "Da transparencia al análisis."
+  },
+  {
+   "id": "mg16-017",
+   "subtema": "3.2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es la saturación en el análisis cualitativo?",
+   "opciones": [
+    "Cuando hay demasiadas entrevistas",
+    "Cuando los datos nuevos ya no aportan ideas nuevas",
+    "Cuando se acaba el tiempo",
+    "Cuando todos dicen lo mismo desde el inicio"
+   ],
+   "correcta": 1,
+   "explicacion": "Indica que se puede dejar de recoger datos."
+  },
+  {
+   "id": "mg16-018",
+   "subtema": "3.2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es triangular en un estudio cualitativo?",
+   "opciones": [
+    "Hacer tres entrevistas",
+    "Dibujar un diagrama",
+    "Usar solo una fuente confiable",
+    "Comparar varias fuentes o métodos sobre lo mismo"
+   ],
+   "correcta": 3,
+   "explicacion": "Da más solidez a los hallazgos."
+  },
+  {
+   "id": "mg16-019",
+   "subtema": "3.2.1",
+   "tipo": "verdadero_falso",
+   "pregunta": "En el reporte cualitativo se cambian los nombres de los participantes para protegerlos.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Se usa un seudónimo o una clave."
+  },
+  {
+   "id": "mg16-020",
+   "subtema": "3.2.1",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué es la codificación abierta?",
+   "opciones": [
+    "Contar las palabras",
+    "Leer los datos y ponerles etiquetas a las ideas que aparecen",
+    "Hacer una encuesta",
+    "Calcular porcentajes"
+   ],
+   "correcta": 1,
+   "explicacion": "Es el primer paso del análisis cualitativo."
   }
  ]
 }

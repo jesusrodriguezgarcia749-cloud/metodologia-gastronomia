@@ -243,6 +243,32 @@
    ],
    "correcta": 0,
    "explicacion": "Así se ve qué se hace y cuándo."
+  },
+  {
+   "id": "mg9-019",
+   "subtema": "2.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué apartado de la propuesta dice en qué semanas harás cada actividad?",
+   "opciones": [
+    "El cronograma",
+    "El marco teórico",
+    "La justificación",
+    "Las referencias"
+   ],
+   "correcta": 0,
+   "explicacion": "El cronograma ordena las actividades en el tiempo."
+  },
+  {
+   "id": "mg9-020",
+   "subtema": "2.3",
+   "tipo": "verdadero_falso",
+   "pregunta": "La propuesta de investigación se escribe en futuro porque describe lo que se va a hacer.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "El reporte, en cambio, se escribe en pasado."
   }
  ]
 }

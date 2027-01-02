@@ -37,11 +37,11 @@
    "pregunta": "¿Qué es la unidad de análisis?",
    "opciones": [
     "La unidad de medida en gramos",
-    "El capítulo del libro",
     "Quiénes o qué se van a medir",
+    "El capítulo del libro",
     "La pregunta uno"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "Personas, negocios, platillos, días."
   },
   {
@@ -64,12 +64,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué caracteriza a una muestra no probabilística?",
    "opciones": [
-    "Se elige según criterios del investigador, no al azar",
     "Se elige al azar",
     "Incluye a toda la población",
-    "Siempre es más grande"
+    "Siempre es más grande",
+    "Se elige según criterios del investigador, no al azar"
    ],
-   "correcta": 0,
+   "correcta": 3,
    "explicacion": "Sus resultados no se generalizan."
   },
   {
@@ -93,11 +93,11 @@
    "pregunta": "¿Qué es una muestra por racimos?",
    "opciones": [
     "Se eligen personas sueltas",
-    "Se eligen al azar grupos completos, como negocios o colonias",
     "Se elige solo un cliente",
+    "Se eligen al azar grupos completos, como negocios o colonias",
     "No se usa el azar"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "Se sortean grupos, no individuos."
   },
   {
@@ -120,10 +120,10 @@
    "opciones": [
     "El valor del centro",
     "El valor que más se repite",
-    "El promedio: la suma de los valores entre cuántos son",
-    "La diferencia entre el mayor y el menor"
+    "La diferencia entre el mayor y el menor",
+    "El promedio: la suma de los valores entre cuántos son"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Es la medida de tendencia central más usada."
   },
   {
@@ -133,11 +133,11 @@
    "pregunta": "¿Qué es la mediana?",
    "opciones": [
     "El promedio",
+    "El valor que queda en el centro cuando ordenas los datos",
     "El valor que más se repite",
-    "El valor más grande",
-    "El valor que queda en el centro cuando ordenas los datos"
+    "El valor más grande"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "Divide los datos en dos mitades."
   },
   {
@@ -147,11 +147,11 @@
    "pregunta": "¿Qué es la moda?",
    "opciones": [
     "El promedio",
+    "El valor que más se repite",
     "El valor del centro",
-    "El valor más pequeño",
-    "El valor que más se repite"
+    "El valor más pequeño"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "Sirve también para datos que no son números."
   },
   {
@@ -160,12 +160,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué es el rango?",
    "opciones": [
-    "La diferencia entre el valor más alto y el más bajo",
     "El promedio",
     "El valor más repetido",
+    "La diferencia entre el valor más alto y el más bajo",
     "El número de datos"
    ],
-   "correcta": 0,
+   "correcta": 2,
    "explicacion": "Es una medida sencilla de variabilidad."
   },
   {
@@ -186,12 +186,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué tipo de muestra se usa casi siempre en lo cualitativo?",
    "opciones": [
+    "No probabilística, elegida a propósito",
     "Probabilística estratificada",
     "Aleatoria simple",
-    "No probabilística, elegida a propósito",
     "Por racimos al azar"
    ],
-   "correcta": 2,
+   "correcta": 0,
    "explicacion": "Se elige a quienes ayudan a comprender el fenómeno."
   },
   {
@@ -200,12 +200,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué es el margen de error?",
    "opciones": [
+    "Cuánto pueden variar los resultados de la muestra respecto a la población",
     "El número de errores de ortografía",
     "Los cuestionarios perdidos",
-    "La diferencia entre dos muestras",
-    "Cuánto pueden variar los resultados de la muestra respecto a la población"
+    "La diferencia entre dos muestras"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "Con un margen menor, la muestra necesita ser más grande."
   },
   {
@@ -240,13 +240,39 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué conviene si la población es muy pequeña, como los diez meseros de un restaurante?",
    "opciones": [
-    "Sacar una muestra de dos",
     "Estudiar a todos",
+    "Sacar una muestra de dos",
     "Inventar más meseros",
     "Usar una muestra por racimos"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "explicacion": "Si se puede estudiar a todos, es un censo."
+  },
+  {
+   "id": "mg12-019",
+   "subtema": "2.4",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué medida es el valor que más se repite en los datos?",
+   "opciones": [
+    "La media",
+    "La mediana",
+    "El rango",
+    "La moda"
+   ],
+   "correcta": 3,
+   "explicacion": "Es el valor más frecuente."
+  },
+  {
+   "id": "mg12-020",
+   "subtema": "2.4",
+   "tipo": "verdadero_falso",
+   "pregunta": "A más personas en la muestra, menor es el margen de error.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Por eso las muestras grandes dan resultados más precisos."
   }
  ]
 }

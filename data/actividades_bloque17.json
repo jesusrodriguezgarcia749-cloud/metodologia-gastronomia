@@ -9,11 +9,11 @@
    "pregunta": "¿Qué es el reporte de investigación?",
    "opciones": [
     "El plan antes de hacer el estudio",
-    "El documento que comunica lo que se hizo y lo que se encontró",
     "El cuestionario",
+    "El documento que comunica lo que se hizo y lo que se encontró",
     "La portada"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "Se escribe al final."
   },
   {
@@ -38,10 +38,10 @@
    "opciones": [
     "Lo que opina el autor",
     "El marco teórico",
-    "Lo que se encontró, con tablas y gráficas",
-    "El cronograma"
+    "El cronograma",
+    "Lo que se encontró, con tablas y gráficas"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Se presentan los datos, sin interpretarlos todavía."
   },
   {
@@ -51,11 +51,11 @@
    "pregunta": "¿Qué se hace en la discusión?",
    "opciones": [
     "Repetir las tablas",
-    "Presentar el cuestionario",
     "Interpretar los resultados y compararlos con otros estudios",
+    "Presentar el cuestionario",
     "Poner la portada"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "Se conecta con el marco teórico."
   },
   {
@@ -76,12 +76,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué son las conclusiones?",
    "opciones": [
-    "La respuesta a tus preguntas y objetivos",
     "Un resumen del marco teórico",
     "La lista de fuentes",
+    "La respuesta a tus preguntas y objetivos",
     "El índice"
    ],
-   "correcta": 0,
+   "correcta": 2,
    "explicacion": "Se responde lo que se preguntó al inicio."
   },
   {
@@ -91,11 +91,11 @@
    "pregunta": "¿Cómo se numeran las tablas en formato APA?",
    "opciones": [
     "Con letras",
-    "Tabla 1, Tabla 2…, con su título arriba",
     "Sin número",
-    "Con el nombre del autor"
+    "Con el nombre del autor",
+    "Tabla 1, Tabla 2…, con su título arriba"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "Cada tabla con número y título."
   },
   {
@@ -116,12 +116,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué es el resumen de un reporte?",
    "opciones": [
+    "Un texto breve con el propósito, el método, los resultados y la conclusión",
     "La lista de referencias",
     "El índice",
-    "El cuestionario",
-    "Un texto breve con el propósito, el método, los resultados y la conclusión"
+    "El cuestionario"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "Va al inicio."
   },
   {
@@ -130,12 +130,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué se recomienda al final de un reporte?",
    "opciones": [
-    "Sugerencias para el negocio y para futuros estudios",
     "Repetir todo el marco teórico",
+    "Sugerencias para el negocio y para futuros estudios",
     "Poner más tablas",
     "No escribir nada"
    ],
-   "correcta": 0,
+   "correcta": 1,
    "explicacion": "Las recomendaciones salen de los resultados."
   },
   {
@@ -146,10 +146,10 @@
    "opciones": [
     "El método",
     "El marco teórico",
-    "La justificación",
-    "La discusión"
+    "La discusión",
+    "La justificación"
    ],
-   "correcta": 3,
+   "correcta": 2,
    "explicacion": "Resultados, discusión, conclusiones."
   },
   {
@@ -172,12 +172,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Dónde va el cuestionario completo en el reporte?",
    "opciones": [
+    "En los anexos",
     "En la portada",
     "En el resumen",
-    "En la introducción",
-    "En los anexos"
+    "En la introducción"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "Los materiales de apoyo van en anexos."
   },
   {
@@ -198,12 +198,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué son las recomendaciones para futuros estudios?",
    "opciones": [
+    "Lo que otros podrían investigar después",
     "La lista de referencias",
     "El resumen",
-    "El índice",
-    "Lo que otros podrían investigar después"
+    "El índice"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "Salen de las limitaciones y de lo que quedó pendiente."
   },
   {
@@ -225,12 +225,52 @@
    "pregunta": "¿Qué diferencia hay entre los resultados y la discusión?",
    "opciones": [
     "Son lo mismo",
-    "Los resultados presentan los datos; la discusión los interpreta",
     "La discusión va antes del método",
+    "Los resultados presentan los datos; la discusión los interpreta",
     "Los resultados no llevan tablas"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "Primero se muestra, después se interpreta."
+  },
+  {
+   "id": "mg17-018",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué va en el resumen del reporte?",
+   "opciones": [
+    "Solo el título",
+    "Todo el marco teórico",
+    "El propósito, el método, el resultado principal y la conclusión",
+    "Las referencias"
+   ],
+   "correcta": 2,
+   "explicacion": "Dice todo el estudio en pocas líneas."
+  },
+  {
+   "id": "mg17-019",
+   "subtema": "3.3",
+   "tipo": "verdadero_falso",
+   "pregunta": "Las recomendaciones dicen qué puede hacer el negocio con los resultados y qué estudios futuros convienen.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Son las dos partes de las recomendaciones."
+  },
+  {
+   "id": "mg17-020",
+   "subtema": "3.3",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿En qué tiempo verbal se escriben las conclusiones del reporte?",
+   "opciones": [
+    "En futuro",
+    "En condicional",
+    "En pasado",
+    "En imperativo"
+   ],
+   "correcta": 2,
+   "explicacion": "Cuentan lo que se encontró."
   }
  ]
 }

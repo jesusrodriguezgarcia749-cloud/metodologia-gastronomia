@@ -2412,7 +2412,7 @@
    "pregunta": "Un hotel quiere saber si conviene abrir su restaurante en la noche. ¿Qué podría medir un estudio cuantitativo?",
    "opciones": [
     "Cuántos clientes potenciales hay y cuánto gastarían en la cena",
-    "Qué significa para los huéspedes cenar fuera del hotel",
+    "Qué significa para los huéspedes cenar fuera del hotel y qué recuerdan de ello",
     "Cómo viven los meseros el cambio de turno a la noche",
     "Qué historias cuentan los huéspedes sobre sus viajes"
    ],
@@ -2441,7 +2441,7 @@
    "tipo": "caso",
    "pregunta": "Una encuesta muestra que las ventas de postre bajaron un treinta por ciento, pero no explica la razón. ¿Qué muestra esto?",
    "opciones": [
-    "Que la encuesta estuvo mal aplicada y hay que repetirla",
+    "Que la encuesta estuvo mal aplicada y hay que repetirla con otra muestra",
     "Que los números dicen cuánto cambió algo, pero no siempre por qué",
     "Que el cuantitativo no sirve para estudiar restaurantes",
     "Que las ventas no se pueden medir con precisión"
@@ -2621,7 +2621,7 @@
    "tipo": "caso",
    "pregunta": "Una cadena de cafeterías quiere probar una bebida nueva y pide una propuesta. ¿Qué espera ver en ella?",
    "opciones": [
-    "Los resultados de la cata, las tablas y las conclusiones finales del estudio",
+    "Los resultados de la cata, las tablas, las gráficas y las conclusiones finales del estudio",
     "La receta de la bebida, sus ingredientes y el precio de venta al público",
     "Las opiniones personales del investigador sobre el sabor de la bebida nueva",
     "Qué se medirá, a cuántos clientes, con qué instrumento, en cuánto tiempo y con qué costo"
@@ -2678,156 +2678,186 @@
   },
   {
    "id": "fin-179",
+   "tipo": "caso",
+   "pregunta": "Tu maestro te pregunta cuándo harás la prueba piloto y cuándo aplicarás el cuestionario. ¿Dónde debe estar esa respuesta?",
+   "opciones": [
+    "En la lista de referencias, al final del documento",
+    "En el planteamiento del problema, junto a las preguntas",
+    "En los resultados, porque ahí se cuenta lo que se hizo",
+    "En el cronograma de la propuesta"
+   ],
+   "correcta": 3,
+   "explicacion": "El cronograma dice qué se hará y cuándo.",
+   "subtema": "2.3",
+   "gemela": "mg9-019"
+  },
+  {
+   "id": "fin-180",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿En qué tiempo verbal se escribe el método en la propuesta?",
+   "opciones": [
+    "En pasado, porque así lo pide siempre el formato APA",
+    "En presente, porque describe lo que el investigador piensa hoy",
+    "En futuro: «se aplicará», «se medirá»",
+    "En cualquiera, mientras el texto se entienda bien al leerlo"
+   ],
+   "correcta": 2,
+   "explicacion": "La propuesta anuncia lo que se hará.",
+   "subtema": "2.3",
+   "gemela": "mg9-020"
+  },
+  {
+   "id": "fin-181",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué distingue a una hipótesis de una conclusión?",
    "opciones": [
     "La hipótesis es más larga y detallada, y la conclusión es más corta y breve",
+    "La hipótesis se plantea antes y se pone a prueba; la conclusión sale de los datos",
     "La hipótesis la escribe el maestro y la conclusión la escribe el alumno",
-    "No hay diferencia: las dos se escriben al final, cuando ya hay datos",
-    "La hipótesis se plantea antes y se pone a prueba; la conclusión sale de los datos"
+    "No hay diferencia: las dos se escriben al final, cuando ya hay datos"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "La hipótesis es tentativa; la conclusión llega después del análisis.",
    "subtema": "2.3.1",
    "gemela": "mg10-001"
   },
   {
-   "id": "fin-180",
+   "id": "fin-182",
    "tipo": "caso",
    "pregunta": "En «a mayor tiempo de espera, menor satisfacción», ¿cuáles son las variables?",
    "opciones": [
     "Los clientes y los meseros del restaurante",
     "El restaurante y la ciudad donde está",
-    "El tiempo de espera y la satisfacción",
-    "La hipótesis y la conclusión del estudio"
+    "La hipótesis y la conclusión del estudio",
+    "El tiempo de espera y la satisfacción"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Son las propiedades que cambian y se miden.",
    "subtema": "2.3.1",
    "gemela": "mg10-002"
   },
   {
-   "id": "fin-181",
+   "id": "fin-183",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué estudios suelen llevar hipótesis?",
    "opciones": [
     "Solo los exploratorios",
-    "Los correlacionales y los explicativos",
     "Solo los cualitativos",
+    "Los correlacionales y los explicativos",
     "Ninguno: la hipótesis es opcional siempre"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "Si el estudio busca relaciones o causas, la hipótesis guía la prueba.",
    "subtema": "2.3.1",
    "gemela": "mg10-003"
   },
   {
-   "id": "fin-182",
+   "id": "fin-184",
    "tipo": "caso",
    "pregunta": "«La temperatura del horno afecta la textura del pan.» ¿Cuál es la variable dependiente?",
    "opciones": [
+    "La textura del pan",
     "La temperatura del horno",
     "El tipo de horno",
-    "El panadero",
-    "La textura del pan"
+    "El panadero"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "La dependiente es la que recibe el efecto.",
    "subtema": "2.3.1",
    "gemela": "mg10-004"
   },
   {
-   "id": "fin-183",
+   "id": "fin-185",
    "tipo": "caso",
    "pregunta": "Hipótesis de investigación: «los clientes que esperan más califican peor el servicio». ¿Cuál es la hipótesis nula?",
    "opciones": [
     "Los clientes que esperan más califican mejor el servicio que los demás",
-    "Todos los clientes califican igual de mal el servicio, esperen o no",
     "No hay relación entre el tiempo de espera y la calificación del servicio",
+    "Todos los clientes califican igual de mal el servicio, esperen o no",
     "El tiempo de espera es la causa directa de la mala calificación"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "La nula niega la relación que propone la de investigación.",
    "subtema": "2.3.1",
    "gemela": "mg10-005"
   },
   {
-   "id": "fin-184",
+   "id": "fin-186",
    "tipo": "opcion_multiple",
    "pregunta": "¿Para qué se plantea una hipótesis nula?",
    "opciones": [
-    "Para poner a prueba la hipótesis de investigación frente a la idea de que no hay relación",
-    "Para tener algo que escribir en la conclusión cuando no hay resultados",
+    "Para tener algo que escribir en la conclusión cuando el estudio no encuentra ningún resultado claro",
     "Para no tener que recoger datos y terminar el estudio más rápido",
+    "Para poner a prueba la hipótesis de investigación frente a la idea de que no hay relación",
     "Para que el estudio parezca más largo y más completo ante el comité"
    ],
-   "correcta": 0,
+   "correcta": 2,
    "explicacion": "Los datos deciden si se rechaza la nula.",
    "subtema": "2.3.1",
    "gemela": "mg10-006"
   },
   {
-   "id": "fin-185",
+   "id": "fin-187",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué diferencia hay entre la definición conceptual y la operacional de una variable?",
    "opciones": [
     "La conceptual es más corta y la operacional más larga",
-    "La conceptual dice qué es; la operacional dice cómo se va a medir",
     "La conceptual es del investigador y la operacional del autor",
-    "No hay diferencia: son lo mismo con otro nombre"
+    "No hay diferencia: son lo mismo con otro nombre",
+    "La conceptual dice qué es; la operacional dice cómo se va a medir"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "Primero qué es; después cómo se mide.",
    "subtema": "2.3.1",
    "gemela": "mg10-007"
   },
   {
-   "id": "fin-186",
+   "id": "fin-188",
    "tipo": "caso",
    "pregunta": "«Tiempo de espera: minutos que pasan desde que el cliente ordena hasta que recibe su plato.» ¿Qué tipo de definición es?",
    "opciones": [
+    "Operacional, porque dice cómo se va a medir",
     "Conceptual, porque dice qué significa la espera",
     "Teórica, porque sale de un libro",
-    "Operacional, porque dice cómo se va a medir",
     "Cualitativa, porque habla de la experiencia"
    ],
-   "correcta": 2,
+   "correcta": 0,
    "explicacion": "Indica qué contar y desde cuándo hasta cuándo.",
    "subtema": "2.3.1",
    "gemela": "mg10-008"
   },
   {
-   "id": "fin-187",
+   "id": "fin-189",
    "tipo": "opcion_multiple",
    "pregunta": "¿Cuál de estas hipótesis está mal planteada?",
    "opciones": [
     "A mayor tiempo de espera, menor satisfacción",
+    "La comida casera es mejor que la de restaurante",
     "Los clientes jóvenes piden más bebidas frías que los mayores",
-    "Las mesas con más personas dejan más propina",
-    "La comida casera es mejor que la de restaurante"
+    "Las mesas con más personas dejan más propina"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "«Mejor» es un juicio de valor que no se puede medir así.",
    "subtema": "2.3.1",
    "gemela": "mg10-009"
   },
   {
-   "id": "fin-188",
+   "id": "fin-190",
    "tipo": "caso",
    "pregunta": "La satisfacción del cliente se divide en sabor, servicio, limpieza y precio. ¿Qué son esas partes?",
    "opciones": [
     "Hipótesis alternativas",
-    "Dimensiones de la variable",
     "Poblaciones distintas",
-    "Diseños de investigación"
+    "Diseños de investigación",
+    "Dimensiones de la variable"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "Las dimensiones ayudan a medir una variable compleja.",
    "subtema": "2.3.1",
    "gemela": "mg10-010"
   },
   {
-   "id": "fin-189",
+   "id": "fin-191",
    "tipo": "caso",
    "pregunta": "Para medir la dimensión «servicio», preguntas «¿el mesero le atendió en menos de cinco minutos?». ¿Qué es esa pregunta?",
    "opciones": [
@@ -2842,67 +2872,67 @@
    "gemela": "mg10-011"
   },
   {
-   "id": "fin-190",
+   "id": "fin-192",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué pasa con las hipótesis en la ruta cualitativa?",
    "opciones": [
-    "Se plantean al inicio y se prueban con estadística",
+    "Se plantean al inicio y se prueban con estadística, igual que en el cuantitativo",
+    "Surgen y se afinan durante el estudio, a partir de los datos",
     "No existen: está prohibido plantearlas",
-    "Se copian de otro estudio cuantitativo",
-    "Surgen y se afinan durante el estudio, a partir de los datos"
+    "Se copian de otro estudio cuantitativo"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "En lo cualitativo la hipótesis es emergente.",
    "subtema": "2.3.1",
    "gemela": "mg10-012"
   },
   {
-   "id": "fin-191",
+   "id": "fin-193",
    "tipo": "caso",
    "pregunta": "Un estudio encontró en Mérida que la espera baja la satisfacción. ¿Cómo te sirve para tu hipótesis?",
    "opciones": [
-    "Puedes proponer que lo mismo ocurre en Campeche y ponerlo a prueba",
     "Ya no necesitas hacer tu estudio, porque la respuesta ya se conoce",
     "Debes proponer justo lo contrario para que tu estudio sea novedoso",
+    "Puedes proponer que lo mismo ocurre en Campeche y ponerlo a prueba",
     "No sirve: solo valen los estudios que se hicieron en Campeche"
    ],
-   "correcta": 0,
+   "correcta": 2,
    "explicacion": "Las hipótesis salen del marco teórico.",
    "subtema": "2.3.1",
    "gemela": "mg10-013"
   },
   {
-   "id": "fin-192",
+   "id": "fin-194",
    "tipo": "opcion_multiple",
    "pregunta": "¿Cuál de estas es una hipótesis correlacional?",
    "opciones": [
-    "El precio promedio del platillo es de ochenta pesos",
     "A mayor precio del platillo, menor número de pedidos",
+    "El precio promedio del platillo es de ochenta pesos",
     "El cambio de precio provoca que bajen los pedidos",
     "No existe relación entre el precio y los pedidos"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "explicacion": "Afirma que dos variables van juntas.",
    "subtema": "2.3.1",
    "gemela": "mg10-014"
   },
   {
-   "id": "fin-193",
+   "id": "fin-195",
    "tipo": "caso",
    "pregunta": "«El gasto promedio por persona en las cafeterías del centro será mayor a cien pesos.» ¿Qué tipo de hipótesis es?",
    "opciones": [
     "Correlacional",
-    "Causal",
     "Descriptiva",
+    "Causal",
     "Nula"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "Pronostica un valor de una variable.",
    "subtema": "2.3.1",
    "gemela": "mg10-015"
   },
   {
-   "id": "fin-194",
+   "id": "fin-196",
    "tipo": "caso",
    "pregunta": "«Servir el pan caliente aumenta la calificación del desayuno.» ¿Qué tipo de hipótesis es y qué se necesita para probarla?",
    "opciones": [
@@ -2917,97 +2947,142 @@
    "gemela": "mg10-016"
   },
   {
-   "id": "fin-195",
+   "id": "fin-197",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué requisito debe cumplir una variable para una hipótesis cuantitativa?",
    "opciones": [
-    "Que se pueda observar y medir",
     "Que tenga un nombre llamativo",
     "Que la hayan estudiado muchos autores",
-    "Que sea igual en todos los casos"
+    "Que sea igual en todos los casos",
+    "Que se pueda observar y medir"
    ],
-   "correcta": 0,
+   "correcta": 3,
    "explicacion": "Si no se mide, no se puede poner a prueba.",
    "subtema": "2.3.1",
    "gemela": "mg10-017"
   },
   {
-   "id": "fin-196",
+   "id": "fin-198",
+   "tipo": "caso",
+   "pregunta": "Hipótesis: «Los clientes que reciben una bebida de cortesía dejan más propina». ¿Cuál es la variable independiente?",
+   "opciones": [
+    "Recibir o no la bebida de cortesía",
+    "La cantidad de propina que deja cada uno de los clientes",
+    "El número de clientes que visitan el restaurante en el día",
+    "La calificación que los clientes dan a la comida del lugar"
+   ],
+   "correcta": 0,
+   "explicacion": "Es la posible causa: lo que cambia entre los grupos.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-018"
+  },
+  {
+   "id": "fin-199",
+   "tipo": "opcion_multiple",
+   "pregunta": "«Los turistas gastan más en comida que los clientes locales.» ¿De qué tipo es esta hipótesis?",
+   "opciones": [
+    "Descriptiva de un solo valor, porque da una cifra exacta",
+    "Nula, porque dice que no hay relación entre las variables",
+    "Correlacional, porque relaciona el gasto con la temperatura",
+    "De diferencia de grupos"
+   ],
+   "correcta": 3,
+   "explicacion": "Compara lo que gastan dos grupos.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-019"
+  },
+  {
+   "id": "fin-200",
+   "tipo": "caso",
+   "pregunta": "¿Cuál de estas opciones es una variable que se puede medir en un restaurante?",
+   "opciones": [
+    "Que el restaurante sea un buen lugar para todos",
+    "El tiempo de espera en minutos",
+    "Que la comida tenga la mejor sazón de toda la ciudad",
+    "Que el chef sea la persona más creativa del estado"
+   ],
+   "correcta": 1,
+   "explicacion": "Los minutos se miden; las otras son opiniones vagas.",
+   "subtema": "2.3.1",
+   "gemela": "mg10-020"
+  },
+  {
+   "id": "fin-201",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué decide el diseño de investigación?",
    "opciones": [
     "Cuántas páginas tendrá el trabajo escrito y cómo será su portada",
-    "Si vas a intervenir o solo observar, y cuántas veces vas a medir",
     "Qué autores vas a citar en el marco teórico y en qué orden",
+    "Si vas a intervenir o solo observar, y cuántas veces vas a medir",
     "Qué título le pondrás al protocolo y cómo lo vas a presentar"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "Es el plan para responder la pregunta.",
    "subtema": "2.3.2",
    "gemela": "mg11-001"
   },
   {
-   "id": "fin-197",
+   "id": "fin-202",
    "tipo": "caso",
    "pregunta": "Un chef hornea el mismo pan a dos temperaturas distintas, a propósito, y mide cuál queda más suave. ¿Qué diseño usa?",
    "opciones": [
+    "Experimental",
     "No experimental transversal",
     "No experimental longitudinal",
-    "Etnográfico",
-    "Experimental"
+    "Etnográfico"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "Manipula una variable a propósito.",
    "subtema": "2.3.2",
    "gemela": "mg11-002"
   },
   {
-   "id": "fin-198",
+   "id": "fin-203",
    "tipo": "caso",
    "pregunta": "Mides cuánto esperan los clientes y cómo califican el servicio, sin cambiar nada del restaurante. ¿Qué diseño es?",
    "opciones": [
-    "No experimental",
     "Experimental puro",
+    "No experimental",
     "Cuasiexperimental",
     "Preexperimental"
    ],
-   "correcta": 0,
+   "correcta": 1,
    "explicacion": "No manipulas nada: solo observas.",
    "subtema": "2.3.2",
    "gemela": "mg11-003"
   },
   {
-   "id": "fin-199",
+   "id": "fin-204",
    "tipo": "caso",
    "pregunta": "A la mitad de las mesas les das un menú con fotos y a la otra mitad el menú de siempre. ¿Qué papel tienen las mesas del menú de siempre?",
    "opciones": [
     "Son el grupo experimental",
-    "Son el grupo de control",
     "Son la población del estudio",
-    "Son la variable independiente"
+    "Son la variable independiente",
+    "Son el grupo de control"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "El grupo de control no recibe el cambio.",
    "subtema": "2.3.2",
    "gemela": "mg11-004"
   },
   {
-   "id": "fin-200",
+   "id": "fin-205",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué distingue a un cuasiexperimento de un experimento puro?",
    "opciones": [
     "Que no manipula ninguna variable, solo observa lo que pasa",
     "Que no tiene grupo experimental, solo un grupo de control",
-    "Que solo usa entrevistas y notas de campo para recoger datos",
-    "Que los grupos ya estaban formados y no se asignaron al azar"
+    "Que los grupos ya estaban formados y no se asignaron al azar",
+    "Que solo usa entrevistas y notas de campo para recoger datos"
    ],
-   "correcta": 3,
+   "correcta": 2,
    "explicacion": "En el cuasiexperimento se trabaja con grupos que ya existían.",
    "subtema": "2.3.2",
    "gemela": "mg11-005"
   },
   {
-   "id": "fin-201",
+   "id": "fin-206",
    "tipo": "caso",
    "pregunta": "Un restaurante cambia su menú en una sucursal y deja igual la otra, y compara las ventas. ¿Qué diseño es?",
    "opciones": [
@@ -3022,187 +3097,217 @@
    "gemela": "mg11-006"
   },
   {
-   "id": "fin-202",
+   "id": "fin-207",
    "tipo": "caso",
    "pregunta": "Aplicas tu cuestionario una sola vez, en la última semana de febrero. ¿Qué diseño tienes?",
    "opciones": [
+    "Transversal",
     "Longitudinal",
     "Experimental",
-    "Cuasiexperimental",
-    "Transversal"
+    "Cuasiexperimental"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "Un solo momento de medición.",
    "subtema": "2.3.2",
    "gemela": "mg11-007"
   },
   {
-   "id": "fin-203",
+   "id": "fin-208",
    "tipo": "caso",
    "pregunta": "Registras cada mes, durante un año, cuánto pan se desperdicia en una panadería. ¿Qué diseño es?",
    "opciones": [
     "Transversal",
-    "Longitudinal",
     "Experimental puro",
-    "Preexperimental"
+    "Preexperimental",
+    "Longitudinal"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "Mide varias veces para ver el cambio.",
    "subtema": "2.3.2",
    "gemela": "mg11-008"
   },
   {
-   "id": "fin-204",
+   "id": "fin-209",
    "tipo": "opcion_multiple",
    "pregunta": "¿Por qué la mayoría de los protocolos de un cuatrimestre usan un diseño no experimental transversal?",
    "opciones": [
+    "Porque es el único diseño que permite usar cuestionarios con clientes reales del negocio",
     "Porque basta con medir una vez, sin intervenir, y cabe en el tiempo disponible",
-    "Porque es el único diseño que permite usar cuestionarios con clientes",
     "Porque los diseños experimentales están prohibidos en los protocolos",
     "Porque no necesita muestra ni instrumento para recoger los datos"
    ],
-   "correcta": 0,
+   "correcta": 1,
    "explicacion": "Es el más viable para un cuatrimestre.",
    "subtema": "2.3.2",
    "gemela": "mg11-009"
   },
   {
-   "id": "fin-205",
+   "id": "fin-210",
    "tipo": "caso",
    "pregunta": "Convives durante semanas con las cocineras de un mercado para entender sus costumbres y su forma de trabajar. ¿Qué diseño es?",
    "opciones": [
     "Narrativo",
     "Fenomenológico",
-    "Etnográfico",
-    "Teoría fundamentada"
+    "Teoría fundamentada",
+    "Etnográfico"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Se estudia la cultura de un grupo.",
    "subtema": "2.3.2",
    "gemela": "mg11-010"
   },
   {
-   "id": "fin-206",
+   "id": "fin-211",
    "tipo": "caso",
    "pregunta": "Reconstruyes la historia de vida de un panadero que lleva cuarenta años en el oficio. ¿Qué diseño es?",
    "opciones": [
+    "Narrativo",
     "Etnográfico",
     "Fenomenológico",
-    "Experimental",
-    "Narrativo"
+    "Experimental"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "Se centra en la historia de una persona.",
    "subtema": "2.3.2",
    "gemela": "mg11-011"
   },
   {
-   "id": "fin-207",
+   "id": "fin-212",
    "tipo": "caso",
    "pregunta": "Quieres comprender qué significa para varios cocineros perder su restaurante en la pandemia. ¿Qué diseño conviene?",
    "opciones": [
     "Etnográfico",
-    "Narrativo",
     "Fenomenológico",
+    "Narrativo",
     "Cuasiexperimental"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "Busca la esencia de una experiencia que varios compartieron.",
    "subtema": "2.3.2",
    "gemela": "mg11-012"
   },
   {
-   "id": "fin-208",
+   "id": "fin-213",
    "tipo": "caso",
    "pregunta": "Con entrevistas a dueños de fondas, un investigador construye una explicación nueva de por qué sobreviven algunos negocios. ¿Qué diseño usa?",
    "opciones": [
     "Diseño narrativo",
-    "Teoría fundamentada",
     "Diseño experimental",
+    "Teoría fundamentada",
     "Diseño transversal"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "La explicación surge de los datos.",
    "subtema": "2.3.2",
    "gemela": "mg11-013"
   },
   {
-   "id": "fin-209",
+   "id": "fin-214",
    "tipo": "caso",
    "pregunta": "Aplicas una encuesta a doscientos clientes y después entrevistas a diez para entender sus respuestas. ¿Qué diseño mixto es?",
    "opciones": [
-    "Explicativo secuencial",
     "Exploratorio secuencial",
     "Triangulación concurrente",
+    "Explicativo secuencial",
     "Etnográfico"
    ],
-   "correcta": 0,
+   "correcta": 2,
    "explicacion": "Números primero, palabras después.",
    "subtema": "2.3.2",
    "gemela": "mg11-014"
   },
   {
-   "id": "fin-210",
+   "id": "fin-215",
    "tipo": "caso",
    "pregunta": "Mides la satisfacción, cambias el menú y vuelves a medir, con el mismo grupo y sin grupo de comparación. ¿Qué diseño es?",
    "opciones": [
+    "Preexperimental",
     "Experimental puro",
     "Cuasiexperimental",
-    "Transversal correlacional",
-    "Preexperimental"
+    "Transversal correlacional"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "Tiene manipulación, pero muy poco control.",
    "subtema": "2.3.2",
    "gemela": "mg11-015"
   },
   {
-   "id": "fin-211",
+   "id": "fin-216",
    "tipo": "caso",
    "pregunta": "Tu alcance es descriptivo y solo quieres saber cuánto gastan los clientes. ¿Qué diseño corresponde?",
    "opciones": [
     "Experimental puro con grupo de control",
-    "Cuasiexperimental con dos sucursales",
     "No experimental transversal",
+    "Cuasiexperimental con dos sucursales",
     "Preexperimental con antes y después"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "Para describir no hace falta manipular.",
    "subtema": "2.3.2",
    "gemela": "mg11-016"
   },
   {
-   "id": "fin-212",
+   "id": "fin-217",
    "tipo": "caso",
    "pregunta": "Con las cocineras de una fonda analizas por qué se tira tanta comida y, juntas, prueban soluciones. ¿Qué diseño es?",
    "opciones": [
     "Narrativo",
-    "Investigación-acción",
     "Fenomenológico",
-    "Experimental puro"
+    "Experimental puro",
+    "Investigación-acción"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "Se investiga para resolver un problema con los participantes.",
    "subtema": "2.3.2",
    "gemela": "mg11-017"
   },
   {
-   "id": "fin-213",
+   "id": "fin-218",
    "tipo": "caso",
    "pregunta": "Primero entrevistas a ocho turistas sobre la comida local y, con eso, armas una encuesta para trescientos. ¿Qué diseño mixto es?",
    "opciones": [
-    "Exploratorio secuencial",
     "Explicativo secuencial",
     "Triangulación concurrente",
-    "Cuasiexperimental"
+    "Cuasiexperimental",
+    "Exploratorio secuencial"
    ],
-   "correcta": 0,
+   "correcta": 3,
    "explicacion": "Palabras primero para saber qué medir.",
    "subtema": "2.3.2",
    "gemela": "mg11-018"
   },
   {
-   "id": "fin-214",
+   "id": "fin-219",
+   "tipo": "caso",
+   "pregunta": "Una cafetería aplica el mismo cuestionario en enero, en abril y en julio para ver si cambia la satisfacción. ¿Qué diseño usa?",
+   "opciones": [
+    "No experimental longitudinal",
+    "Experimental puro, porque cambia la temporada del año",
+    "No experimental transversal, porque usa un solo cuestionario",
+    "Cuasiexperimental, porque los clientes ya estaban formados"
+   ],
+   "correcta": 0,
+   "explicacion": "Mide varias veces sin intervenir.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-019"
+  },
+  {
+   "id": "fin-220",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Para qué sirve el grupo de control en un experimento de cocina?",
+   "opciones": [
+    "Para probar primero la receta nueva antes que el grupo experimental",
+    "Para comparar con el grupo que sí recibió el cambio",
+    "Para vigilar que los catadores no hablen entre ellos durante la prueba",
+    "Para repetir el experimento si el resultado no es el que se esperaba"
+   ],
+   "correcta": 1,
+   "explicacion": "Sin comparación no sabrías qué efecto tuvo el cambio.",
+   "subtema": "2.3.2",
+   "gemela": "mg11-020"
+  },
+  {
+   "id": "fin-221",
    "tipo": "caso",
    "pregunta": "Tu estudio es sobre los clientes de tres cafeterías del centro en febrero. ¿Cuál es tu población?",
    "opciones": [
@@ -3217,178 +3322,178 @@
    "gemela": "mg12-001"
   },
   {
-   "id": "fin-215",
+   "id": "fin-222",
    "tipo": "opcion_multiple",
    "pregunta": "¿Por qué casi siempre se estudia una muestra y no toda la población?",
    "opciones": [
     "Porque la población nunca se puede definir",
+    "Porque la muestra siempre da resultados distintos a los de la población",
     "Porque estudiar a todos cuesta demasiado tiempo y dinero",
-    "Porque la muestra siempre da resultados distintos",
     "Porque así se evita tener que analizar los datos"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "Una buena muestra permite conocer a la población con menos recursos.",
    "subtema": "2.4",
    "gemela": "mg12-002"
   },
   {
-   "id": "fin-216",
+   "id": "fin-223",
    "tipo": "caso",
    "pregunta": "En un estudio sobre desperdicio, pesas lo que sobra cada día en cinco cocinas. ¿Cuál es la unidad de análisis?",
    "opciones": [
+    "Cada día de trabajo en cada cocina",
     "Cada cliente que come en las cocinas",
     "Cada cocinero que trabaja ahí",
-    "Cada receta del menú",
-    "Cada día de trabajo en cada cocina"
+    "Cada receta del menú"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "Es lo que se mide: los días de cada cocina.",
    "subtema": "2.4",
    "gemela": "mg12-003"
   },
   {
-   "id": "fin-217",
+   "id": "fin-224",
    "tipo": "caso",
    "pregunta": "Numeras los tickets de febrero y eliges ciento cincuenta con una tabla de números al azar. ¿Qué tipo de muestra es?",
    "opciones": [
-    "Probabilística aleatoria simple",
     "No probabilística por conveniencia",
     "Estratificada",
-    "Por racimos"
+    "Por racimos",
+    "Probabilística aleatoria simple"
    ],
-   "correcta": 0,
+   "correcta": 3,
    "explicacion": "Todos los tickets tenían la misma posibilidad.",
    "subtema": "2.4",
    "gemela": "mg12-004"
   },
   {
-   "id": "fin-218",
+   "id": "fin-225",
    "tipo": "caso",
    "pregunta": "Encuestas a los clientes que pasan por la cafetería el martes en la mañana, porque es cuando puedes ir. ¿Qué muestra es?",
    "opciones": [
     "Probabilística aleatoria simple",
+    "No probabilística por conveniencia",
     "Probabilística estratificada",
-    "Probabilística por racimos",
-    "No probabilística por conveniencia"
+    "Probabilística por racimos"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "Elegiste a quien estaba a tu alcance.",
    "subtema": "2.4",
    "gemela": "mg12-005"
   },
   {
-   "id": "fin-219",
+   "id": "fin-226",
    "tipo": "caso",
    "pregunta": "Divides a los huéspedes en nacionales y extranjeros y eliges al azar en cada grupo según su proporción. ¿Qué muestra es?",
    "opciones": [
-    "Por racimos",
     "Estratificada",
+    "Por racimos",
     "Por conveniencia",
     "Aleatoria simple sin grupos"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "explicacion": "Grupos primero, azar dentro de cada grupo.",
    "subtema": "2.4",
    "gemela": "mg12-006"
   },
   {
-   "id": "fin-220",
+   "id": "fin-227",
    "tipo": "caso",
    "pregunta": "Sorteas cinco fondas de las veinte del mercado y encuestas a todos sus clientes de un día. ¿Qué muestra es?",
    "opciones": [
     "Estratificada",
-    "Por conveniencia",
     "Por racimos",
+    "Por conveniencia",
     "Aleatoria simple de clientes"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "Se eligieron grupos completos al azar.",
    "subtema": "2.4",
    "gemela": "mg12-007"
   },
   {
-   "id": "fin-221",
+   "id": "fin-228",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué se puede afirmar con una muestra por conveniencia de treinta clientes?",
    "opciones": [
-    "Cómo respondieron esos clientes, sin generalizar a toda la población",
     "Cómo piensan todos los clientes de la ciudad",
     "Cuál es el porcentaje exacto de toda la población",
-    "Que los resultados se repetirán en cualquier restaurante"
+    "Que los resultados se repetirán igual en cualquier restaurante de la ciudad",
+    "Cómo respondieron esos clientes, sin generalizar a toda la población"
    ],
-   "correcta": 0,
+   "correcta": 3,
    "explicacion": "Sin azar no se puede generalizar.",
    "subtema": "2.4",
    "gemela": "mg12-008"
   },
   {
-   "id": "fin-222",
+   "id": "fin-229",
    "tipo": "caso",
    "pregunta": "Cinco clientes esperaron 4, 6, 5, 7 y 8 minutos. ¿Cuál es la media?",
    "opciones": [
     "Cinco minutos",
     "Siete minutos",
-    "Treinta minutos",
-    "Seis minutos"
+    "Seis minutos",
+    "Treinta minutos"
    ],
-   "correcta": 3,
+   "correcta": 2,
    "explicacion": "La suma es treinta; entre cinco, seis.",
    "subtema": "2.4",
    "gemela": "mg12-009"
   },
   {
-   "id": "fin-223",
+   "id": "fin-230",
    "tipo": "caso",
    "pregunta": "Tiempos de espera: 3, 4, 4, 5 y 40 minutos. ¿Por qué describe mejor la mediana que la media?",
    "opciones": [
-    "Porque la mediana no se ve afectada por el valor extremo de cuarenta",
     "Porque la mediana siempre es más grande que la media en cualquier caso",
+    "Porque la mediana no se ve afectada por el valor extremo de cuarenta",
     "Porque la media no se puede calcular cuando solo hay cinco datos",
     "Porque la mediana usa todos los valores y la media solo usa algunos"
    ],
-   "correcta": 0,
+   "correcta": 1,
    "explicacion": "La media sale de once punto dos; la mediana, cuatro, describe mejor a casi todos.",
    "subtema": "2.4",
    "gemela": "mg12-010"
   },
   {
-   "id": "fin-224",
+   "id": "fin-231",
    "tipo": "caso",
    "pregunta": "Los clientes pidieron: café, té, café, jugo, café y té. ¿Cuál es la moda?",
    "opciones": [
     "El té",
     "El jugo",
-    "El café",
-    "No tiene moda"
+    "No tiene moda",
+    "El café"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Es la bebida que más se repite.",
    "subtema": "2.4",
    "gemela": "mg12-011"
   },
   {
-   "id": "fin-225",
+   "id": "fin-232",
    "tipo": "caso",
    "pregunta": "Los precios del menú del día van de cincuenta a noventa pesos. ¿Cuál es el rango?",
    "opciones": [
     "Setenta pesos",
-    "Cuarenta pesos",
     "Noventa pesos",
+    "Cuarenta pesos",
     "Ciento cuarenta pesos"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "Noventa menos cincuenta.",
    "subtema": "2.4",
    "gemela": "mg12-012"
   },
   {
-   "id": "fin-226",
+   "id": "fin-233",
    "tipo": "caso",
    "pregunta": "En dos cafeterías la espera promedio es de seis minutos, pero en una la desviación estándar es de un minuto y en la otra de cinco. ¿Qué significa?",
    "opciones": [
     "En la segunda los tiempos son mucho más variables, aunque el promedio sea igual",
     "En la segunda los clientes esperan más en promedio que en la primera",
-    "En la primera el servicio es mucho más lento que en la segunda cafetería",
+    "En la primera cafetería el servicio es mucho más lento y desordenado que en la segunda",
     "Las dos cafeterías dan exactamente el mismo servicio, minuto por minuto"
    ],
    "correcta": 0,
@@ -3397,142 +3502,172 @@
    "gemela": "mg12-013"
   },
   {
-   "id": "fin-227",
+   "id": "fin-234",
    "tipo": "opcion_multiple",
    "pregunta": "¿Cuándo se deja de agregar casos en una muestra cualitativa?",
    "opciones": [
-    "Cuando se llega exactamente a cien personas, como marca la regla",
-    "Cuando hay saturación: los nuevos casos ya no aportan información nueva",
+    "Cuando se llega exactamente a cien personas, como marca la regla general de los estudios",
     "Cuando se acaba el presupuesto que se tenía para el estudio",
+    "Cuando hay saturación: los nuevos casos ya no aportan información nueva",
     "Cuando el investigador se cansa de entrevistar a más personas"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "La saturación indica que ya se comprendió el fenómeno.",
    "subtema": "2.4",
    "gemela": "mg12-014"
   },
   {
-   "id": "fin-228",
+   "id": "fin-235",
    "tipo": "caso",
    "pregunta": "Quieres un margen de error más pequeño para tu encuesta. ¿Qué le pasa al tamaño de tu muestra?",
    "opciones": [
     "Puede ser más pequeña",
+    "Tiene que ser más grande",
     "No cambia en nada",
-    "Tiene que ser no probabilística",
-    "Tiene que ser más grande"
+    "Tiene que ser no probabilística"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "Más precisión exige más casos.",
    "subtema": "2.4",
    "gemela": "mg12-015"
   },
   {
-   "id": "fin-229",
+   "id": "fin-236",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué nivel de confianza se usa con frecuencia al calcular una muestra?",
    "opciones": [
+    "Noventa y cinco por ciento",
     "Diez por ciento",
     "Cincuenta por ciento",
-    "Noventa y cinco por ciento",
     "Cien por ciento exacto"
    ],
-   "correcta": 2,
+   "correcta": 0,
    "explicacion": "Es el más común en ciencias sociales.",
    "subtema": "2.4",
    "gemela": "mg12-016"
   },
   {
-   "id": "fin-230",
+   "id": "fin-237",
    "tipo": "caso",
    "pregunta": "Con tu muestra de ciento cincuenta clientes calculas que el gasto promedio es de ciento diez pesos. ¿Qué es ese valor?",
    "opciones": [
     "El parámetro exacto de toda la población, sin ningún error",
-    "Un estadístico que estima el parámetro de la población",
     "El margen de error de la encuesta aplicada a los clientes",
-    "El nivel de confianza con el que se calculó la muestra"
+    "El nivel de confianza con el que se calculó la muestra",
+    "Un estadístico que estima el parámetro de la población"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "Se calcula en la muestra para estimar a la población.",
    "subtema": "2.4",
    "gemela": "mg12-017"
   },
   {
-   "id": "fin-231",
+   "id": "fin-238",
    "tipo": "caso",
    "pregunta": "Tu estudio es sobre las doce cocineras de un mercado. ¿Qué conviene hacer?",
    "opciones": [
     "Sortear a tres con una tabla de azar",
+    "Estudiar a las doce, porque la población es pequeña",
     "Elegir solo a las que conoces mejor",
-    "Sumar cocineras de otros mercados para agrandarla",
-    "Estudiar a las doce, porque la población es pequeña"
+    "Sumar cocineras de otros mercados para agrandarla"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "Con una población pequeña se estudia a todos.",
    "subtema": "2.4",
    "gemela": "mg12-018"
   },
   {
-   "id": "fin-232",
+   "id": "fin-239",
+   "tipo": "caso",
+   "pregunta": "Calificaciones de diez clientes: 5, 4, 4, 3, 4, 5, 4, 2, 4 y 5. ¿Cuál es la moda?",
+   "opciones": [
+    "Cinco, porque es la calificación más alta que dieron",
+    "Cuatro punto cero, porque es el promedio exacto de todas",
+    "Cuatro",
+    "Tres, porque es el valor que queda justo a la mitad"
+   ],
+   "correcta": 2,
+   "explicacion": "El cuatro aparece cinco veces.",
+   "subtema": "2.4",
+   "gemela": "mg12-019"
+  },
+  {
+   "id": "fin-240",
+   "tipo": "caso",
+   "pregunta": "Con una muestra pequeña, tu margen de error quedó en diez puntos. ¿Qué haces en el reporte?",
+   "opciones": [
+    "Lo escondes, porque hace que tu estudio se vea menos confiable",
+    "Lo cambias a cinco puntos para que coincida con lo recomendado",
+    "Repites todo el estudio con otra población más fácil de encontrar",
+    "Lo reportas como limitación del estudio"
+   ],
+   "correcta": 3,
+   "explicacion": "La honestidad sobre la precisión es parte del método.",
+   "subtema": "2.4",
+   "gemela": "mg12-020"
+  },
+  {
+   "id": "fin-241",
    "tipo": "caso",
    "pregunta": "Preguntas a cada cliente «del uno al cinco, ¿qué tan satisfecho está con el sabor?». ¿Qué estás haciendo?",
    "opciones": [
+    "Medir la variable satisfacción con una regla de asignación de números",
     "Opinar sobre el sabor del platillo que probó cada cliente",
     "Calcular el tamaño de la muestra probabilística del estudio",
-    "Medir la variable satisfacción con una regla de asignación de números",
-    "Plantear la hipótesis nula de la satisfacción de los clientes"
+    "Plantear la hipótesis nula de la satisfacción de los clientes antes de definir cómo medirla"
    ],
-   "correcta": 2,
+   "correcta": 0,
    "explicacion": "Medir es asignar números según una regla.",
    "subtema": "2.5",
    "gemela": "mg13-001"
   },
   {
-   "id": "fin-233",
+   "id": "fin-242",
    "tipo": "caso",
    "pregunta": "Aplicas la misma báscula dos veces al mismo plato y marca 350 gramos y luego 410. ¿Qué problema tiene el instrumento?",
    "opciones": [
-    "No es confiable: no da resultados consistentes",
     "No es válido: no mide el peso",
     "Ninguno: las básculas siempre varían así",
+    "No es confiable: no da resultados consistentes",
     "Que el plato cambió de peso entre una vez y otra"
    ],
-   "correcta": 0,
+   "correcta": 2,
    "explicacion": "La confiabilidad es dar lo mismo cuando nada cambió.",
    "subtema": "2.5",
    "gemela": "mg13-002"
   },
   {
-   "id": "fin-234",
+   "id": "fin-243",
    "tipo": "caso",
    "pregunta": "Quieres medir la satisfacción con la comida, pero tu cuestionario solo pregunta por el estacionamiento. ¿Qué falla?",
    "opciones": [
     "La confiabilidad: da resultados distintos cada vez",
     "La muestra: hay pocos clientes",
-    "La validez: no mide lo que pretende medir",
-    "El diseño: debería ser experimental"
+    "El diseño: debería ser experimental",
+    "La validez: no mide lo que pretende medir"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Mide otra cosa, no la satisfacción con la comida.",
    "subtema": "2.5",
    "gemela": "mg13-003"
   },
   {
-   "id": "fin-235",
+   "id": "fin-244",
    "tipo": "opcion_multiple",
    "pregunta": "¿Por qué un instrumento puede ser confiable pero no válido?",
    "opciones": [
-    "Porque la confiabilidad y la validez son exactamente lo mismo",
+    "Porque puede dar siempre el mismo resultado, pero midiendo otra cosa",
+    "Porque la confiabilidad y la validez son exactamente lo mismo y se comprueban igual",
     "Porque un instrumento válido nunca es confiable",
-    "Porque la validez solo importa en lo cualitativo",
-    "Porque puede dar siempre el mismo resultado, pero midiendo otra cosa"
+    "Porque la validez solo importa en lo cualitativo"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "Consistente no significa acertado.",
    "subtema": "2.5",
    "gemela": "mg13-004"
   },
   {
-   "id": "fin-236",
+   "id": "fin-245",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué ventaja tiene una pregunta cerrada frente a una abierta?",
    "opciones": [
@@ -3547,112 +3682,112 @@
    "gemela": "mg13-005"
   },
   {
-   "id": "fin-237",
+   "id": "fin-246",
    "tipo": "caso",
    "pregunta": "«¿Qué le cambiaría al menú?» ¿Qué tipo de pregunta es y qué reto tiene?",
    "opciones": [
-    "Abierta; hay que agrupar después las respuestas para poder contarlas",
     "Cerrada; no permite que el cliente diga lo que piensa del menú",
     "Abierta; no sirve para ningún tipo de estudio con números",
-    "Cerrada; hay que hacerla siempre al final del cuestionario"
+    "Cerrada; hay que hacerla siempre al final del cuestionario",
+    "Abierta; hay que agrupar después las respuestas para poder contarlas"
    ],
-   "correcta": 0,
+   "correcta": 3,
    "explicacion": "Las abiertas se codifican en categorías.",
    "subtema": "2.5",
    "gemela": "mg13-006"
   },
   {
-   "id": "fin-238",
+   "id": "fin-247",
    "tipo": "caso",
    "pregunta": "«El platillo llegó caliente a mi mesa.» Opciones: de «totalmente de acuerdo» a «totalmente en desacuerdo». ¿Qué instrumento es?",
    "opciones": [
     "Una pregunta abierta",
+    "Un reactivo de escala de Likert",
     "Una guía de entrevista",
-    "Una nota de campo del investigador",
-    "Un reactivo de escala de Likert"
+    "Una nota de campo del investigador"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "Afirmación con grados de acuerdo.",
    "subtema": "2.5",
    "gemela": "mg13-007"
   },
   {
-   "id": "fin-239",
+   "id": "fin-248",
    "tipo": "opcion_multiple",
    "pregunta": "¿Cuál de estas afirmaciones de Likert está mejor escrita?",
    "opciones": [
-    "El tiempo de espera fue adecuado",
     "El deliciosísimo platillo del chef me encantó",
     "La comida y el servicio fueron excelentes y rápidos",
+    "El tiempo de espera fue adecuado",
     "No es cierto que el servicio no haya sido malo"
    ],
-   "correcta": 0,
+   "correcta": 2,
    "explicacion": "Neutra, con una sola idea y sin doble negación.",
    "subtema": "2.5",
    "gemela": "mg13-008"
   },
   {
-   "id": "fin-240",
+   "id": "fin-249",
    "tipo": "caso",
    "pregunta": "«¿No le pareció que el servicio no fue lento?» ¿Qué error tiene esta pregunta?",
    "opciones": [
+    "Usa una doble negación que confunde al que contesta",
     "Pregunta dos cosas al mismo tiempo",
     "Es una pregunta abierta en un cuestionario cerrado",
-    "Usa una doble negación que confunde al que contesta",
     "No tiene relación con ninguna variable"
    ],
-   "correcta": 2,
+   "correcta": 0,
    "explicacion": "Las dobles negaciones confunden.",
    "subtema": "2.5",
    "gemela": "mg13-009"
   },
   {
-   "id": "fin-241",
+   "id": "fin-250",
    "tipo": "caso",
    "pregunta": "Aplicas tu cuestionario a cinco compañeros y notas que dos preguntas las entienden de forma distinta. ¿Qué haces?",
    "opciones": [
     "Dejarlas así, porque los cuestionarios ya están impresos",
-    "Corregir esas preguntas antes de aplicarlo a tu muestra",
     "Quitar a esos compañeros de la muestra para que no estorben",
+    "Corregir esas preguntas antes de aplicarlo a tu muestra",
     "Aplicarlo igual a la muestra y corregir todo en el análisis"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "Para eso es la prueba piloto.",
    "subtema": "2.5",
    "gemela": "mg13-010"
   },
   {
-   "id": "fin-242",
+   "id": "fin-251",
    "tipo": "opcion_multiple",
    "pregunta": "¿En qué se distingue una entrevista semiestructurada de un cuestionario?",
    "opciones": [
-    "Tiene solo preguntas cerradas con opciones de respuesta fijas, como un examen",
+    "Tiene solo preguntas cerradas con opciones de respuesta fijas, como un examen de opción múltiple",
     "No tiene ninguna pregunta preparada de antemano: se platica de lo que salga",
-    "Tiene una guía, pero permite repreguntar y profundizar según lo que dice la persona",
-    "Se contesta por escrito, en papel, y sin que el investigador esté presente"
+    "Se contesta por escrito, en papel, y sin que el investigador esté presente",
+    "Tiene una guía, pero permite repreguntar y profundizar según lo que dice la persona"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "La guía orienta; la conversación profundiza.",
    "subtema": "2.5",
    "gemela": "mg13-011"
   },
   {
-   "id": "fin-243",
+   "id": "fin-252",
    "tipo": "caso",
    "pregunta": "Tu variable es «satisfacción» con las dimensiones sabor y servicio. ¿Qué sigue para armar tu cuestionario?",
    "opciones": [
-    "Aplicar el cuestionario a toda la población",
+    "Aplicar el cuestionario a toda la población antes de hacer la prueba piloto",
+    "Escribir indicadores y preguntas para cada dimensión",
     "Calcular la media de la satisfacción",
-    "Elegir el título definitivo del protocolo",
-    "Escribir indicadores y preguntas para cada dimensión"
+    "Elegir el título definitivo del protocolo"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "De la variable a las dimensiones, a los indicadores y a las preguntas.",
    "subtema": "2.5",
    "gemela": "mg13-012"
   },
   {
-   "id": "fin-244",
+   "id": "fin-253",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué conviene poner al inicio de un cuestionario?",
    "opciones": [
@@ -3667,127 +3802,157 @@
    "gemela": "mg13-013"
   },
   {
-   "id": "fin-245",
+   "id": "fin-254",
    "tipo": "caso",
    "pregunta": "Con una hoja de registro cuentas cuántos platos regresan a la cocina cada hora. ¿Qué técnica usas?",
    "opciones": [
     "Entrevista a profundidad con los cocineros",
-    "Observación cuantitativa con hoja de registro",
     "Grupo de enfoque con los clientes del lugar",
-    "Escala de Likert aplicada a los meseros"
+    "Escala de Likert aplicada a los meseros",
+    "Observación cuantitativa con hoja de registro"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "Se registra de forma sistemática lo que ocurre.",
    "subtema": "2.5",
    "gemela": "mg13-014"
   },
   {
-   "id": "fin-246",
+   "id": "fin-255",
    "tipo": "caso",
    "pregunta": "Reúnes a siete clientes para conversar, guiados por ti, sobre qué esperan de un desayuno regional. ¿Qué técnica usas?",
    "opciones": [
     "Un cuestionario cerrado",
     "Una escala de Likert",
-    "Una hoja de registro",
-    "Un grupo de enfoque"
+    "Un grupo de enfoque",
+    "Una hoja de registro"
    ],
-   "correcta": 3,
+   "correcta": 2,
    "explicacion": "Es una entrevista grupal guiada.",
    "subtema": "2.5",
    "gemela": "mg13-015"
   },
   {
-   "id": "fin-247",
+   "id": "fin-256",
    "tipo": "caso",
    "pregunta": "Vas a aplicar tu cuestionario en una cafetería. ¿Qué es indispensable antes de empezar?",
    "opciones": [
-    "Aplicarlo rápido a todos los clientes para que nadie haga preguntas",
     "Pedir permiso al dueño y explicar a cada cliente para qué es el estudio",
+    "Aplicarlo rápido a todos los clientes para que nadie haga preguntas",
     "Pedir el nombre completo y el teléfono de cada cliente que conteste",
     "Ofrecer dinero o un postre gratis a los que contesten todo el cuestionario"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "explicacion": "La ética pide permiso y consentimiento.",
    "subtema": "2.5",
    "gemela": "mg13-016"
   },
   {
-   "id": "fin-248",
+   "id": "fin-257",
    "tipo": "caso",
    "pregunta": "«Sexo: hombre, mujer.» «Bebida: café, té, jugo.» ¿Qué tienen en común estas variables?",
    "opciones": [
     "Son de razón: números con cero real",
-    "Son ordinales: categorías con orden",
     "Son nominales: categorías sin orden",
+    "Son ordinales: categorías con orden",
     "Son de intervalo: números sin cero real"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "Las categorías sin orden son nominales.",
    "subtema": "2.5",
    "gemela": "mg13-017"
   },
   {
-   "id": "fin-249",
+   "id": "fin-258",
    "tipo": "opcion_multiple",
    "pregunta": "¿Por qué conviene incluir la opción «ni de acuerdo ni en desacuerdo» en una escala de Likert?",
    "opciones": [
-    "Para que quien no tiene una postura no se vea obligado a elegir un extremo",
     "Para que el cuestionario se vea más largo y más completo",
+    "Para que quien no tiene una postura no se vea obligado a elegir un extremo",
     "Para que todos elijan la misma opción y sea más fácil contar",
-    "Para poder calcular el tamaño de la muestra con esa respuesta"
+    "Para poder calcular el tamaño de la muestra con esa respuesta, sin usar la fórmula"
    ],
-   "correcta": 0,
+   "correcta": 1,
    "explicacion": "La opción neutra evita respuestas forzadas.",
    "subtema": "2.5",
    "gemela": "mg13-018"
   },
   {
-   "id": "fin-250",
+   "id": "fin-259",
+   "tipo": "caso",
+   "pregunta": "Tu cuestionario empieza preguntando el ingreso mensual del cliente. ¿Qué conviene cambiar?",
+   "opciones": [
+    "Quitar todas las demás preguntas y dejar solo esa al inicio",
+    "Pedir al cliente que escriba su nombre completo junto a esa respuesta",
+    "Mover esa pregunta al final",
+    "Aplicar el cuestionario solo a los clientes que tengan más ingreso"
+   ],
+   "correcta": 2,
+   "explicacion": "Las preguntas delicadas y los datos generales van al final.",
+   "subtema": "2.5",
+   "gemela": "mg13-019"
+  },
+  {
+   "id": "fin-260",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué se anota en una hoja de registro de observación?",
+   "opciones": [
+    "Lo que el observador cree que siente cada uno de los clientes",
+    "Lo que el mesero le cuenta al observador sobre cada mesa",
+    "Lo que los clientes opinan del servicio cuando se les pregunta",
+    "Solo lo que se ve, como si el cliente dejó comida"
+   ],
+   "correcta": 3,
+   "explicacion": "La observación registra conductas visibles.",
+   "subtema": "2.5",
+   "gemela": "mg13-020"
+  },
+  {
+   "id": "fin-261",
    "tipo": "caso",
    "pregunta": "En la pregunta «¿Cómo llegó?», asignas 1 = caminando, 2 = en auto, 3 = en camión. ¿Qué estás haciendo?",
    "opciones": [
+    "Codificar las respuestas",
     "Calcular la media",
     "Elegir la muestra",
-    "Codificar las respuestas",
     "Plantear la hipótesis"
    ],
-   "correcta": 2,
+   "correcta": 0,
    "explicacion": "Cada opción recibe un código para contarla.",
    "subtema": "3.1",
    "gemela": "mg14-001"
   },
   {
-   "id": "fin-251",
+   "id": "fin-262",
    "tipo": "opcion_multiple",
    "pregunta": "¿Para qué sirve el libro de códigos al capturar los datos?",
    "opciones": [
-    "Para elegir a qué clientes encuestar y a cuáles dejar fuera",
+    "Para elegir a qué clientes encuestar y a cuáles dejar fuera de la muestra final del estudio",
     "Para escribir las conclusiones del estudio más rápido",
-    "Para calcular el tamaño de la muestra antes de capturar",
-    "Para que todos capturen con los mismos números y no haya confusiones"
+    "Para que todos capturen con los mismos números y no haya confusiones",
+    "Para calcular el tamaño de la muestra antes de capturar"
    ],
-   "correcta": 3,
+   "correcta": 2,
    "explicacion": "Dice qué significa cada número en cada variable.",
    "subtema": "3.1",
    "gemela": "mg14-002"
   },
   {
-   "id": "fin-252",
+   "id": "fin-263",
    "tipo": "caso",
    "pregunta": "En tu hoja de cálculo, cada renglón es un cliente y cada columna una pregunta. ¿Qué construiste?",
    "opciones": [
-    "El libro de códigos",
     "La matriz de datos",
+    "El libro de códigos",
     "La tabla de frecuencias",
     "La prueba piloto"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "explicacion": "Un caso por fila, una variable por columna.",
    "subtema": "3.1",
    "gemela": "mg14-003"
   },
   {
-   "id": "fin-253",
+   "id": "fin-264",
    "tipo": "verdadero_falso",
    "pregunta": "En la matriz de datos, cada columna es un cliente y cada fila una pregunta.",
    "opciones": [
@@ -3800,27 +3965,27 @@
    "gemela": "mg14-004"
   },
   {
-   "id": "fin-254",
+   "id": "fin-265",
    "tipo": "caso",
    "pregunta": "En la columna de satisfacción, del uno al cinco, aparece un 8. ¿Qué debes hacer?",
    "opciones": [
-    "Revisar el cuestionario original y corregir el error de captura",
     "Dejarlo tal cual, porque el cliente estaba muy satisfecho",
+    "Revisar el cuestionario original y corregir el error de captura",
     "Cambiarlo por un cinco sin revisar el cuestionario original",
     "Borrar a ese cliente de toda la muestra y de la matriz"
    ],
-   "correcta": 0,
+   "correcta": 1,
    "explicacion": "Limpiar es revisar contra el original.",
    "subtema": "3.1",
    "gemela": "mg14-005"
   },
   {
-   "id": "fin-255",
+   "id": "fin-266",
    "tipo": "caso",
    "pregunta": "Cuentas cuántos clientes eligieron café, té o jugo y qué porcentaje es cada uno. ¿Qué armaste?",
    "opciones": [
     "Una tabla cruzada",
-    "Un libro de códigos",
+    "Un libro de códigos con sus categorías",
     "Una matriz de datos",
     "Una tabla de frecuencias"
    ],
@@ -3830,7 +3995,7 @@
    "gemela": "mg14-006"
   },
   {
-   "id": "fin-256",
+   "id": "fin-267",
    "tipo": "caso",
    "pregunta": "De 120 clientes, 30 pidieron postre. ¿Qué porcentaje pidió postre?",
    "opciones": [
@@ -3845,37 +4010,37 @@
    "gemela": "mg14-007"
   },
   {
-   "id": "fin-257",
+   "id": "fin-268",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué paso va antes de obtener las tablas de frecuencias?",
    "opciones": [
     "Escribir las conclusiones y las recomendaciones del reporte",
     "Aplicar la prueba piloto del cuestionario a unos compañeros",
-    "Capturar los datos codificados en la matriz y limpiarlos",
-    "Plantear la hipótesis de investigación y la hipótesis nula"
+    "Plantear la hipótesis de investigación y la hipótesis nula",
+    "Capturar los datos codificados en la matriz y limpiarlos"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Codificar, capturar, limpiar y después tabular.",
    "subtema": "3.1",
    "gemela": "mg14-008"
   },
   {
-   "id": "fin-258",
+   "id": "fin-269",
    "tipo": "caso",
    "pregunta": "A «¿Qué le cambiaría al menú?» respondieron cosas como «más picante», «menos sal», «más variedad». ¿Cómo las codificas?",
    "opciones": [
-    "Dejándolas fuera del análisis, porque no son números que se puedan contar",
-    "Agrupando las respuestas parecidas en categorías y dando un código a cada una",
+    "Dejándolas fuera del análisis, porque no son números que se puedan contar ni sumar en una tabla",
     "Contando cuántas palabras tiene cada respuesta y sacando el promedio",
+    "Agrupando las respuestas parecidas en categorías y dando un código a cada una",
     "Eligiendo solo la respuesta que más te guste para ponerla en el reporte"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "Las abiertas se agrupan en categorías.",
    "subtema": "3.1",
    "gemela": "mg14-009"
   },
   {
-   "id": "fin-259",
+   "id": "fin-270",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué función de una hoja de cálculo te ayuda a contar cuántas veces aparece una respuesta?",
    "opciones": [
@@ -3890,52 +4055,52 @@
    "gemela": "mg14-010"
   },
   {
-   "id": "fin-260",
+   "id": "fin-271",
    "tipo": "caso",
    "pregunta": "Un cliente dejó sin contestar la mitad del cuestionario. ¿Qué es lo correcto?",
    "opciones": [
-    "Llenar las respuestas que faltan con lo que contestaron los demás clientes",
-    "Borrarlo de la matriz sin decir nada en ninguna parte del reporte",
+    "Llenar las respuestas que faltan con lo que contestaron los demás clientes, para no perder el caso",
     "Aplicar el criterio que definiste, por ejemplo descartarlo, y decirlo en el reporte",
+    "Borrarlo de la matriz sin decir nada en ninguna parte del reporte",
     "Pedirle a un compañero que lo conteste por él para completar los datos"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "Se decide con un criterio y se informa.",
    "subtema": "3.1",
    "gemela": "mg14-011"
   },
   {
-   "id": "fin-261",
+   "id": "fin-272",
    "tipo": "caso",
    "pregunta": "Quieres saber si los jóvenes y los adultos prefieren bebidas distintas. ¿Qué tabla necesitas?",
    "opciones": [
+    "Una tabla cruzada de bebida por grupo de edad",
     "Una tabla de frecuencias de la edad de los clientes",
     "El libro de códigos de todas las preguntas",
-    "La lista de referencias del marco teórico",
-    "Una tabla cruzada de bebida por grupo de edad"
+    "La lista de referencias del marco teórico"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "Combina dos variables.",
    "subtema": "3.1",
    "gemela": "mg14-012"
   },
   {
-   "id": "fin-262",
+   "id": "fin-273",
    "tipo": "opcion_multiple",
    "pregunta": "¿Para qué sirve numerar cada cuestionario antes de capturarlo?",
    "opciones": [
-    "Para poder regresar al original si encuentras un error en la matriz",
-    "Para saber qué cliente contestó mejor y darle un premio",
+    "Para saber qué cliente contestó mejor y darle un premio o un descuento en su próxima visita",
     "Para calcular la media de cada pregunta sin capturar",
-    "Para ordenar la lista de referencias del marco teórico"
+    "Para ordenar la lista de referencias del marco teórico",
+    "Para poder regresar al original si encuentras un error en la matriz"
    ],
-   "correcta": 0,
+   "correcta": 3,
    "explicacion": "El número une la fila de la matriz con el papel.",
    "subtema": "3.1",
    "gemela": "mg14-013"
   },
   {
-   "id": "fin-263",
+   "id": "fin-274",
    "tipo": "caso",
    "pregunta": "Un cliente no contestó su edad. ¿Qué conviene anotar en la matriz?",
    "opciones": [
@@ -3950,7 +4115,7 @@
    "gemela": "mg14-014"
   },
   {
-   "id": "fin-264",
+   "id": "fin-275",
    "tipo": "caso",
    "pregunta": "Treinta clientes esperaron menos de cinco minutos y cuarenta entre cinco y diez. ¿Cuántos esperaron menos de diez?",
    "opciones": [
@@ -3965,27 +4130,27 @@
    "gemela": "mg14-015"
   },
   {
-   "id": "fin-265",
+   "id": "fin-276",
    "tipo": "caso",
    "pregunta": "Codificaste «totalmente de acuerdo» con cinco en unas preguntas y con uno en otras. ¿Qué problema hay?",
    "opciones": [
     "Ninguno: cada pregunta puede codificarse como uno quiera",
+    "Que la escala de Likert no se puede codificar con números y hay que dejarla fuera",
     "Los códigos no son consistentes y los resultados se van a mezclar",
-    "Que la escala de Likert no se puede codificar con números",
     "Que hay que usar letras en lugar de números en la matriz"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "El libro de códigos debe ser consistente.",
    "subtema": "3.1",
    "gemela": "mg14-016"
   },
   {
-   "id": "fin-266",
+   "id": "fin-277",
    "tipo": "opcion_multiple",
    "pregunta": "¿Por qué se revisa al azar una parte de los cuestionarios contra la matriz?",
    "opciones": [
     "Para elegir a los clientes de la muestra",
-    "Para escribir las conclusiones más rápido",
+    "Para escribir las conclusiones más rápido y sin revisar los datos",
     "Para calcular el nivel de confianza",
     "Para detectar errores de captura antes de analizar"
    ],
@@ -3995,14 +4160,14 @@
    "gemela": "mg14-017"
   },
   {
-   "id": "fin-267",
+   "id": "fin-278",
    "tipo": "caso",
    "pregunta": "Un compañero abre tu matriz y no sabe qué es la columna «P7». ¿Qué te faltó?",
    "opciones": [
     "Más filas con otros clientes para que la matriz esté completa",
     "Un libro de códigos que diga a qué pregunta corresponde y qué significa cada valor",
     "Una gráfica de pastel con las respuestas de esa pregunta",
-    "Poner la columna de otro color para que se distinga de las demás"
+    "Poner la columna de otro color para que se distinga de las demás y todos entiendan los códigos"
    ],
    "correcta": 1,
    "explicacion": "Sin libro de códigos, la matriz no se entiende.",
@@ -4010,72 +4175,102 @@
    "gemela": "mg14-018"
   },
   {
-   "id": "fin-268",
+   "id": "fin-279",
+   "tipo": "caso",
+   "pregunta": "Tres clientes no contestaron la pregunta de edad. ¿Qué escribes en la matriz?",
+   "opciones": [
+    "La edad que aparentaban, según lo que recuerda quien aplicó",
+    "El código de respuesta perdida, por ejemplo 99",
+    "El promedio de edad de los demás clientes que sí contestaron",
+    "Un cero, porque así la suma de las edades no se altera mucho"
+   ],
+   "correcta": 1,
+   "explicacion": "Nunca se inventa un dato.",
+   "subtema": "3.1",
+   "gemela": "mg14-019"
+  },
+  {
+   "id": "fin-280",
+   "tipo": "caso",
+   "pregunta": "Capturaste ciento veinte cuestionarios de quince preguntas. ¿Cómo queda la matriz?",
+   "opciones": [
+    "Quince filas y ciento veinte columnas, una por cada uno de los clientes",
+    "Una sola fila con todas las respuestas de todos los clientes juntas",
+    "Ciento veinte filas y quince columnas",
+    "Ciento veinte hojas distintas, una para cada uno de los cuestionarios"
+   ],
+   "correcta": 2,
+   "explicacion": "Una fila por caso y una columna por pregunta.",
+   "subtema": "3.1",
+   "gemela": "mg14-020"
+  },
+  {
+   "id": "fin-281",
    "tipo": "caso",
    "pregunta": "Quieres mostrar cuántos clientes prefieren cada uno de cinco platillos. ¿Qué gráfica conviene?",
    "opciones": [
-    "Una gráfica de barras",
     "Un histograma",
     "Una gráfica de líneas",
-    "Un diagrama de dispersión"
+    "Un diagrama de dispersión",
+    "Una gráfica de barras"
    ],
-   "correcta": 0,
+   "correcta": 3,
    "explicacion": "Barras para comparar categorías.",
    "subtema": "3.2",
    "gemela": "mg15-001"
   },
   {
-   "id": "fin-269",
+   "id": "fin-282",
    "tipo": "caso",
    "pregunta": "Registraste el desperdicio de pan cada semana durante tres meses. ¿Qué gráfica muestra mejor cómo cambió?",
    "opciones": [
+    "Una gráfica de líneas",
     "Una gráfica de pastel",
     "Una gráfica de barras de una sola semana",
-    "Una tabla de frecuencias",
-    "Una gráfica de líneas"
+    "Una tabla de frecuencias"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "Las líneas muestran la tendencia en el tiempo.",
    "subtema": "3.2",
    "gemela": "mg15-002"
   },
   {
-   "id": "fin-270",
+   "id": "fin-283",
    "tipo": "opcion_multiple",
    "pregunta": "¿Por qué no conviene una gráfica de pastel con doce categorías?",
    "opciones": [
     "Porque el pastel solo admite números pares",
-    "Porque las gráficas de pastel no usan porcentajes",
     "Porque las rebanadas quedan tan pequeñas que no se pueden comparar",
-    "Porque solo sirve para datos que cambian en el tiempo"
+    "Porque las gráficas de pastel no usan porcentajes",
+    "Porque solo sirve para datos que cambian mes con mes a lo largo del tiempo"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "Con muchas categorías, mejor barras.",
    "subtema": "3.2",
    "gemela": "mg15-003"
   },
   {
-   "id": "fin-271",
+   "id": "fin-284",
    "tipo": "caso",
    "pregunta": "Quieres ver cuántos clientes esperaron de 0 a 5 minutos, de 5 a 10, de 10 a 15. ¿Qué gráfica usas?",
    "opciones": [
     "Una gráfica de pastel",
-    "Un histograma",
     "Una gráfica de líneas",
-    "Un diagrama de dispersión"
+    "Un diagrama de dispersión",
+    "Un histograma"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "Intervalos de una variable numérica.",
    "subtema": "3.2",
    "gemela": "mg15-004"
   },
   {
-   "id": "fin-272",
+   "id": "fin-285",
    "tipo": "caso",
    "pregunta": "Quieres ver si el tiempo de espera se relaciona con la calificación del servicio. ¿Qué gráfica conviene?",
    "opciones": [
     "Un diagrama de dispersión",
-    "Una gráfica de pastel",
+    "Una gráfica de pastel con porcentajes",
     "Un histograma",
     "Una gráfica de barras"
    ],
@@ -4085,37 +4280,37 @@
    "gemela": "mg15-005"
   },
   {
-   "id": "fin-273",
+   "id": "fin-286",
    "tipo": "caso",
    "pregunta": "Entre el tiempo de espera y la satisfacción sale una correlación de menos cero punto ochenta. ¿Qué significa?",
    "opciones": [
     "Una relación positiva fuerte: a más espera, más satisfacción",
     "Que no hay ninguna relación entre las dos variables",
-    "Que la espera causa con certeza la insatisfacción",
-    "Una relación negativa fuerte: a más espera, menos satisfacción"
+    "Una relación negativa fuerte: a más espera, menos satisfacción",
+    "Que la espera causa con certeza la insatisfacción"
    ],
-   "correcta": 3,
+   "correcta": 2,
    "explicacion": "El signo dice la dirección; el número, la fuerza; no prueba causa.",
    "subtema": "3.2",
    "gemela": "mg15-006"
   },
   {
-   "id": "fin-274",
+   "id": "fin-287",
    "tipo": "caso",
    "pregunta": "Entre la edad del cliente y su propina sale una correlación de cero punto cero cinco. ¿Qué concluyes?",
    "opciones": [
     "Que los clientes mayores dejan mucha más propina",
     "Que la edad causa el monto de la propina",
-    "Que casi no hay relación entre la edad y la propina",
-    "Que hay una relación negativa muy fuerte"
+    "Que hay una relación negativa muy fuerte",
+    "Que casi no hay relación entre la edad y la propina"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Cerca de cero, casi no hay relación.",
    "subtema": "3.2",
    "gemela": "mg15-007"
   },
   {
-   "id": "fin-275",
+   "id": "fin-288",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué significa que un resultado sea «estadísticamente significativo»?",
    "opciones": [
@@ -4130,11 +4325,11 @@
    "gemela": "mg15-008"
   },
   {
-   "id": "fin-276",
+   "id": "fin-289",
    "tipo": "opcion_multiple",
    "pregunta": "¿Cuál de estas frases es una interpretación y no solo una descripción del dato?",
    "opciones": [
-    "El sesenta por ciento de los clientes encuestados espera más de diez minutos en las horas pico",
+    "El sesenta por ciento de los clientes encuestados espera más de diez minutos en las horas pico de la comida y de la cena",
     "La media de espera de todos los clientes fue de doce punto cuatro minutos durante el mes",
     "Como la mayoría espera más de diez minutos, conviene revisar la organización de la cocina en las horas pico",
     "La tabla dos muestra los tiempos de espera de los clientes por cada día de la semana"
@@ -4145,217 +4340,247 @@
    "gemela": "mg15-009"
   },
   {
-   "id": "fin-277",
+   "id": "fin-290",
    "tipo": "caso",
    "pregunta": "Encontraste que el veinte por ciento del pan se desperdicia; en tu marco teórico, Ramírez (2022) encontró un dieciocho por ciento. ¿Qué haces con eso?",
    "opciones": [
     "Cambias tu resultado para que sea exactamente igual al de Ramírez",
-    "Lo ignoras, porque son estudios distintos que no se pueden comparar",
-    "Quitas a Ramírez de tu marco teórico para evitar la comparación",
-    "Lo comparas en la discusión: tus resultados son parecidos a los de Ramírez"
+    "Lo comparas en la discusión: tus resultados son parecidos a los de Ramírez",
+    "Lo ignoras, porque son estudios distintos que no se pueden comparar entre sí de ninguna manera",
+    "Quitas a Ramírez de tu marco teórico para evitar la comparación"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "La discusión compara lo tuyo con lo de otros.",
    "subtema": "3.2",
    "gemela": "mg15-010"
   },
   {
-   "id": "fin-278",
+   "id": "fin-291",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué dicen las medidas de variabilidad, como el rango o la desviación estándar?",
    "opciones": [
-    "Dónde se concentran los datos",
     "Qué tan dispersos están los datos",
+    "Dónde se concentran los datos",
     "Cuál es el valor más repetido",
     "Cuántos casos tiene la muestra"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "explicacion": "Complementan a la media.",
    "subtema": "3.2",
    "gemela": "mg15-011"
   },
   {
-   "id": "fin-279",
+   "id": "fin-292",
    "tipo": "caso",
    "pregunta": "La tabla cruzada muestra diferencias entre jóvenes y adultos. ¿Qué te falta para afirmar que la diferencia no es casualidad?",
    "opciones": [
     "Una gráfica de pastel con los mismos datos de la tabla",
-    "Una prueba estadística que diga si la diferencia es significativa",
-    "Entrevistar al dueño de la cafetería sobre los resultados",
-    "Repetir la tabla con otros colores para que se vea mejor"
+    "Entrevistar al dueño de la cafetería sobre los resultados y pedirle que los confirme",
+    "Repetir la tabla con otros colores para que se vea mejor",
+    "Una prueba estadística que diga si la diferencia es significativa"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "La prueba estadística dice si es significativa.",
    "subtema": "3.2",
    "gemela": "mg15-012"
   },
   {
-   "id": "fin-280",
+   "id": "fin-293",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué le falta a una gráfica de barras sin título ni nombres en los ejes?",
    "opciones": [
     "Más colores para que se vea mejor",
-    "Un fondo con imagen del restaurante",
     "Información para saber qué se está mostrando",
+    "Un fondo con una imagen bonita del restaurante y su logotipo",
     "Efectos en tres dimensiones"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "Título y ejes hacen que se entienda.",
    "subtema": "3.2",
    "gemela": "mg15-013"
   },
   {
-   "id": "fin-281",
+   "id": "fin-294",
    "tipo": "caso",
    "pregunta": "Los gastos de diez mesas son parecidos, pero una mesa gastó diez veces más. ¿Qué medida describe mejor lo típico?",
    "opciones": [
-    "La media, porque usa todos los valores",
+    "La media, porque usa todos los valores, incluido el extremo",
     "El rango, porque dice la diferencia",
-    "La suma, porque da el total",
-    "La mediana, porque no la mueve el valor extremo"
+    "La mediana, porque no la mueve el valor extremo",
+    "La suma, porque da el total"
    ],
-   "correcta": 3,
+   "correcta": 2,
    "explicacion": "Con extremos, la mediana representa mejor.",
    "subtema": "3.2",
    "gemela": "mg15-014"
   },
   {
-   "id": "fin-282",
+   "id": "fin-295",
    "tipo": "opcion_multiple",
    "pregunta": "¿En qué orden conviene analizar los datos de un estudio cuantitativo?",
    "opciones": [
-    "Primero describir cada variable y después revisar las relaciones entre ellas",
     "Primero las relaciones entre variables y después describir cada variable",
     "Primero las conclusiones del estudio y después revisar los datos",
+    "Primero describir cada variable y después revisar las relaciones entre ellas",
     "Solo las relaciones entre variables, sin describir ninguna por separado"
    ],
-   "correcta": 0,
+   "correcta": 2,
    "explicacion": "De lo descriptivo a lo relacional.",
    "subtema": "3.2",
    "gemela": "mg15-015"
   },
   {
-   "id": "fin-283",
+   "id": "fin-296",
    "tipo": "caso",
    "pregunta": "Sale una correlación significativa entre música lenta y tiempo en la mesa en una encuesta. ¿Qué puedes afirmar?",
    "opciones": [
-    "Que hay una relación que no parece casual, sin probar que la música la cause",
     "Que la música lenta causa que los clientes se queden más tiempo en la mesa",
     "Que todos los restaurantes de la ciudad deben poner música lenta",
-    "Que la relación entre la música y el tiempo se debe solo a la casualidad"
+    "Que la relación entre la música y el tiempo se debe solo a la casualidad",
+    "Que hay una relación que no parece casual, sin probar que la música la cause"
    ],
-   "correcta": 0,
+   "correcta": 3,
    "explicacion": "Una encuesta no prueba causas.",
    "subtema": "3.2",
    "gemela": "mg15-016"
   },
   {
-   "id": "fin-284",
+   "id": "fin-297",
    "tipo": "caso",
    "pregunta": "Tu hipótesis decía que la espera baja la satisfacción, pero no encontraste relación. ¿Qué es lo correcto?",
    "opciones": [
-    "Cambiar algunos datos para que salga la relación",
     "Reportarlo así y discutir por qué pudo pasar",
+    "Cambiar algunos datos para que salga la relación",
     "Quitar la hipótesis del protocolo",
     "Repetir la encuesta hasta que salga lo esperado"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "explicacion": "La honestidad es parte del método.",
    "subtema": "3.2",
    "gemela": "mg15-017"
   },
   {
-   "id": "fin-285",
+   "id": "fin-298",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué conviene mostrar en una tabla cruzada para comparar grupos de distinto tamaño?",
    "opciones": [
-    "Solo las frecuencias totales de toda la muestra",
+    "Solo las frecuencias totales de toda la muestra, sin separar los grupos",
+    "Los porcentajes de cada grupo, además de las frecuencias",
     "Solo el promedio de la edad de cada grupo",
-    "Solo la moda de toda la tabla",
-    "Los porcentajes de cada grupo, además de las frecuencias"
+    "Solo la moda de toda la tabla"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "Con porcentajes se comparan grupos de distinto tamaño.",
    "subtema": "3.2",
    "gemela": "mg15-018"
   },
   {
-   "id": "fin-286",
+   "id": "fin-299",
+   "tipo": "caso",
+   "pregunta": "Quieres mostrar cuántos clientes eligió cada uno de los cinco postres del menú. ¿Qué gráfica usas?",
+   "opciones": [
+    "Una de dispersión, porque relaciona dos variables numéricas",
+    "Una de líneas, porque muestra un cambio a lo largo del tiempo",
+    "Una de barras",
+    "Ninguna: los postres no se pueden mostrar en una gráfica"
+   ],
+   "correcta": 2,
+   "explicacion": "Se comparan categorías: barras.",
+   "subtema": "3.2",
+   "gemela": "mg15-019"
+  },
+  {
+   "id": "fin-300",
+   "tipo": "caso",
+   "pregunta": "Encontraste que, a más música en vivo, más ventas de bebidas. ¿Qué puedes concluir?",
+   "opciones": [
+    "Que la música en vivo es la causa directa de que se vendan más bebidas",
+    "Que van juntas, pero no que la música sea la causa",
+    "Que hay que poner música todos los días para vender más sin excepción",
+    "Que las bebidas más caras son las que más se venden con la música"
+   ],
+   "correcta": 1,
+   "explicacion": "Correlación no es causalidad.",
+   "subtema": "3.2",
+   "gemela": "mg15-020"
+  },
+  {
+   "id": "fin-301",
    "tipo": "opcion_multiple",
    "pregunta": "¿Por qué conviene transcribir las entrevistas completas y no solo resumirlas?",
    "opciones": [
-    "Porque así el reporte tiene más páginas y se ve más completo",
+    "Porque así el reporte tiene más páginas y se ve más completo ante quien lo revisa",
     "Porque los resúmenes no se pueden citar en formato APA",
-    "Porque en las palabras exactas aparecen matices que un resumen pierde",
-    "Porque la transcripción sustituye al análisis de los datos"
+    "Porque la transcripción sustituye al análisis de los datos",
+    "Porque en las palabras exactas aparecen matices que un resumen pierde"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Las palabras exactas son los datos.",
    "subtema": "3.2.1",
    "gemela": "mg16-001"
   },
   {
-   "id": "fin-287",
+   "id": "fin-302",
    "tipo": "caso",
    "pregunta": "Al leer la entrevista, marcas «aprendí viendo a mi abuela» con la etiqueta «aprendizaje familiar». ¿Qué hiciste?",
    "opciones": [
-    "Calcular una frecuencia de palabras",
     "Asignar un código a un fragmento",
+    "Calcular una frecuencia de palabras",
     "Elegir una muestra de entrevistas",
     "Escribir la hipótesis del estudio"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "explicacion": "Codificar es etiquetar fragmentos.",
    "subtema": "3.2.1",
    "gemela": "mg16-002"
   },
   {
-   "id": "fin-288",
+   "id": "fin-303",
    "tipo": "caso",
    "pregunta": "Juntas los códigos «aprendizaje familiar», «aprender en el mercado» y «aprender solo» bajo «cómo se aprende el oficio». ¿Qué creaste?",
    "opciones": [
     "Una hipótesis nula",
     "Una variable dependiente",
-    "Una categoría",
-    "Una tabla de frecuencias"
+    "Una tabla de frecuencias",
+    "Una categoría"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Los códigos se agrupan en categorías.",
    "subtema": "3.2.1",
    "gemela": "mg16-003"
   },
   {
-   "id": "fin-289",
+   "id": "fin-304",
    "tipo": "opcion_multiple",
    "pregunta": "¿De dónde salen las categorías en el análisis cualitativo?",
    "opciones": [
     "De un cuestionario cerrado que se aplicó antes de las entrevistas",
+    "De los propios datos, al leerlos y compararlos una y otra vez",
     "De una fórmula estadística que se aplica a las transcripciones",
-    "De las conclusiones que se escribieron al inicio del estudio",
-    "De los propios datos, al leerlos y compararlos una y otra vez"
+    "De las conclusiones que se escribieron al inicio del estudio"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "Son emergentes.",
    "subtema": "3.2.1",
    "gemela": "mg16-004"
   },
   {
-   "id": "fin-290",
+   "id": "fin-305",
    "tipo": "caso",
    "pregunta": "En la entrevista doce ya no aparece nada que no hubieran dicho las anteriores. ¿Qué alcanzaste?",
    "opciones": [
-    "La saturación",
     "La significancia estadística",
     "La confiabilidad del cuestionario",
+    "La saturación",
     "El tamaño de muestra probabilístico"
    ],
-   "correcta": 0,
+   "correcta": 2,
    "explicacion": "Los nuevos casos ya no aportan información nueva.",
    "subtema": "3.2.1",
    "gemela": "mg16-005"
   },
   {
-   "id": "fin-291",
+   "id": "fin-306",
    "tipo": "caso",
    "pregunta": "Comparas lo que dicen las cocineras en la entrevista con lo que observaste en la cocina y con sus recetas escritas. ¿Qué haces?",
    "opciones": [
@@ -4370,58 +4595,58 @@
    "gemela": "mg16-006"
   },
   {
-   "id": "fin-292",
+   "id": "fin-307",
    "tipo": "opcion_multiple",
    "pregunta": "¿Cómo se relacionan la recolección y el análisis en la ruta cualitativa?",
    "opciones": [
     "Primero se recoge todo y al final se analiza una sola vez, como en el cuantitativo",
     "Se analiza antes de recoger cualquier dato, para saber qué buscar en el campo",
-    "No hace falta analizar nada: basta con transcribir las entrevistas completas",
-    "Se hacen casi al mismo tiempo: lo que analizas orienta la siguiente entrevista"
+    "Se hacen casi al mismo tiempo: lo que analizas orienta la siguiente entrevista",
+    "No hace falta analizar nada: basta con transcribir las entrevistas completas"
    ],
-   "correcta": 3,
+   "correcta": 2,
    "explicacion": "Es un proceso en ciclos.",
    "subtema": "3.2.1",
    "gemela": "mg16-007"
   },
   {
-   "id": "fin-293",
+   "id": "fin-308",
    "tipo": "opcion_multiple",
    "pregunta": "¿Para qué se incluyen citas textuales de los participantes en un reporte cualitativo?",
    "opciones": [
     "Para llenar páginas del reporte y que se vea más completo",
-    "Para mostrar con sus propias palabras lo que sostiene cada categoría",
     "Para sustituir el análisis del investigador con las voces de otros",
-    "Para calcular la frecuencia con la que se repite cada palabra"
+    "Para calcular la frecuencia con la que se repite cada palabra",
+    "Para mostrar con sus propias palabras lo que sostiene cada categoría"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "Las citas son la evidencia.",
    "subtema": "3.2.1",
    "gemela": "mg16-008"
   },
   {
-   "id": "fin-294",
+   "id": "fin-309",
    "tipo": "caso",
    "pregunta": "En tu reporte quieres citar a la cocinera que entrevistaste. ¿Qué es lo correcto?",
    "opciones": [
+    "Usar un seudónimo o una clave, salvo que ella autorice su nombre",
     "Poner su nombre completo y el puesto del mercado donde trabaja",
     "Cambiar sus palabras para que suenen mejor y más correctas",
-    "Usar un seudónimo o una clave, salvo que ella autorice su nombre",
     "No citarla nunca en el reporte, aunque ella esté de acuerdo"
    ],
-   "correcta": 2,
+   "correcta": 0,
    "explicacion": "La ética protege a los participantes.",
    "subtema": "3.2.1",
    "gemela": "mg16-009"
   },
   {
-   "id": "fin-295",
+   "id": "fin-310",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué diferencia principal hay entre analizar datos cualitativos y cuantitativos?",
    "opciones": [
     "El cualitativo usa muchas más gráficas y tablas que el cuantitativo",
     "El cualitativo interpreta significados en el texto; el cuantitativo calcula con números",
-    "El cuantitativo no necesita codificar nada antes de analizar los datos",
+    "El cuantitativo no necesita codificar nada y el cualitativo siempre usa estadística para sus resultados",
     "No hay diferencia: los dos análisis usan estadística y porcentajes"
    ],
    "correcta": 1,
@@ -4430,44 +4655,44 @@
    "gemela": "mg16-010"
   },
   {
-   "id": "fin-296",
+   "id": "fin-311",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué sigue después de poner códigos a los fragmentos de las entrevistas?",
    "opciones": [
+    "Agrupar los códigos parecidos en categorías y relacionarlas",
     "Calcular la media de los códigos de cada entrevista",
     "Borrar los fragmentos del texto que no tienen código",
-    "Aplicar un cuestionario cerrado a los mismos participantes",
-    "Agrupar los códigos parecidos en categorías y relacionarlas"
+    "Aplicar un cuestionario cerrado a los mismos participantes"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "De los códigos a las categorías y a los temas.",
    "subtema": "3.2.1",
    "gemela": "mg16-011"
   },
   {
-   "id": "fin-297",
+   "id": "fin-312",
    "tipo": "caso",
    "pregunta": "Al analizar, notas que nadie habló de cómo enseñan a los más jóvenes. ¿Qué puedes hacer?",
    "opciones": [
-    "Regresar al campo y preguntar por ese tema",
-    "Inventar lo que probablemente dirían",
+    "Inventar lo que probablemente dirían los participantes sobre ese tema",
     "Cerrar el análisis sin ese tema",
-    "Cambiar el estudio a cuantitativo"
+    "Cambiar el estudio a cuantitativo",
+    "Regresar al campo y preguntar por ese tema"
    ],
-   "correcta": 0,
+   "correcta": 3,
    "explicacion": "La ruta cualitativa permite volver al campo.",
    "subtema": "3.2.1",
    "gemela": "mg16-012"
   },
   {
-   "id": "fin-298",
+   "id": "fin-313",
    "tipo": "opcion_multiple",
    "pregunta": "¿Para qué sirven los memos que escribe el investigador durante el análisis?",
    "opciones": [
     "Para enviar los resultados a los participantes",
     "Para calcular la saturación con una fórmula",
     "Para registrar ideas, dudas y relaciones entre categorías",
-    "Para reemplazar la transcripción de las entrevistas"
+    "Para reemplazar la transcripción de las entrevistas y no tener que escribirlas"
    ],
    "correcta": 2,
    "explicacion": "Son el diario del análisis.",
@@ -4475,7 +4700,7 @@
    "gemela": "mg16-013"
   },
   {
-   "id": "fin-299",
+   "id": "fin-314",
    "tipo": "verdadero_falso",
    "pregunta": "Un programa de análisis cualitativo interpreta solo los datos sin que el investigador tenga que pensar.",
    "opciones": [
@@ -4488,82 +4713,142 @@
    "gemela": "mg16-014"
   },
   {
-   "id": "fin-300",
+   "id": "fin-315",
    "tipo": "caso",
    "pregunta": "Las categorías «aprender en casa», «respeto a las mayores» y «recetas sin medidas» se unen en «la cocina como herencia». ¿Qué es esto último?",
    "opciones": [
     "Un código de la codificación abierta",
-    "Una hipótesis nula",
     "Un tema que integra varias categorías",
+    "Una hipótesis nula",
     "Una variable de razón"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "Los temas integran categorías.",
    "subtema": "3.2.1",
    "gemela": "mg16-015"
   },
   {
-   "id": "fin-301",
+   "id": "fin-316",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué da credibilidad a un análisis cualitativo?",
    "opciones": [
-    "Usar muchas gráficas de pastel y tablas con los porcentajes de cada código",
-    "Explicar cómo se codificó, triangular fuentes y mostrar citas de los participantes",
+    "Usar muchas gráficas de pastel y tablas con los porcentajes de cada código, como en un estudio cuantitativo",
     "Tener una muestra probabilística grande, elegida al azar entre todos",
-    "No mostrar ninguna cita textual, para proteger a todos los participantes"
+    "No mostrar ninguna cita textual, para proteger a todos los participantes",
+    "Explicar cómo se codificó, triangular fuentes y mostrar citas de los participantes"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "La transparencia y la triangulación dan credibilidad.",
    "subtema": "3.2.1",
    "gemela": "mg16-016"
   },
   {
-   "id": "fin-302",
+   "id": "fin-317",
+   "tipo": "caso",
+   "pregunta": "En tus últimas tres entrevistas ya no apareció ninguna categoría nueva. ¿Qué significa?",
+   "opciones": [
+    "Que tus entrevistas están mal hechas y debes repetirlas todas",
+    "Que llegaste a la saturación",
+    "Que necesitas cambiar tu pregunta de investigación por otra",
+    "Que debes convertir tus datos en números para poder seguir"
+   ],
+   "correcta": 1,
+   "explicacion": "Ya no surge información nueva.",
+   "subtema": "3.2.1",
+   "gemela": "mg16-017"
+  },
+  {
+   "id": "fin-318",
+   "tipo": "caso",
+   "pregunta": "Lo que dijeron las cocineras en las entrevistas coincide con lo que observaste y con las fotos. ¿Qué hiciste?",
+   "opciones": [
+    "Triangular tus datos",
+    "Saturar tu muestra con demasiadas fuentes distintas de información",
+    "Codificar de forma abierta todas las fotos que tomaste en el mercado",
+    "Generalizar tus resultados a todas las cocineras del país"
+   ],
+   "correcta": 0,
+   "explicacion": "Varias fuentes que coinciden fortalecen el hallazgo.",
+   "subtema": "3.2.1",
+   "gemela": "mg16-018"
+  },
+  {
+   "id": "fin-319",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Cómo se nombra en el reporte a una cocinera que participó en tu estudio?",
+   "opciones": [
+    "Con su nombre completo y el nombre de su puesto del mercado",
+    "Con su nombre y su teléfono, para que otros la puedan contactar",
+    "Con un seudónimo o una clave, como «Cocinera 2»",
+    "Con una foto de su rostro para que el lector sepa quién es ella"
+   ],
+   "correcta": 2,
+   "explicacion": "Se protege la identidad de los participantes.",
+   "subtema": "3.2.1",
+   "gemela": "mg16-019"
+  },
+  {
+   "id": "fin-320",
+   "tipo": "caso",
+   "pregunta": "Lees la transcripción y marcas «aprendió con su abuela» y «lo vio en internet». ¿Qué estás haciendo?",
+   "opciones": [
+    "Triangulación de las fuentes, porque comparas lo que dijeron",
+    "Estadística descriptiva, porque vas a contar cuántos lo dijeron",
+    "Saturación de la muestra, porque ya no aparecen ideas nuevas",
+    "Codificación abierta"
+   ],
+   "correcta": 3,
+   "explicacion": "Etiquetas las ideas que aparecen en el texto.",
+   "subtema": "3.2.1",
+   "gemela": "mg16-020"
+  },
+  {
+   "id": "fin-321",
    "tipo": "opcion_multiple",
    "pregunta": "¿En qué tiempo verbal se escribe el reporte de investigación?",
    "opciones": [
     "En futuro: «se aplicará», «se medirá»",
     "En presente: «se aplica», «se mide»",
-    "En condicional: «se aplicaría»",
-    "En pasado: «se aplicó», «se encontró»"
+    "En pasado: «se aplicó», «se encontró»",
+    "En condicional: «se aplicaría»"
    ],
-   "correcta": 3,
+   "correcta": 2,
    "explicacion": "Cuenta lo que ya se hizo.",
    "subtema": "3.3",
    "gemela": "mg17-001"
   },
   {
-   "id": "fin-303",
+   "id": "fin-322",
    "tipo": "caso",
    "pregunta": "Escribes: «se aplicó un cuestionario de quince reactivos a ciento veinte clientes elegidos al azar». ¿En qué apartado va?",
    "opciones": [
-    "En el método",
     "En los resultados",
+    "En el método",
     "En la discusión",
     "En la introducción"
    ],
-   "correcta": 0,
+   "correcta": 1,
    "explicacion": "Describe cómo se hizo.",
    "subtema": "3.3",
    "gemela": "mg17-002"
   },
   {
-   "id": "fin-304",
+   "id": "fin-323",
    "tipo": "caso",
    "pregunta": "Escribes: «el sesenta por ciento de los clientes esperó más de diez minutos (tabla dos)». ¿En qué apartado va?",
    "opciones": [
+    "En los resultados",
     "En el método",
     "En la discusión",
-    "En la justificación",
-    "En los resultados"
+    "En la justificación"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "Presenta un hallazgo con su tabla.",
    "subtema": "3.3",
    "gemela": "mg17-003"
   },
   {
-   "id": "fin-305",
+   "id": "fin-324",
    "tipo": "caso",
    "pregunta": "Escribes: «este resultado coincide con Ramírez (2022), quien también encontró…». ¿En qué apartado va?",
    "opciones": [
@@ -4578,7 +4863,7 @@
    "gemela": "mg17-004"
   },
   {
-   "id": "fin-306",
+   "id": "fin-325",
    "tipo": "caso",
    "pregunta": "Tu muestra fue por conveniencia y solo de una cafetería. ¿Dónde lo reconoces?",
    "opciones": [
@@ -4593,7 +4878,7 @@
    "gemela": "mg17-005"
   },
   {
-   "id": "fin-307",
+   "id": "fin-326",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué deben responder las conclusiones del reporte?",
    "opciones": [
@@ -4608,7 +4893,7 @@
    "gemela": "mg17-006"
   },
   {
-   "id": "fin-308",
+   "id": "fin-327",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué lleva una figura, como una gráfica, en formato APA?",
    "opciones": [
@@ -4623,67 +4908,67 @@
    "gemela": "mg17-007"
   },
   {
-   "id": "fin-309",
+   "id": "fin-328",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué error se comete si en los resultados pones diez tablas sin ningún texto?",
    "opciones": [
-    "Ninguno: las tablas se explican solas",
     "El lector no sabe qué es lo importante de cada tabla",
+    "Ninguno: las tablas se explican solas",
     "Que las tablas deberían ir en el método",
-    "Que las tablas deberían ir en las referencias"
+    "Que las tablas deberían ir en las referencias y no en los resultados"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "explicacion": "Cada tabla se acompaña de una descripción breve.",
    "subtema": "3.3",
    "gemela": "mg17-008"
   },
   {
-   "id": "fin-310",
+   "id": "fin-329",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué contiene el resumen de un reporte de investigación?",
    "opciones": [
-    "Solo el título del estudio, el nombre del autor y la fecha de entrega",
+    "Solo el título del estudio, el nombre del autor, la fecha de entrega y el nombre de la escuela",
     "Todas las tablas y las gráficas del estudio, una tras otra",
-    "En pocas líneas, el propósito, el método, los resultados principales y la conclusión",
-    "Las instrucciones completas del cuestionario que se aplicó"
+    "Las instrucciones completas del cuestionario que se aplicó",
+    "En pocas líneas, el propósito, el método, los resultados principales y la conclusión"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Es lo primero que se lee.",
    "subtema": "3.3",
    "gemela": "mg17-009"
   },
   {
-   "id": "fin-311",
+   "id": "fin-330",
    "tipo": "caso",
    "pregunta": "Encontraste que el pan dulce es lo que más se desperdicia los lunes. ¿Qué recomendación es coherente?",
    "opciones": [
-    "Hornear menos pan dulce los lunes y registrar si baja la merma",
     "Cerrar la panadería todos los lunes del año para no desperdiciar",
     "Dejar de hacer pan dulce para siempre en la panadería",
+    "Hornear menos pan dulce los lunes y registrar si baja la merma",
     "Subir el precio de todo el pan para recuperar lo que se tira"
    ],
-   "correcta": 0,
+   "correcta": 2,
    "explicacion": "La recomendación sale del resultado y se puede comprobar.",
    "subtema": "3.3",
    "gemela": "mg17-010"
   },
   {
-   "id": "fin-312",
+   "id": "fin-331",
    "tipo": "opcion_multiple",
    "pregunta": "¿Cuál es el orden de los apartados centrales de un reporte cuantitativo?",
    "opciones": [
-    "Introducción, método, resultados, discusión y conclusiones",
     "Resultados, introducción, método, conclusiones y discusión",
+    "Introducción, método, resultados, discusión y conclusiones",
     "Método, conclusiones, introducción, resultados y discusión",
     "Discusión, resultados, método, introducción y conclusiones"
    ],
-   "correcta": 0,
+   "correcta": 1,
    "explicacion": "Es el orden clásico del reporte.",
    "subtema": "3.3",
    "gemela": "mg17-011"
   },
   {
-   "id": "fin-313",
+   "id": "fin-332",
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué apartado del reporte retoma el planteamiento del problema?",
    "opciones": [
@@ -4698,7 +4983,7 @@
    "gemela": "mg17-012"
   },
   {
-   "id": "fin-314",
+   "id": "fin-333",
    "tipo": "caso",
    "pregunta": "Quieres incluir tu cuestionario y tu libro de códigos en el reporte. ¿Dónde los pones?",
    "opciones": [
@@ -4713,64 +4998,109 @@
    "gemela": "mg17-013"
   },
   {
-   "id": "fin-315",
+   "id": "fin-334",
    "tipo": "opcion_multiple",
    "pregunta": "Tienes diez minutos para presentar tu estudio. ¿Qué conviene mostrar?",
    "opciones": [
-    "Todas las tablas del estudio, una por una, con sus números completos",
     "El problema, cómo se hizo, los resultados más importantes y la conclusión",
+    "Todas las tablas del estudio, una por una, con sus números completos y todas las citas",
     "Todo el marco teórico, con cada cita y cada autor que consultaste",
     "Solo la lista de referencias en APA, para mostrar lo que leíste"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "explicacion": "Una presentación breve se enfoca en lo esencial.",
    "subtema": "3.3",
    "gemela": "mg17-014"
   },
   {
-   "id": "fin-316",
+   "id": "fin-335",
    "tipo": "caso",
    "pregunta": "Tu estudio solo incluyó una cafetería. ¿Qué recomendación para futuros estudios sale de esa limitación?",
    "opciones": [
     "No volver a estudiar cafeterías en la ciudad",
+    "Repetir el estudio en más cafeterías para poder comparar",
     "Usar una muestra todavía más pequeña la próxima vez",
-    "Quitar la limitación del reporte para que no se note",
-    "Repetir el estudio en más cafeterías para poder comparar"
+    "Quitar la limitación del reporte para que no se note y nadie pregunte por ella"
    ],
-   "correcta": 3,
+   "correcta": 1,
    "explicacion": "Las limitaciones sugieren nuevos estudios.",
    "subtema": "3.3",
    "gemela": "mg17-015"
   },
   {
-   "id": "fin-317",
+   "id": "fin-336",
    "tipo": "caso",
    "pregunta": "En la discusión comparas tus resultados con los de Cruz y Pech (2021). ¿Qué debe aparecer al final del reporte?",
    "opciones": [
     "El cuestionario completo que usaron Cruz y Pech en su estudio",
-    "La referencia completa de Cruz y Pech en la lista de referencias",
     "Una nota que diga que no se leyó completo el artículo de Cruz y Pech",
-    "Nada más: la cita dentro del texto basta para que se encuentre"
+    "Nada más: la cita dentro del texto basta para que se encuentre",
+    "La referencia completa de Cruz y Pech en la lista de referencias"
    ],
-   "correcta": 1,
+   "correcta": 3,
    "explicacion": "Toda cita lleva su referencia.",
    "subtema": "3.3",
    "gemela": "mg17-016"
   },
   {
-   "id": "fin-318",
+   "id": "fin-337",
    "tipo": "opcion_multiple",
    "pregunta": "¿Por qué no conviene mezclar los resultados con la discusión?",
    "opciones": [
-    "Porque el lector debe ver primero los datos y después su interpretación",
     "Porque la discusión no puede llevar ninguna cita de otros autores",
+    "Porque el lector debe ver primero los datos y después su interpretación",
     "Porque los resultados no llevan números ni tablas, solo texto",
-    "Porque la discusión se escribe antes que el método y los resultados"
+    "Porque la discusión se escribe antes que el método y los resultados, aunque vaya al final"
    ],
-   "correcta": 0,
+   "correcta": 1,
    "explicacion": "Separarlos hace más claro el reporte.",
    "subtema": "3.3",
    "gemela": "mg17-017"
+  },
+  {
+   "id": "fin-338",
+   "tipo": "caso",
+   "pregunta": "El gerente solo tiene dos minutos para leer tu reporte. ¿Qué apartado debe estar muy bien escrito?",
+   "opciones": [
+    "El marco teórico, porque ahí están todas las citas de los autores",
+    "La lista de referencias, porque muestra lo que leíste para el estudio",
+    "El resumen",
+    "Los anexos, porque ahí está el cuestionario que aplicaste al final"
+   ],
+   "correcta": 2,
+   "explicacion": "El resumen es lo primero que se lee.",
+   "subtema": "3.3",
+   "gemela": "mg17-018"
+  },
+  {
+   "id": "fin-339",
+   "tipo": "caso",
+   "pregunta": "Tu estudio encontró que el pan dulce se desperdicia más los lunes. ¿Qué recomendación escribes?",
+   "opciones": [
+    "Producir menos pan dulce los lunes",
+    "Cerrar la panadería todos los lunes sin revisar las ventas de otros días",
+    "Vender el pan dulce más caro los lunes para compensar lo que se tira",
+    "Dejar de hacer pan dulce por completo en todos los días de la semana"
+   ],
+   "correcta": 0,
+   "explicacion": "La recomendación sale directamente del resultado.",
+   "subtema": "3.3",
+   "gemela": "mg17-019"
+  },
+  {
+   "id": "fin-340",
+   "tipo": "caso",
+   "pregunta": "Tu conclusión dice: «Se demostró que todos los clientes prefieren la comida regional». Encuestaste a veinte turistas. ¿Qué corriges?",
+   "opciones": [
+    "Agregas más clientes inventados para que la muestra se vea más grande",
+    "Quitas el número de turistas encuestados para que no se note la limitación",
+    "Cambias la conclusión por la hipótesis que tenías al empezar el estudio",
+    "Bajas el tono y hablas solo de tu muestra"
+   ],
+   "correcta": 3,
+   "explicacion": "Solo puedes concluir sobre lo que estudiaste.",
+   "subtema": "3.3",
+   "gemela": "mg17-020"
   }
  ]
 }

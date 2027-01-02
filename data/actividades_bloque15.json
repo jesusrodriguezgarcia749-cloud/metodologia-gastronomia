@@ -9,11 +9,11 @@
    "pregunta": "¿Qué gráfica conviene para comparar categorías, como bebidas preferidas?",
    "opciones": [
     "El histograma",
-    "La de barras",
     "La de líneas",
+    "La de barras",
     "Ninguna"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "Las barras comparan categorías."
   },
   {
@@ -24,10 +24,10 @@
    "opciones": [
     "La de pastel",
     "La de barras apiladas",
-    "Ninguna",
-    "La de líneas"
+    "La de líneas",
+    "Ninguna"
    ],
-   "correcta": 3,
+   "correcta": 2,
    "explicacion": "Las líneas muestran tendencias."
   },
   {
@@ -38,10 +38,10 @@
    "opciones": [
     "Para ver cambios en el tiempo",
     "Para muchas categorías",
-    "Para relacionar dos variables",
-    "Para mostrar partes de un todo con pocas categorías"
+    "Para mostrar partes de un todo con pocas categorías",
+    "Para relacionar dos variables"
    ],
-   "correcta": 3,
+   "correcta": 2,
    "explicacion": "Pocas categorías que suman cien por ciento."
   },
   {
@@ -52,10 +52,10 @@
    "opciones": [
     "Categorías sin orden",
     "Partes de un todo",
-    "Cómo se distribuye una variable numérica en intervalos",
-    "Una sola cifra"
+    "Una sola cifra",
+    "Cómo se distribuye una variable numérica en intervalos"
    ],
-   "correcta": 2,
+   "correcta": 3,
    "explicacion": "Por ejemplo, tiempos de espera en intervalos."
   },
   {
@@ -65,11 +65,11 @@
    "pregunta": "¿Qué gráfica muestra la relación entre dos variables numéricas?",
    "opciones": [
     "La de pastel",
-    "La de barras",
     "El diagrama de dispersión",
+    "La de barras",
     "El histograma"
    ],
-   "correcta": 2,
+   "correcta": 1,
    "explicacion": "Cada punto es un caso con sus dos valores."
   },
   {
@@ -78,12 +78,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué indica un coeficiente de correlación cercano a uno?",
    "opciones": [
+    "Una relación positiva fuerte",
     "Ninguna relación",
     "Una relación negativa fuerte",
-    "Un error de captura",
-    "Una relación positiva fuerte"
+    "Un error de captura"
    ],
-   "correcta": 3,
+   "correcta": 0,
    "explicacion": "Cerca de menos uno sería negativa fuerte."
   },
   {
@@ -105,11 +105,11 @@
    "pregunta": "¿Qué indica un valor p menor a cero punto cero cinco?",
    "opciones": [
     "Que el estudio está mal hecho",
-    "Que el resultado es estadísticamente significativo",
     "Que no hay resultado",
+    "Que el resultado es estadísticamente significativo",
     "Que falta la muestra"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "Es poco probable que sea casualidad."
   },
   {
@@ -118,12 +118,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué es interpretar los resultados?",
    "opciones": [
-    "Decir qué significan los números para tu pregunta",
     "Repetir los números en palabras",
     "Inventar conclusiones",
+    "Decir qué significan los números para tu pregunta",
     "Copiar la tabla"
    ],
-   "correcta": 0,
+   "correcta": 2,
    "explicacion": "Se conecta con la pregunta y el marco teórico."
   },
   {
@@ -144,12 +144,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué son las medidas de tendencia central?",
    "opciones": [
-    "El rango y la desviación",
     "La media, la mediana y la moda",
+    "El rango y la desviación",
     "Las frecuencias y los porcentajes",
     "Las gráficas"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "explicacion": "Dicen dónde se concentran los datos."
   },
   {
@@ -159,11 +159,11 @@
    "pregunta": "En una tabla cruzada, el setenta por ciento de los jóvenes prefiere bebidas frías y solo el treinta por ciento de los adultos. ¿Qué sugiere?",
    "opciones": [
     "Que la edad causa la preferencia",
-    "Que la preferencia por bebidas frías parece relacionarse con la edad",
     "Que no hay diferencia",
+    "Que la preferencia por bebidas frías parece relacionarse con la edad",
     "Que la tabla está mal"
    ],
-   "correcta": 1,
+   "correcta": 2,
    "explicacion": "Sugiere una relación; habría que probarla."
   },
   {
@@ -224,12 +224,12 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué se hace si los resultados no confirman tu hipótesis?",
    "opciones": [
-    "Se cambian los datos",
     "Se reportan igual y se discuten",
+    "Se cambian los datos",
     "Se esconde el resultado",
     "Se repite hasta que salga"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "explicacion": "Un resultado que no confirma también es conocimiento."
   },
   {
@@ -238,13 +238,39 @@
    "tipo": "opcion_multiple",
    "pregunta": "¿Qué es una tabla de contingencia?",
    "opciones": [
-    "Otro nombre de la tabla cruzada",
     "Una tabla de precios",
+    "Otro nombre de la tabla cruzada",
     "Una tabla de referencias",
     "Una tabla de códigos"
    ],
-   "correcta": 0,
+   "correcta": 1,
    "explicacion": "Cruza dos variables categóricas."
+  },
+  {
+   "id": "mg15-019",
+   "subtema": "3.2",
+   "tipo": "opcion_multiple",
+   "pregunta": "¿Qué gráfica conviene para comparar las ventas de cinco platillos?",
+   "opciones": [
+    "Una gráfica de dispersión",
+    "Un diagrama de caja",
+    "Una gráfica de barras",
+    "Una tabla de códigos"
+   ],
+   "correcta": 2,
+   "explicacion": "Las barras comparan categorías."
+  },
+  {
+   "id": "mg15-020",
+   "subtema": "3.2",
+   "tipo": "verdadero_falso",
+   "pregunta": "Una correlación alta demuestra que una variable es la causa de la otra.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Solo muestra que van juntas; puede haber otra explicación."
   }
  ]
 }
