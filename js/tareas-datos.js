@@ -34,10 +34,38 @@ export const TEMAS_TAREAS = [
     { id: 'arma-objetivo', tipo: 'practica', icono: '🧱', nombre: 'Arma el objetivo', modo: 'Juego de armar', desc: 'Construye objetivos bien escritos eligiendo la pieza correcta para cada hueco: verbo, qué, dónde y cuándo.' },
     { id: 'clasifica-justificacion', tipo: 'practica', icono: '⚖️', nombre: '¿Qué criterio de justificación es?', modo: 'Juego de clasificar', desc: 'Manda cada frase a su criterio: conveniencia, relevancia social, implicaciones prácticas, valor teórico o utilidad metodológica.' },
     { id: 'arena-sem3', tipo: 'vivo', vivo: 'arena', set: 'sem3', icono: '⚡', nombre: 'Arena en vivo', modo: 'En vivo · en clase', desc: 'Todo el grupo al mismo tiempo: preguntas del planteamiento, puntos por rapidez y podio al final.' },
+    { id: "cuadro-planteamiento", tipo: "cuadro", icono: "🧾", nombre: "El cuadro del planteamiento", modo: "En equipo · en vivo", desc: "El tema delimitado de cada integrante se vuelve planteamiento: objetivo, pregunta, justificación y viabilidad." },
   ] },
   { tema: '1.3', titulo: 'Etapa dos · Taller del planteamiento', fecha: '2027-01-21', fechaTexto: 'Jue 21 de enero', acts: [
     { id: 'mision-protocolo', tipo: 'practica', icono: '🗝️', nombre: 'Misión: el protocolo perdido', modo: 'Cuarto de escape', desc: 'Abre cinco candados arreglando el planteamiento de la chef Marisol antes de que llegue el comité.' },
     { id: 'ordena-planteamiento', tipo: 'practica', icono: '🧩', nombre: 'Ordena el planteamiento', modo: 'Juego de ordenar', desc: 'Acomoda las partes del planteamiento y las piezas de un objetivo en su orden.' },
+  ] },
+  { tema: "1.3.2", titulo: "Etapa tres · La revisión de la literatura", fecha: "2027-01-25", fechaTexto: "Lun 25 de enero", acts: [
+    { id: "fuente-confiable", tipo: "practica", icono: "🔎", nombre: "¿Fuente confiable?", modo: "Juego de clasificar", desc: "¿Lo que encontraste es una fuente académica, solo una pista para buscar la original, o no sirve?" },
+    { id: "memorama-fuentes", tipo: "practica", icono: "🧠", nombre: "Memorama de las fuentes", modo: "Memorama", desc: "Encuentra las parejas: cada tipo de fuente y cada base académica con lo que significa." },
+  ] },
+  { tema: "1.3.2", titulo: "Etapa tres · Buscar, consultar y citar en APA", fecha: "2027-01-27", fechaTexto: "Mié 27 de enero", acts: [
+    { id: "fuentes-apa", tipo: "cuadro", individual: true, icono: "📚", nombre: "Mis fuentes en APA", modo: "Individual · en vivo", desc: "Tres fuentes académicas de tu tema: la búsqueda, la referencia en APA, la cita dentro del texto, el hallazgo y para qué te sirve." },
+    { id: "cita-apa", tipo: "practica", icono: "✍️", nombre: "¿Bien citada?", modo: "Juego de clasificar", desc: "¿La cita o la referencia está bien en formato APA, le falta un dato o tiene la forma equivocada?" },
+  ] },
+  { tema: "1.3.2", titulo: "Etapa tres · Construir y redactar el marco teórico", fecha: "2027-01-28", fechaTexto: "Jue 28 de enero", acts: [
+    { id: "indice-marco", tipo: "cuadro", icono: "🗂️", nombre: "El índice del marco teórico", modo: "En equipo · en vivo", desc: "El índice de temas de cada integrante, del más general al más particular, con las fuentes que van en cada apartado." },
+    { id: "ordena-indice", tipo: "practica", icono: "🧩", nombre: "Ordena el índice", modo: "Juego de ordenar", desc: "Acomoda los apartados del marco teórico del más general al más particular." },
+  ] },
+  { tema: "1.3.3", titulo: "Etapa cuatro · El alcance: exploratorio y descriptivo", fecha: "2027-02-03", fechaTexto: "Mié 3 de febrero", acts: [
+    { id: "que-alcance", tipo: "practica", icono: "🎯", nombre: "¿Qué alcance es?", modo: "Juego de clasificar", desc: "Un objetivo o una pregunta de gastronomía: ¿es exploratorio, descriptivo, correlacional o explicativo?" },
+    { id: "memorama-alcances", tipo: "practica", icono: "🧠", nombre: "Memorama de los alcances", modo: "Memorama", desc: "Encuentra las parejas: cada alcance con lo que busca y con su verbo." },
+  ] },
+  { tema: "1.3.3", titulo: "Etapa cuatro · El alcance: correlacional y explicativo", fecha: "2027-02-04", fechaTexto: "Jue 4 de febrero", acts: [
+    { id: "elige-alcance", tipo: "cuadro", icono: "🎯", nombre: "Elige tu alcance", modo: "En equipo · en vivo", desc: "Con el objetivo de cada integrante: qué alcance tiene, por qué, qué se sabe ya del tema y si es realista para un cuatrimestre." },
+    { id: "correlacion-causa", tipo: "practica", icono: "🔗", nombre: "¿Relación o causa?", modo: "Juego de clasificar", desc: "Cada conclusión: ¿muestra solo una relación, prueba una causa o no se puede concluir nada?" },
+  ] },
+  { tema: "1.4", titulo: "Y si tu estudio es cualitativo: planteamiento e inmersión", fecha: "2027-02-10", fechaTexto: "Mié 10 de febrero", acts: [
+    { id: "plan-inmersion", tipo: "cuadro", icono: "🧭", nombre: "Plan de inmersión en el campo", modo: "En equipo · en vivo", desc: "Un estudio cualitativo de gastronomía: el ambiente, a quién pedir permiso, qué observar primero, cómo tomar notas y qué podría cambiar del planteamiento." },
+    { id: "hecho-impresion", tipo: "practica", icono: "📝", nombre: "¿Hecho o impresión?", modo: "Juego de clasificar", desc: "En las notas de campo: ¿lo que escribiste es un hecho que observaste o una impresión tuya?" },
+  ] },
+  { tema: "1.3", titulo: "Repaso del primer parcial y revisión de avances", fecha: "2027-02-11", fechaTexto: "Jue 11 de febrero", acts: [
+    { id: "arena-repaso-p1", tipo: "vivo", icono: "⚡", nombre: "Arena en vivo: repaso del primer parcial", modo: "En vivo · en clase", desc: "Todo el grupo al mismo tiempo: quince preguntas de las etapas uno a cuatro, puntos por rapidez y podio al final.", vivo: "arena", set: "repaso-p1" },
   ] },
 ];
 
@@ -266,6 +294,161 @@ export const QUE_PARADIGMA = [
 
 // ---------- ⚡ Arena en vivo: conjuntos de preguntas (o[0] es la correcta; se barajan)
 export const ARENA = {
+ "repaso-p1": {
+  "titulo": "Repaso del primer parcial · etapas uno a cuatro",
+  "preguntas": [
+   {
+    "q": "«¿Cuánto gastan en promedio los turistas en comida en el centro histórico?» ¿Qué alcance tiene?",
+    "o": [
+     "Descriptivo",
+     "Explicativo",
+     "Correlacional",
+     "Exploratorio"
+    ],
+    "x": "Mide una característica sin buscar relaciones ni causas."
+   },
+   {
+    "q": "¿Dónde va la lista de referencias en APA?",
+    "o": [
+     "Al final del trabajo",
+     "En la portada",
+     "Después de la introducción",
+     "En cada página"
+    ],
+    "x": "Las referencias completas van al final, en orden alfabético."
+   },
+   {
+    "q": "¿Qué instrumento es más propio del enfoque cualitativo?",
+    "o": [
+     "La entrevista a profundidad",
+     "El cuestionario con respuestas cerradas",
+     "La báscula para pesar el desperdicio",
+     "La tabla de frecuencias"
+    ],
+    "x": "En la ruta cualitativa el investigador escucha y observa a profundidad."
+   },
+   {
+    "q": "¿Cuál de estos NO es un criterio de una buena idea?",
+    "o": [
+     "Que suene importante aunque no te interese",
+     "Que te intrigue y te motive",
+     "Que sirva para resolver un problema",
+     "Que abra nuevas preguntas"
+    ],
+    "x": "Elegir una idea solo porque suena importante es un error común."
+   },
+   {
+    "q": "Para delimitar un tema se usa…",
+    "o": [
+     "el embudo",
+     "la ruleta",
+     "la báscula",
+     "el termómetro"
+    ],
+    "x": "El embudo va cerrando el tema con cuatro preguntas."
+   },
+   {
+    "q": "Para un protocolo de un cuatrimestre, ¿qué alcance suele ser más realista?",
+    "o": [
+     "Descriptivo o correlacional",
+     "Solo explicativo, con experimentos",
+     "Siempre exploratorio, sin datos",
+     "Ninguno: no hace falta decidirlo"
+    ],
+    "x": "El explicativo exige controlar muchas otras explicaciones."
+   },
+   {
+    "q": "¿Qué es una corazonada?",
+    "o": [
+     "Una opinión o sospecha que todavía no se ha comprobado con datos",
+     "Un resultado que ya se midió con cuidado",
+     "Una conclusión publicada en una revista",
+     "Una pregunta de investigación bien escrita"
+    ],
+    "x": "La corazonada es el punto de partida; la investigación la pone a prueba."
+   },
+   {
+    "q": "En las notas de campo hay que separar…",
+    "o": [
+     "los hechos que observaste de tus impresiones",
+     "las preguntas cerradas de las abiertas",
+     "los números pares de los impares",
+     "los nombres de los clientes de sus teléfonos"
+    ],
+    "x": "Mezclar lo que pasó con lo que opinas es un error común."
+   },
+   {
+    "q": "¿Por qué a veces el mixto compensa debilidades?",
+    "o": [
+     "Porque los números no explican el porqué y las palabras no dicen cuántos",
+     "Porque usa menos personas",
+     "Porque no necesita análisis",
+     "Porque no lleva objetivos"
+    ],
+    "x": "Cada ruta cubre lo que la otra no alcanza."
+   },
+   {
+    "q": "La justificación responde a la pregunta…",
+    "o": [
+     "¿por qué vale la pena hacer el estudio?",
+     "¿cuánto cuesta el estudio?",
+     "¿quién hará el estudio?",
+     "¿cuándo se entrega?"
+    ],
+    "x": "Justificar es decir para qué sirve y a quién beneficia."
+   },
+   {
+    "q": "¿En qué etapas se trabaja en la recta final del curso?",
+    "o": [
+     "Nueve y diez: análisis y reporte",
+     "Uno y dos: idea y planteamiento",
+     "Tres y cuatro: literatura y alcance",
+     "Cinco y seis: hipótesis y diseño"
+    ],
+    "x": "Al final del curso se analizan los datos y se escribe el reporte."
+   },
+   {
+    "q": "¿Por qué se llama «social» una investigación sobre gastronomía?",
+    "o": [
+     "Porque estudia a personas: clientes, cocineros, familias y negocios",
+     "Porque siempre se hace en equipo y se presenta frente a toda la sociedad",
+     "Porque solo estudia fiestas y eventos sociales",
+     "Porque se publica en redes sociales"
+    ],
+    "x": "Cuando estudias lo que las personas prefieren, hacen o piensan, haces investigación social."
+   },
+   {
+    "q": "Primero haces grupos de enfoque y, con lo que dijeron, construyes un cuestionario para trescientas personas. ¿Qué diseño es?",
+    "o": [
+     "Exploratorio secuencial",
+     "Triangulación concurrente",
+     "Explicativo secuencial",
+     "Experimental puro"
+    ],
+    "x": "Primero se explora con palabras y luego se mide con números."
+   },
+   {
+    "q": "¿Qué es plantear el problema?",
+    "o": [
+     "Afinar y estructurar más formalmente la idea de investigación",
+     "Escribir el título definitivo del trabajo y elegir el diseño de la portada",
+     "Buscar una imagen para la portada",
+     "Aplicar el cuestionario a la muestra"
+    ],
+    "x": "Hernández Sampieri, página treinta y seis."
+   },
+   {
+    "q": "¿Dónde buscarías artículos científicos en español, gratis?",
+    "o": [
+     "En Redalyc, SciELO o Dialnet",
+     "En un foro de cocina sin autores",
+     "En la página de un restaurante",
+     "En una red social de recetas"
+    ],
+    "x": "Es la lista cerrada de fuentes del curso."
+   }
+  ]
+ },
  "sem1": {
   "titulo": "Semana 1 · Qué es investigar y las tres rutas",
   "preguntas": [
@@ -1375,4 +1558,565 @@ CUADROS['embudo'] = {
     delimitado_uno: 'El precio de los cócteles de camarón en cinco marisquerías del malecón de Campeche durante la Cuaresma de 2027.', delimitado_dos: 'El tiempo de espera de los comensales en tres marisquerías de la avenida Resurgimiento los sábados de febrero de 2027.', delimitado_tres: 'La preparación del pescado a la campechana por las cocineras de dos marisquerías familiares de Lerma, de enero a marzo de 2027.',
     real_uno: '(Su referencia real va aquí, con autor, año y título.)', real_dos: '(Su referencia real va aquí, con autor, año y título.)', real_tres: '(Su referencia real va aquí, con autor, año y título.)',
   } },
+};
+
+CUADROS['cuadro-planteamiento'] = {
+ "id": "act-cuadro-planteamiento",
+ "ind": "tarea-cuadro-planteamiento",
+ "clave": "cuadroPlanteamiento",
+ "titulo": "El cuadro del planteamiento",
+ "kicker": "Programa ITES 1.3 · Etapa dos: el planteamiento",
+ "archivo": "Cuadro_planteamiento",
+ "ayuda": "Cada columna es el tema delimitado de un integrante. Escriban su objetivo general, la pregunta que le corresponde, por qué vale la pena y si se puede hacer (compendio, subtema 1.3.1). La fila marcada <b>🔎 Investiga</b> pide un dato real que muestre que el problema existe.",
+ "columnas": [
+  [
+   "uno",
+   "Integrante uno",
+   "#2E6FA8"
+  ],
+  [
+   "dos",
+   "Integrante dos",
+   "#3F7A4F"
+  ],
+  [
+   "tres",
+   "Integrante tres",
+   "#8E5BA8"
+  ]
+ ],
+ "filas": [
+  [
+   "tema",
+   "Tema delimitado",
+   "El que sacaron del embudo: qué, con quiénes, dónde y cuándo."
+  ],
+  [
+   "objetivo",
+   "Objetivo general",
+   "Con verbo en infinitivo: determinar, describir, identificar, comparar."
+  ],
+  [
+   "pregunta",
+   "Pregunta de investigación",
+   "La pregunta que corresponde a ese objetivo. Que se responda con datos."
+  ],
+  [
+   "justifica",
+   "Justificación",
+   "¿Para qué sirve y a quién beneficia? Nombra el criterio."
+  ],
+  [
+   "viable",
+   "Viabilidad",
+   "¿Tiempo, dinero, acceso y permiso? Sé honesto."
+  ],
+  [
+   "real",
+   "Un dato real del problema",
+   "Una cifra, una nota o un estudio que muestre que el problema existe, con su fuente.",
+   true
+  ]
+ ],
+ "respuestas": {
+  "tema": [
+   "El tema delimitado del integrante.",
+   "El tema delimitado del integrante.",
+   "El tema delimitado del integrante."
+  ],
+  "objetivo": [
+   "Un objetivo con verbo en infinitivo y delimitado.",
+   "Un objetivo con verbo en infinitivo y delimitado.",
+   "Un objetivo con verbo en infinitivo y delimitado."
+  ],
+  "pregunta": [
+   "Una pregunta que se responde con datos.",
+   "Una pregunta que se responde con datos.",
+   "Una pregunta que se responde con datos."
+  ],
+  "justifica": [
+   "Al menos un criterio de justificación, explicado.",
+   "Al menos un criterio de justificación, explicado.",
+   "Al menos un criterio de justificación, explicado."
+  ],
+  "viable": [
+   "Tiempo, recursos y acceso revisados.",
+   "Tiempo, recursos y acceso revisados.",
+   "Tiempo, recursos y acceso revisados."
+  ],
+  "real": [
+   "Respuesta abierta: un dato con su fuente.",
+   "Respuesta abierta: un dato con su fuente.",
+   "Respuesta abierta: un dato con su fuente."
+  ]
+ },
+ "ejemplo": {
+  "caso": "☕ Las cafeterías del centro (ustedes escriban sobre sus propios temas)",
+  "celdas": {
+   "tema_uno": "El gasto de los clientes de tres cafeterías del centro de Campeche en febrero de 2027.",
+   "tema_dos": "Las bebidas que piden los estudiantes en dos cafeterías cerca del ITES durante marzo de 2027.",
+   "tema_tres": "Cómo eligen su café los adultos mayores que desayunan en el centro, de enero a marzo de 2027.",
+   "objetivo_uno": "Determinar el gasto promedio por cliente en tres cafeterías del centro de Campeche en febrero de 2027.",
+   "objetivo_dos": "Identificar las bebidas más pedidas por los estudiantes en dos cafeterías cercanas al ITES en marzo de 2027.",
+   "objetivo_tres": "Comprender cómo eligen su café los adultos mayores que desayunan en el centro.",
+   "pregunta_uno": "¿Cuánto gasta en promedio cada cliente en tres cafeterías del centro en febrero de 2027?",
+   "pregunta_dos": "¿Qué bebidas piden más los estudiantes en dos cafeterías cercanas al ITES?",
+   "pregunta_tres": "¿Cómo deciden qué café tomar los adultos mayores que desayunan en el centro?",
+   "justifica_uno": "Implicaciones prácticas: los dueños podrán ajustar sus precios y promociones.",
+   "justifica_dos": "Conveniencia: servirá para decidir qué bebidas ofrecer en temporada de exámenes.",
+   "justifica_tres": "Valor teórico: casi no hay estudios sobre adultos mayores como clientes de cafeterías.",
+   "viable_uno": "Sí: los dueños aceptan; basta con registrar los tickets dos semanas.",
+   "viable_dos": "Sí: están a dos cuadras y los estudiantes contestan rápido.",
+   "viable_tres": "Sí, con cuidado: hay que pedir permiso y hacer entrevistas cortas.",
+   "real_uno": "(Aquí va su dato real con su fuente.)",
+   "real_dos": "(Aquí va su dato real con su fuente.)",
+   "real_tres": "(Aquí va su dato real con su fuente.)"
+  }
+ }
+};
+
+CUADROS['fuentes-apa'] = {
+ "id": "act-fuentes-apa",
+ "ind": "tarea-fuentes-apa",
+ "clave": "fuentesApa",
+ "titulo": "Mis fuentes para el marco teórico",
+ "kicker": "Programa ITES 1.3 · Etapa tres: la literatura",
+ "archivo": "Fuentes_APA",
+ "ayuda": "Individual. Busca en Redalyc, SciELO o Dialnet tres fuentes académicas sobre tu tema delimitado. De cada una escribe la búsqueda que usaste, la referencia en formato APA, cómo la citarías dentro del texto, su hallazgo principal y para qué te sirve (compendio, subtema 1.3.2, y el Curso APA de la plataforma).",
+ "columnas": [
+  [
+   "uno",
+   "Fuente uno",
+   "#2E6FA8"
+  ],
+  [
+   "dos",
+   "Fuente dos",
+   "#3F7A4F"
+  ],
+  [
+   "tres",
+   "Fuente tres",
+   "#8E5BA8"
+  ]
+ ],
+ "filas": [
+  [
+   "busqueda",
+   "Dónde y cómo la encontraste",
+   "La base (Redalyc, SciELO o Dialnet) y las palabras que escribiste."
+  ],
+  [
+   "referencia",
+   "Referencia en formato APA",
+   "Autor, año, título, revista en cursiva, volumen, número, páginas y enlace."
+  ],
+  [
+   "cita",
+   "Cita dentro del texto",
+   "Cómo la citarías en un párrafo: entre paréntesis o con el autor en la oración."
+  ],
+  [
+   "hallazgo",
+   "Hallazgo principal",
+   "Lo más importante que encontró el estudio, con tus palabras."
+  ],
+  [
+   "sirve",
+   "Para qué me sirve",
+   "¿Justifica tu problema, te da una definición, un método o un hueco que tu estudio llena?"
+  ]
+ ],
+ "respuestas": {
+  "busqueda": [
+   "Base académica y búsqueda con palabras clave.",
+   "Base académica y búsqueda con palabras clave.",
+   "Base académica y búsqueda con palabras clave."
+  ],
+  "referencia": [
+   "Referencia completa en APA séptima edición.",
+   "Referencia completa en APA séptima edición.",
+   "Referencia completa en APA séptima edición."
+  ],
+  "cita": [
+   "Apellido y año, entre paréntesis o en la oración.",
+   "Apellido y año, entre paréntesis o en la oración.",
+   "Apellido y año, entre paréntesis o en la oración."
+  ],
+  "hallazgo": [
+   "El resultado central del estudio, parafraseado.",
+   "El resultado central del estudio, parafraseado.",
+   "El resultado central del estudio, parafraseado."
+  ],
+  "sirve": [
+   "Cómo se conecta con tu planteamiento.",
+   "Cómo se conecta con tu planteamiento.",
+   "Cómo se conecta con tu planteamiento."
+  ]
+ },
+ "ejemplo": {
+  "caso": "🍞 El desperdicio de pan (tú escribe sobre tu propio tema; estas referencias son de ejemplo)",
+  "celdas": {
+   "busqueda_uno": "Redalyc: \"desperdicio de alimentos\" AND panadería.",
+   "busqueda_dos": "SciELO: \"merma\" AND restaurantes AND México.",
+   "busqueda_tres": "Dialnet: \"pérdida de alimentos\" AND comercio minorista.",
+   "referencia_uno": "Ramírez, L. (2022). Desperdicio de pan en panaderías de barrio. Revista de Alimentos y Sociedad, 9(2), 30-45. https://doi.org/…",
+   "referencia_dos": "Cruz, M. y Pech, A. (2021). La merma en restaurantes familiares. Estudios Gastronómicos, 4(1), 12-28.",
+   "referencia_tres": "Uc, R., Ku, S. y Chan, T. (2023). Pérdida de alimentos en tiendas pequeñas. Economía y Consumo, 15(3), 60-77.",
+   "cita_uno": "(Ramírez, 2022) o «Ramírez (2022) encontró que…»",
+   "cita_dos": "(Cruz y Pech, 2021)",
+   "cita_tres": "(Uc et al., 2023)",
+   "hallazgo_uno": "Casi una quinta parte del pan dulce se queda sin vender al cierre.",
+   "hallazgo_dos": "Los restaurantes que registran su merma desperdician menos.",
+   "hallazgo_tres": "El pan y las frutas son lo que más se pierde en tiendas pequeñas.",
+   "sirve_uno": "Justifica que el problema existe en negocios parecidos.",
+   "sirve_dos": "Me da la idea de usar una hoja de registro.",
+   "sirve_tres": "Me muestra un hueco: no estudiaron Campeche."
+  }
+ }
+};
+
+CUADROS['indice-marco'] = {
+ "id": "act-indice-marco",
+ "ind": "tarea-indice-marco",
+ "clave": "indiceMarco",
+ "titulo": "El índice del marco teórico",
+ "kicker": "Programa ITES 1.3 · Etapa tres: el marco teórico",
+ "archivo": "Indice_marco",
+ "ayuda": "Cada columna es el tema de un integrante. Armen su índice con el método de índices: del tema más general al más particular, y anoten qué fuente va en cada apartado (compendio, subtema 1.3.2). La fila marcada <b>🔎 Investiga</b> pide una definición real, citada en APA.",
+ "columnas": [
+  [
+   "uno",
+   "Integrante uno",
+   "#2E6FA8"
+  ],
+  [
+   "dos",
+   "Integrante dos",
+   "#3F7A4F"
+  ],
+  [
+   "tres",
+   "Integrante tres",
+   "#8E5BA8"
+  ]
+ ],
+ "filas": [
+  [
+   "tema",
+   "Tema delimitado",
+   "El del integrante."
+  ],
+  [
+   "general",
+   "Apartado uno: lo más general",
+   "El contexto amplio del tema y una fuente que lo sostenga."
+  ],
+  [
+   "medio",
+   "Apartado dos: el tema en el tipo de negocio",
+   "Cómo se ha estudiado en negocios parecidos, con su fuente."
+  ],
+  [
+   "particular",
+   "Apartado tres: lo más particular",
+   "Lo que se sabe de tu caso o de tu región, con su fuente."
+  ],
+  [
+   "hueco",
+   "Lo que no encontramos",
+   "El hueco: lo que nadie ha estudiado y tu estudio aporta."
+  ],
+  [
+   "definicion",
+   "Una definición citada",
+   "La definición de un concepto clave de tu tema, en APA.",
+   true
+  ]
+ ],
+ "respuestas": {
+  "tema": [
+   "El tema delimitado.",
+   "El tema delimitado.",
+   "El tema delimitado."
+  ],
+  "general": [
+   "Un apartado general con su fuente.",
+   "Un apartado general con su fuente.",
+   "Un apartado general con su fuente."
+  ],
+  "medio": [
+   "Un apartado intermedio con su fuente.",
+   "Un apartado intermedio con su fuente.",
+   "Un apartado intermedio con su fuente."
+  ],
+  "particular": [
+   "Un apartado particular con su fuente.",
+   "Un apartado particular con su fuente.",
+   "Un apartado particular con su fuente."
+  ],
+  "hueco": [
+   "Un hueco del conocimiento.",
+   "Un hueco del conocimiento.",
+   "Un hueco del conocimiento."
+  ],
+  "definicion": [
+   "Respuesta abierta: una definición con cita real.",
+   "Respuesta abierta: una definición con cita real.",
+   "Respuesta abierta: una definición con cita real."
+  ]
+ },
+ "ejemplo": {
+  "caso": "🍹 Las bebidas en las fiestas (ustedes escriban sobre sus propios temas)",
+  "celdas": {
+   "tema_uno": "Las bebidas que se sirven en las bodas de Campeche en 2027.",
+   "tema_dos": "El precio de las aguas frescas en fiestas infantiles.",
+   "tema_tres": "Lo que significa el chocolate en las fiestas de Hanal Pixán.",
+   "general_uno": "El consumo de bebidas en celebraciones en México (Pérez, 2020).",
+   "general_dos": "Los precios en los servicios de banquetes (Díaz, 2019).",
+   "general_tres": "Las bebidas rituales en la cultura maya (Ek, 2018).",
+   "medio_uno": "Las bebidas en banquetes de bodas en el sureste (Cruz, 2022).",
+   "medio_dos": "Cuánto cuestan las bebidas en fiestas familiares (Uc, 2021).",
+   "medio_tres": "El chocolate en las festividades de Yucatán (May, 2020).",
+   "particular_uno": "Lo que se sabe de bodas en Campeche (sin estudios: solo notas).",
+   "particular_dos": "No hay datos de fiestas infantiles en Campeche.",
+   "particular_tres": "Relatos de familias campechanas (Chi, 2023).",
+   "hueco_uno": "No hay estudios de bodas en Campeche.",
+   "hueco_dos": "Nadie ha medido el precio en fiestas infantiles de la región.",
+   "hueco_tres": "No se ha estudiado qué significa hoy para los jóvenes.",
+   "definicion_uno": "(Aquí va su definición con cita real.)",
+   "definicion_dos": "(Aquí va su definición con cita real.)",
+   "definicion_tres": "(Aquí va su definición con cita real.)"
+  }
+ }
+};
+
+CUADROS['elige-alcance'] = {
+ "id": "act-elige-alcance",
+ "ind": "tarea-elige-alcance",
+ "clave": "eligeAlcance",
+ "titulo": "Elige tu alcance",
+ "kicker": "Programa ITES 1.2 · Etapa cuatro: el alcance",
+ "archivo": "Elige_alcance",
+ "ayuda": "Cada columna es el objetivo general de un integrante. Decidan su alcance, justifíquenlo con lo que ya se sabe del tema y revisen si es realista con el tiempo y los recursos del cuatrimestre (compendio, subtema 1.3.3). La fila marcada <b>🔎 Investiga</b> pide un estudio real con el mismo alcance.",
+ "columnas": [
+  [
+   "uno",
+   "Integrante uno",
+   "#2E6FA8"
+  ],
+  [
+   "dos",
+   "Integrante dos",
+   "#3F7A4F"
+  ],
+  [
+   "tres",
+   "Integrante tres",
+   "#8E5BA8"
+  ]
+ ],
+ "filas": [
+  [
+   "objetivo",
+   "Objetivo general",
+   "El del protocolo del integrante."
+  ],
+  [
+   "verbo",
+   "El verbo y lo que anuncia",
+   "¿Qué verbo usaron y qué alcance anuncia?"
+  ],
+  [
+   "alcance",
+   "Alcance elegido",
+   "Exploratorio, descriptivo, correlacional o explicativo. Puede ser más de uno."
+  ],
+  [
+   "sabe",
+   "Lo que ya se sabe del tema",
+   "¿Hay muchos estudios, pocos o ninguno? Eso decide el alcance."
+  ],
+  [
+   "realista",
+   "¿Es realista?",
+   "¿Se puede lograr en un cuatrimestre con un cuestionario o unas entrevistas?"
+  ],
+  [
+   "real",
+   "Un estudio con ese alcance",
+   "Título, autor y año de un estudio real con el mismo alcance.",
+   true
+  ]
+ ],
+ "respuestas": {
+  "objetivo": [
+   "El objetivo del integrante.",
+   "El objetivo del integrante.",
+   "El objetivo del integrante."
+  ],
+  "verbo": [
+   "El verbo y su alcance.",
+   "El verbo y su alcance.",
+   "El verbo y su alcance."
+  ],
+  "alcance": [
+   "Uno o más alcances.",
+   "Uno o más alcances.",
+   "Uno o más alcances."
+  ],
+  "sabe": [
+   "Lo que dicen los antecedentes.",
+   "Lo que dicen los antecedentes.",
+   "Lo que dicen los antecedentes."
+  ],
+  "realista": [
+   "Revisión honesta de lo que se puede lograr.",
+   "Revisión honesta de lo que se puede lograr.",
+   "Revisión honesta de lo que se puede lograr."
+  ],
+  "real": [
+   "Respuesta abierta: una referencia real.",
+   "Respuesta abierta: una referencia real.",
+   "Respuesta abierta: una referencia real."
+  ]
+ },
+ "ejemplo": {
+  "caso": "🍦 Las heladerías (ustedes escriban sobre sus propios temas)",
+  "celdas": {
+   "objetivo_uno": "Describir los sabores de helado más vendidos en tres heladerías del malecón en abril de 2027.",
+   "objetivo_dos": "Relacionar la temperatura del día con las ventas de helado en una heladería del centro.",
+   "objetivo_tres": "Explorar cómo eligen los turistas dónde comprar helado en el centro histórico.",
+   "verbo_uno": "Describir: anuncia un estudio descriptivo.",
+   "verbo_dos": "Relacionar: anuncia un estudio correlacional.",
+   "verbo_tres": "Explorar: anuncia un estudio exploratorio.",
+   "alcance_uno": "Descriptivo.",
+   "alcance_dos": "Correlacional, con una parte descriptiva.",
+   "alcance_tres": "Exploratorio.",
+   "sabe_uno": "Hay estudios de ventas en otras ciudades, no en Campeche.",
+   "sabe_dos": "Hay estudios que relacionan clima y ventas de bebidas.",
+   "sabe_tres": "No encontramos ninguno sobre turistas y helado.",
+   "realista_uno": "Sí: basta con registrar las ventas dos semanas.",
+   "realista_dos": "Sí: registro diario de ventas y temperatura durante un mes.",
+   "realista_tres": "Sí: unas ocho entrevistas cortas.",
+   "real_uno": "(Aquí va su referencia real.)",
+   "real_dos": "(Aquí va su referencia real.)",
+   "real_tres": "(Aquí va su referencia real.)"
+  }
+ }
+};
+
+CUADROS['plan-inmersion'] = {
+ "id": "act-plan-inmersion",
+ "ind": "tarea-plan-inmersion",
+ "clave": "planInmersion",
+ "titulo": "Plan de inmersión en el campo",
+ "kicker": "Complemento del docente · Inicio del proceso cualitativo",
+ "archivo": "Plan_inmersion",
+ "ayuda": "Cada columna es un estudio cualitativo posible de un integrante. Planeen la inmersión inicial: el ambiente, el permiso, qué observar primero, cómo registrar y qué podría cambiar (compendio, subtema 1.4). La fila marcada <b>🔎 Investiga</b> pide un estudio cualitativo real sobre un ambiente parecido.",
+ "columnas": [
+  [
+   "uno",
+   "Estudio uno",
+   "#2E6FA8"
+  ],
+  [
+   "dos",
+   "Estudio dos",
+   "#3F7A4F"
+  ],
+  [
+   "tres",
+   "Estudio tres",
+   "#8E5BA8"
+  ]
+ ],
+ "filas": [
+  [
+   "pregunta",
+   "Pregunta cualitativa",
+   "Empieza con cómo o qué significa."
+  ],
+  [
+   "ambiente",
+   "El ambiente",
+   "El lugar, los horarios y quiénes están ahí."
+  ],
+  [
+   "permiso",
+   "A quién pedir permiso y qué decirle",
+   "El responsable y para qué es el estudio."
+  ],
+  [
+   "observar",
+   "Qué observar en la primera visita",
+   "Dos o tres cosas concretas."
+  ],
+  [
+   "notas",
+   "Cómo tomar las notas",
+   "Cuándo escribes y cómo separas hechos de impresiones."
+  ],
+  [
+   "real",
+   "Un estudio cualitativo parecido",
+   "Título, autor y año de un estudio real.",
+   true
+  ]
+ ],
+ "respuestas": {
+  "pregunta": [
+   "Una pregunta que busca comprender.",
+   "Una pregunta que busca comprender.",
+   "Una pregunta que busca comprender."
+  ],
+  "ambiente": [
+   "El ambiente descrito.",
+   "El ambiente descrito.",
+   "El ambiente descrito."
+  ],
+  "permiso": [
+   "Permiso y propósito.",
+   "Permiso y propósito.",
+   "Permiso y propósito."
+  ],
+  "observar": [
+   "Observaciones iniciales concretas.",
+   "Observaciones iniciales concretas.",
+   "Observaciones iniciales concretas."
+  ],
+  "notas": [
+   "Registro con hechos e impresiones separados.",
+   "Registro con hechos e impresiones separados.",
+   "Registro con hechos e impresiones separados."
+  ],
+  "real": [
+   "Respuesta abierta: una referencia real.",
+   "Respuesta abierta: una referencia real.",
+   "Respuesta abierta: una referencia real."
+  ]
+ },
+ "ejemplo": {
+  "caso": "🫓 Las tortillerías (ustedes escriban sobre sus propios temas)",
+  "celdas": {
+   "pregunta_uno": "¿Cómo viven los tortilleros de un barrio la llegada de las tortillas de supermercado?",
+   "pregunta_dos": "¿Qué significa para las familias comprar la tortilla a mano?",
+   "pregunta_tres": "¿Cómo aprendieron el oficio las mujeres que echan tortillas en el mercado?",
+   "ambiente_uno": "Dos tortillerías de Santa Ana, de seis a dos de la tarde.",
+   "ambiente_dos": "La fila de la tortillería al mediodía, con vecinos del barrio.",
+   "ambiente_tres": "Los puestos del mercado principal, por la mañana.",
+   "permiso_uno": "A los dueños: es un trabajo escolar y no se publican nombres.",
+   "permiso_dos": "Al dueño y a cada persona antes de platicar.",
+   "permiso_tres": "A la administración del mercado y a cada señora.",
+   "observar_uno": "Cuánta gente llega y qué comentan del precio.",
+   "observar_dos": "Quién compra y qué dice mientras espera.",
+   "observar_tres": "Cómo se reparten el trabajo y cómo enseñan a las nuevas.",
+   "notas_uno": "Al salir, en una libreta: lo que vi en una columna y lo que pensé en otra.",
+   "notas_dos": "Notas cortas en el celular y después completas en casa.",
+   "notas_tres": "En el momento, solo palabras clave; completas al salir.",
+   "real_uno": "(Aquí va su referencia real.)",
+   "real_dos": "(Aquí va su referencia real.)",
+   "real_tres": "(Aquí va su referencia real.)"
+  }
+ }
 };

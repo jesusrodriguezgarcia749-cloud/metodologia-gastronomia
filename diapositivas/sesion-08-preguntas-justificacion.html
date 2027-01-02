@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 8 · Preguntas, justificación y viabilidad · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 8: Miércoles 20 de enero · 10:30 a 12:30 · 2 horas
+     Programa ITES 1.3 · Etapa 2
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 3, páginas 38 a 43
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 1.3 · Etapa 2",
+      dia: "Miércoles 20 de enero · Sesión 8 de 40",
+      titulo: "Preguntar y justificar",
+      subtitulo: "Preguntas, justificación y viabilidad",
+      duracion: "2 horas",
+      imagen: "img/metodo/06-planteamiento.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Buenos días! Hoy tus objetivos se vuelven <b>preguntas</b>.", "Y vamos a ver si tu estudio <b>vale la pena</b> y <b>se puede hacer</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: Arma el objetivo",
+      enlace: "../tareas.html#arma-objetivo",
+      textoEnlace: "Tareas → Arma el objetivo",
+      pasos: ["Entra a **Tareas → Arma el objetivo**.", "Elige la pieza correcta para cada hueco: **verbo, qué, dónde y cuándo**."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Antes de clase, revisa en «Mi protocolo» tres objetivos del lunes: anota los errores que más se repiten para comentarlos hoy.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "El lunes escribiste tus objetivos. Hoy completamos el planteamiento.",
+      puntos: ["Convertir cada objetivo en una **pregunta de investigación**.", "Reconocer una **buena pregunta**: que se responda con datos.", "Justificar un estudio con los **cinco criterios**.", "Revisar si tu estudio es **viable**.", "Trabajar en equipo el **cuadro del planteamiento**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas del lunes?",
+      preguntas: [{"pregunta": "¿Cuáles son los cinco elementos del planteamiento?", "respuesta": "**Objetivos, preguntas, justificación, viabilidad y deficiencias en el conocimiento.**"}, {"pregunta": "¿Con qué se escribe un objetivo?", "respuesta": "Con un **verbo en infinitivo**."}, {"pregunta": "¿Qué diferencia hay entre el general y los específicos?", "respuesta": "El general dice **a dónde** llegar; los específicos, **los pasos**."}],
+      minutos: "7-10" },
+
+    { tipo: "pregunta",
+      pregunta: "«Mejorar el servicio del restaurante del hotel.» ¿Sirve como objetivo de investigación?",
+      respuesta: "**No.** Es una meta de acción. Como objetivo sería: **Describir la satisfacción de los huéspedes con el servicio del restaurante del hotel en febrero de 2027.**",
+      evaluacion: "Participación",
+      notas: "Si en «Mi protocolo» viste objetivos de este tipo, este es el momento de comentarlo sin decir de quién son.",
+      minutos: "10-12" },
+
+    { tipo: "viajeMapa",
+      titulo: "Seguimos en la etapa dos",
+      etapa: 2,
+      texto: "Ya tienes **objetivos**. Hoy: **preguntas, justificación y viabilidad**.",
+      minutos: "12-13" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 1.3 · Etapa dos",
+      titulo: "Las preguntas de investigación",
+      puntos: ["Dicen **lo que quieres responder**.", "Cada **objetivo específico** tiene su **pregunta**.", "Se escriben entre **signos de interrogación**, claras y precisas.", "Se tienen que poder responder **con datos**, no con tu opinión."],
+      pasoAPaso: true,
+      notas: "Capítulo 3, páginas 38 a 40.",
+      minutos: "13-15" },
+
+    { tipo: "tablaPasos",
+      titulo: "Del objetivo a la pregunta",
+      revelar: "fila",
+      columnas: ["Objetivo", "Pregunta"],
+      filas: [["Determinar cuántas piezas de pan quedan sin vender al cierre", "¿Cuántas piezas de pan quedan sin vender al cierre de cada día?"], ["Identificar qué tipos de pan se desperdician más", "¿Qué tipos de pan se desperdician más?"], ["Comparar el desperdicio entre semana y en fin de semana", "¿Hay más desperdicio entre semana o en fin de semana?"]],
+      pie: "Antes de cada clic: **¿cómo sería la pregunta?**",
+      minutos: "15-19" },
+
+    { tipo: "tema",
+      titulo: "Una buena pregunta de investigación",
+      puntos: ["Se responde con **datos** que puedes recoger.", "**No** pide un juicio de valor: «¿es mejor…?», «¿debería…?».", "**No** es tu opinión: «¿qué pienso yo de…?».", "Está **delimitada**: se sabe con quiénes, dónde y cuándo."],
+      pasoAPaso: true,
+      minutos: "19-21" },
+
+    { tipo: "pregunta",
+      pregunta: "«¿Es la cochinita pibil el mejor platillo de la península?» ¿Sirve como pregunta de investigación?",
+      respuesta: "**No:** «el mejor» es una opinión. Se podría preguntar: **¿Qué platillo regional prefieren los turistas que comen en el centro histórico de Campeche?**",
+      evaluacion: "Participación",
+      minutos: "21-23" },
+
+    { tipo: "pregunta",
+      pregunta: "«¿Por qué los jóvenes ya no comen sano?» ¿Qué problemas tiene?",
+      respuesta: "Es **demasiado amplia** y **supone** algo sin datos: que no comen sano. Primero habría que **delimitar** y **medir**.",
+      evaluacion: "Participación",
+      minutos: "23-25" },
+
+    { tipo: "tema",
+      titulo: "La justificación",
+      puntos: ["Dice **por qué vale la pena** hacer el estudio.", "Responde: **¿para qué sirve?** y **¿a quién beneficia?**", "«Porque me gusta» o «porque es importante» **no bastan**.", "Hernández Sampieri propone **cinco criterios**."],
+      pasoAPaso: true,
+      minutos: "25-27" },
+
+    { tipo: "tablaPasos",
+      titulo: "Los cinco criterios de la justificación",
+      revelar: "fila",
+      columnas: ["Criterio", "Pregunta", "Ejemplo"],
+      filas: [["**Conveniencia**", "¿Para qué sirve?", "Saber si conviene abrir la cafetería por la noche"], ["**Relevancia social**", "¿A quién beneficia?", "A negocios familiares pequeños"], ["**Implicaciones prácticas**", "¿Resuelve un problema real?", "Ajustar cuánto arroz preparar"], ["**Valor teórico**", "¿Aporta conocimiento?", "No hay datos de la región"], ["**Utilidad metodológica**", "¿Deja una forma de medir?", "Un formato para registrar la merma"]],
+      notas: "No hace falta cumplir los cinco: entre más, mejor justificado. Capítulo 3, páginas 40 y 41.",
+      minutos: "27-32" },
+
+    { tipo: "pregunta",
+      pregunta: "«Los resultados ayudarán al dueño a decidir qué platillos quitar del menú.» ¿Qué criterio es?",
+      respuesta: "**Implicaciones prácticas** y también **conveniencia**: resuelve un problema concreto del negocio y dice para qué sirve.",
+      evaluacion: "Participación",
+      minutos: "32-34" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Juego: ¿Qué criterio de justificación es?",
+      enlace: "../tareas.html#clasifica-justificacion",
+      textoEnlace: "Tareas → ¿Qué criterio de justificación es?",
+      pasos: ["Entra a **Tareas → ¿Qué criterio de justificación es?**", "Manda cada frase a su criterio.", "Si fallas, lee la explicación antes de seguir."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Ocho minutos. Los que más confunden son conveniencia e implicaciones prácticas: aclara que la primera dice para qué sirve y la segunda resuelve un problema concreto.",
+      minutos: "34-42" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "42-44" },
+
+    { tipo: "tema",
+      titulo: "La viabilidad",
+      puntos: ["¿Tienes **tiempo**? Un cuatrimestre, con las vacaciones de marzo para aplicar.", "¿Tienes **dinero**? Copias, pasajes, ingredientes.", "¿Tienes **acceso**? Permiso del negocio y personas que te contesten.", "¿Tienes las **habilidades**? Lo que aprenderás en el curso alcanza."],
+      pasoAPaso: true,
+      mascota: {"accion": "cruzar", "texto": ["Un estudio que no se puede hacer…", "…se queda en la <b>receta</b> y nunca llega a la mesa."]},
+      minutos: "44-46" },
+
+    { tipo: "pregunta",
+      pregunta: "Quieres entrevistar a los chefs de los diez mejores restaurantes del país, sin conocer a ninguno y sin poder viajar. ¿Qué falla?",
+      respuesta: "La **viabilidad**: no hay acceso ni recursos. Conviene **cambiar el con quiénes** o **el dónde** por algo a tu alcance.",
+      evaluacion: "Participación",
+      minutos: "46-48" },
+
+    { tipo: "tema",
+      titulo: "Las deficiencias en el conocimiento",
+      puntos: ["Dicen **lo que todavía no se sabe** de tu problema.", "Salen de **revisar los antecedentes**: qué se estudió y qué faltó.", "Ejemplo: «Hay estudios de desperdicio en hoteles de Cancún, pero **ninguno** en cocinas económicas de Campeche».", "Es el **hueco** que tu estudio va a llenar."],
+      pasoAPaso: true,
+      minutos: "48-50" },
+
+    { tipo: "tema",
+      etiqueta: "Y si tu estudio es cualitativo",
+      titulo: "Y si tu estudio es cualitativo",
+      puntos: ["También lleva **objetivos, preguntas y justificación**.", "Pero el planteamiento es **abierto**: se afina cuando entras al campo.", "Se agrega una **descripción del ambiente**: el lugar y las personas.", "Las preguntas empiezan con **cómo** o **qué significa**."],
+      pasoAPaso: true,
+      minutos: "50-52" },
+
+    { tipo: "tema",
+      titulo: "Antes de empezar el cuadro",
+      puntos: ["En equipo. Cada **columna** es el tema delimitado de **un integrante**.", "Escriban **la pregunta** de su objetivo general y **el criterio** que lo justifica.", "Revisen **la viabilidad**: tiempo, dinero y acceso.", "Los **ejemplos guía** usan las cafeterías: **no los copien**."],
+      pasoAPaso: true,
+      minutos: "52-55" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tarea en equipo en la plataforma",
+      tipoAct: "Tarea · con calificación",
+      titulo: "El cuadro del planteamiento",
+      cronometro: 35,
+      enlace: "../tareas.html#cuadro-planteamiento",
+      textoEnlace: "Tareas → El cuadro del planteamiento",
+      pasos: ["En sus equipos, entren a **Tareas → El cuadro del planteamiento**.", "Cada columna es el tema de **un integrante**.", "Debajo de cada espacio hay un **ejemplo guía**: no lo copien.", "Al terminar, **Enviar al maestro**. Se cierra hoy a las **once cincuenta y nueve de la noche**."],
+      pasoAPaso: true,
+      evaluacion: "Tareas (cuadro en equipo)",
+      notas: "Mira el Monitor en vivo. Revisa sobre todo que la pregunta se responda con datos y que la viabilidad sea honesta.",
+      minutos: "55-90" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién lee su pregunta?",
+      pregunta: "Quien salga lee su pregunta de investigación. El grupo revisa: ¿se responde con datos?, ¿está delimitada?",
+      minutos: "90-92" },
+
+    { tipo: "pregunta",
+      pregunta: "¿Las preguntas que escuchamos se responden con datos o con opiniones?",
+      respuesta: "Si alguna pide un juicio de valor, **reescríbanla ahora**: cambien «¿es mejor…?» por «¿qué prefieren…?» o «¿cuánto…?».",
+      evaluacion: "Participación",
+      minutos: "92-96" },
+
+    { tipo: "plataforma",
+      etiqueta: "En vivo con todo el grupo",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Arena en vivo del planteamiento",
+      enlace: "../tareas.html#arena-sem3",
+      textoEnlace: "Tareas → Arena en vivo",
+      pasos: ["Entra a **Tareas → Arena en vivo**.", "Todos contestan **al mismo tiempo**: gana puntos quien responde bien y rápido.", "Al final, el **podio**."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Abre la Arena desde el Panel docente. Tiempo flexible: si vas atrasado, basta con cinco preguntas.",
+      minutos: "96-106" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Preguntas y justificación en «Mi protocolo»",
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso dos",
+      pasos: ["Entra a **Mi protocolo**, paso dos.", "Agrega **una pregunta por cada objetivo**.", "Empieza tu **justificación**: di qué criterios cumple tu estudio.", "Dale **Guardar**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Si no alcanza el tiempo, que lo terminen en casa: es la tarea de hoy.",
+      minutos: "106-112" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿Cuántas preguntas debe haber?", "respuesta": "**Una por cada objetivo específico.**"}, {"pregunta": "¿Qué pregunta no sirve para investigar?", "respuesta": "La que pide una **opinión** o un **juicio de valor**."}, {"pregunta": "¿Qué revisa la viabilidad?", "respuesta": "**Tiempo, dinero, acceso y habilidades.**"}],
+      minutos: "112-115" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Pregunta de investigación", "Justificación", "Viabilidad", "Deficiencias en el conocimiento"],
+      minutos: "115-117" },
+
+    { tipo: "cierre",
+      evidencia: "El cuadro del planteamiento, en equipo; preguntas y justificación en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Jueves 21:** taller para redactar el planteamiento completo. Escribe la justificación de tu estudio. Tiempo estimado: una hora.",
+      mascota: {"accion": "celebrar", "texto": ["¡Ya sabes <b>qué preguntar</b> y <b>por qué</b>!", "Mañana lo armamos todo en el <b>taller</b>."]},
+      minutos: "117-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

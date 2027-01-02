@@ -8,11 +8,11 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/fireba
 import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
 import { getFirestore, doc, getDoc, getDocFromServer, setDoc, updateDoc, onSnapshot, FieldPath, collection, getDocs, query, orderBy, serverTimestamp, increment } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 import { firebaseConfig } from "./firebase-config.js";
-import { TEMAS_TAREAS, TAREAS_DIG, califica, catalogoId, CUADROS, sugerirCuadro, MIN_PALABRAS_CELDA, QUE_PARADIGMA, PARADIGMAS_OP, QUE_ORIENTA, FUENTES_NEM, DE_DONDE_NEM, ARENA, COEV, COEV_NIV, TR_VER, TR_MIN_ARG, trLente, trPuntos, PRUEBA_ID, PRUEBA_NOMBRE, varianteDe, respuestasDe, AUTORES_T4, QUIEN_AVANZA, OBSTACULOS, QUE_OBSTACULO, NEURO_OP, NEUROMITOS, ES_INV_OP, ES_INVESTIGAR, ENFOQUE_OP, QUE_ENFOQUE, RUTA_OP, EN_QUE_RUTA, ETAPA_OP, QUE_ETAPA, FUENTE_IDEA_OP, DE_DONDE_IDEA, BUENA_IDEA_OP, BUENA_IDEA, DELIM_OP, AMPLIO_DELIMITADO, FALTA_OP, QUE_FALTA } from "./tareas-datos.js?v=2027010102";
-import { cierreDe, prorrogaDe, estaAbierta } from "./cierre-tareas.js?v=2026120701";
+import { TEMAS_TAREAS, TAREAS_DIG, califica, catalogoId, CUADROS, sugerirCuadro, MIN_PALABRAS_CELDA, QUE_PARADIGMA, PARADIGMAS_OP, QUE_ORIENTA, FUENTES_NEM, DE_DONDE_NEM, ARENA, COEV, COEV_NIV, TR_VER, TR_MIN_ARG, trLente, trPuntos, PRUEBA_ID, PRUEBA_NOMBRE, varianteDe, respuestasDe, AUTORES_T4, QUIEN_AVANZA, OBSTACULOS, QUE_OBSTACULO, NEURO_OP, NEUROMITOS, ES_INV_OP, ES_INVESTIGAR, ENFOQUE_OP, QUE_ENFOQUE, RUTA_OP, EN_QUE_RUTA, ETAPA_OP, QUE_ETAPA, FUENTE_IDEA_OP, DE_DONDE_IDEA, BUENA_IDEA_OP, BUENA_IDEA, DELIM_OP, AMPLIO_DELIMITADO, FALTA_OP, QUE_FALTA } from "./tareas-datos.js?v=2027010122";
+import { cierreDe, prorrogaDe, estaAbierta } from "./cierre-tareas.js?v=2027010122";
 import { docCuadro } from "./cuadro-word.js?v=2026110601";
-import { clasificar, ordenar, memorama, armar, mision } from "./juegos-nuevos.js?v=2027010102";
-import { JUEGOS_NUEVOS } from "./juegos-datos.js?v=2027010101";
+import { clasificar, ordenar, memorama, armar, mision } from "./juegos-nuevos.js?v=2027010122";
+import { JUEGOS_NUEVOS } from "./juegos-datos.js?v=2027010122";
 import { RUTAS, sugerirRuta, MIN_SALIDA, MIN_BITACORA, bitacoraCompleta, bitacoraAvance } from "./ruta-datos.js?v=2026111002";
 import { brillar, descubrir, miCielo, estadoAutor, misionPorFecha, autoresEn, recordarAlumno, olvidarAlumno, cieloLocal, encendidas, rango, TOTAL_ESTRELLAS, BRILLA, NOVA, TIPOS_PARA_ENCENDER, NOMBRE_TIPO, CLAVES_AUTOR } from "./cielo.js";
 import { formacionDe, formaciones, formacionDeTarea, abiertas as inscAbiertas, equipoDe, tareasDeFormacion, enEquipo } from "./equipos.js";

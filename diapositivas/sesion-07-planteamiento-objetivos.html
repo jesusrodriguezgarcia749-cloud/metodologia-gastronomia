@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 7 · El planteamiento del problema y los objetivos · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 7: Lunes 18 de enero · 10:30 a 11:30 · 1 hora
+     Programa ITES 1.3 · Etapa 2
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 3, páginas 34 a 38
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 1.3 · Etapa 2",
+      dia: "Lunes 18 de enero · Sesión 7 de 40",
+      titulo: "Plantear el problema",
+      subtitulo: "Del tema delimitado a los objetivos",
+      duracion: "1 hora",
+      imagen: "img/metodo/06-planteamiento.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hola! Hoy empezamos la <b>etapa dos</b>.", "Tu tema ya está delimitado: ahora vamos a <b>plantearlo</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Tema, pregunta u objetivo?",
+      enlace: "../tareas.html#tema-problema-objetivo",
+      textoEnlace: "Tareas → ¿Tema, pregunta u objetivo?",
+      pasos: ["Entra a **Tareas → ¿Tema, pregunta u objetivo?**", "Manda cada tarjeta a su cubeta.", "Fíjate en **cómo empieza**: ¿con signos de interrogación, con un verbo en infinitivo o con ninguno?"],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Antes de clase revisa en «Mi protocolo» cuántos guardaron su tema delimitado el jueves: a quien no lo tenga, pídele que lo termine hoy.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "El jueves delimitaste tu tema. Hoy lo conviertes en un problema de investigación.",
+      puntos: ["Entender qué es **plantear el problema**.", "Conocer sus **cinco elementos**.", "Redactar un **objetivo general** y sus **objetivos específicos**.", "Escribir tus objetivos en **«Mi protocolo»**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas del jueves?",
+      preguntas: [{"pregunta": "¿Cuáles son las cuatro preguntas del embudo?", "respuesta": "**Qué, con quiénes, dónde y cuándo.**"}, {"pregunta": "¿Cuál de las cuatro se olvida más?", "respuesta": "**El cuándo.**"}, {"pregunta": "¿Qué se escribe primero, el título o el tema delimitado?", "respuesta": "El **tema delimitado**. El título va al final."}],
+      minutos: "7-9" },
+
+    { tipo: "viajeMapa",
+      titulo: "Hoy: etapa dos",
+      etapa: 2,
+      texto: "Dejamos la **idea** y entramos al **planteamiento del problema**: la etapa que más se revisa en todo el protocolo.",
+      minutos: "9-10" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 1.3 · Etapa dos",
+      titulo: "¿Qué es plantear el problema?",
+      puntos: ["Es **afinar y estructurar** formalmente la idea de investigación.", "Pasas de «quiero estudiar esto» a «esto es **exactamente** lo que quiero saber».", "Un problema bien planteado ya contiene **la mitad de la solución**.", "Si el planteamiento falla, **todo lo demás** falla: la muestra, el cuestionario, el análisis."],
+      pasoAPaso: true,
+      notas: "Capítulo 3, página 36. Compendio, apartado uno punto tres punto uno.",
+      minutos: "10-12" },
+
+    { tipo: "tablaPasos",
+      titulo: "Los cinco elementos del planteamiento",
+      revelar: "fila",
+      columnas: ["Elemento", "Responde a…"],
+      filas: [["**Objetivos**", "¿A dónde quiero llegar?"], ["**Preguntas**", "¿Qué quiero responder?"], ["**Justificación**", "¿Por qué vale la pena?"], ["**Viabilidad**", "¿Se puede hacer?"], ["**Deficiencias en el conocimiento**", "¿Qué falta por saber?"]],
+      pie: "Hoy trabajamos **los objetivos**. El miércoles, preguntas, justificación y viabilidad.",
+      minutos: "12-15" },
+
+    { tipo: "pregunta",
+      pregunta: "¿Cuál de los cinco elementos crees que es el más difícil de escribir?",
+      respuesta: "Casi siempre son **los objetivos**: hay que decir con precisión qué se quiere lograr. Por eso empezamos por ahí.",
+      evaluacion: "Participación",
+      minutos: "15-16" },
+
+    { tipo: "tema",
+      titulo: "Cómo se escribe un objetivo",
+      puntos: ["Empieza con un **verbo en infinitivo**: determinar, describir, identificar, comparar, relacionar.", "Dice **qué** se va a conocer, **con quiénes**, **dónde** y **cuándo**: lo del embudo.", "Se puede **comprobar** al final: ¿lo logré o no?", "Es algo que se quiere **conocer**, no algo que se quiere **hacer** en el negocio."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": "Un objetivo empieza con un <b>verbo en infinitivo</b>."},
+      minutos: "16-19" },
+
+    { tipo: "tablaPasos",
+      titulo: "Objetivo mal escrito, objetivo bien escrito",
+      revelar: "fila",
+      columnas: ["Así no", "Así sí"],
+      filas: [["Conocer todo sobre el desperdicio de comida", "Determinar cuánto arroz cocido se desperdicia al día en cinco cocinas económicas del centro en febrero de 2027"], ["Lograr que los clientes esperen menos", "Describir el tiempo de espera de los comensales de dos marisquerías del malecón los sábados de marzo de 2027"], ["¿Qué opinan los turistas de la comida?", "Identificar los platillos que más piden los turistas en tres restaurantes del centro histórico en febrero de 2027"]],
+      pie: "Antes de cada clic: **¿qué tiene de malo el de la izquierda?**",
+      minutos: "19-23" },
+
+    { tipo: "pregunta",
+      pregunta: "«Lograr que los clientes esperen menos.» ¿Por qué no es un objetivo de investigación?",
+      respuesta: "Porque es una **meta de acción** del negocio. La investigación **conoce**: primero mide cuánto esperan y por qué; después el dueño decide qué hacer.",
+      evaluacion: "Participación",
+      minutos: "23-24" },
+
+    { tipo: "tema",
+      titulo: "El objetivo general y los específicos",
+      puntos: ["El **general** dice a dónde quieres llegar con todo el estudio.", "Los **específicos** son los **pasos** para llegar: dos o tres bastan.", "Si cumples todos los específicos, **cumples el general**.", "Cada específico tendrá su **pregunta**: eso lo vemos el miércoles."],
+      pasoAPaso: true,
+      minutos: "24-27" },
+
+    { tipo: "tablaPasos",
+      titulo: "Un ejemplo completo",
+      revelar: "fila",
+      columnas: ["Nivel", "Objetivo"],
+      filas: [["**General**", "Describir el desperdicio de pan en tres panaderías de San Román durante febrero de 2027"], ["**Específico uno**", "Determinar cuántas piezas de pan quedan sin vender al cierre de cada día"], ["**Específico dos**", "Identificar qué tipos de pan se desperdician más"], ["**Específico tres**", "Comparar el desperdicio entre semana y en fin de semana"]],
+      notas: "Pregunta después de cada fila: ¿este paso acerca al objetivo general?",
+      minutos: "27-31" },
+
+    { tipo: "pregunta",
+      pregunta: "Con el ejemplo de la panadería, propón un cuarto objetivo específico.",
+      respuesta: "Por ejemplo: **Identificar qué hacen las panaderías con el pan que sobra.** Cualquier paso vale si empieza con verbo en infinitivo y ayuda a cumplir el general.",
+      evaluacion: "Participación",
+      minutos: "31-33" },
+
+    { tipo: "tabla",
+      titulo: "Verbos para tus objetivos",
+      columnas: ["Si quieres…", "Usa verbos como…"],
+      filas: [["Explorar un tema nuevo", "Explorar, indagar, conocer cómo"], ["Describir cómo es algo", "Describir, determinar, identificar, cuantificar"], ["Ver si dos cosas van juntas", "Relacionar, comparar, asociar"], ["Buscar causas", "Explicar, determinar el efecto de"]],
+      pasoAPaso: true,
+      notas: "En «Mi protocolo» está la lista completa de verbos según el alcance. El alcance lo vemos en la etapa cuatro.",
+      minutos: "33-35" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "35-37" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Tus objetivos en «Mi protocolo»",
+      cronometro: 13,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso dos",
+      pasos: ["Entra a **Mi protocolo**, paso dos.", "Escribe tu **objetivo general** con un verbo en infinitivo.", "Escribe **dos o tres objetivos específicos**.", "Usa la **lista de verbos** de la plataforma.", "Dale **Guardar**. El miércoles les agregamos sus preguntas."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Pasa por los lugares y lee tres o cuatro objetivos en voz alta, sin decir de quién son. Corrige con el grupo los errores más comunes.",
+      minutos: "37-50" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién lee su objetivo general?",
+      pregunta: "Quien salga lee su objetivo. El grupo revisa: ¿empieza con verbo en infinitivo?, ¿dice qué, con quiénes, dónde y cuándo?",
+      minutos: "50-52" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Cierre: Memorama del planteamiento",
+      enlace: "../tareas.html#memorama-planteamiento",
+      textoEnlace: "Tareas → Memorama del planteamiento",
+      pasos: ["Entra a **Tareas → Memorama del planteamiento**.", "Encuentra las parejas: cada **elemento** con lo que significa."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Tiempo flexible: si vas atrasado, déjalo de tarea para antes del miércoles.",
+      minutos: "52-57" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Planteamiento del problema", "Objetivo general", "Objetivos específicos", "Verbo en infinitivo"],
+      minutos: "57-58" },
+
+    { tipo: "cierre",
+      evidencia: "Objetivo general y objetivos específicos en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Miércoles 20:** preguntas, justificación y viabilidad. Revisa tu objetivo con la lista de verbos de la plataforma. Tiempo estimado: una hora.",
+      mascota: {"accion": "celebrar", "texto": ["¡Ya tienes tus <b>objetivos</b>!", "El miércoles les ponemos sus <b>preguntas</b>."]},
+      minutos: "58-60" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

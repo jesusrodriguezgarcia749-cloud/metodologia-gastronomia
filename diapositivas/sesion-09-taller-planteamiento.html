@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 9 · Taller del planteamiento · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 9: Jueves 21 de enero · 7:00 a 9:00 · 2 horas
+     Programa ITES 1.3 · Etapa 2
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 3, páginas 43 a 52
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 1.3 · Etapa 2",
+      dia: "Jueves 21 de enero · Sesión 9 de 40",
+      titulo: "Taller del planteamiento",
+      subtitulo: "Redactar el problema completo",
+      duracion: "2 horas",
+      imagen: "img/metodo/06-planteamiento.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hoy es día de <b>taller</b>!", "Salimos con el planteamiento <b>completo</b> en «Mi protocolo»."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: Ordena el planteamiento",
+      enlace: "../tareas.html#ordena-planteamiento",
+      textoEnlace: "Tareas → Ordena el planteamiento",
+      pasos: ["Entra a **Tareas → Ordena el planteamiento**.", "Acomoda las partes **como van en el protocolo**."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Antes de clase, revisa el cuadro del planteamiento de cada equipo: qué preguntas todavía piden opiniones.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ya conoces las cinco partes. Hoy las juntas en un texto que se lea de corrido.",
+      puntos: ["Revisar los **errores más comunes** del planteamiento.", "Ver **un planteamiento completo** de ejemplo.", "Redactar **tu planteamiento** en «Mi protocolo».", "Revisarlo **con un compañero**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas de ayer?",
+      preguntas: [{"pregunta": "¿Qué criterio dice a quién beneficia el estudio?", "respuesta": "**Relevancia social.**"}, {"pregunta": "¿Qué criterio deja una forma de medir?", "respuesta": "**Utilidad metodológica.**"}, {"pregunta": "¿Qué son las deficiencias en el conocimiento?", "respuesta": "**Lo que todavía no se sabe** y tu estudio puede aportar."}],
+      minutos: "7-10" },
+
+    { tipo: "pregunta",
+      pregunta: "En el cuadro de ayer, ¿qué fue lo más difícil de escribir?",
+      respuesta: "Casi siempre es **la justificación** o **la viabilidad**. Hoy las escribimos con calma.",
+      evaluacion: "Participación",
+      notas: "Usa lo que viste en los cuadros de los equipos para ejemplificar sin decir de quién son.",
+      minutos: "10-12" },
+
+    { tipo: "viajeMapa",
+      titulo: "Cerramos la etapa dos",
+      etapa: 2,
+      texto: "Hoy terminamos el **planteamiento**. El lunes empieza la **etapa tres**: la revisión de la literatura.",
+      minutos: "12-13" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 1.3 · Etapa dos",
+      titulo: "Cómo se lee un planteamiento completo",
+      puntos: ["Primero, **el problema**: qué pasa y por qué importa.", "Después, **los objetivos** y **las preguntas**.", "Luego, **la justificación**: para qué sirve y a quién beneficia.", "Al final, **la viabilidad** y **lo que falta por saber**."],
+      pasoAPaso: true,
+      notas: "Capítulo 3, páginas 43 a 46: ejemplos de planteamientos completos.",
+      minutos: "13-16" },
+
+    { tipo: "tablaPasos",
+      titulo: "Un planteamiento completo: la merma de pan",
+      revelar: "fila",
+      columnas: ["Parte", "Texto"],
+      filas: [["**Problema**", "Tres panaderías de San Román tiran pan cada noche y no saben cuánto ni cuál."], ["**Objetivo general**", "Describir el desperdicio de pan en tres panaderías de San Román durante febrero de 2027."], ["**Preguntas**", "¿Cuántas piezas quedan sin vender al cierre? ¿Qué tipos de pan se desperdician más? ¿Hay más desperdicio entre semana o en fin de semana?"], ["**Justificación**", "Los dueños podrán ajustar cuánto hornear; el registro servirá a otras panaderías del barrio."], ["**Viabilidad**", "Un mes de registro al cierre, con permiso de los dueños; sin costo más que las hojas de registro."], ["**Lo que falta por saber**", "No hay datos publicados de merma en panaderías de barrio en Campeche."]],
+      notas: "Después de cada fila pregunta: ¿qué le falta?, ¿qué le sobra?",
+      minutos: "16-24" },
+
+    { tipo: "pregunta",
+      pregunta: "En la justificación del ejemplo, ¿qué criterios reconoces?",
+      respuesta: "**Implicaciones prácticas** (ajustar cuánto hornear) y **utilidad metodológica** (el registro que servirá a otras panaderías).",
+      evaluacion: "Participación",
+      minutos: "24-26" },
+
+    { tipo: "tablaPasos",
+      titulo: "Los cinco errores más comunes",
+      revelar: "fila",
+      columnas: ["Error", "Cómo se arregla"],
+      filas: [["Objetivos sin verbo en infinitivo o con metas de acción", "Empieza con determinar, describir o identificar"], ["Preguntas que piden una opinión", "Cambia «¿es mejor…?» por «¿qué prefieren…?» o «¿cuánto…?»"], ["Justificación vaga: «es muy importante»", "Di para qué sirve y a quién beneficia"], ["Viabilidad que nadie revisó", "Escribe cuánto tiempo, qué permiso y qué costo"], ["Objetivos y preguntas que no coinciden", "Una pregunta por cada objetivo específico"]],
+      minutos: "26-31" },
+
+    { tipo: "pregunta",
+      pregunta: "«Este estudio es muy importante porque la comida es parte de nuestra cultura.» ¿Cómo mejorarías esta justificación?",
+      respuesta: "Diciendo **para qué sirve** y **a quién beneficia**: por ejemplo, «servirá a las cocineras del mercado para registrar sus recetas y a la escuela para enseñarlas».",
+      evaluacion: "Participación",
+      minutos: "31-33" },
+
+    { tipo: "plataforma",
+      etiqueta: "Cuarto de escape",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Juego: Misión, el protocolo perdido",
+      enlace: "../tareas.html#mision-protocolo",
+      textoEnlace: "Tareas → Misión: el protocolo perdido",
+      pasos: ["Entra a **Tareas → Misión: el protocolo perdido**.", "Abre los **cinco candados** arreglando el planteamiento de la chef Marisol.", "Tienes **tres vidas**."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Diez minutos. Es el repaso de toda la etapa dos antes de escribir el propio.",
+      minutos: "33-43" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "43-45" },
+
+    { tipo: "tema",
+      titulo: "Cómo redactar el tuyo",
+      puntos: ["Empieza con **dos o tres renglones** que cuenten el problema: qué pasa, dónde y a quién afecta.", "Copia tus **objetivos** y tus **preguntas** del paso dos y revisa que coincidan.", "Escribe la **justificación** con al menos **dos criterios**.", "Cierra con la **viabilidad** y con **lo que falta por saber**."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": ["Primero cuenta el <b>problema</b>…", "…y después lo demás cae solo."]},
+      minutos: "45-48" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Tu planteamiento completo en «Mi protocolo»",
+      cronometro: 40,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso dos",
+      pasos: ["Entra a **Mi protocolo**, paso dos.", "Redacta el **problema** en dos o tres renglones.", "Revisa que **cada objetivo** tenga **su pregunta**.", "Completa la **justificación**, la **viabilidad** y **lo que falta por saber**.", "Dale **Guardar**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Pasa con cada alumno. Prioriza a quienes el lunes no tenían objetivos guardados.",
+      minutos: "48-88" },
+
+    { tipo: "tarea",
+      titulo: "Revisión entre compañeros",
+      cronometro: 12,
+      etiqueta: "En parejas · 12 minutos",
+      puntos: ["Intercambia tu planteamiento con un compañero.", "Revisa con la **tabla de los cinco errores**: ¿cuál encuentras?", "Díselo **con respeto**: qué está bien y qué mejorarías.", "Corrige el tuyo con lo que te dijeron y vuelve a **Guardar**."],
+      pasoAPaso: true,
+      minutos: "88-100" },
+
+    { tipo: "encuesta",
+      id: "s9-planteamiento",
+      pregunta: "¿Cómo va tu planteamiento?",
+      opciones: ["Completo y revisado", "Completo, pero con dudas", "Me falta la justificación o la viabilidad", "Me faltan los objetivos o las preguntas"],
+      notas: "Quienes contesten las dos últimas opciones necesitan acompañamiento: anótalos para revisarles el lunes.",
+      minutos: "100-102" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Cierre: ¿Tema, pregunta u objetivo?",
+      enlace: "../tareas.html#tema-problema-objetivo",
+      textoEnlace: "Tareas → ¿Tema, pregunta u objetivo?",
+      pasos: ["Vuelve a **Tareas → ¿Tema, pregunta u objetivo?**", "Esta vez intenta **no fallar ninguna**."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Tiempo flexible: si vas adelantado, dales hasta diez minutos; si vas atrasado, sáltalo.",
+      minutos: "102-110" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿En qué orden se leen las partes del planteamiento?", "respuesta": "**Problema, objetivos, preguntas, justificación, viabilidad y lo que falta por saber.**"}, {"pregunta": "¿Cuál es el error más común en la justificación?", "respuesta": "Quedarse en **«es muy importante»** sin decir para qué sirve."}, {"pregunta": "¿Qué etapa empieza el lunes?", "respuesta": "La **etapa tres**: la revisión de la literatura."}],
+      minutos: "110-114" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Planteamiento del problema", "Relevancia social", "Implicaciones prácticas", "Utilidad metodológica"],
+      minutos: "114-116" },
+
+    { tipo: "cierre",
+      evidencia: "Planteamiento completo en «Mi protocolo», revisado por un compañero.",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Lunes 25:** etapa tres, la revisión de la literatura. Lee el compendio, apartado uno punto tres punto dos. Tiempo estimado: una hora y cuarto.",
+      mascota: {"accion": "celebrar", "texto": ["¡Etapa dos <b>terminada</b>!", "El lunes vamos a ver <b>qué se sabe ya</b> de tu tema."]},
+      minutos: "116-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

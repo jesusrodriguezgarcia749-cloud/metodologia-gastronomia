@@ -88,4 +88,639 @@ export const JUEGOS_NUEVOS = {
       { titulo: 'Del tema al planteamiento completo', pasos: ['Tema delimitado', 'Objetivo general', 'Objetivos específicos', 'Preguntas de investigación', 'Justificación', 'Viabilidad', 'Deficiencias en el conocimiento'], x: 'Primero sabes sobre qué; luego a dónde quieres llegar y qué preguntas responderás; al final por qué vale la pena, si se puede y qué hace falta saber.' },
       { titulo: 'Cómo se construye un objetivo', pasos: ['Un verbo en infinitivo', 'Qué se va a estudiar', 'Con quiénes', 'Dónde', 'Cuándo'], x: 'Ejemplo: determinar · la cantidad de arroz desperdiciado · en cocinas económicas · del centro de Campeche · durante febrero de 2027.' },
     ] },
+  'fuente-confiable': {
+   "clave": "fuente-confiable",
+   "motor": "clasificar",
+   "n": 10,
+   "intro": "Encontraste algo sobre tu tema. ¿Es una <b>fuente académica</b> para tu marco teórico, <b>solo una pista</b> para buscar la original, o <b>no sirve</b>? Toca o arrastra.",
+   "cubetas": [
+    [
+     "A",
+     "Fuente académica",
+     "#3F7A4F",
+     "🎓",
+     "Sirve para el marco teórico"
+    ],
+    [
+     "P",
+     "Solo una pista",
+     "#E07B39",
+     "🧭",
+     "Busca la fuente original"
+    ],
+    [
+     "N",
+     "No sirve",
+     "#C0503F",
+     "🚫",
+     "Sin autor ni evidencia"
+    ]
+   ],
+   "items": [
+    {
+     "e": "📰",
+     "q": "Un artículo de una revista de turismo y gastronomía encontrado en Redalyc, con método y referencias.",
+     "c": "A",
+     "x": "Revista académica con revisión de expertos."
+    },
+    {
+     "e": "💬",
+     "q": "Un comentario en un grupo de cocineros que dice «nadie come ya pan de cazón».",
+     "c": "N",
+     "x": "Es una opinión sin datos ni autor identificable."
+    },
+    {
+     "e": "🎓",
+     "q": "Una tesis de licenciatura en gastronomía publicada en el repositorio de una universidad.",
+     "c": "A",
+     "x": "Pasó por un comité y cita sus fuentes."
+    },
+    {
+     "e": "📱",
+     "q": "Un video corto de redes sociales sobre «la verdadera historia de la cochinita».",
+     "c": "N",
+     "x": "No dice de dónde salen los datos."
+    },
+    {
+     "e": "📝",
+     "q": "Una nota de periódico que menciona «un estudio de la UNAM» sobre desperdicio, pero no dice cuál.",
+     "c": "P",
+     "x": "Te da una pista: busca el estudio original y cita ese."
+    },
+    {
+     "e": "📊",
+     "q": "Un reporte del INEGI con datos de gasto de los hogares en alimentos.",
+     "c": "A",
+     "x": "Es una fuente oficial con método publicado."
+    },
+    {
+     "e": "🍳",
+     "q": "Un blog de recetas sin autor que explica el origen del mole.",
+     "c": "N",
+     "x": "Sin autor ni referencias no se puede verificar."
+    },
+    {
+     "e": "📚",
+     "q": "Un capítulo de un libro académico sobre cocina mexicana, con autor, editorial y año.",
+     "c": "A",
+     "x": "Libro académico identificable y citable."
+    },
+    {
+     "e": "🌐",
+     "q": "Una página de Wikipedia sobre la gastronomía de Campeche, con referencias al final.",
+     "c": "P",
+     "x": "No se cita Wikipedia, pero sus referencias te llevan a fuentes que sí."
+    },
+    {
+     "e": "🏨",
+     "q": "La página de un restaurante que cuenta «cómo nació» su platillo estrella.",
+     "c": "N",
+     "x": "Es publicidad, no evidencia."
+    },
+    {
+     "e": "📄",
+     "q": "Un artículo de SciELO sobre hábitos de consumo de comida rápida en estudiantes.",
+     "c": "A",
+     "x": "Base académica con revistas revisadas."
+    },
+    {
+     "e": "🎙️",
+     "q": "Un pódcast en el que un chef famoso comenta un estudio y da el nombre de los autores.",
+     "c": "P",
+     "x": "Con el nombre de los autores puedes buscar el estudio original."
+    }
+   ]
+  },
+  'memorama-fuentes': {
+   "clave": "memorama-fuentes",
+   "motor": "memorama",
+   "n": 6,
+   "intro": "Voltea dos cartas a la vez y encuentra las parejas: cada <b>fuente</b> con lo que es.",
+   "pares": [
+    {
+     "a": "Fuente primaria",
+     "b": "Un estudio con resultados originales de sus autores"
+    },
+    {
+     "a": "Fuente secundaria",
+     "b": "Una reseña o un libro que resume otros estudios"
+    },
+    {
+     "a": "Fuente terciaria",
+     "b": "Un buscador o catálogo que te lleva a otras fuentes"
+    },
+    {
+     "a": "Redalyc",
+     "b": "Base de revistas académicas de América Latina, gratuita"
+    },
+    {
+     "a": "Google Académico",
+     "b": "Buscador de artículos, tesis y libros académicos"
+    },
+    {
+     "a": "Repositorio",
+     "b": "Donde una universidad publica las tesis de sus alumnos"
+    },
+    {
+     "a": "Palabras clave",
+     "b": "Los términos que escribes en la base para encontrar fuentes"
+    },
+    {
+     "a": "Plagio",
+     "b": "Usar las palabras o ideas de otro sin citarlo"
+    }
+   ]
+  },
+  'cita-apa': {
+   "clave": "cita-apa",
+   "motor": "clasificar",
+   "n": 10,
+   "intro": "Revisa cada cita o referencia: ¿está <b>bien en APA</b>, le <b>falta un dato</b> o tiene la <b>forma equivocada</b>? Toca o arrastra.",
+   "cubetas": [
+    [
+     "ok",
+     "Bien en APA",
+     "#3F7A4F",
+     "✅",
+     "Así se queda"
+    ],
+    [
+     "falta",
+     "Le falta un dato",
+     "#E07B39",
+     "🧩",
+     "Autor, año o página"
+    ],
+    [
+     "forma",
+     "Forma equivocada",
+     "#C0503F",
+     "❌",
+     "Así no se cita en APA"
+    ]
+   ],
+   "items": [
+    {
+     "e": "✍️",
+     "q": "(Ramírez, 2022)",
+     "c": "ok",
+     "x": "Apellido y año entre paréntesis: cita parentética correcta."
+    },
+    {
+     "e": "✍️",
+     "q": "Ramírez (2022) encontró que una quinta parte del pan no se vende.",
+     "c": "ok",
+     "x": "Cita narrativa: el apellido en la oración y el año entre paréntesis."
+    },
+    {
+     "e": "✍️",
+     "q": "(Ramírez)",
+     "c": "falta",
+     "x": "Le falta el año de publicación."
+    },
+    {
+     "e": "✍️",
+     "q": "«El pan dulce es el que más se desperdicia» (Ramírez, 2022).",
+     "c": "falta",
+     "x": "Es una cita textual: le falta el número de página."
+    },
+    {
+     "e": "✍️",
+     "q": "(Luis Ramírez Pérez, Campeche)",
+     "c": "forma",
+     "x": "APA usa solo el apellido y el año, no el nombre completo ni la ciudad."
+    },
+    {
+     "e": "✍️",
+     "q": "(www.redalyc.org)",
+     "c": "forma",
+     "x": "Una liga no es una cita: va el autor y el año."
+    },
+    {
+     "e": "✍️",
+     "q": "(Cruz y Pech, 2021)",
+     "c": "ok",
+     "x": "Dos autores: se escriben los dos apellidos con «y»."
+    },
+    {
+     "e": "✍️",
+     "q": "(Uc et al., 2023)",
+     "c": "ok",
+     "x": "Tres autores o más: el primer apellido y «et al.»."
+    },
+    {
+     "e": "✍️",
+     "q": "(2021)",
+     "c": "falta",
+     "x": "Le falta el apellido del autor."
+    },
+    {
+     "e": "✍️",
+     "q": "(Revista de Alimentos y Sociedad, 2022)",
+     "c": "forma",
+     "x": "Se cita al autor, no a la revista."
+    },
+    {
+     "e": "📄",
+     "q": "Cruz, M. y Pech, A. (2021). La merma en restaurantes familiares. Estudios Gastronómicos, 4(1), 12-28.",
+     "c": "ok",
+     "x": "Referencia completa: autores, año, título, revista, volumen, número y páginas."
+    },
+    {
+     "e": "📄",
+     "q": "La merma en restaurantes familiares. Estudios Gastronómicos.",
+     "c": "falta",
+     "x": "Le faltan los autores, el año, el volumen y las páginas."
+    }
+   ]
+  },
+  'ordena-indice': {
+   "clave": "ordena-indice",
+   "motor": "ordenar",
+   "intro": "Ordena los apartados del marco teórico del <b>más general</b> al <b>más particular</b>. Toca una pieza y luego otra para cambiarlas.",
+   "rondas": [
+    {
+     "titulo": "El desperdicio de pan en panaderías de San Román",
+     "pasos": [
+      "El desperdicio de alimentos en el mundo",
+      "El desperdicio de alimentos en México",
+      "La merma en las panaderías",
+      "El pan que no se vende en panaderías de barrio",
+      "Las panaderías de San Román"
+     ],
+     "x": "Del problema mundial al caso concreto de tu estudio."
+    },
+    {
+     "titulo": "La satisfacción de los comensales de las marisquerías del malecón",
+     "pasos": [
+      "La calidad en el servicio de alimentos",
+      "La satisfacción del cliente en restaurantes",
+      "La satisfacción en marisquerías",
+      "El tiempo de espera y la satisfacción",
+      "Las marisquerías del malecón de Campeche"
+     ],
+     "x": "Del concepto general al fenómeno y al lugar de tu estudio."
+    },
+    {
+     "titulo": "Cómo se redacta el marco teórico",
+     "pasos": [
+      "Buscar y leer las fuentes",
+      "Hacer las fichas de lectura",
+      "Armar el índice de temas",
+      "Acomodar las fichas en cada apartado",
+      "Redactar cada apartado con tus palabras y citas"
+     ],
+     "x": "El método de índices: primero se ordena, después se redacta."
+    }
+   ]
+  },
+  'que-alcance': {
+   "clave": "que-alcance",
+   "motor": "clasificar",
+   "n": 10,
+   "intro": "¿Qué <b>alcance</b> tiene cada objetivo o pregunta? Fíjate en el verbo y en si busca describir, relacionar o encontrar causas.",
+   "cubetas": [
+    [
+     "exp",
+     "Exploratorio",
+     "#8E5BA8",
+     "🧭",
+     "Tema poco estudiado"
+    ],
+    [
+     "des",
+     "Descriptivo",
+     "#2E6FA8",
+     "📋",
+     "Cómo es, cuánto"
+    ],
+    [
+     "cor",
+     "Correlacional",
+     "#3F7A4F",
+     "🔗",
+     "Si dos cosas van juntas"
+    ],
+    [
+     "expl",
+     "Explicativo",
+     "#C0503F",
+     "⚙️",
+     "Por qué pasa"
+    ]
+   ],
+   "items": [
+    {
+     "e": "🚚",
+     "q": "Explorar qué comida venden los food trucks de Campeche, un tema que nadie ha estudiado.",
+     "c": "exp",
+     "x": "Tema nuevo: primero se explora."
+    },
+    {
+     "e": "☕",
+     "q": "Describir el perfil de los clientes de un café de especialidad: edad, frecuencia y gasto.",
+     "c": "des",
+     "x": "Especifica características."
+    },
+    {
+     "e": "🐟",
+     "q": "¿Se relaciona el tiempo de espera con la calificación del servicio en las marisquerías?",
+     "c": "cor",
+     "x": "Pregunta si dos variables van juntas."
+    },
+    {
+     "e": "🍞",
+     "q": "Determinar qué causa que el pan se endurezca antes en una panadería que en otra.",
+     "c": "expl",
+     "x": "Busca la causa."
+    },
+    {
+     "e": "🍚",
+     "q": "¿Cuántos kilos de arroz se desperdician al día en cinco cocinas económicas?",
+     "c": "des",
+     "x": "Mide cuánto: descriptivo."
+    },
+    {
+     "e": "🌮",
+     "q": "Relacionar el precio de los tacos con la cantidad de clientes en tres taquerías.",
+     "c": "cor",
+     "x": "El verbo relacionar anuncia lo correlacional."
+    },
+    {
+     "e": "🧪",
+     "q": "Demostrar con un experimento que la temperatura del horno cambia la textura del pan.",
+     "c": "expl",
+     "x": "Prueba una causa con un experimento."
+    },
+    {
+     "e": "🍫",
+     "q": "Conocer cómo se usa hoy el cacao en las cocinas de los pueblos del Camino Real, del que casi no hay estudios.",
+     "c": "exp",
+     "x": "Tema poco estudiado."
+    },
+    {
+     "e": "🏨",
+     "q": "¿Qué porcentaje de los huéspedes desayuna en el hotel?",
+     "c": "des",
+     "x": "Un porcentaje describe."
+    },
+    {
+     "e": "🎵",
+     "q": "¿Los clientes que escuchan música lenta se quedan más tiempo en la mesa?",
+     "c": "cor",
+     "x": "Pregunta si dos cosas van juntas; para probar la causa haría falta un experimento."
+    },
+    {
+     "e": "🍰",
+     "q": "Explicar por qué los clientes dejan de pedir postre cuando sube el precio, con una prueba controlada de precios.",
+     "c": "expl",
+     "x": "Busca la causa con control."
+    },
+    {
+     "e": "🥗",
+     "q": "Indagar qué opinan los jóvenes de los restaurantes veganos en Campeche, donde casi no hay.",
+     "c": "exp",
+     "x": "Fenómeno nuevo en la región."
+    }
+   ]
+  },
+  'memorama-alcances': {
+   "clave": "memorama-alcances",
+   "motor": "memorama",
+   "n": 6,
+   "intro": "Voltea dos cartas a la vez y encuentra las parejas: cada <b>alcance</b> con lo que busca.",
+   "pares": [
+    {
+     "a": "Exploratorio",
+     "b": "Examina un tema poco estudiado o novedoso"
+    },
+    {
+     "a": "Descriptivo",
+     "b": "Especifica características y las mide"
+    },
+    {
+     "a": "Correlacional",
+     "b": "Conoce la relación entre dos o más variables"
+    },
+    {
+     "a": "Explicativo",
+     "b": "Busca las causas de un fenómeno"
+    },
+    {
+     "a": "Describir",
+     "b": "Verbo propio del alcance descriptivo"
+    },
+    {
+     "a": "Relacionar",
+     "b": "Verbo propio del alcance correlacional"
+    },
+    {
+     "a": "Correlación",
+     "b": "Dos variables cambian juntas, sin probar causa"
+    },
+    {
+     "a": "Experimento",
+     "b": "Controla condiciones para probar qué causa qué"
+    }
+   ]
+  },
+  'correlacion-causa': {
+   "clave": "correlacion-causa",
+   "motor": "clasificar",
+   "n": 10,
+   "intro": "Lee cada conclusión. ¿Muestra <b>solo una relación</b>, <b>prueba una causa</b> o <b>no se puede concluir</b> eso con esos datos?",
+   "cubetas": [
+    [
+     "rel",
+     "Solo una relación",
+     "#3F7A4F",
+     "🔗",
+     "Van juntas, sin probar causa"
+    ],
+    [
+     "causa",
+     "Prueba una causa",
+     "#2E6FA8",
+     "⚙️",
+     "Hubo control o experimento"
+    ],
+    [
+     "no",
+     "No se puede concluir",
+     "#C0503F",
+     "🚫",
+     "Los datos no alcanzan"
+    ]
+   ],
+   "items": [
+    {
+     "e": "🍦",
+     "q": "En los días más calurosos se vendió más helado: «hay relación entre calor y ventas».",
+     "c": "rel",
+     "x": "Se observó que van juntas."
+    },
+    {
+     "e": "🍦",
+     "q": "En los días más calurosos se vendió más helado: «el calor causa las ventas».",
+     "c": "no",
+     "x": "Con solo observar, no se prueba la causa: puede haber otras variables, como los turistas."
+    },
+    {
+     "e": "🧪",
+     "q": "Dos grupos al azar probaron el mismo pan horneado a dos temperaturas; el de mayor temperatura salió más duro.",
+     "c": "causa",
+     "x": "Hubo manipulación y grupos al azar: es un experimento."
+    },
+    {
+     "e": "🐟",
+     "q": "Los clientes que esperaron más calificaron peor el servicio en la encuesta.",
+     "c": "rel",
+     "x": "Es una correlación medida en una encuesta."
+    },
+    {
+     "e": "🐟",
+     "q": "Una encuesta a diez clientes «demuestra» que todos los campechanos prefieren el pescado frito.",
+     "c": "no",
+     "x": "Diez clientes no representan a toda la ciudad."
+    },
+    {
+     "e": "🎵",
+     "q": "El restaurante cambió la música a propósito, un día sí y otro no, y midió cuánto tardaban los clientes en comer.",
+     "c": "causa",
+     "x": "Manipuló una variable y comparó."
+    },
+    {
+     "e": "💰",
+     "q": "Las mesas con más personas dejaron más propina.",
+     "c": "rel",
+     "x": "Dos variables que van juntas."
+    },
+    {
+     "e": "💬",
+     "q": "Tres cocineras dijeron que el comal de barro sabe mejor: «el barro mejora el sabor».",
+     "c": "no",
+     "x": "Son opiniones de pocas personas, sin comparación controlada."
+    },
+    {
+     "e": "🍰",
+     "q": "A la mitad de las mesas, elegidas al azar, se les ofreció postre con foto; pidieron más postre que las demás.",
+     "c": "causa",
+     "x": "Grupos al azar y una sola diferencia: experimento."
+    },
+    {
+     "e": "☕",
+     "q": "Los estudiantes que toman más café dijeron dormir menos.",
+     "c": "rel",
+     "x": "Van juntas, pero no sabemos qué causa qué."
+    },
+    {
+     "e": "📱",
+     "q": "Un comentario en internet dice que las apps de entrega «arruinaron» las fondas.",
+     "c": "no",
+     "x": "Es una opinión sin datos."
+    },
+    {
+     "e": "🥗",
+     "q": "Los comensales que conocían la historia del platillo le dieron mejor calificación.",
+     "c": "rel",
+     "x": "Es una relación; para probar la causa habría que contar la historia a un grupo al azar."
+    }
+   ]
+  },
+  'hecho-impresion': {
+   "clave": "hecho-impresion",
+   "motor": "clasificar",
+   "n": 10,
+   "intro": "Estas líneas salieron de unas <b>notas de campo</b> en una cocina de mercado. ¿Es un <b>hecho</b> que se observó o una <b>impresión</b> del investigador?",
+   "cubetas": [
+    [
+     "h",
+     "Hecho observado",
+     "#2E6FA8",
+     "👁️",
+     "Lo que se vio o se escuchó"
+    ],
+    [
+     "i",
+     "Impresión mía",
+     "#E07B39",
+     "💭",
+     "Lo que yo interpreto"
+    ]
+   ],
+   "items": [
+    {
+     "e": "👁️",
+     "q": "La cocinera mayor probó el caldo tres veces antes de servirlo.",
+     "c": "h",
+     "x": "Es una acción que se vio."
+    },
+    {
+     "e": "💭",
+     "q": "La cocinera mayor parecía desconfiar de las jóvenes.",
+     "c": "i",
+     "x": "«Parecía» es tu interpretación."
+    },
+    {
+     "e": "👁️",
+     "q": "Dijo: «Así me enseñó mi mamá, sin medir nada».",
+     "c": "h",
+     "x": "Son sus palabras textuales."
+    },
+    {
+     "e": "💭",
+     "q": "Creo que le molesta que le pregunten por la receta.",
+     "c": "i",
+     "x": "Es lo que tú crees."
+    },
+    {
+     "e": "👁️",
+     "q": "A las once llegaron seis clientes y tres pidieron relleno negro.",
+     "c": "h",
+     "x": "Es un registro de lo que pasó."
+    },
+    {
+     "e": "💭",
+     "q": "El ambiente era triste porque había pocos clientes.",
+     "c": "i",
+     "x": "«Triste» es una interpretación."
+    },
+    {
+     "e": "👁️",
+     "q": "La joven escribió la receta en una libreta mientras la mayor cocinaba.",
+     "c": "h",
+     "x": "Acción observada."
+    },
+    {
+     "e": "💭",
+     "q": "Seguramente la joven quiere abrir su propio negocio.",
+     "c": "i",
+     "x": "Es una suposición."
+    },
+    {
+     "e": "👁️",
+     "q": "Usaron leña en el fogón grande y gas en la estufa pequeña.",
+     "c": "h",
+     "x": "Se puede verificar."
+    },
+    {
+     "e": "💭",
+     "q": "La comida de leña les parece más auténtica.",
+     "c": "i",
+     "x": "Si ellas no lo dijeron, es tu impresión."
+    },
+    {
+     "e": "👁️",
+     "q": "La cocinera mayor dijo que lleva treinta años en el mercado.",
+     "c": "h",
+     "x": "Es lo que dijo."
+    },
+    {
+     "e": "💭",
+     "q": "Es la cocinera más respetada del mercado.",
+     "c": "i",
+     "x": "Habría que observarlo o preguntarlo, no suponerlo."
+    }
+   ]
+  },
 };
