@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 27 · Tamaño de la muestra y estadística básica · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 27: Miércoles 10 de marzo · 10:30 a 12:30 · 2 horas
+     Programa ITES 2.4 · Etapa 7
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 8, páginas 177 a 190
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 2.4 · Etapa 7",
+      dia: "Miércoles 10 de marzo · Sesión 27 de 40",
+      titulo: "Cuántos y qué tan",
+      subtitulo: "Tamaño de la muestra y estadística básica",
+      duracion: "2 horas",
+      imagen: "img/metodo/09-muestra.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Buenos días! Hoy hacemos <b>cuentas</b>.", "Tranquilos: la calculadora hace lo difícil."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Qué muestra es?",
+      enlace: "../tareas.html#que-muestra",
+      textoEnlace: "Tareas → ¿Qué muestra es?",
+      pasos: ["Entra a **Tareas → ¿Qué muestra es?**", "Nivel **Experto**."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "El lunes decidiste a quiénes. Hoy, a cuántos y cómo describir lo que midas.",
+      puntos: ["Entender el **margen de error** y el **nivel de confianza**.", "Calcular el **tamaño de tu muestra**.", "Calcular **media, mediana, moda y rango**.", "Llenar tu cuadro **«Mi población y mi muestra»**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas del lunes?",
+      preguntas: [{"pregunta": "¿Qué es la muestra?", "respuesta": "El **subgrupo** que de verdad estudias."}, {"pregunta": "¿Qué la hace probabilística?", "respuesta": "Que todos tienen **la misma posibilidad** de ser elegidos."}],
+      minutos: "7-9" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 2.4",
+      titulo: "¿De qué depende cuántos necesitas?",
+      puntos: ["Del **tamaño de la población**.", "Del **margen de error** que aceptas: casi siempre, **cinco por ciento**.", "Del **nivel de confianza**: casi siempre, **noventa y cinco por ciento**.", "Entre **más preciso** quieras ser, **más casos** necesitas."],
+      pasoAPaso: true,
+      notas: "Capítulo 8, páginas 178 a 181.",
+      minutos: "9-12" },
+
+    { tipo: "tablaPasos",
+      titulo: "Cuántos necesitas, aproximadamente",
+      revelar: "fila",
+      columnas: ["Población", "Muestra con 95 % y 5 %"],
+      filas: [["Cien", "Ochenta"], ["Quinientos", "Doscientos diecisiete"], ["Mil", "Doscientos setenta y ocho"], ["Diez mil", "Trescientos setenta"]],
+      notas: "Cifras redondeadas con la fórmula de Hernández Sampieri. Observa que, aunque la población crece mucho, la muestra crece poco.",
+      minutos: "12-15" },
+
+    { tipo: "pregunta",
+      pregunta: "¿Por qué con diez mil personas bastan unas trescientas setenta?",
+      respuesta: "Porque, si la muestra es **al azar**, unas cuantas cucharadas bien elegidas dicen cómo está la olla. La precisión depende más del **azar** que del tamaño de la población.",
+      evaluacion: "Participación",
+      minutos: "15-17" },
+
+    { tipo: "plataforma",
+      etiqueta: "En la plataforma",
+      tipoAct: "Práctica guiada",
+      titulo: "La calculadora de muestra",
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso siete",
+      pasos: ["Entra a **Mi protocolo**, paso siete, y abre la **calculadora de muestra**.", "Escribe el **tamaño de tu población**.", "Deja **noventa y cinco** de confianza y **cinco** de error.", "Anota el resultado."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Hazlo en vivo con la población de un alumno voluntario.",
+      minutos: "17-24" },
+
+    { tipo: "tema",
+      titulo: "Si tu población es pequeña",
+      puntos: ["Si son **pocos**, como los doce cocineros de un mercado, estudia **a todos**.", "Si tu muestra es **no probabilística**, no uses la calculadora: di **cuántos** y **por qué**.", "En lo cualitativo, la muestra se decide por **saturación**."],
+      pasoAPaso: true,
+      minutos: "24-26" },
+
+    { tipo: "tablaPasos",
+      titulo: "Las medidas de tendencia central",
+      revelar: "fila",
+      columnas: ["Medida", "Qué es", "Con 4, 5, 6, 6 y 9"],
+      filas: [["**Media**", "El promedio", "Seis"], ["**Mediana**", "El valor del centro", "Seis"], ["**Moda**", "El que más se repite", "Seis"]],
+      notas: "Haz la suma en el pizarrón: treinta entre cinco da seis.",
+      minutos: "26-31" },
+
+    { tipo: "pregunta",
+      pregunta: "Tiempos de espera: 3, 4, 4, 5 y 40 minutos. ¿Media o mediana? ¿Por qué?",
+      respuesta: "La **media** sale de **once punto dos** por culpa del cuarenta; la **mediana**, **cuatro**, describe mejor a casi todos. Con valores extremos, conviene la mediana.",
+      evaluacion: "Participación",
+      minutos: "31-33" },
+
+    { tipo: "tablaPasos",
+      titulo: "Las medidas de variabilidad",
+      revelar: "fila",
+      columnas: ["Medida", "Qué dice"],
+      filas: [["**Rango**", "La diferencia entre el mayor y el menor"], ["**Desviación estándar**", "Qué tan lejos de la media están los datos, en promedio"]],
+      minutos: "33-36" },
+
+    { tipo: "pregunta",
+      pregunta: "Dos cafeterías tienen espera promedio de seis minutos. En una la desviación es de uno y en otra de cinco. ¿Qué significa?",
+      respuesta: "En la segunda los tiempos son **mucho más variables**: unos esperan poco y otros mucho.",
+      evaluacion: "Participación",
+      minutos: "36-37" },
+
+    { tipo: "plataforma",
+      etiqueta: "Cuarto de escape",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Juego: Misión, las cinco medidas",
+      enlace: "../tareas.html#mision-medidas",
+      textoEnlace: "Tareas → Misión: las cinco medidas",
+      pasos: ["Entra a **Tareas → Misión: las cinco medidas**.", "Abre los cinco candados calculando.", "Tienes **tres vidas**."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Ocho minutos.",
+      minutos: "37-45" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "45-47" },
+
+    { tipo: "tema",
+      titulo: "Antes de empezar tu cuadro",
+      puntos: ["Es **individual**: con tu propio protocolo.", "Tu **población**, tu **unidad de análisis**, el **tipo** de muestra, **cuántos** y **cómo** los eliges.", "En la tercera columna: **qué harías si no pudieras elegir al azar**.", "El **ejemplo guía** es de una panadería: **no lo copies**."],
+      pasoAPaso: true,
+      minutos: "47-49" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tarea individual en la plataforma",
+      tipoAct: "Tarea · con calificación",
+      titulo: "Mi población y mi muestra",
+      cronometro: 43,
+      enlace: "../tareas.html#mi-muestra",
+      textoEnlace: "Tareas → Mi población y mi muestra",
+      pasos: ["Entra a **Tareas → Mi población y mi muestra**.", "Usa la **calculadora** de «Mi protocolo» para el tamaño.", "Explica **paso a paso** cómo elegirás a tus casos.", "Al terminar, **Enviar al maestro**. Se cierra hoy a las **once cincuenta y nueve de la noche**."],
+      pasoAPaso: true,
+      evaluacion: "Tareas (cuadro individual)",
+      notas: "Mira el Monitor en vivo. Revisa que quien use muestra por conveniencia no diga que va a generalizar.",
+      minutos: "49-92" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién dice cuántos va a estudiar?",
+      pregunta: "Quien salga dice su población, su muestra y cómo la elegirá. El grupo revisa: ¿es realista para las vacaciones?",
+      minutos: "92-94" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Tu muestra en «Mi protocolo»",
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso siete",
+      pasos: ["Entra a **Mi protocolo**, paso siete.", "Copia tu **población**, tu **muestra** y cómo la eliges.", "Dale **Guardar**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      minutos: "94-104" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿Con qué confianza y margen se calcula casi siempre?", "respuesta": "**Noventa y cinco** por ciento y **cinco** por ciento."}, {"pregunta": "¿Qué medida conviene si hay valores extremos?", "respuesta": "La **mediana**."}, {"pregunta": "¿Qué dice la desviación estándar?", "respuesta": "Qué tan **dispersos** están los datos."}],
+      minutos: "104-108" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Margen de error", "Nivel de confianza", "Media", "Mediana"],
+      minutos: "108-110" },
+
+    { tipo: "cierre",
+      evidencia: "Cuadro «Mi población y mi muestra», individual; tu muestra en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Jueves 11:** la muestra en el enfoque cualitativo y en el mixto. Repasa los tipos de muestra. Tiempo estimado: tres cuartos de hora.",
+      mascota: {"accion": "celebrar", "texto": ["¡Ya sabes <b>cuántos</b>!", "Mañana, la muestra en las <b>otras rutas</b>."]},
+      minutos: "110-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

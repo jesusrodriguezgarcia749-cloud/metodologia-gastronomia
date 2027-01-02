@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 28 · La muestra cualitativa y mixta · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 28: Jueves 11 de marzo · 7:00 a 9:00 · 2 horas
+     Complemento del docente · Muestreo cualitativo y mixto
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 13, páginas 382 a 391; capítulo 17, página 567
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Complemento del docente · Etapa 7",
+      dia: "Jueves 11 de marzo · Sesión 28 de 40",
+      titulo: "Pocos, pero bien elegidos",
+      subtitulo: "La muestra cualitativa y mixta",
+      duracion: "2 horas",
+      imagen: "img/metodo/03-cualitativo.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hola! Hoy vemos que en lo cualitativo <b>no importa cuántos</b>…", "…sino <b>quiénes</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Muestra de qué ruta?",
+      enlace: "../tareas.html#muestra-ruta",
+      textoEnlace: "Tareas → ¿Muestra de qué ruta?",
+      pasos: ["Entra a **Tareas → ¿Muestra de qué ruta?**", "¿Es propia de la ruta **cuantitativa**, **cualitativa** o **mixta**?"],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Es diagnóstico.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ayer calculaste tu muestra cuantitativa. Hoy, cómo se elige en las otras rutas.",
+      puntos: ["Entender por qué la muestra cualitativa **no busca representar**.", "Conocer los tipos de muestra **cualitativa**.", "Entender la **saturación**.", "Ver cómo se combinan las muestras en un estudio **mixto**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas de ayer?",
+      preguntas: [{"pregunta": "¿Qué medida conviene con valores extremos?", "respuesta": "La **mediana**."}, {"pregunta": "¿Cuándo estudias a todos?", "respuesta": "Cuando la población es **pequeña**."}],
+      minutos: "7-9" },
+
+    { tipo: "tablaPasos",
+      titulo: "La muestra en las dos rutas",
+      revelar: "fila",
+      columnas: ["Parte", "Cuantitativa", "Cualitativa"],
+      filas: [["**Para qué**", "Representar y generalizar", "Comprender a profundidad"], ["**Cómo se elige**", "Al azar", "A propósito"], ["**Cuántos**", "Se calcula", "Hasta la saturación"], ["**Cuándo se decide**", "Antes de recoger", "Se ajusta en el campo"]],
+      notas: "Capítulo 13, páginas 382 a 386. Compendio, apartado dos punto cuatro.",
+      minutos: "9-13" },
+
+    { tipo: "tablaPasos",
+      titulo: "Tipos de muestra cualitativa",
+      revelar: "fila",
+      columnas: ["Tipo", "Cómo se elige", "En la cocina"],
+      filas: [["**De expertos**", "Personas que saben mucho del tema", "Cocineras con más de veinte años en el mercado"], ["**De casos tipo**", "Casos comunes que representan una situación", "Tres fondas familiares típicas del centro"], ["**En cadena o bola de nieve**", "Cada participante recomienda a otro", "Una cocinera recomienda a su comadre"], ["**De máxima variación**", "Casos muy distintos entre sí", "Un restaurante de lujo, una fonda y un puesto"], ["**Por oportunidad**", "Casos que aparecen en el momento", "Un chef que llegó de visita al mercado"]],
+      notas: "Capítulo 13, páginas 386 a 391.",
+      minutos: "13-19" },
+
+    { tipo: "pregunta",
+      pregunta: "Quieres entender cómo se transmiten las recetas. ¿Qué muestra cualitativa usarías?",
+      respuesta: "Por ejemplo, **de expertos** (cocineras con mucha experiencia) o **en cadena** (que cada una recomiende a otra).",
+      evaluacion: "Participación",
+      minutos: "19-21" },
+
+    { tipo: "observa",
+      titulo: "La saturación",
+      etiqueta: "Cuándo dejar de buscar",
+      imagen: "img/metodo/03-cualitativo.jpg",
+      puntos: ["En lo cualitativo no se fija de antemano **cuántos**.", "Sigues recogiendo datos hasta que **ya no aparece nada nuevo**.", "A eso se le llama **saturación**.", "A veces llega con **ocho** entrevistas; a veces con **veinte**."],
+      pasoAPaso: true,
+      notas: "Capítulo 13, página 384.",
+      minutos: "21-24" },
+
+    { tipo: "pregunta",
+      pregunta: "En la entrevista doce ya no aparece nada que no hubieran dicho las anteriores. ¿Qué hiciste?",
+      respuesta: "**Alcanzaste la saturación.** Ya puedes dejar de entrevistar.",
+      evaluacion: "Participación",
+      minutos: "24-25" },
+
+    { tipo: "tema",
+      titulo: "La muestra en un estudio mixto",
+      puntos: ["Cada parte tiene **su muestra**.", "**Explicativo secuencial:** sorteas doscientos para la encuesta y eliges a diez **de ellos** para entrevistar.", "**Exploratorio secuencial:** eliges ocho a propósito para explorar y después sorteas trescientos.", "**Triangulación:** las dos muestras, **al mismo tiempo**."],
+      pasoAPaso: true,
+      mascota: {"accion": "cruzar", "texto": ["En el mixto, cada parte tiene <b>su muestra</b>…", "…y al final se <b>integran</b>."]},
+      minutos: "25-28" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Juego: ¿Muestra de qué ruta?",
+      enlace: "../tareas.html#muestra-ruta",
+      textoEnlace: "Tareas → ¿Muestra de qué ruta?",
+      pasos: ["Vuelve a **Tareas → ¿Muestra de qué ruta?**", "Compara con tu resultado del inicio."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Siete minutos.",
+      minutos: "28-35" },
+
+    { tipo: "tema",
+      titulo: "La ética en la muestra",
+      puntos: ["Cada participante debe **saber** para qué es el estudio.", "Puede **negarse** o **dejar de participar** cuando quiera.", "Sus datos son **confidenciales**: nada de nombres en el reporte sin permiso."],
+      pasoAPaso: true,
+      minutos: "35-37" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "37-39" },
+
+    { tipo: "tarea",
+      titulo: "Tu muestra en otra ruta",
+      cronometro: 35,
+      etiqueta: "En equipo · 35 minutos",
+      puntos: ["Elijan el tema de **un integrante**.", "Si el estudio fuera **cualitativo**, ¿qué tipo de muestra usarían y a quiénes elegirían?", "Si fuera **mixto**, ¿cuántos encuestarían y a quiénes entrevistarían?", "¿Cómo pedirían el **consentimiento**?", "Preparen una **explicación de dos minutos** para el grupo."],
+      pasoAPaso: true,
+      minutos: "39-74" },
+
+    { tipo: "ruleta",
+      titulo: "¿Qué equipo explica?",
+      pregunta: "El equipo que salga explica su muestra cualitativa o mixta en dos minutos.",
+      minutos: "74-76" },
+
+    { tipo: "pregunta",
+      pregunta: "De lo que escuchamos, ¿qué muestra cualitativa fue la mejor elegida? ¿Por qué?",
+      respuesta: "La que elige a quienes **más pueden aportar** para comprender el fenómeno, no a los que quedan más cerca.",
+      evaluacion: "Participación",
+      minutos: "76-80" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Si tu estudio es cualitativo o mixto",
+      cronometro: 20,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso siete",
+      pasos: ["Si tu protocolo es **cualitativo**, escribe tu **tipo de muestra** y el criterio para elegir.", "Si es **mixto**, escribe **las dos muestras**.", "Si es **cuantitativo**, revisa que tu muestra sea viable en las vacaciones.", "Dale **Guardar**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Tiempo flexible.",
+      minutos: "80-100" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿Para qué sirve la muestra cualitativa?", "respuesta": "Para **comprender a profundidad**, no para generalizar."}, {"pregunta": "¿Qué es la saturación?", "respuesta": "Cuando **ya no aparece nada nuevo**."}, {"pregunta": "¿Cuántas muestras tiene un estudio mixto?", "respuesta": "**Una para cada parte.**"}],
+      minutos: "100-104" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Muestra no probabilística", "Saturación", "Muestra estratificada", "Muestra por racimos"],
+      minutos: "104-106" },
+
+    { tipo: "cierre",
+      evidencia: "Tu muestra en otra ruta, en equipo; tu muestra revisada en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Lunes 15:** etapa ocho, medir: confiabilidad, validez y de la variable a la pregunta. Repasa tus definiciones operacionales. Tiempo estimado: una hora y cuarto.",
+      mascota: {"accion": "celebrar", "texto": ["¡Etapa siete <b>terminada</b>!", "El lunes, <b>con qué</b> vas a medir."]},
+      minutos: "106-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

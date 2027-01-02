@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 31 · La entrevista, la observación y la prueba piloto · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 31: Jueves 18 de marzo · 7:00 a 9:00 · 2 horas
+     Programa ITES 2.5 · Etapa 8
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 9, páginas 233 a 236; capítulo 14, páginas 399 a 415
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 2.5 · Etapa 8",
+      dia: "Jueves 18 de marzo · Sesión 31 de 40",
+      titulo: "Probar antes de servir",
+      subtitulo: "La entrevista, la observación y la prueba piloto",
+      duracion: "2 horas",
+      imagen: "img/metodo/10-recoleccion.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hola! Hoy <b>probamos</b> tu instrumento.", "Ningún chef sirve un platillo sin <b>probarlo</b> antes."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: Ordena el instrumento",
+      enlace: "../tareas.html#ordena-instrumento",
+      textoEnlace: "Tareas → Ordena el instrumento",
+      pasos: ["Entra a **Tareas → Ordena el instrumento**.", "Acomoda los pasos en su orden."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ayer armaste tu cuestionario. Hoy conoces otros instrumentos y pruebas el tuyo.",
+      puntos: ["Conocer la **entrevista** y el **grupo de enfoque**.", "Conocer la **observación** con hoja de registro.", "Hacer la **prueba piloto** de tu instrumento.", "Dejarlo **listo** para aplicarlo en las vacaciones."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas de ayer?",
+      preguntas: [{"pregunta": "¿Qué son los cuatro errores al preguntar?", "respuesta": "**Dos cosas, inducir, doble negación y palabras técnicas.**"}, {"pregunta": "¿Cómo se ordena un cuestionario?", "respuesta": "**Presentación, sencillas, variables y personales al final.**"}],
+      minutos: "7-9" },
+
+    { tipo: "tablaPasos",
+      titulo: "Tres tipos de entrevista",
+      revelar: "fila",
+      columnas: ["Tipo", "Cómo es"],
+      filas: [["**Estructurada**", "Las mismas preguntas, en el mismo orden, para todos"], ["**Semiestructurada**", "Una guía de preguntas, con libertad para repreguntar"], ["**Abierta**", "Una guía general; la conversación fluye"]],
+      notas: "Capítulo 14, páginas 403 a 407.",
+      minutos: "9-13" },
+
+    { tipo: "tema",
+      etiqueta: "Complemento del docente",
+      titulo: "Cómo hacer una buena entrevista",
+      puntos: ["Pide **permiso** para grabar y explica para qué es.", "Empieza con preguntas **generales** y ve a lo **particular**.", "**Escucha** más de lo que hablas; no interrumpas.", "Repregunta: **«¿Cómo fue eso?»**, **«¿Me da un ejemplo?»**."],
+      pasoAPaso: true,
+      minutos: "13-16" },
+
+    { tipo: "tema",
+      titulo: "El grupo de enfoque",
+      puntos: ["Una **entrevista en grupo**, de cinco a diez personas.", "Un **moderador** guía la conversación.", "Sirve para conocer **opiniones compartidas** y **diferencias**."],
+      pasoAPaso: true,
+      minutos: "16-18" },
+
+    { tipo: "observa",
+      titulo: "La observación con hoja de registro",
+      etiqueta: "Contar lo que pasa",
+      imagen: "img/metodo/10-recoleccion.jpg",
+      puntos: ["Se registra **de forma sistemática** lo que ocurre.", "Una **hoja de registro** dice qué contar y cuándo.", "Ejemplo: cuántos platos **regresan** a la cocina cada hora.", "Si dos observadores llenan la hoja **igual**, es confiable."],
+      pasoAPaso: true,
+      notas: "Capítulo 9, páginas 252 y 253.",
+      minutos: "18-21" },
+
+    { tipo: "pregunta",
+      pregunta: "Con una hoja de registro cuentas los clientes que dejan comida en el plato. ¿Cuantitativa o cualitativa?",
+      respuesta: "**Cuantitativa:** cuentas con criterios fijos.",
+      evaluacion: "Participación",
+      minutos: "21-22" },
+
+    { tipo: "tema",
+      titulo: "La prueba piloto",
+      puntos: ["Aplicas tu instrumento a **cuatro o cinco personas** parecidas a tu muestra.", "Observas **cuánto tardan** y **qué no entienden**.", "Anotas qué **opciones faltaron**.", "**Corriges** antes de aplicarlo a tu muestra."],
+      pasoAPaso: true,
+      mascota: {"accion": "cruzar", "texto": ["Primero se <b>prueba</b> la salsa…", "…y después se sirve a los <b>invitados</b>."]},
+      minutos: "22-25" },
+
+    { tipo: "pregunta",
+      pregunta: "En tu piloto, dos personas entienden distinto la misma pregunta. ¿Qué haces?",
+      respuesta: "**Corregirla** antes de aplicar. Para eso es la prueba piloto.",
+      evaluacion: "Participación",
+      minutos: "25-27" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "27-29" },
+
+    { tipo: "tarea",
+      titulo: "La prueba piloto en el salón",
+      cronometro: 21,
+      etiqueta: "En parejas · 21 minutos",
+      puntos: ["Intercambia tu cuestionario con tu pareja y **contéstalo** como si fueras de su muestra.", "Tu pareja **toma el tiempo** y anota dónde dudaste.", "Después, cambien de papel.", "Díganse **qué no se entendió** y **qué opción faltó**."],
+      pasoAPaso: true,
+      minutos: "29-50" },
+
+    { tipo: "tema",
+      titulo: "Antes de tu cuadro",
+      puntos: ["Es **individual**: tu propia prueba piloto.", "Con la prueba del salón y, si puedes, con **dos o tres personas más** de tu muestra.", "Anota **qué pasó**, **qué vas a corregir** y **cómo quedó**.", "El **ejemplo guía** es de una hamburguesería: **no lo copies**."],
+      pasoAPaso: true,
+      minutos: "50-52" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tarea individual en la plataforma",
+      tipoAct: "Tarea · con calificación",
+      titulo: "Mi prueba piloto",
+      cronometro: 40,
+      enlace: "../tareas.html#prueba-piloto",
+      textoEnlace: "Tareas → Mi prueba piloto",
+      pasos: ["Entra a **Tareas → Mi prueba piloto**.", "Llena las tres columnas: **lo que pasó**, **lo que corregirás** y **cómo quedó**.", "Si no alcanzas hoy, puedes completarla con personas de tu muestra antes de la medianoche.", "Al terminar, **Enviar al maestro**. Se cierra hoy a las **once cincuenta y nueve de la noche**."],
+      pasoAPaso: true,
+      evaluacion: "Tareas (cuadro individual)",
+      notas: "Mira el Monitor en vivo. Revisa que la versión corregida resuelva lo que encontraron.",
+      minutos: "52-92" },
+
+    { tipo: "tablaPasos",
+      titulo: "Antes de aplicar en las vacaciones",
+      revelar: "fila",
+      columnas: ["Revisa", "¿Listo?"],
+      filas: [["Instrumento **corregido** después del piloto", "Sí o no"], ["**Permiso** del negocio o de las personas", "Sí o no"], ["**Lista** o criterio para elegir la muestra", "Sí o no"], ["**Fechas** de aplicación en tu cronograma", "Sí o no"]],
+      minutos: "92-96" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Tu instrumento corregido en «Mi protocolo»",
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso ocho",
+      pasos: ["Entra a **Mi protocolo**, paso ocho.", "Pega la **versión corregida** de tu instrumento.", "Anota **cuándo y dónde** lo aplicarás.", "Dale **Guardar**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Recuérdales: aplican su instrumento antes del lunes veintinueve de marzo.",
+      minutos: "96-106" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿Qué tiene una entrevista semiestructurada?", "respuesta": "Una **guía**, con libertad para **repreguntar**."}, {"pregunta": "¿Para qué sirve la prueba piloto?", "respuesta": "Para **detectar problemas** y **corregir** antes de aplicar."}, {"pregunta": "¿Cuándo aplicas tu instrumento?", "respuesta": "En las **vacaciones**, antes del **lunes veintinueve**."}],
+      minutos: "106-110" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Prueba piloto", "Entrevista semiestructurada", "Grupo de enfoque", "Observación"],
+      minutos: "110-112" },
+
+    { tipo: "cierre",
+      evidencia: "Cuadro «Mi prueba piloto», individual; instrumento corregido en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Vacaciones:** aplica tu instrumento a tu muestra. **Lunes 29:** repaso del segundo parcial. **Miércoles 31:** examen.",
+      mascota: {"accion": "celebrar", "texto": ["¡Tu instrumento está <b>listo para servirse</b>!", "Aplícalo en las <b>vacaciones</b>. ¡Nos vemos el veintinueve!"]},
+      minutos: "112-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

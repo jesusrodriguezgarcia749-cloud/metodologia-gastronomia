@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 26 · Población y muestra · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 26: Lunes 8 de marzo · 10:30 a 11:30 · 1 hora
+     Programa ITES 2.4 · Etapa 7
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 8, páginas 170 a 177
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 2.4 · Etapa 7",
+      dia: "Lunes 8 de marzo · Sesión 26 de 40",
+      titulo: "A quiénes estudiar",
+      subtitulo: "Población y muestra",
+      duracion: "1 hora",
+      imagen: "img/metodo/09-muestra.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hola! Hoy empieza la <b>etapa siete</b>.", "Para saber si la olla quedó bien, basta <b>una cucharada</b>… bien revuelta."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Qué muestra es?",
+      enlace: "../tareas.html#que-muestra",
+      textoEnlace: "Tareas → ¿Qué muestra es?",
+      pasos: ["Entra a **Tareas → ¿Qué muestra es?**", "Pregúntate: ¿todos tenían **la misma posibilidad** de ser elegidos?"],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Es diagnóstico.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ya tienes tu diseño. Hoy decides a quiénes vas a estudiar.",
+      puntos: ["Distinguir **población**, **muestra** y **unidad de análisis**.", "Entender la diferencia entre muestra **probabilística** y **no probabilística**.", "Conocer los **tipos** de muestra."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas de la etapa seis?",
+      preguntas: [{"pregunta": "¿Qué diseño es el más común en los protocolos?", "respuesta": "**No experimental transversal.**"}, {"pregunta": "¿Qué distingue al cuasiexperimento?", "respuesta": "Los grupos **ya estaban formados**."}],
+      minutos: "7-9" },
+
+    { tipo: "viajeMapa",
+      titulo: "Hoy: etapa siete",
+      etapa: 7,
+      texto: "Del **diseño** pasamos a la **muestra**: a quiénes y a cuántos vas a estudiar.",
+      minutos: "9-10" },
+
+    { tipo: "tablaPasos",
+      titulo: "Tres palabras clave",
+      revelar: "fila",
+      columnas: ["Palabra", "Qué es", "Ejemplo"],
+      filas: [["**Población**", "Todos los casos que cumplen las características", "Todos los clientes de tres cafeterías en febrero"], ["**Muestra**", "El subgrupo que de verdad estudias", "Ciento cincuenta de esos clientes"], ["**Unidad de análisis**", "Quiénes o qué vas a medir", "Cada cliente"]],
+      notas: "Capítulo 8, páginas 172 a 175. Compendio, apartado dos punto cuatro.",
+      minutos: "10-14" },
+
+    { tipo: "pregunta",
+      pregunta: "En un estudio de desperdicio, pesas lo que sobra cada día en cinco cocinas. ¿Cuál es la unidad de análisis?",
+      respuesta: "**Cada día de trabajo en cada cocina.** No son los clientes ni los cocineros.",
+      evaluacion: "Participación",
+      minutos: "14-15" },
+
+    { tipo: "observa",
+      titulo: "Una cucharada bien revuelta",
+      etiqueta: "La muestra probabilística",
+      imagen: "img/metodo/09-muestra.jpg",
+      puntos: ["En una muestra **probabilística**, todos tienen **la misma posibilidad** de ser elegidos.", "Se elige **al azar**, con una lista y un sorteo.", "Por eso es **representativa**: permite **generalizar** a la población.", "Como una cucharada de una olla **bien revuelta**."],
+      pasoAPaso: true,
+      notas: "Capítulo 8, páginas 175 a 177.",
+      minutos: "15-18" },
+
+    { tipo: "tema",
+      titulo: "La muestra no probabilística",
+      puntos: ["Se elige según **criterios del investigador**, no al azar.", "Por ejemplo, los clientes que estaban **cuando pudiste ir**.", "Es más fácil, pero **no permite generalizar**.", "Si la usas, dilo en tus **limitaciones**."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": ["Sin <b>azar</b>…", "…no puedes decir que hablas de <b>todos</b>."]},
+      minutos: "18-20" },
+
+    { tipo: "tablaPasos",
+      titulo: "Los tipos de muestra",
+      revelar: "fila",
+      columnas: ["Tipo", "Cómo se elige"],
+      filas: [["**Aleatoria simple**", "Sorteo entre todos los de la lista"], ["**Estratificada**", "Se divide en grupos y se sortea en cada uno"], ["**Por racimos**", "Se sortean grupos completos: negocios, colonias"], ["**Por conveniencia**", "Los que están a la mano"], ["**Por juicio o intencional**", "Los que el investigador elige a propósito"]],
+      minutos: "20-25" },
+
+    { tipo: "pregunta",
+      pregunta: "Sorteas cinco fondas de las veinte del mercado y encuestas a todos sus clientes de un día. ¿Qué muestra es?",
+      respuesta: "**Por racimos:** sorteaste grupos completos, las fondas.",
+      evaluacion: "Participación",
+      minutos: "25-26" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "26-28" },
+
+    { tipo: "tarea",
+      titulo: "Tu población y tu muestra",
+      cronometro: 17,
+      etiqueta: "Individual · 17 minutos",
+      puntos: ["Lee tu **tema delimitado** en «Mi protocolo».", "Escribe tu **población**: ¿todos los casos que cumplen las características?", "Escribe tu **unidad de análisis**.", "¿Puedes conseguir una **lista** para sortear? Si sí, tu muestra puede ser **probabilística**. Si no, ¿qué harás?"],
+      pasoAPaso: true,
+      minutos: "28-45" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién dice su población?",
+      pregunta: "Quien salga dice su población y su unidad de análisis. El grupo revisa: ¿está delimitada?",
+      minutos: "45-47" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Cierre: ¿Qué muestra es?",
+      enlace: "../tareas.html#que-muestra",
+      textoEnlace: "Tareas → ¿Qué muestra es?",
+      pasos: ["Vuelve a **Tareas → ¿Qué muestra es?**", "Compara con tu resultado del inicio."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Tiempo flexible.",
+      minutos: "47-55" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Población", "Muestra", "Unidad de análisis", "Muestra probabilística"],
+      minutos: "55-57" },
+
+    { tipo: "cierre",
+      evidencia: "Tu población y tu unidad de análisis en tu libreta.",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Miércoles 10:** el tamaño de la muestra y los conceptos básicos de estadística. Trae calculadora o celular. Tiempo estimado: una hora.",
+      mascota: {"accion": "celebrar", "texto": ["¡Ya sabes <b>a quiénes</b> estudiar!", "El miércoles calculamos <b>cuántos</b>."]},
+      minutos: "57-60" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

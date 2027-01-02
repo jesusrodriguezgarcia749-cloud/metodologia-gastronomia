@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 30 · El cuestionario y la escala de Likert · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 30: Miércoles 17 de marzo · 10:30 a 12:30 · 2 horas
+     Programa ITES 2.5 · Etapa 8
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 9, páginas 217 a 250
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 2.5 · Etapa 8",
+      dia: "Miércoles 17 de marzo · Sesión 30 de 40",
+      titulo: "Preguntar bien",
+      subtitulo: "El cuestionario y la escala de Likert",
+      duracion: "2 horas",
+      imagen: "img/metodo/10-recoleccion.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Buenos días! Hoy armamos tu <b>cuestionario</b>.", "Preguntas bien hechas dan <b>datos bien hechos</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Buena pregunta?",
+      enlace: "../tareas.html#buena-pregunta",
+      textoEnlace: "Tareas → ¿Buena pregunta?",
+      pasos: ["Entra a **Tareas → ¿Buena pregunta?**", "¿Está **bien**, pregunta **dos cosas**, **induce** la respuesta o **confunde**?"],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Es diagnóstico.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "El lunes pasaste de la variable a la pregunta. Hoy armas el cuestionario completo.",
+      puntos: ["Distinguir preguntas **cerradas** y **abiertas**.", "Escribir afirmaciones de **escala de Likert**.", "Evitar los **errores** al preguntar.", "Armar en equipo el **borrador del cuestionario**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas del lunes?",
+      preguntas: [{"pregunta": "¿Qué es un instrumento confiable?", "respuesta": "El que da resultados **consistentes**."}, {"pregunta": "¿Y uno válido?", "respuesta": "El que mide **lo que dice medir**."}, {"pregunta": "¿A qué debe corresponder cada pregunta?", "respuesta": "A un **indicador** de tu variable."}],
+      minutos: "7-9" },
+
+    { tipo: "tablaPasos",
+      titulo: "Preguntas cerradas y abiertas",
+      revelar: "fila",
+      columnas: ["Tipo", "Cómo es", "Ventaja", "Reto"],
+      filas: [["**Cerrada**", "Con opciones ya definidas", "Fácil de contestar y de contar", "Las opciones deben cubrir todo"], ["**Abierta**", "Se contesta libremente", "Información más rica", "Hay que agrupar las respuestas"]],
+      notas: "Capítulo 9, páginas 217 a 223. Compendio, apartado dos punto cinco.",
+      minutos: "9-13" },
+
+    { tipo: "pregunta",
+      pregunta: "«¿Cuántas veces al mes come fuera? Ninguna, una, dos o tres, cuatro o más.» ¿Cerrada o abierta?",
+      respuesta: "**Cerrada:** tiene opciones y cubren todas las posibilidades.",
+      evaluacion: "Participación",
+      minutos: "13-14" },
+
+    { tipo: "observa",
+      titulo: "La escala de Likert",
+      etiqueta: "Qué tan de acuerdo estás",
+      imagen: "img/metodo/10-recoleccion.jpg",
+      puntos: ["Son **afirmaciones** ante las que la persona dice **qué tan de acuerdo** está.", "Casi siempre con **cinco opciones**: de totalmente de acuerdo a totalmente en desacuerdo.", "Incluye una opción **neutra**: ni de acuerdo ni en desacuerdo.", "Se codifica del **uno al cinco**."],
+      pasoAPaso: true,
+      notas: "Capítulo 9, páginas 238 a 245.",
+      minutos: "14-17" },
+
+    { tipo: "tablaPasos",
+      titulo: "Cómo escribir una afirmación de Likert",
+      revelar: "fila",
+      columnas: ["Así no", "Así sí"],
+      filas: [["La deliciosa comida del chef me encantó", "La comida estaba sabrosa"], ["La comida y el servicio fueron buenos", "El servicio fue rápido"], ["No es cierto que la mesa no estuviera limpia", "La mesa estaba limpia"]],
+      pie: "Antes de cada clic: **¿qué tiene de malo?**",
+      minutos: "17-21" },
+
+    { tipo: "tablaPasos",
+      titulo: "Los cuatro errores al preguntar",
+      revelar: "fila",
+      columnas: ["Error", "Ejemplo"],
+      filas: [["**Preguntar dos cosas**", "¿Le gustaron la comida y el servicio?"], ["**Inducir la respuesta**", "¿Qué tan deliciosa le pareció nuestra famosa cochinita?"], ["**Doble negación**", "¿No le pareció que el servicio no fue lento?"], ["**Palabras técnicas**", "¿El índice de sodio fue organolépticamente adecuado?"]],
+      minutos: "21-25" },
+
+    { tipo: "pregunta",
+      pregunta: "«¿El precio y la cantidad de la porción le parecen justos?» ¿Qué error tiene y cómo la arreglas?",
+      respuesta: "Pregunta **dos cosas**. Sepárala: **«El precio me pareció justo»** y **«La porción fue suficiente»**.",
+      evaluacion: "Participación",
+      minutos: "25-27" },
+
+    { tipo: "tema",
+      titulo: "Cómo se ordena un cuestionario",
+      puntos: ["Primero, una **presentación**: quién eres, para qué es y que es **confidencial**.", "Después, preguntas **sencillas**.", "Luego, las de tus **variables**, agrupadas por dimensión.", "Al final, las **personales**: edad, ocupación."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": ["Empieza por lo <b>fácil</b>…", "…y deja lo <b>personal</b> al final."]},
+      minutos: "27-29" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Juego: ¿Buena pregunta?",
+      enlace: "../tareas.html#buena-pregunta",
+      textoEnlace: "Tareas → ¿Buena pregunta?",
+      pasos: ["Vuelve a **Tareas → ¿Buena pregunta?**", "Compara con tu resultado del inicio."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Siete minutos.",
+      minutos: "29-36" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "36-38" },
+
+    { tipo: "tema",
+      titulo: "Antes de empezar el cuadro",
+      puntos: ["En equipo. Cada **columna** es el estudio de **un integrante**.", "Variable, dimensión, indicador, **una pregunta cerrada** y **una afirmación de Likert**.", "Los **ejemplos guía** usan las pizzerías: **no los copien**."],
+      pasoAPaso: true,
+      minutos: "38-40" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tarea en equipo en la plataforma",
+      tipoAct: "Tarea · con calificación",
+      titulo: "El borrador del cuestionario",
+      cronometro: 38,
+      enlace: "../tareas.html#cuestionario",
+      textoEnlace: "Tareas → El borrador del cuestionario",
+      pasos: ["En sus equipos, entren a **Tareas → El borrador del cuestionario**.", "Cada columna es el estudio de **un integrante**.", "Revisen cada pregunta con **los cuatro errores**.", "Al terminar, **Enviar al maestro**. Se cierra hoy a las **once cincuenta y nueve de la noche**."],
+      pasoAPaso: true,
+      evaluacion: "Tareas (cuadro en equipo)",
+      notas: "Mira el Monitor en vivo. Revisa sobre todo las afirmaciones de Likert: que sean neutras y de una sola idea.",
+      minutos: "40-78" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién lee su afirmación de Likert?",
+      pregunta: "Quien salga la lee. El grupo revisa: ¿es neutra?, ¿tiene una sola idea?",
+      minutos: "78-80" },
+
+    { tipo: "plataforma",
+      etiqueta: "Tu protocolo",
+      tipoAct: "Avance individual",
+      titulo: "Tu instrumento en «Mi protocolo»",
+      cronometro: 24,
+      enlace: "../protocolo.html",
+      textoEnlace: "Mi protocolo → paso ocho",
+      pasos: ["Entra a **Mi protocolo**, paso ocho.", "Escribe tu **cuestionario completo**: presentación, preguntas y datos personales al final.", "Cada pregunta con **su indicador**.", "Dale **Guardar**."],
+      pasoAPaso: true,
+      evaluacion: "Proyecto (protocolo)",
+      notas: "Recuérdales que mañana hacen la prueba piloto: necesitan el cuestionario completo.",
+      minutos: "80-104" },
+
+    { tipo: "repaso",
+      titulo: "Repaso de salida",
+      preguntas: [{"pregunta": "¿Cuántas opciones tiene casi siempre una escala de Likert?", "respuesta": "**Cinco.**"}, {"pregunta": "¿Qué error tiene «¿le gustaron la comida y el servicio?»?", "respuesta": "Pregunta **dos cosas**."}, {"pregunta": "¿Qué preguntas van al final?", "respuesta": "Las **personales**."}],
+      minutos: "104-108" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Cuestionario", "Escala de Likert", "Pregunta cerrada", "Pregunta abierta"],
+      minutos: "108-110" },
+
+    { tipo: "cierre",
+      evidencia: "El borrador del cuestionario, en equipo; tu instrumento en «Mi protocolo».",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Jueves 18:** la entrevista, la observación y la **prueba piloto**. Termina tu cuestionario: mañana lo pruebas. Tiempo estimado: una hora y media.",
+      mascota: {"accion": "celebrar", "texto": ["¡Tu <b>cuestionario</b> ya tiene forma!", "Mañana lo <b>probamos</b>."]},
+      minutos: "110-120" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>

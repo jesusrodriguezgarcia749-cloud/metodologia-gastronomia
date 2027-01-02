@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesión 29 · Medir: confiabilidad y validez · Métodos de la investigación aplicado a la gastronomía</title>
+</head>
+<body>
+<!-- =====================================================================
+     SESIÓN 29: Lunes 15 de marzo · 10:30 a 11:30 · 1 hora
+     Programa ITES 2.5 · Etapa 8
+     Fuente: Hernández Sampieri, Fernández y Baptista (2014), capítulo 9, páginas 196 a 216
+     ===================================================================== -->
+<script>
+const PRESENTACION = {
+  materia: "Métodos de la investigación aplicado a la gastronomía",
+
+  diapositivas: [
+    { tipo: "portadaDia",
+      tema: "Programa ITES 2.5 · Etapa 8",
+      dia: "Lunes 15 de marzo · Sesión 29 de 40",
+      titulo: "Medir bien",
+      subtitulo: "Confiabilidad, validez y de la variable a la pregunta",
+      duracion: "1 hora",
+      imagen: "img/metodo/10-recoleccion.jpg",
+      mascota: {"accion": "saludar", "texto": ["¡Hola! Hoy empieza la <b>etapa ocho</b>.", "Una báscula chueca arruina la <b>mejor receta</b>."]},
+      minutos: "0-1" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Calentamiento: ¿Confiable, válido o ninguno?",
+      enlace: "../tareas.html#confiable-valido",
+      textoEnlace: "Tareas → ¿Confiable, válido o ninguno?",
+      pasos: ["Entra a **Tareas → ¿Confiable, válido o ninguno?**", "Lee cómo funciona cada instrumento."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Cinco minutos. Es diagnóstico.",
+      minutos: "1-6" },
+
+    { tipo: "objetivos",
+      intro: "Ya sabes a quiénes vas a estudiar. Hoy, con qué los vas a medir.",
+      puntos: ["Entender qué es **medir**.", "Distinguir **confiabilidad** de **validez**.", "Pasar de la **variable** a la **pregunta**."],
+      pasoAPaso: true,
+      minutos: "6-7" },
+
+    { tipo: "repaso",
+      titulo: "¿Qué recuerdas de la etapa siete?",
+      preguntas: [{"pregunta": "¿Qué es la saturación?", "respuesta": "Cuando **ya no aparece nada nuevo**."}, {"pregunta": "¿Qué hace representativa a una muestra?", "respuesta": "El **azar**."}],
+      minutos: "7-9" },
+
+    { tipo: "viajeMapa",
+      titulo: "Hoy: etapa ocho",
+      etapa: 8,
+      texto: "Con tu muestra lista, armas el **instrumento** para recoger los datos.",
+      minutos: "9-10" },
+
+    { tipo: "tema",
+      etiqueta: "Programa ITES 2.5 · Etapa ocho",
+      titulo: "¿Qué es medir?",
+      puntos: ["Es **asignar números o categorías** a las variables según **reglas**.", "Se mide con un **instrumento**: cuestionario, hoja de registro, báscula, guía de entrevista.", "Un buen instrumento es **confiable** y **válido**."],
+      pasoAPaso: true,
+      notas: "Capítulo 9, páginas 199 y 200.",
+      minutos: "10-12" },
+
+    { tipo: "observa",
+      titulo: "Confiabilidad y validez",
+      etiqueta: "Consistencia y puntería",
+      imagen: "img/metodo/10-recoleccion.jpg",
+      puntos: ["**Confiable:** da resultados **consistentes** si nada cambió.", "**Válido:** mide **lo que dice medir**.", "Una báscula que siempre marca **cincuenta gramos de más** es confiable, pero **no válida**.", "Un buen instrumento necesita **las dos**."],
+      pasoAPaso: true,
+      notas: "Capítulo 9, páginas 200 a 207.",
+      minutos: "12-15" },
+
+    { tipo: "pregunta",
+      pregunta: "Un cuestionario de satisfacción con la comida solo pregunta por el estacionamiento. ¿Qué falla?",
+      respuesta: "La **validez:** no mide lo que pretende medir.",
+      evaluacion: "Participación",
+      minutos: "15-16" },
+
+    { tipo: "tablaPasos",
+      titulo: "Qué las afecta",
+      revelar: "fila",
+      columnas: ["Problema", "Afecta a…"],
+      filas: [["Preguntas confusas que cada quien entiende distinto", "La **confiabilidad**"], ["Preguntas que no tienen que ver con la variable", "La **validez**"], ["Aplicar el cuestionario con prisa y ruido", "La **confiabilidad**"], ["Olvidar una dimensión importante de la variable", "La **validez**"]],
+      minutos: "16-19" },
+
+    { tipo: "tablaPasos",
+      titulo: "De la variable a la pregunta",
+      revelar: "fila",
+      columnas: ["Nivel", "Ejemplo"],
+      filas: [["**Variable**", "Satisfacción con el desayuno"], ["**Definición operacional**", "Calificación de acuerdo, del uno al cinco"], ["**Dimensión**", "El servicio"], ["**Indicador**", "Rapidez de la atención"], ["**Pregunta**", "«El mesero me atendió pronto.» Totalmente de acuerdo… totalmente en desacuerdo"]],
+      notas: "Es la operacionalización. Retoma la tabla de variables de la sesión veintidós.",
+      minutos: "19-24" },
+
+    { tipo: "tema",
+      titulo: "Regla de oro",
+      puntos: ["Cada pregunta debe **corresponder a un indicador**.", "Si una pregunta no mide ninguna variable, **sobra**.", "Si una dimensión no tiene preguntas, **falta**."],
+      pasoAPaso: true,
+      mascota: {"accion": "asomar", "texto": ["Cada pregunta con su <b>indicador</b>…", "…como cada ingrediente con su <b>medida</b>."]},
+      minutos: "24-26" },
+
+    { tipo: "pausa",
+      titulo: "¡Pausa activa!",
+      duracion: "2 minutos",
+      minutos: "26-28" },
+
+    { tipo: "tarea",
+      titulo: "De tu variable a tus preguntas",
+      cronometro: 18,
+      etiqueta: "Individual · 18 minutos",
+      puntos: ["Abre tu **tabla de variables** de la sesión veintidós.", "Elige **una variable** y escribe sus **dimensiones**.", "Para cada dimensión, escribe **un indicador** y **una pregunta**.", "Revisa: ¿cada pregunta mide **algo de tu variable**?"],
+      pasoAPaso: true,
+      minutos: "28-46" },
+
+    { tipo: "ruleta",
+      titulo: "¿Quién lee una pregunta?",
+      pregunta: "Quien salga lee su variable, su indicador y su pregunta. El grupo revisa: ¿la pregunta mide ese indicador?",
+      minutos: "46-48" },
+
+    { tipo: "plataforma",
+      etiqueta: "Juego en la plataforma",
+      tipoAct: "Práctica · sin calificación",
+      titulo: "Cierre: ¿Confiable, válido o ninguno?",
+      enlace: "../tareas.html#confiable-valido",
+      textoEnlace: "Tareas → ¿Confiable, válido o ninguno?",
+      pasos: ["Vuelve a **Tareas → ¿Confiable, válido o ninguno?**", "Compara con tu resultado del inicio."],
+      pasoAPaso: true,
+      evaluacion: "Formativo",
+      notas: "Tiempo flexible.",
+      minutos: "48-55" },
+
+    { tipo: "palabrasHoy",
+      titulo: "Palabras de hoy",
+      pasoAPaso: false,
+      notas: "Repásenlas en voz alta. Están en el Glosario del Aula Virtual.",
+      terminos: ["Medir", "Confiabilidad", "Validez", "Instrumento"],
+      minutos: "55-57" },
+
+    { tipo: "cierre",
+      evidencia: "Preguntas para una variable, en tu libreta.",
+      materiales: "Aula Virtual, celular o computadora.",
+      proxima: "**Miércoles 17:** el cuestionario y la escala de Likert. Escribe las preguntas de tu instrumento. Tiempo estimado: una hora y cuarto.",
+      mascota: {"accion": "celebrar", "texto": ["¡Ya sabes <b>medir bien</b>!", "El miércoles armamos tu <b>cuestionario</b>."]},
+      minutos: "57-60" }
+  ]
+};
+</script>
+<script src="motor.js?v=2027010107"></script>
+</body>
+</html>
